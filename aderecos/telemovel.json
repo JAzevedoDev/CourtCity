@@ -1,0 +1,7 @@
+{
+	"cores": {"caixa": "#26232c", "ecra": "#93b3bf"},
+	"tras": [
+		{"ret": [6, 40, 66, 108], "canto": 8, "cor": "caixa"},
+		{"ret": [6, 44, 50, 82], "cor": "ecra"}
+	]
+}

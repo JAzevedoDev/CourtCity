@@ -1,0 +1,28 @@
+{
+	"nome": "Rui", "papel": "vende carros usados", "pele": "#d9995f", "expressao": "contente",
+	"cores": {"cabelo": "#2a2526", "fato": "#5d4231", "lapela": "#4a3326", "camisa": "#ebe3d3", "gravata": "#a03e34", "cartao": "#efe8d8", "sapato": "#211c1d"},
+	"pernas": [
+		{"ret": [-28, 100, 44, 170], "vezes": [[0, 0], [58, 0]], "cor": "fato"},
+		{"elipse": [-32, 17, 38, 18], "vezes": [[0, 0], [66, 0]], "cor": "sapato"}
+	],
+	"corpo": [
+		{"ret": [0, 380, 44, 60], "cor": "pele"},
+		{"pontos": [[0, 376], [66, 366], [90, 320], [84, 250], [98, 172], [0, 164]], "espelho": true, "cor": "fato"},
+		{"pontos": [[-30, 374], [30, 374], [0, 262]], "cor": "camisa"},
+		{"pontos": [[-10, 372], [10, 372], [18, 300], [0, 276], [-18, 300]], "cor": "gravata"},
+		{"pontos": [[-26, 378], [-50, 368], [-46, 316], [0, 256]], "cor": "lapela"},
+		{"pontos": [[26, 378], [50, 368], [46, 316], [0, 256]], "cor": "lapela", "z": 12},
+		{"ret": [56, 290, 34, 14], "cor": "cartao"}
+	],
+	"cabeca": {"y": 478,
+		"pecas": [
+			{"elipse": [-88, 4, 15, 24], "vezes": [[0, 0], [176, 0]], "lados": 11, "cor": "pele"},
+			{"pontos": [[0, 112], [72, 106], [88, 40], [88, -50], [54, -96], [0, -106]], "espelho": true, "curva": true, "cor": "pele"}],
+		"frente_z": 9,
+		"frente": [
+			{"pontos": [[0, -28], [26, -30], [52, -44], [68, -40], [54, -60], [20, -56], [0, -48]], "espelho": true, "cor": "cabelo"},
+			{"pontos": [[-98, 30], [-104, 110], [-70, 152], [20, 160], [88, 146], [102, 90], [96, 30], [82, 76], [0, 84], [-82, 76]], "cor": "cabelo"}]},
+	"cara": {"olhos_y": 16, "sobrancelha": "cabelo", "sobrancelha_y": 48, "boca_y": -72},
+	"bracos": {"ombro": [76, 336], "comprimento": [90, 68], "largura": 48, "cor": "fato", "segura_dir": "chaves"},
+	"pose": {"esq": [20, -118], "dir": [94, 16]}
+}

@@ -1,0 +1,22 @@
+{
+	"nome": "Hugo", "papel": "não ouviu, estava ao telemóvel", "pele": "#efc3a0", "expressao": "espantado",
+	"cores": {"capuz": "#34503f", "camisola": "#3d5c49", "bolso": "#2e4738", "cabelo": "#62442f", "calca": "#5c6069", "sapato": "#dcd6ca", "cordao": "#e4decf"},
+	"pernas": [
+		{"ret": [-28, 80, 42, 130], "vezes": [[0, 0], [56, 0]], "cor": "calca"},
+		{"elipse": [-32, 18, 36, 19], "vezes": [[0, 0], [64, 0]], "cor": "sapato"}
+	],
+	"corpo": [
+		{"pontos": [[0, 330], [64, 322], [88, 270], [94, 150], [80, 128], [0, 124]], "espelho": true, "curva": true, "cor": "camisola"},
+		{"pontos": [[0, 206], [40, 200], [62, 144], [0, 138]], "espelho": true, "cor": "bolso"},
+		{"linha": [[-20, 320], [-22, 246]], "largura": 9, "cor": "cordao"},
+		{"linha": [[20, 320], [22, 236]], "largura": 9, "cor": "cordao", "z": 6}
+	],
+	"cabeca": {"y": 420,
+		"pecas": [
+			{"pontos": [[0, 158], [76, 146], [118, 80], [124, -10], [100, -80], [50, -110], [0, -116]], "espelho": true, "curva": true, "cor": "capuz"},
+			{"pontos": [[0, 100], [70, 92], [90, 34], [88, -34], [54, -82], [0, -94]], "espelho": true, "curva": true, "cor": "pele"}],
+		"frente": [{"pontos": [[0, 126], [62, 116], [92, 76], [88, 40], [50, 66], [20, 52], [-20, 66], [-56, 50], [-88, 40], [-92, 76], [-62, 116]], "curva": true, "cor": "cabelo"}]},
+	"cara": {"olhos_y": 2, "sobrancelha": "cabelo", "sobrancelha_y": 46, "boca_y": -58},
+	"bracos": {"ombro": [72, 286], "comprimento": [84, 64], "largura": 48, "cor": "camisola", "segura_dir": "telemovel", "angulo_dir": -10},
+	"pose": {"esq": [20, -110], "dir": [50, -20]}
+}

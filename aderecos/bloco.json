@@ -1,0 +1,7 @@
+{
+	"cores": {"papel": "#efe9d8", "traco": "#8b8580"},
+	"tras": [
+		{"ret": [26, 0, 88, 66], "cor": "papel"},
+		{"linha": [[4, 16], [52, 16]], "largura": 6, "vezes": [[0, 0], [0, -16], [0, -32]], "cor": "traco"}
+	]
+}

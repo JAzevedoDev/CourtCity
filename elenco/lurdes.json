@@ -1,0 +1,24 @@
+{
+	"nome": "Dona Lurdes", "papel": "manda no prédio todo", "pele": "#eab98c", "expressao": "berros",
+	"cores": {"lenco": "#a54a3c", "pinta": "#f0e6d4", "sobrancelha": "#6f5340", "vestido": "#637a86", "avental": "#ddcfb0", "bolso": "#cbbb98", "sapato": "#3a3440"},
+	"pernas": [
+		{"ret": [-32, 50, 30, 60], "vezes": [[0, 0], [64, 0]], "cor": "pele"},
+		{"elipse": [-34, 17, 30, 18], "vezes": [[0, 0], [68, 0]], "cor": "sapato"}
+	],
+	"corpo": [
+		{"pontos": [[0, 304], [70, 296], [104, 220], [134, 100], [118, 66], [0, 62]], "espelho": true, "curva": true, "cor": "vestido"},
+		{"pontos": [[0, 276], [48, 266], [66, 210], [90, 110], [70, 78], [0, 74]], "espelho": true, "curva": true, "cor": "avental"},
+		{"ret": [0, 208, 200, 16], "cor": "bolso"},
+		{"ret": [0, 138, 70, 46], "cor": "bolso"}
+	],
+	"cabeca": {"y": 404,
+		"pecas": [
+			{"pontos": [[0, 142], [80, 134], [118, 70], [130, -20], [104, -84], [50, -106], [0, -112]], "espelho": true, "curva": true, "cor": "lenco"},
+			{"pontos": [[0, 94], [72, 86], [98, 30], [100, -34], [60, -82], [0, -94]], "espelho": true, "curva": true, "cor": "pele"}],
+		"frente": [
+			{"elipse": [0, 114, 8, 8], "lados": 8, "vezes": [[0, 0], [-64, -8], [64, -8], [-106, -88], [106, -88]], "cor": "pinta", "z": -16},
+			{"pontos": [[-34, -88], [34, -88], [16, -112], [42, -154], [0, -132], [-40, -154], [-16, -112]], "cor": "lenco", "z": -14}]},
+	"cara": {"olhos_y": 22, "sobrancelha": "sobrancelha", "sobrancelha_y": 48, "boca_y": -46},
+	"bracos": {"ombro": [84, 256], "comprimento": [86, 66], "largura": 50, "cor": "vestido", "segura_dir": "colher", "angulo_dir": -6},
+	"pose": {"esq": [20, -104], "dir": [92, 40]}
+}

@@ -1,0 +1,13 @@
+{
+	"_ajuda": "Posição da mão a partir do ombro: [para fora, para cima], em pontos. O cotovelo dobra sozinho.",
+	"repouso":        {"esq": [24, -138], "dir": [24, -138]},
+	"mao_na_anca":    {"esq": [10, -112]},
+	"apontar":        {"dir": [122, 38]},
+	"apontar_esq":    {"esq": [122, 38]},
+	"encolher":       {"esq": [98, -30], "dir": [98, -30]},
+	"bracos_no_ar":   {"esq": [70, 110], "dir": [70, 110]},
+	"erguer_objecto": {"esq": [88, 4], "dir": [62, 24]},
+	"esconder":       {"esq": [-30, -100]},
+	"martelo_alto":   {"dir": [84, 92]},
+	"martelo_bate":   {"dir": [96, -40]}
+}

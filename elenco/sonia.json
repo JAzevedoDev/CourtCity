@@ -1,0 +1,22 @@
+{
+	"nome": "Sónia", "papel": "cabeleireira, sabe tudo", "pele": "#eebb90", "expressao": "gozao",
+	"cores": {"cabelo": "#8a412b", "cabelo_claro": "#9c4c33", "camisola": "#836079", "avental": "#33303a", "bolso": "#46424e", "calca": "#2c2932", "sapato": "#8f2f33", "pente": "#c9c2b4"},
+	"pernas": [
+		{"ret": [-24, 85, 30, 140], "vezes": [[0, 0], [50, 0]], "cor": "calca"},
+		{"elipse": [-26, 16, 28, 17], "vezes": [[0, 0], [54, 0]], "cor": "sapato"}
+	],
+	"corpo": [
+		{"ret": [0, 350, 38, 60], "cor": "pele"},
+		{"pontos": [[16, 344], [60, 336], [74, 300], [66, 230], [76, 160], [0, 156]], "espelho": true, "cor": "camisola"},
+		{"pontos": [[34, 322], [44, 244], [58, 130], [0, 126]], "espelho": true, "cor": "avental"},
+		{"linha": [[-14, 262], [-14, 216]], "largura": 8, "cor": "pente", "vezes": [[0, 0], [14, 8], [28, -2]]},
+		{"ret": [0, 208, 78, 44], "cor": "bolso"}
+	],
+	"cabeca": {"y": 434,
+		"tras": [{"pontos": [[0, 156], [72, 148], [114, 88], [122, 0], [124, -100], [70, -112], [0, -100]], "espelho": true, "curva": true, "cor": "cabelo"}],
+		"pecas": [{"pontos": [[0, 108], [70, 98], [92, 40], [86, -26], [48, -86], [0, -104]], "espelho": true, "curva": true, "cor": "pele"}],
+		"frente": [{"pontos": [[0, 154], [68, 144], [106, 88], [106, 44], [60, 60], [0, 62]], "espelho": true, "curva": true, "cor": "cabelo_claro"}]},
+	"cara": {"olhos_y": 2, "sobrancelha": "cabelo", "sobrancelha_y": 48, "boca_y": -62},
+	"bracos": {"ombro": [58, 316], "comprimento": [86, 64], "largura": 40, "cor": "camisola", "segura_dir": "tesoura", "angulo_dir": -8},
+	"pose": {"esq": [24, -114], "dir": [86, 6]}
+}

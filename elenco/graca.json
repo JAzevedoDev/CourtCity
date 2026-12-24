@@ -1,0 +1,25 @@
+{
+	"nome": "Dona Graça", "papel": "tem resposta para tudo", "pele": "#f0c08c", "expressao": "zangado",
+	"cores": {"cabelo": "#b9b4b2", "sobrancelha": "#8f8a88", "bata": "#53789c", "petala": "#f3e3dc", "miolo": "#d9a53c", "sapato": "#8c3b46", "oculos": "#a63f4a"},
+	"pernas": [
+		{"ret": [-45, 48, 32, 56], "vezes": [[0, 0], [91, 0]], "cor": "pele"},
+		{"elipse": [-44, 17, 30, 18], "vezes": [[0, 0], [91, 0]], "cor": "sapato"}
+	],
+	"corpo": [
+		{"pontos": [[0, 312], [84, 302], [120, 226], [150, 110], [136, 64], [0, 60]], "espelho": true, "curva": true, "cor": "bata"},
+		{"flor": [-44, 258, 21], "vezes": [[0, 0], [-52, -52], [66, -43], [0, -105], [139, -97], [14, -167], [81, -154], [-60, -147]], "cor": "petala"},
+		{"elipse": [-44, 258, 8, 8], "lados": 7, "vezes": [[0, 0], [-52, -52], [66, -43], [0, -105], [139, -97], [14, -167], [81, -154], [-60, -147]], "cor": "miolo"}
+	],
+	"cabeca": {"y": 402,
+		"tras": [
+			{"elipse": [0, 184, 49, 48], "cor": "cabelo"},
+			{"pontos": [[0, 160], [80, 152], [120, 92], [130, -10], [112, -74], [60, -96], [0, -96]], "espelho": true, "curva": true, "cor": "cabelo"}],
+		"pecas": [{"pontos": [[0, 108], [80, 98], [106, 34], [100, -40], [58, -92], [0, -106]], "espelho": true, "curva": true, "cor": "pele"}],
+		"frente_z": 18,
+		"frente": [
+			{"anel": [-37, 23, 42, 42, 10], "z": 0, "cor": "oculos"},
+			{"anel": [37, 23, 42, 42, 10], "z": 0.6, "cor": "oculos"}]},
+	"cara": {"olhos_y": 23, "sobrancelha": "sobrancelha", "sobrancelha_y": 60, "boca_y": -60, "nariz": [16, 13]},
+	"bracos": {"ombro": [86, 266], "comprimento": [90, 72], "largura": 54, "cor": "bata", "segura_esq": "mala", "dedo": "dir", "angulo_dir": 20},
+	"pose": {"esq": [58, -132], "dir": [122, 36]}
+}

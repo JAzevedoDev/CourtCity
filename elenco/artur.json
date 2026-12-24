@@ -1,0 +1,28 @@
+{
+	"nome": "Senhor Artur", "papel": "enterra-se sozinho", "pele": "#dda276", "expressao": "mentir",
+	"cores": {"boina": "#595d52", "bigode": "#5e4a3a", "colete": "#80693a", "camisa": "#efeadf", "calca": "#5b5f68", "sapato": "#33292a", "risca": "#b5483c", "botao": "#d0a03a"},
+	"pernas": [
+		{"ret": [-34, 95, 44, 150], "vezes": [[0, 0], [68, 0]], "cor": "calca"},
+		{"elipse": [-42, 18, 39, 18], "vezes": [[0, 0], [73, 0]], "cor": "sapato"}
+	],
+	"corpo": [
+		{"pontos": [[70, 392], [94, 372], [92, 190], [-92, 190], [-94, 372], [-70, 392]], "cor": "camisa"},
+		{"pontos": [[40, 392], [84, 378], [84, 172], [0, 152]], "espelho": true, "cor": "colete"},
+		{"elipse": [0, 268, 8, 8], "lados": 7, "vezes": [[0, 0], [0, -38], [0, -76]], "cor": "botao"},
+		{"pontos": [[-70, 396], [68, 396], [0, 276]], "cor": "camisa", "z": 26},
+		{"linha": [[-44, 364], [46, 364]], "largura": 8, "cor": "risca"},
+		{"linha": [[-30, 332], [32, 332]], "largura": 8, "cor": "risca"}
+	],
+	"cabeca": {"y": 482,
+		"pecas": [
+			{"elipse": [-100, 20, 16, 26], "vezes": [[0, 0], [200, 0]], "lados": 11, "cor": "pele"},
+			{"pontos": [[0, 108], [84, 106], [100, 40], [96, -40], [62, -84], [0, -98]], "espelho": true, "curva": true, "cor": "pele"}],
+		"frente_z": 9,
+		"frente": [
+			{"pontos": [[0, -14], [30, -20], [58, -36], [80, -58], [40, -52], [0, -48]], "espelho": true, "cor": "bigode"},
+			{"elipse": [0, 200, 12, 11], "lados": 8, "cor": "boina"},
+			{"pontos": [[-128, 98], [-142, 122], [-120, 160], [-50, 192], [40, 192], [112, 162], [138, 126], [130, 98]], "cor": "boina"}]},
+	"cara": {"olhos_y": 35, "sobrancelha": "bigode", "sobrancelha_y": 52, "boca_y": -68, "nariz": [15, 13]},
+	"bracos": {"ombro": [78, 352], "comprimento": [96, 72], "largura": 44, "cor": "camisa", "segura_esq": "papo_seco"},
+	"pose": {"esq": [94, 0], "dir": [16, -138]}
+}

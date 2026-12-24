@@ -1,0 +1,7 @@
+{
+	"cores": {"cabo": "#a36f3f", "cabeca": "#7d4a2c"},
+	"tras": [
+		{"linha": [[0, -10], [0, 84]], "largura": 14, "redonda": false, "cor": "cabo"},
+		{"ret": [0, 104, 92, 48], "cor": "cabeca"}
+	]
+}

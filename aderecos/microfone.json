@@ -1,0 +1,8 @@
+{
+	"cores": {"cinza": "#4a4850", "cinza_escuro": "#38363e", "faixa": "#a5483c"},
+	"tras": [
+		{"linha": [[0, -58], [0, 60]], "largura": 24, "redonda": false, "cor": "cinza_escuro"},
+		{"elipse": [0, 112, 38, 40], "cor": "cinza"},
+		{"ret": [0, 72, 70, 24], "cor": "faixa"}
+	]
+}

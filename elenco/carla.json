@@ -1,0 +1,23 @@
+{
+	"nome": "Carla", "papel": "gere o condomínio", "pele": "#a96d44", "expressao": "zangado",
+	"cores": {"cabelo": "#2b2630", "cabelo_claro": "#38323e", "casaco": "#8a7454", "lapela": "#735f43", "camisa": "#efe8d8", "saia": "#3c5064", "sapato": "#241f22"},
+	"pernas": [
+		{"ret": [-24, 80, 28, 130], "vezes": [[0, 0], [48, 0]], "cor": "pele"},
+		{"elipse": [-26, 16, 28, 17], "vezes": [[0, 0], [52, 0]], "cor": "sapato"}
+	],
+	"corpo": [
+		{"ret": [0, 352, 38, 60], "cor": "pele"},
+		{"pontos": [[-60, 116], [60, 116], [54, 210], [-54, 210]], "cor": "saia"},
+		{"pontos": [[16, 344], [58, 338], [74, 304], [64, 240], [70, 188], [0, 184]], "espelho": true, "cor": "casaco"},
+		{"pontos": [[-22, 342], [22, 342], [0, 252]], "cor": "camisa"},
+		{"pontos": [[-20, 346], [-40, 338], [-36, 290], [0, 244]], "cor": "lapela"},
+		{"pontos": [[20, 346], [40, 338], [36, 290], [0, 244]], "cor": "lapela", "z": 12}
+	],
+	"cabeca": {"y": 436,
+		"tras": [{"pontos": [[0, 158], [74, 148], [112, 84], [120, -30], [126, -170], [70, -186], [0, -170]], "espelho": true, "curva": true, "cor": "cabelo"}],
+		"pecas": [{"pontos": [[0, 108], [70, 98], [92, 38], [86, -28], [48, -86], [0, -104]], "espelho": true, "curva": true, "cor": "pele"}],
+		"frente": [{"pontos": [[-20, 154], [50, 150], [102, 96], [106, 10], [86, 50], [30, 88], [-20, 98], [-70, 70], [-92, 10], [-110, 20], [-104, 100], [-72, 142]], "curva": true, "cor": "cabelo_claro"}]},
+	"cara": {"olhos_y": 4, "sobrancelha": "cabelo", "sobrancelha_y": 48, "boca_y": -62},
+	"bracos": {"ombro": [58, 318], "comprimento": [86, 66], "largura": 42, "cor": "casaco", "segura_esq": "prancheta", "angulo_esq": 6},
+	"pose": {"esq": [36, -74], "dir": [24, -116]}
+}

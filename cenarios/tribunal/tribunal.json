@@ -1,0 +1,68 @@
+{
+	"nome": "Sala de audiências",
+	"_ajuda": "Medidas do plano geral (1600 x 900): x = 0 ao centro, y = 0 na linha dos pés. z em metros, negativo para o fundo.",
+	"textos": {"pt": {"SILENCIO": "SILÊNCIO"}, "en": {"SILENCIO": "SILENCE"}},
+	"cores": {"parede": "#9dafa2", "madeira": "#6b4630", "madeira_escura": "#4d3021", "madeira_media": "#5d3b28", "frincha": "#39241a", "veludo": "#7f3230", "creme": "#ddd0b4", "relogio": "#f2ecdc", "tinta": "#241d33", "ceu": "#a9c4c9", "monte": "#6d8262", "pinheiro": "#35573c", "pinheiro_escuro": "#2a4731", "tronco": "#5a3a28", "pinha": "#8a5330", "latao": "#ab8d42", "letras": "#2b2130"},
+	"chao": "#b0906a",
+	"planos": {
+		"geral":      {"centro": [0, 390],    "altura": 900},
+		"graca":      {"centro": [-176, 382], "altura": 500},
+		"artur":      {"centro": [326, 483],  "altura": 484},
+		"juiz":       {"centro": [57, 568],   "altura": 485},
+		"jornalista": {"centro": [-490, 450], "altura": 460}
+	},
+	"grupos": [
+		{"nome": "Parede", "z": -3.4, "pecas": [
+			{"ret": [0, 700, 2600, 1100], "tremor": 0, "cor": "parede"},
+			{"ret": [0, 225, 2600, 260], "tremor": 0, "cor": "frincha"},
+			{"ret": [-1159, 225, 85, 230], "tremor": 0.6, "cor": "madeira", "vezes": [[0, 0], [87, 0], [174, 0], [261, 0], [348, 0], [435, 0], [522, 0], [609, 0], [696, 0], [783, 0], [870, 0], [957, 0], [1044, 0], [1131, 0], [1218, 0], [1305, 0], [1392, 0], [1479, 0], [1566, 0], [1653, 0], [1740, 0], [1827, 0], [1914, 0], [2001, 0], [2088, 0], [2175, 0], [2262, 0], [2349, 0]]},
+			{"ret": [0, 350, 2600, 24], "tremor": 0, "cor": "madeira_media"},
+			{"ret": [0, 98, 2600, 66], "tremor": 0, "cor": "madeira_media"}
+		]},
+		{"nome": "Janela", "z": -3.3, "pecas": [
+			{"ret": [583, 580, 252, 296], "cor": "ceu"},
+			{"pontos": [[458, 500], [520, 540], [600, 510], [708, 530], [708, 434], [458, 434]], "cor": "monte"},
+			{"ret": [632, 450, 44, 40], "cor": "tronco"},
+			{"pontos": [[632, 640], [660, 580], [730, 470], [640, 480], [530, 462], [600, 560]], "cor": "pinheiro_escuro"},
+			{"pontos": [[632, 690], [676, 640], [712, 560], [640, 570], [552, 548], [600, 640]], "cor": "pinheiro"},
+			{"pontos": [[632, 740], [668, 700], [706, 624], [640, 634], [566, 618], [606, 690]], "cor": "pinheiro_escuro"},
+			{"pontos": [[590, 740], [676, 740], [706, 700], [640, 698], [576, 710]], "cor": "pinheiro"},
+			{"elipse": [599, 530, 12, 19], "lados": 10, "vezes": [[0, 0], [66, 0], [-38, -76]], "cor": "pinha"},
+			{"ret": [443, 580, 32, 362], "cor": "creme", "z": 26},
+			{"ret": [723, 580, 34, 362], "cor": "creme", "z": 26},
+			{"ret": [583, 745, 314, 32], "cor": "creme", "z": 26.6},
+			{"ret": [583, 416, 314, 32], "cor": "creme", "z": 26.6},
+			{"ret": [581, 580, 17, 310], "cor": "creme", "z": 25},
+			{"ret": [583, 402, 338, 20], "cor": "creme", "z": 30}
+		]},
+		{"nome": "Relogio", "z": -3.3, "pecas": [
+			{"elipse": [-370, 635, 71, 71], "lados": 18, "cor": "madeira_media"},
+			{"elipse": [-372, 635, 60, 60], "lados": 18, "cor": "relogio"},
+			{"linha": [[-375, 636], [-375, 680]], "largura": 10, "cor": "tinta"},
+			{"linha": [[-375, 636], [-344, 618]], "largura": 10, "cor": "tinta"},
+			{"elipse": [-375, 636, 6, 6], "lados": 8, "cor": "tinta"}
+		]},
+		{"nome": "Cadeirao", "z": -3.2, "pecas": [
+			{"pontos": [[-102, 300], [-102, 722], [-54, 770], [146, 770], [192, 722], [192, 300]], "cor": "madeira_escura"},
+			{"pontos": [[-78, 300], [-78, 712], [-44, 748], [138, 748], [168, 712], [168, 300]], "cor": "veludo"}
+		]},
+		{"nome": "Bancada", "z": -2.1, "pecas": [
+			{"pontos": [[-186, 52], [-180, 330], [286, 330], [298, 52]], "cor": "madeira"},
+			{"ret": [-128, 192, 116, 200], "cor": "madeira_escura"},
+			{"ret": [228, 192, 130, 198], "cor": "madeira_escura", "z": 3},
+			{"ret": [-128, 192, 92, 172], "cor": "madeira"},
+			{"ret": [228, 192, 104, 170], "cor": "madeira", "z": 6},
+			{"ret": [54, 334, 508, 38], "cor": "madeira_media", "z": 8},
+			{"ret": [56, 62, 508, 26], "cor": "madeira_escura", "z": 8},
+			{"ret": [35, 257, 226, 64], "cor": "latao", "z": 6},
+			{"texto": "SILENCIO", "em": [35, 257], "tamanho": 26, "cor": "letras", "z": 9}
+		]},
+		{"nome": "ProvaA", "z": -0.2, "adereco": "prova_a_pinhas"}
+	],
+	"actores": [
+		{"id": "juiz",       "em": [0.45, 0.80, -2.75],  "escala": 1.19},
+		{"id": "jornalista", "em": [-6.10, 0, -0.77],    "escala": 1.054},
+		{"id": "graca",      "em": [-2.72, 0, 0],        "escala": 1.0, "expressao": "berros"},
+		{"id": "artur",      "em": [4.13, 0, 0.1],       "escala": 1.0}
+	]
+}

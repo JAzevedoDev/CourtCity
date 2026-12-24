@@ -1,0 +1,26 @@
+{
+	"nome": "Sr. Américo", "papel": "reformado, fiscal da rua", "pele": "#e6b288", "expressao": "desconfiado",
+	"cores": {"cabelo": "#bdb6ab", "sobrancelha": "#9c968b", "casaco": "#6f7a4c", "bolso": "#5d6840", "camisa": "#d8cfbb", "calca": "#55524f", "sapato": "#80583a", "botao": "#3c3a2c"},
+	"pernas": [
+		{"ret": [-30, 75, 44, 120], "vezes": [[0, 0], [60, 0]], "cor": "calca"},
+		{"elipse": [-34, 17, 38, 18], "vezes": [[0, 0], [68, 0]], "cor": "sapato"}
+	],
+	"corpo": [
+		{"pontos": [[0, 340], [60, 336], [84, 300], [84, 126], [0, 120]], "espelho": true, "cor": "camisa"},
+		{"pontos": [[-24, 342], [-70, 332], [-94, 290], [-100, 130], [-18, 124], [-6, 220]], "cor": "casaco"},
+		{"pontos": [[24, 342], [70, 332], [94, 290], [100, 130], [12, 124], [10, 220]], "cor": "casaco"},
+		{"ret": [-56, 172, 54, 44], "vezes": [[0, 0], [114, 0]], "cor": "bolso"},
+		{"elipse": [24, 232, 6, 6], "lados": 7, "vezes": [[0, 0], [0, -36], [0, -72]], "cor": "botao"}
+	],
+	"cabeca": {"y": 436,
+		"pecas": [
+			{"elipse": [-104, 6, 16, 24], "vezes": [[0, 0], [208, 0]], "lados": 11, "cor": "pele"},
+			{"pontos": [[0, 124], [70, 118], [98, 60], [106, -10], [94, -66], [50, -110], [0, -122]], "espelho": true, "curva": true, "cor": "pele"}],
+		"frente_z": 2,
+		"frente": [
+			{"pontos": [[94, 78], [114, 50], [112, 16], [96, 0], [80, 34]], "cor": "cabelo"},
+			{"pontos": [[-94, 78], [-114, 50], [-112, 16], [-96, 0], [-80, 34]], "cor": "cabelo", "z": 0}]},
+	"cara": {"olhos_y": 12, "sobrancelha": "sobrancelha", "sobrancelha_y": 50, "boca_y": -62},
+	"bracos": {"ombro": [80, 306], "comprimento": [88, 66], "largura": 46, "cor": "casaco", "segura_dir": "bengala"},
+	"pose": {"esq": [18, -110], "dir": [76, -62]}
+}

@@ -1,0 +1,23 @@
+{
+	"nome": "Jornalista", "papel": "trata uma telha como uma guerra", "pele": "#c98a58", "expressao": "farto",
+	"cores": {"cabelo": "#d2683a", "cabelo_escuro": "#a94e29", "casaco": "#6d5080", "lapela": "#54395f", "saia": "#523a5c", "sapato": "#2a2326", "camisa": "#f1ede1"},
+	"pernas": [
+		{"ret": [-25, 80, 28, 120], "vezes": [[0, 0], [48, 0]], "cor": "pele"},
+		{"elipse": [-26, 15, 28, 16], "vezes": [[0, 0], [52, 0]], "cor": "sapato"}
+	],
+	"corpo": [
+		{"ret": [0, 350, 40, 60], "cor": "pele"},
+		{"pontos": [[-66, 120], [62, 120], [58, 215], [-60, 215]], "cor": "saia"},
+		{"pontos": [[18, 342], [58, 340], [74, 310], [64, 245], [72, 188], [0, 184]], "espelho": true, "cor": "casaco"},
+		{"pontos": [[-22, 340], [22, 340], [2, 252]], "cor": "camisa"},
+		{"pontos": [[-20, 344], [-40, 338], [-34, 290], [2, 244]], "cor": "lapela"},
+		{"pontos": [[20, 344], [40, 338], [34, 290], [2, 244]], "cor": "lapela"}
+	],
+	"cabeca": {"y": 435,
+		"tras": [{"pontos": [[0, 160], [70, 152], [118, 90], [128, 10], [112, -82], [60, -90], [0, -80]], "espelho": true, "curva": true, "cor": "cabelo_escuro"}],
+		"pecas": [{"pontos": [[0, 110], [70, 100], [96, 40], [92, -20], [60, -78], [0, -98]], "espelho": true, "curva": true, "cor": "pele"}],
+		"frente": [{"pontos": [[0, 166], [70, 152], [106, 96], [104, 40], [84, 66], [40, 82], [-20, 82], [-70, 70], [-96, 30], [-112, 26], [-114, 92], [-72, 150]], "curva": true, "cor": "cabelo"}]},
+	"cara": {"olhos_y": 5, "sobrancelha": "cabelo_escuro", "sobrancelha_y": 50, "boca_y": -64, "nariz": [14, 14]},
+	"bracos": {"ombro": [58, 322], "comprimento": [88, 66], "largura": 42, "cor": "casaco", "segura_esq": "bloco", "segura_dir": "microfone", "angulo_esq": 8, "angulo_dir": -4},
+	"pose": {"esq": [-20, -108], "dir": [62, -16]}
+}

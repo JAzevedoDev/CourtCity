@@ -1,0 +1,28 @@
+{
+	"nome": "Nélson", "papel": "o mecânico", "pele": "#c67f4e", "expressao": "neutro",
+	"cores": {"bone": "#6b5a47", "barba": "#3b2c26", "camisola": "#c9bfae", "ganga": "#39506d", "ganga_clara": "#4b6582", "fivela": "#d0a03a", "sapato": "#33292a", "pano": "#a5463a"},
+	"pernas": [
+		{"ret": [-36, 95, 58, 160], "vezes": [[0, 0], [72, 0]], "cor": "ganga"},
+		{"elipse": [-44, 18, 42, 19], "vezes": [[0, 0], [88, 0]], "cor": "sapato"}
+	],
+	"corpo": [
+		{"pontos": [[0, 380], [70, 372], [96, 320], [92, 190], [0, 186]], "espelho": true, "cor": "camisola"},
+		{"pontos": [[48, 330], [54, 252], [98, 246], [96, 150], [0, 146]], "espelho": true, "cor": "ganga"},
+		{"linha": [[-44, 322], [-60, 374]], "largura": 18, "cor": "ganga"},
+		{"linha": [[44, 322], [60, 374]], "largura": 18, "cor": "ganga", "z": 6},
+		{"elipse": [-42, 316, 9, 9], "lados": 8, "vezes": [[0, 0], [84, 0]], "cor": "fivela"},
+		{"ret": [0, 270, 70, 48], "cor": "ganga_clara"},
+		{"pontos": [[52, 178], [72, 176], [76, 130], [62, 96], [46, 136]], "cor": "pano"}
+	],
+	"cabeca": {"y": 474,
+		"pecas": [
+			{"pontos": [[0, 110], [76, 104], [98, 40], [96, -40], [54, -90], [0, -100]], "espelho": true, "curva": true, "cor": "pele"},
+			{"pontos": [[-104, 6], [-60, -14], [-20, -24], [20, -24], [60, -14], [104, 6], [106, -54], [70, -112], [0, -128], [-70, -112], [-106, -54]], "cor": "barba"},
+			{"elipse": [0, -58, 40, 22], "cor": "pele"}],
+		"frente": [
+			{"pontos": [[0, 164], [60, 154], [98, 118], [104, 70], [0, 76]], "espelho": true, "curva": true, "cor": "bone"},
+			{"pontos": [[-150, 82], [-140, 64], [-40, 62], [60, 74], [40, 96], [-80, 100]], "cor": "bone"}]},
+	"cara": {"olhos_y": 26, "sobrancelha": "barba", "sobrancelha_y": 42, "boca_y": -58},
+	"bracos": {"ombro": [86, 340], "comprimento": [90, 68], "largura": 48, "cor": "camisola", "segura_esq": "chave_inglesa"},
+	"pose": {"esq": [80, 36], "dir": [24, -126]}
+}

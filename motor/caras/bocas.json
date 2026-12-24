@@ -1,0 +1,21 @@
+{
+	"fechada":  [{"linha": [[-24, 0], [24, 0]], "largura": 8, "cor": "labio"}],
+	"triste":   [{"linha": [[-30, -10], [-16, 4], [0, 8], [16, 4], [30, -10]], "largura": 8, "cor": "labio"}],
+	"amuada":   [{"linha": [[-22, -4], [-10, 6], [10, 6], [22, -4]], "largura": 9, "cor": "labio"}, {"linha": [[-10, -12], [10, -12]], "largura": 6, "cor": "sombra_pele"}],
+	"torta":    [{"linha": [[-26, -6], [4, -4], [28, 10]], "largura": 8, "cor": "labio"}],
+	"ondulada": [{"linha": [[-35, -4], [-21, 5], [-11, -5], [0, 6], [11, -5], [21, 5], [35, -4]], "largura": 8, "cor": "labio"}],
+	"dentes":   [{"ret": [0, 0, 94, 42], "canto": 4, "cor": "labio"}, {"ret": [-34, 9, 15, 15], "vezes": [[0, 0], [17, 0], [34, 0], [51, 0], [68, 0], [0, -18], [17, -18], [34, -18], [51, -18], [68, -18]], "cor": "dente"}],
+	"grito":    [{"pontos": [[0, 34], [34, 32], [46, 4], [44, -30], [22, -42], [0, -43]], "espelho": true, "cor": "labio"}, {"pontos": [[0, 30], [32, 28], [39, 12], [0, 12]], "espelho": true, "cor": "dente"}, {"pontos": [[0, -22], [18, -26], [27, -38], [0, -40]], "espelho": true, "cor": "lingua"}],
+	"sorriso":  [{"pontos": [[0, 14], [46, 20], [40, -8], [20, -26], [0, -29]], "espelho": true, "cor": "labio"}, {"pontos": [[0, 10], [42, 16], [37, 0], [0, -1]], "espelho": true, "cor": "dente"}, {"pontos": [[0, -14], [13, -18], [17, -23], [0, -26]], "espelho": true, "cor": "lingua"}],
+	"gozo":     [{"pontos": [[-30, -4], [10, 2], [44, 26], [38, 0], [18, -14], [-10, -15]], "cor": "labio"}, {"pontos": [[-22, -6], [12, -2], [39, 17], [34, 2], [16, -8]], "cor": "dente"}],
+	"lingua":   [{"pontos": [[-38, 0], [-26, 16], [0, 12], [32, 16], [34, 0], [18, -14], [-20, -14]], "cor": "labio"}, {"pontos": [[-14, 6], [18, 6], [20, -26], [10, -38], [-6, -38], [-16, -26]], "cor": "lingua"}],
+
+	"mbp":      [{"linha": [[-24, 0], [24, 0]], "largura": 12, "cor": "labio_claro"}],
+	"a":        [{"pontos": [[0, 22], [36, 20], [38, 2], [24, -22], [0, -27]], "espelho": true, "cor": "labio"}, {"pontos": [[0, 18], [32, 16], [34, 6], [0, 6]], "espelho": true, "cor": "dente"}, {"pontos": [[0, -14], [12, -17], [17, -22], [0, -25]], "espelho": true, "cor": "lingua"}],
+	"ei":       [{"pontos": [[0, 14], [44, 14], [44, 2], [30, -16], [0, -18]], "espelho": true, "cor": "labio"}, {"pontos": [[0, 11], [40, 11], [38, -1], [0, -2]], "espelho": true, "cor": "dente"}],
+	"o":        [{"elipse": [0, 0, 16, 20], "lados": 12, "cor": "labio"}],
+	"u":        [{"elipse": [0, 0, 10, 12], "lados": 8, "cor": "labio"}],
+	"fv":       [{"pontos": [[0, 14], [36, 12], [34, -2], [24, -8], [0, -9]], "espelho": true, "cor": "labio"}, {"pontos": [[0, 11], [32, 9], [28, -4], [0, -5]], "espelho": true, "cor": "dente"}, {"linha": [[-26, -12], [26, -12]], "largura": 9, "cor": "sombra_pele"}],
+	"l":        [{"pontos": [[0, 18], [36, 14], [36, -8], [22, -20], [0, -21]], "espelho": true, "cor": "labio"}, {"pontos": [[0, 15], [31, 11], [30, 5], [0, 6]], "espelho": true, "cor": "dente"}, {"pontos": [[-12, 7], [12, 7], [15, -18], [-15, -18]], "cor": "lingua"}],
+	"st":       [{"pontos": [[0, 11], [42, 11], [42, -2], [28, -13], [0, -14]], "espelho": true, "cor": "labio"}, {"pontos": [[0, 8], [38, 8], [37, 0], [0, 0]], "espelho": true, "cor": "dente"}, {"pontos": [[0, -2], [36, -2], [26, -10], [0, -11]], "espelho": true, "cor": "dente"}]
+}

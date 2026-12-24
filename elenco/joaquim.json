@@ -1,0 +1,26 @@
+{
+	"nome": "Sr. Joaquim", "papel": "o terreno é dele", "pele": "#cb8450", "expressao": "berros",
+	"cores": {"chapeu": "#d1ae62", "fita": "#5f4330", "sobrancelha": "#77583c", "camisa": "#a0453a", "risca": "#d9c6a8", "manga": "#b9a68a", "cinto": "#4d3426", "fivela": "#d0a03a", "calca": "#5b4a3b", "sapato": "#3e4a32"},
+	"pernas": [
+		{"ret": [-40, 65, 54, 100], "vezes": [[0, 0], [80, 0]], "cor": "calca"},
+		{"elipse": [-46, 18, 42, 19], "vezes": [[0, 0], [92, 0]], "cor": "sapato"}
+	],
+	"corpo": [
+		{"pontos": [[0, 330], [76, 320], [118, 240], [126, 140], [90, 100], [0, 96]], "espelho": true, "curva": true, "cor": "camisa"},
+		{"linha": [[-104, 290], [104, 290]], "largura": 10, "redonda": false, "cor": "risca", "vezes": [[0, 0], [0, -40], [0, -80]]},
+		{"linha": [[-70, 322], [-70, 150]], "largura": 10, "redonda": false, "cor": "risca", "vezes": [[0, 0], [35, 0], [70, 0], [105, 0], [140, 0]], "z": 4},
+		{"pontos": [[-122, 154], [122, 154], [114, 122], [-114, 122]], "cor": "cinto"},
+		{"ret": [0, 138, 34, 30], "cor": "fivela"}
+	],
+	"cabeca": {"y": 414,
+		"pecas": [
+			{"elipse": [-104, 0, 17, 25], "vezes": [[0, 0], [208, 0]], "lados": 11, "cor": "pele"},
+			{"pontos": [[0, 104], [80, 98], [104, 30], [104, -44], [64, -92], [0, -104]], "espelho": true, "curva": true, "cor": "pele"}],
+		"frente": [
+			{"pontos": [[0, 192], [56, 184], [82, 140], [88, 78], [0, 74]], "espelho": true, "curva": true, "cor": "chapeu"},
+			{"pontos": [[-88, 110], [88, 110], [90, 82], [-90, 82]], "cor": "fita"},
+			{"pontos": [[0, 88], [90, 88], [160, 78], [158, 62], [80, 60], [0, 62]], "espelho": true, "cor": "chapeu"}]},
+	"cara": {"olhos_y": 20, "sobrancelha": "sobrancelha", "sobrancelha_y": 40, "boca_y": -52, "nariz": [17, 14]},
+	"bracos": {"ombro": [96, 278], "comprimento": [86, 66], "largura": 52, "cor": "manga", "segura_dir": "sachola"},
+	"pose": {"esq": [14, -112], "dir": [70, -40]}
+}

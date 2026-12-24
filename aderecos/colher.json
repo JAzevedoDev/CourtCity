@@ -1,0 +1,7 @@
+{
+	"cores": {"pau": "#b07c48"},
+	"tras": [
+		{"linha": [[0, -32], [0, 120]], "largura": 15, "cor": "pau"},
+		{"elipse": [0, 148, 26, 42], "lados": 12, "cor": "pau"}
+	]
+}

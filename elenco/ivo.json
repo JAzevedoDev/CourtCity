@@ -1,0 +1,27 @@
+{
+	"nome": "Ivo", "papel": "o da infiltração", "pele": "#eebc92", "expressao": "triste",
+	"cores": {"toalha": "#ded2b8", "toalha_escura": "#c9bb9c", "roupao": "#7d9aa3", "gola": "#6a868f", "cinto": "#5d7780", "sobrancelha": "#8b6a4a", "chinelo": "#6f8b95", "agua": "#9cc9dc"},
+	"pernas": [
+		{"ret": [-24, 60, 28, 90], "vezes": [[0, 0], [48, 0]], "cor": "pele"},
+		{"elipse": [-26, 17, 32, 18], "vezes": [[0, 0], [56, 0]], "cor": "chinelo"}
+	],
+	"corpo": [
+		{"ret": [0, 340, 40, 60], "cor": "pele"},
+		{"pontos": [[0, 334], [60, 326], [80, 280], [72, 220], [92, 96], [0, 88]], "espelho": true, "cor": "roupao"},
+		{"pontos": [[-24, 336], [24, 336], [0, 246]], "cor": "pele"},
+		{"pontos": [[-22, 340], [-46, 332], [-36, 280], [0, 230], [6, 246]], "cor": "gola"},
+		{"pontos": [[22, 340], [46, 332], [36, 280], [0, 230], [-6, 246]], "cor": "gola", "z": 9},
+		{"ret": [0, 218, 154, 24], "cor": "cinto"},
+		{"linha": [[8, 214], [24, 150]], "largura": 16, "cor": "cinto"}
+	],
+	"cabeca": {"y": 428,
+		"pecas": [{"pontos": [[0, 104], [68, 96], [86, 36], [80, -34], [44, -86], [0, -100]], "espelho": true, "curva": true, "cor": "pele"}],
+		"frente": [
+			{"pontos": [[-40, 176], [40, 178], [92, 140], [100, 84], [60, 66], [-60, 64], [-100, 84], [-94, 136]], "curva": true, "cor": "toalha"},
+			{"linha": [[-52, 100], [44, 150]], "largura": 12, "cor": "toalha_escura"},
+			{"linha": [[-14, 88], [70, 128]], "largura": 12, "cor": "toalha_escura", "z": 6},
+			{"gota": [-150, 60, 11], "vezes": [[0, 0], [22, -110], [-6, -200]], "cor": "agua", "z": 6}]},
+	"cara": {"olhos_y": 4, "sobrancelha": "sobrancelha", "sobrancelha_y": 44, "boca_y": -60},
+	"bracos": {"ombro": [62, 300], "comprimento": [84, 64], "largura": 44, "cor": "roupao", "segura_dir": "guarda_chuva"},
+	"pose": {"esq": [20, -108], "dir": [82, -30]}
+}

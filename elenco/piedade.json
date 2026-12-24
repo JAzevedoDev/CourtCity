@@ -1,0 +1,27 @@
+{
+	"nome": "Dona Piedade", "papel": "e o gato, a testemunha", "pele": "#ecbd94", "expressao": "triste",
+	"cores": {"cabelo": "#c6c1ba", "cabelo_claro": "#d3cec7", "xaile": "#57505f", "saia": "#332e3a", "sapato": "#252129", "gato": "#76644f", "gato_escuro": "#5c4d3c", "branco": "#f7f4ea", "tinta": "#241d33", "nariz": "#c07a70"},
+	"pernas": [
+		{"ret": [-26, 50, 28, 60], "vezes": [[0, 0], [52, 0]], "cor": "saia"},
+		{"elipse": [-28, 16, 28, 17], "vezes": [[0, 0], [56, 0]], "cor": "sapato"}
+	],
+	"corpo": [
+		{"pontos": [[0, 180], [84, 170], [120, 76], [0, 56]], "espelho": true, "cor": "saia"},
+		{"pontos": [[0, 300], [66, 292], [106, 220], [126, 124], [70, 96], [0, 92]], "espelho": true, "curva": true, "cor": "xaile"},
+		{"linha": [[104, 96], [150, 100], [168, 128], [160, 150]], "largura": 22, "cor": "gato_escuro", "z": 18},
+		{"pontos": [[54, 210], [92, 196], [118, 136], [112, 92], [54, 86], [0, 92], [-8, 136], [18, 196]], "curva": true, "cor": "gato"},
+		{"pontos": [[8, 230], [10, 278], [34, 262], [74, 262], [98, 278], [100, 230], [84, 200], [54, 192], [24, 200]], "cor": "gato"},
+		{"elipse": [36, 236, 15, 15], "vezes": [[0, 0], [36, 0]], "lados": 12, "cor": "branco"},
+		{"elipse": [38, 236, 5, 6], "vezes": [[0, 0], [32, 0]], "lados": 7, "cor": "tinta"},
+		{"pontos": [[48, 218], [60, 218], [54, 210]], "cor": "nariz"}
+	],
+	"cabeca": {"y": 392,
+		"tras": [
+			{"elipse": [0, 164, 40, 38], "cor": "cabelo"},
+			{"pontos": [[0, 140], [72, 132], [108, 70], [114, -30], [90, -84], [0, -90]], "espelho": true, "curva": true, "cor": "cabelo"}],
+		"pecas": [{"pontos": [[0, 104], [72, 94], [94, 34], [90, -34], [52, -86], [0, -100]], "espelho": true, "curva": true, "cor": "pele"}],
+		"frente": [{"pontos": [[0, 142], [66, 130], [100, 78], [98, 40], [70, 70], [0, 84]], "espelho": true, "curva": true, "cor": "cabelo_claro"}]},
+	"cara": {"olhos_y": 8, "sobrancelha": "cabelo", "sobrancelha_y": 50, "boca_y": -58},
+	"bracos": {"ombro": [82, 250], "comprimento": [92, 74], "largura": 50, "cor": "xaile", "z_esq": 14, "z_dir": -16},
+	"pose": {"esq": [-56, -112], "dir": [-16, -112]}
+}
