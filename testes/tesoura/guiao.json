@@ -1,0 +1,31 @@
+{
+	"titulo": {"pt-PT": "Bonecos à tesoura"},
+	"cenario": "fundo",
+	"cenarios": {
+		"fundo": {
+			"nome": "Fotos",
+			"cores": {"parede": "#a9c3bd"},
+			"chao": "#9f9a86",
+			"planos": {
+				"geral": {"centro": [0, 300], "altura": 720},
+				"g1": {"centro": [0, 255], "altura": 690, "sem": ["perucas", "palpite", "gertrudes"]},
+				"g2": {"centro": [0, 255], "altura": 690, "sem": ["tome", "rita", "proveta"]}
+			},
+			"grupos": [{"nome": "Fundo", "z": -3.5, "pecas": [{"ret": [0, 700, 6000, 1900], "tremor": 0, "cor": "parede"}]}],
+			"actores": [
+				{"id": "tome", "marcas": {"geral": {"em": [-395, 0], "z": 0}}},
+				{"id": "rita", "marcas": {"geral": {"em": [-10, 0], "z": 0}}},
+				{"id": "proveta", "marcas": {"geral": {"em": [375, 0], "z": 0}}},
+				{"id": "perucas", "marcas": {"geral": {"em": [-395, 0], "z": 0}}},
+				{"id": "palpite", "marcas": {"geral": {"em": [-10, 0], "z": 0}}},
+				{"id": "gertrudes", "marcas": {"geral": {"em": [375, 0], "z": 0}}}
+			]
+		}
+	},
+	"partes": [
+		{
+			"nome": "fotos",
+			"falas": [{"momento": "tome, rita, proveta", "dura": 2.0, "plano": "g1"}, {"momento": "perucas, palpite, gertrudes", "dura": 2.0, "plano": "g2"}]
+		}
+	]
+}

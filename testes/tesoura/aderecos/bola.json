@@ -1,0 +1,10 @@
+{
+	"cores": {"couro": "#f7f5ee", "preto": "#1d1a22"},
+	"tras": [
+		{"elipse": [0, 36, 52, 52], "cor": "couro", "z": -12, "tremor": 0, "contorno": 8, "cor_contorno": "#7c7a77"},
+		{"pontos": [[0, 56], [-19, 42], [-12, 20], [12, 20], [19, 42]], "cor": "preto", "contorno": 0, "sombra": null, "z": -9, "tremor": 0},
+		{"pontos": [[-50, 46], [-36, 56], [-38, 70], [-46, 62]], "cor": "preto", "contorno": 0, "sombra": null, "z": -6, "tremor": 0},
+		{"pontos": [[50, 46], [36, 56], [38, 70], [46, 62]], "cor": "preto", "contorno": 0, "sombra": null, "z": -3, "tremor": 0},
+		{"pontos": [[-12, -14], [12, -14], [8, -4], [-8, -4]], "cor": "preto", "contorno": 0, "sombra": null, "z": 0, "tremor": 0}
+	]
+}

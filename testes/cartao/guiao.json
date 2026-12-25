@@ -11,32 +11,37 @@
 				"g1": {
 					"centro": [0, 292],
 					"altura": 715,
-					"sem": ["kika", "nevoa", "soneca", "proveta", "concha", "esfregona", "perucas", "palpite", "apito", "gazua", "anacleto", "gertrudes", "bidao", "palito", "refogado"]
+					"sem": ["kika", "nevoa", "soneca", "proveta", "concha", "esfregona", "perucas", "palpite", "apito", "gazua", "anacleto", "gertrudes", "bidao", "palito", "refogado", "regua", "xico", "calhau"]
 				},
 				"g2": {
 					"centro": [0, 292],
 					"altura": 715,
-					"sem": ["pingo", "rita", "tome", "proveta", "concha", "esfregona", "perucas", "palpite", "apito", "gazua", "anacleto", "gertrudes", "bidao", "palito", "refogado"]
+					"sem": ["pingo", "rita", "tome", "proveta", "concha", "esfregona", "perucas", "palpite", "apito", "gazua", "anacleto", "gertrudes", "bidao", "palito", "refogado", "regua", "xico", "calhau"]
 				},
 				"g3": {
 					"centro": [0, 292],
 					"altura": 715,
-					"sem": ["pingo", "rita", "tome", "kika", "nevoa", "soneca", "perucas", "palpite", "apito", "gazua", "anacleto", "gertrudes", "bidao", "palito", "refogado"]
+					"sem": ["pingo", "rita", "tome", "kika", "nevoa", "soneca", "perucas", "palpite", "apito", "gazua", "anacleto", "gertrudes", "bidao", "palito", "refogado", "regua", "xico", "calhau"]
 				},
 				"g4": {
 					"centro": [0, 292],
 					"altura": 715,
-					"sem": ["pingo", "rita", "tome", "kika", "nevoa", "soneca", "proveta", "concha", "esfregona", "gazua", "anacleto", "gertrudes", "bidao", "palito", "refogado"]
+					"sem": ["pingo", "rita", "tome", "kika", "nevoa", "soneca", "proveta", "concha", "esfregona", "gazua", "anacleto", "gertrudes", "bidao", "palito", "refogado", "regua", "xico", "calhau"]
 				},
 				"g5": {
 					"centro": [0, 292],
 					"altura": 715,
-					"sem": ["pingo", "rita", "tome", "kika", "nevoa", "soneca", "proveta", "concha", "esfregona", "perucas", "palpite", "apito", "bidao", "palito", "refogado"]
+					"sem": ["pingo", "rita", "tome", "kika", "nevoa", "soneca", "proveta", "concha", "esfregona", "perucas", "palpite", "apito", "bidao", "palito", "refogado", "regua", "xico", "calhau"]
 				},
 				"g6": {
 					"centro": [0, 325],
 					"altura": 800,
-					"sem": ["pingo", "rita", "tome", "kika", "nevoa", "soneca", "proveta", "concha", "esfregona", "perucas", "palpite", "apito", "gazua", "anacleto", "gertrudes"]
+					"sem": ["pingo", "rita", "tome", "kika", "nevoa", "soneca", "proveta", "concha", "esfregona", "perucas", "palpite", "apito", "gazua", "anacleto", "gertrudes", "regua", "xico", "calhau"]
+				},
+				"g7": {
+					"centro": [0, 292],
+					"altura": 715,
+					"sem": ["pingo", "rita", "tome", "kika", "nevoa", "soneca", "proveta", "concha", "esfregona", "perucas", "palpite", "apito", "gazua", "anacleto", "gertrudes", "bidao", "palito", "refogado"]
 				}
 			},
 			"grupos": [{"nome": "Fundo", "z": -3.5, "pecas": [{"ret": [0, 700, 6000, 1900], "tremor": 0, "cor": "parede"}]}],
@@ -58,7 +63,10 @@
 				{"id": "gertrudes", "marcas": {"geral": {"em": [400, 0], "z": 0}}},
 				{"id": "bidao", "marcas": {"geral": {"em": [-400, 0], "z": 0}}},
 				{"id": "palito", "marcas": {"geral": {"em": [0, 0], "z": 0}}},
-				{"id": "refogado", "marcas": {"geral": {"em": [360, 0], "z": 0}}}
+				{"id": "refogado", "marcas": {"geral": {"em": [360, 0], "z": 0}}},
+				{"id": "regua", "marcas": {"geral": {"em": [-400, 0], "z": 0}}},
+				{"id": "xico", "marcas": {"geral": {"em": [-40, 0], "z": 0}}},
+				{"id": "calhau", "marcas": {"geral": {"em": [350, 0], "z": 0}}}
 			]
 		}
 	},
@@ -71,7 +79,8 @@
 				{"momento": "proveta, concha, esfregona", "dura": 2.0, "plano": "g3"},
 				{"momento": "perucas, palpite, apito", "dura": 2.0, "plano": "g4"},
 				{"momento": "gazua, anacleto, gertrudes", "dura": 2.0, "plano": "g5"},
-				{"momento": "bidao, palito, refogado", "dura": 2.0, "plano": "g6"}
+				{"momento": "bidao, palito, refogado", "dura": 2.0, "plano": "g6"},
+				{"momento": "regua, xico, calhau", "dura": 2.0, "plano": "g7"}
 			]
 		}
 	]

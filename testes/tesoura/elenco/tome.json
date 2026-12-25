@@ -1,0 +1,40 @@
+{
+	"nome": "Tomé Vírgula",
+	"papel": "corrige os professores",
+	"pele": "#f0c6a0",
+	"expressao": "contente",
+	"traco": {"contorno": 0, "sombra": [0.2, 0.15], "tremor": 1.3, "lados": 15},
+	"cores": {
+		"tinta": "#0f0c12",
+		"cabelo": "#5a3a22",
+		"colete": "#3d6a94",
+		"camisa": "#f2efe6",
+		"oculos": "#1b1820",
+		"sapato": "#4a2f25",
+		"laco": "#c23a33"
+	},
+	"pernas": [{"elipse": [-30, 16, 27, 14], "cor": "sapato", "vezes": [[0, 0], [60, 0]], "contorno": 9, "cor_contorno": "#251812"}],
+	"corpo": [
+		{"pontos": [[0, 142], [38, 136], [52, 46], [42, 36], [0, 36]], "espelho": true, "cor": "camisa", "contorno": 9, "cor_contorno": "#797873"},
+		{"pontos": [[0, 96], [16, 136], [37, 134], [52, 46], [0, 44]], "espelho": true, "cor": "colete", "contorno": 9, "cor_contorno": "#1e354a"},
+		{"pontos": [[0, 132], [-24, 146], [-24, 118]], "cor": "laco", "contorno": 9, "cor_contorno": "#611d1a"},
+		{"pontos": [[0, 132], [24, 146], [24, 118]], "cor": "laco", "contorno": 9, "cor_contorno": "#611d1a"}
+	],
+	"cabeca": {
+		"y": 246,
+		"tras": [{"elipse": [0, 20, 132, 118], "cor": "cabelo", "contorno": 9, "cor_contorno": "#2d1d11"}],
+		"pecas": [{"elipse": [0, 0, 122, 120], "cor": "pele", "contorno": 9, "cor_contorno": "#786350"}],
+		"frente_z": 12,
+		"frente": [{"pontos": [[0, 142], [84, 122], [132, 58], [132, 6], [108, 4], [100, 46], [0, 50]], "espelho": true, "cor": "cabelo", "contorno": 9, "cor_contorno": "#2d1d11"}, {"anel": [-51, -8.0, 38, 38, 7], "cor": "oculos", "contorno": 0, "sombra": null, "tremor": 0}, {"anel": [51, -5.0, 28, 28, 7], "cor": "oculos", "z": 3, "contorno": 0, "sombra": null, "tremor": 0}]
+	},
+	"cara": {
+		"olhos": [[-51, -8.0, 25, 25], [51, -5.0, 15, 15]],
+		"pupila": 0.78,
+		"nariz": [11, 10],
+		"boca_y": -82,
+		"boca_medida": [0.75, 0.75],
+		"nariz_x": 0
+	},
+	"bracos": {"ombro": [106, 224], "soltos": true, "mao": {"raio": 23, "cor": "pele"}, "cor": "pele", "segura_esq": "livro"},
+	"pose": {"esq": [24, -96]}
+}

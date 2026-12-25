@@ -1,0 +1,33 @@
+{
+	"nome": "Professor Proveta",
+	"papel": "a sala três já não existe",
+	"pele": "#f0c4a0",
+	"expressao": "espantado",
+	"traco": {"contorno": 0, "sombra": [0.2, 0.15], "tremor": 1.3, "lados": 15},
+	"cores": {
+		"tinta": "#0f0c12",
+		"cabelo": "#e9e6ee",
+		"bata": "#f4f3ee",
+		"camisa": "#7aa7c9",
+		"gravata": "#d07a2c",
+		"oculos": "#46525c",
+		"sapato": "#3a2f33"
+	},
+	"pernas": [{"elipse": [-34, 17, 32, 15], "cor": "sapato", "vezes": [[0, 0], [68, 0]], "contorno": 9, "cor_contorno": "#1d181a"}],
+	"corpo": [
+		{"pontos": [[0, 240], [50, 234], [60, 70], [50, 60], [0, 60]], "espelho": true, "cor": "camisa", "contorno": 9, "cor_contorno": "#3d5464"},
+		{"pontos": [[-10, 232], [10, 232], [14, 150], [0, 132], [-14, 150]], "cor": "gravata", "contorno": 9, "cor_contorno": "#683d16"},
+		{"pontos": [[20, 244], [64, 236], [94, 40], [14, 36], [30, 150]], "cor": "bata", "contorno": 9, "cor_contorno": "#7a7a77"},
+		{"pontos": [[-20, 244], [-64, 236], [-94, 40], [-14, 36], [-30, 150]], "cor": "bata", "contorno": 9, "cor_contorno": "#7a7a77"}
+	],
+	"cabeca": {
+		"y": 334,
+		"tras": [{"pontos": [[-96, -50], [-168, -40], [-140, 0], [-190, 34], [-146, 56], [-172, 112], [-116, 104], [-104, 160], [-60, 122], [-20, 176], [10, 126], [64, 168], [74, 116], [132, 140], [124, 82], [180, 80], [146, 34], [182, -6], [136, -16], [150, -60], [96, -50]], "cor": "cabelo", "contorno": 9, "cor_contorno": "#747377"}],
+		"pecas": [{"elipse": [0, -4, 106, 108], "cor": "pele", "contorno": 9, "cor_contorno": "#786250"}],
+		"frente_z": 12,
+		"frente": [{"linha": [[-106, 20], [-84, 18]], "largura": 14, "cor": "oculos", "contorno": 0, "sombra": null, "tremor": 0}, {"linha": [[88, 18], [106, 20]], "largura": 14, "cor": "oculos", "contorno": 0, "sombra": null, "tremor": 0}, {"anel": [-50, 14.0, 38, 38, 7], "cor": "oculos", "contorno": 0, "sombra": null, "tremor": 0}, {"anel": [52, 17.0, 28, 28, 7], "cor": "oculos", "z": 3, "contorno": 0, "sombra": null, "tremor": 0}]
+	},
+	"cara": {"olhos": [[-50, 14.0, 25, 25], [52, 17.0, 15, 15]], "pupila": 0.78, "boca_y": -66, "nariz": [14, 13], "nariz_x": 1},
+	"bracos": {"ombro": [116, 274], "soltos": true, "mao": {"raio": 23, "cor": "pele"}, "cor": "pele", "segura_dir": "frasco"},
+	"pose": {"dir": [30, -50]}
+}

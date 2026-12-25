@@ -1,0 +1,8 @@
+{
+	"cores": {"capa": "#b23a3a", "folha": "#f3ecd9"},
+	"tras": [
+		{"ret": [6, 10, 92, 112], "canto": 4, "cor": "folha", "z": -6, "tremor": 0, "contorno": 8, "cor_contorno": "#7a766c"},
+		{"ret": [0, 14, 92, 112], "canto": 6, "cor": "capa", "z": -3, "tremor": 0, "contorno": 8, "cor_contorno": "#591d1d"},
+		{"ret": [0, 34, 54, 18], "canto": 3, "cor": "folha", "contorno": 0, "sombra": null, "z": 0, "tremor": 0}
+	]
+}

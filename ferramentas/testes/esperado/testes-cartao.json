@@ -58,5 +58,15 @@
 			"palito": "- em 0, 0, 0.0",
 			"refogado": "- em 360, 0, 0.0"
 		}
+	},
+	"fotos:7": {
+		"tempo": 14.0,
+		"cenario": "Cenario",
+		"plano": "g7",
+		"actores": {
+			"regua": "- em -400, 0, 0.0",
+			"xico": "- em -40, 0, 0.0",
+			"calhau": "- em 350, 0, 0.0"
+		}
 	}
 }

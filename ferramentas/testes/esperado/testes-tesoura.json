@@ -1,0 +1,22 @@
+{
+	"fotos:1": {
+		"tempo": 2.0,
+		"cenario": "Cenario",
+		"plano": "g1",
+		"actores": {
+			"tome": "- em -395, 0, 0.0",
+			"rita": "- em -10, 0, 0.0",
+			"proveta": "- em 375, 0, 0.0"
+		}
+	},
+	"fotos:2": {
+		"tempo": 4.0,
+		"cenario": "Cenario",
+		"plano": "g2",
+		"actores": {
+			"perucas": "- em -395, 0, 0.0",
+			"palpite": "- em -10, 0, 0.0",
+			"gertrudes": "- em 375, 0, 0.0"
+		}
+	}
+}
