@@ -1,0 +1,285 @@
+{
+	"titulo": {"pt-PT": "Teste do pack da Rgsdev", "en": "Rgsdev pack test"},
+	"cenario": "fundo",
+	"elenco": {
+		"tufas": {
+			"nome": "Tufas",
+			"papel": "recepção",
+			"imagens": "res://testes/pack_rgsdev/pack.json",
+			"pele": "#e3b48e",
+			"expressao": "farto",
+			"cores": {"roupa": "#6a3f5c", "cabelo": "#4c55c9", "tinta": "#0d0b10"},
+			"pecas": {
+				"corpo": [{"imagem": "corpo", "cor": "roupa"}],
+				"cabeca": [{"imagem": "cabeca_lisa", "cor": "pele"}, {"imagem": "cabelo_picos", "cor": "cabelo", "z": 12}],
+				"mao_esq": [{"imagem": "mao_esq"}],
+				"mao_dir": [{"imagem": "mao_dir"}],
+				"pe_esq": [{"imagem": "pe_esq"}],
+				"pe_dir": [{"imagem": "pe_dir"}]
+			},
+			"cara": {"olhos": "olhos_brancos", "vivos": true, "sobrancelha": "tinta", "boca": "boca_torta"},
+			"accoes": {"cair": [{"pista": "cair"}, {"dura": 0.45}, {"som": "poste"}, {"abana": 0.05}], "saltar": [{"pista": "saltar"}]}
+		},
+		"rosa": {
+			"nome": "Rosa",
+			"papel": "candidata",
+			"imagens": "res://testes/pack_rgsdev/pack.json",
+			"pele": "#edc3a0",
+			"expressao": "contente",
+			"cores": {"roupa": "#2a8f83", "cabelo": "#c23068", "tinta": "#0d0b10"},
+			"pecas": {
+				"corpo": [{"imagem": "corpo", "cor": "roupa"}],
+				"cabeca": [{"imagem": "cabeca_lisa", "cor": "pele"}, {"imagem": "cabelo_franja", "cor": "cabelo", "z": 12}],
+				"mao_esq": [{"imagem": "mao_esq"}],
+				"mao_dir": [{"imagem": "mao_dir"}],
+				"pe_esq": [{"imagem": "pe_esq"}],
+				"pe_dir": [{"imagem": "pe_dir"}]
+			},
+			"cara": {"olhos": "olhos_brancos", "vivos": true},
+			"accoes": {"cair": [{"pista": "cair"}, {"dura": 0.45}, {"som": "poste"}, {"abana": 0.05}], "saltar": [{"pista": "saltar"}]}
+		},
+		"poupas": {
+			"nome": "Poupas",
+			"papel": "candidato",
+			"imagens": "res://testes/pack_rgsdev/pack.json",
+			"pele": "#d9a27a",
+			"expressao": "gozao",
+			"cores": {"roupa": "#3d8b35", "cabelo": "#d9a02e", "tinta": "#0d0b10"},
+			"pecas": {
+				"corpo": [{"imagem": "corpo", "cor": "roupa"}],
+				"cabeca": [{"imagem": "cabeca_lisa", "cor": "pele"}, {"imagem": "cabelo_popa", "cor": "cabelo", "z": 12}],
+				"mao_esq": [{"imagem": "mao_esq"}],
+				"mao_dir": [{"imagem": "mao_dir"}],
+				"pe_esq": [{"imagem": "pe_esq"}],
+				"pe_dir": [{"imagem": "pe_dir"}]
+			},
+			"cara": {"olhos": "olhos_brancos", "vivos": true, "sobrancelha": "tinta"},
+			"accoes": {"cair": [{"pista": "cair"}, {"dura": 0.45}, {"som": "poste"}, {"abana": 0.05}], "saltar": [{"pista": "saltar"}]}
+		},
+		"belzebino": {
+			"nome": "Belzebino",
+			"papel": "candidato",
+			"imagens": "res://testes/pack_rgsdev/pack.json",
+			"pele": "#a35fc4",
+			"expressao": "neutro",
+			"cores": {"roupa": "#7d3f9c", "cabelo": "#d9cfb8", "tinta": "#0d0b10"},
+			"pecas": {
+				"corpo": [{"imagem": "corpo", "cor": "roupa"}],
+				"cabeca": [{"imagem": "cabeca_lisa", "cor": "pele"}, {"imagem": "cornos_direitos", "cor": "cabelo", "z": 12}],
+				"mao_esq": [{"imagem": "mao_esq"}],
+				"mao_dir": [{"imagem": "mao_dir"}],
+				"pe_esq": [{"imagem": "pe_esq"}],
+				"pe_dir": [{"imagem": "pe_dir"}]
+			},
+			"cara": {"olhos": "olhos_brancos", "vivos": true, "sobrancelha": "tinta", "boca": "boca_torta"},
+			"accoes": {"cair": [{"pista": "cair"}, {"dura": 0.45}, {"som": "poste"}, {"abana": 0.05}], "saltar": [{"pista": "saltar"}]}
+		},
+		"verdete": {
+			"nome": "Verdete",
+			"papel": "veio pelo lanche",
+			"imagens": "res://testes/pack_rgsdev/pack.json",
+			"pele": "#a9c44e",
+			"expressao": "neutro",
+			"cores": {"roupa": "#7f9a35", "cabelo": "#d9cfb8", "tinta": "#0d0b10"},
+			"pecas": {
+				"corpo": [{"imagem": "corpo", "cor": "roupa"}],
+				"cabeca": [{"imagem": "cabeca_manchas", "cor": "pele"}, {"imagem": "cornos_orelhas", "cor": "cabelo", "z": 12}],
+				"mao_esq": [{"imagem": "mao_esq"}],
+				"mao_dir": [{"imagem": "mao_dir"}],
+				"pe_esq": [{"imagem": "pe_esq"}],
+				"pe_dir": [{"imagem": "pe_dir"}]
+			},
+			"cara": {"olhos": "olhos_maus", "boca": "boca_dentes"},
+			"accoes": {"cair": [{"pista": "cair"}, {"dura": 0.45}, {"som": "poste"}, {"abana": 0.05}], "saltar": [{"pista": "saltar"}]}
+		},
+		"morcao": {
+			"nome": "Morcão",
+			"papel": "ninguém o chamou",
+			"imagens": "res://testes/pack_rgsdev/pack.json",
+			"pele": "#c79a45",
+			"expressao": "neutro",
+			"cores": {"roupa": "#c79a45", "cabelo": "#d9cfb8", "tinta": "#0d0b10"},
+			"pecas": {
+				"asa_esq": [{"imagem": "asa_esq", "cor": "pele"}],
+				"asa_dir": [{"imagem": "asa_dir", "cor": "pele"}],
+				"cabeca": [{"imagem": "cabeca_pelo", "cor": "pele"}, {"imagem": "corno_unico", "cor": "cabelo", "z": 12}]
+			},
+			"cara": {"olhos": "olhos_maus", "boca": "boca_presas"},
+			"accoes": {},
+			"pista": "voar"
+		}
+	},
+	"cenarios": {
+		"fundo": {
+			"nome": "Fundo simples",
+			"textos": {"pt-PT": {"CASTING": "CASTING"}, "en": {"CASTING": "CASTING"}},
+			"cores": {"parede": "#8fa79b", "risca": "#7f978b", "placa": "#efe6d0", "letras": "#2b2130"},
+			"chao": "#8d9a8c",
+			"planos": {
+				"geral": {"centro": [-30, 330], "altura": 930},
+				"tufas": {"centro": [-600, 250], "altura": 480},
+				"rosa": {"centro": [-310, 250], "altura": 480},
+				"dois": {"centro": [-485, 260], "altura": 560},
+				"poupas": {"centro": [-60, 250], "altura": 480},
+				"belzebino": {"centro": [230, 250], "altura": 480},
+				"verdete": {"centro": [530, 240], "altura": 480},
+				"fim": {"centro": [430, 320], "altura": 720}
+			},
+			"grupos": [
+				{
+					"nome": "Fundo",
+					"z": -3,
+					"pecas": [{"ret": [0, 700, 3200, 1500], "tremor": 0, "cor": "parede"}, {"ret": [0, 40, 3200, 80], "tremor": 0, "cor": "risca"}]
+				},
+				{
+					"nome": "Placa",
+					"z": -2.6,
+					"pecas": [{"ret": [-30, 690, 470, 120], "cor": "placa"}, {"texto": "CASTING", "em": [-30, 690], "tamanho": 62, "cor": "letras"}]
+				}
+			],
+			"actores": [
+				{"id": "tufas", "marcas": {"geral": {"em": [-640, 0], "z": 0, "escala": 0.62}}},
+				{"id": "rosa", "marcas": {"geral": {"em": [-330, 0], "z": 0, "escala": 0.62}}},
+				{"id": "poupas", "marcas": {"geral": {"em": [-40, 0], "z": 0, "escala": 0.62}}},
+				{"id": "belzebino", "marcas": {"geral": {"em": [250, 0], "z": 0, "escala": 0.62}}},
+				{"id": "verdete", "marcas": {"geral": {"em": [560, 0], "z": 0, "escala": 0.62}}},
+				{"id": "morcao", "marcas": {"geral": {"em": [1500, 240], "z": -0.8, "escala": 0.62}}}
+			]
+		}
+	},
+	"partes": [
+		{
+			"nome": "casting",
+			"titulo": "Casting",
+			"falas": [
+				{
+					"momento": "A Rosa chega e salta para se fazer notar.",
+					"dura": 2.6,
+					"plano": "geral",
+					"actores": {
+						"rosa": {"em": {"geral": [-1050, 0, -0.9]}, "anda": [-330, 0, 0], "dura": 1.9, "ao_chegar": {"actores": {"rosa": {"vira": true, "accao": "saltar"}}}},
+						"poupas": {"vira": true},
+						"belzebino": {"vira": true},
+						"verdete": {"vira": true},
+						"morcao": {"vira": true}
+					}
+				},
+				{
+					"personagem": "rosa",
+					"olha": "tufas",
+					"expressao": "contente",
+					"plano": "dois",
+					"vozes": {
+						"pt-PT": {"fala": "Boa tarde! É aqui o casting para o tribunal?", "audio": "vozes/pt-PT/01_rosa.mp3"},
+						"en": {"fala": "Good afternoon! Is this the casting for the court show?"}
+					}
+				},
+				{
+					"personagem": "tufas",
+					"olha": "rosa",
+					"expressao": "farto",
+					"gesto": "encolher",
+					"plano": "tufas",
+					"vozes": {
+						"pt-PT": {"fala": "É. Mas aviso já que eles querem gente com braços.", "audio": "vozes/pt-PT/02_tufas.mp3"},
+						"en": {"fala": "It is. But be warned: they want people with arms."}
+					}
+				},
+				{
+					"personagem": "rosa",
+					"olha": "tufas",
+					"expressao": "espantado",
+					"gesto": "bracos_no_ar",
+					"plano": "rosa",
+					"vozes": {"pt-PT": {"fala": "Braços?! Ninguém me falou em braços!", "audio": "vozes/pt-PT/03_rosa.mp3"}, "en": {"fala": "Arms?! Nobody told me about arms!"}}
+				},
+				{
+					"personagem": "poupas",
+					"olha": "rosa",
+					"expressao": "gozao",
+					"gesto": "mao_na_anca",
+					"plano": "poupas",
+					"vozes": {
+						"pt-PT": {"fala": "Eu também não tenho pescoço, e nunca me queixei.", "audio": "vozes/pt-PT/04_poupas.mp3"},
+						"en": {"fala": "I have no neck either, and I never complained."}
+					}
+				},
+				{
+					"personagem": "belzebino",
+					"olha": "tufas",
+					"expressao": "mentir",
+					"gesto": "esconder",
+					"plano": "belzebino",
+					"cortes": [{"em": 0.55, "actores": {"belzebino": {"expressao": "triste"}}}],
+					"vozes": {
+						"pt-PT": {"fala": "Eu tenho cornos. Conta como experiência?", "audio": "vozes/pt-PT/05_belzebino.mp3"},
+						"en": {"fala": "I have horns. Does that count as experience?"}
+					}
+				},
+				{
+					"personagem": "verdete",
+					"olha": "tufas",
+					"plano": "verdete",
+					"vozes": {"pt-PT": {"fala": "Eu só vim pelo lanche.", "audio": "vozes/pt-PT/06_verdete.mp3"}, "en": {"fala": "I only came for the snacks."}}
+				},
+				{
+					"personagem": "tufas",
+					"olha": "verdete",
+					"expressao": "berros",
+					"gesto": "encolher",
+					"plano": "tufas",
+					"entra": -0.2,
+					"interrompe": true,
+					"vozes": {
+						"pt-PT": {"fala": "Qual lanche?! Aqui não há lanche nenhum!", "audio": "vozes/pt-PT/07_tufas.mp3"},
+						"en": {"fala": "What snacks?! There are no snacks here!"}
+					}
+				},
+				{
+					"momento": "O Verdete cai de desgosto. Os outros olham.",
+					"dura": 2.0,
+					"plano": "geral",
+					"actores": {
+						"verdete": {"accao": "cair"},
+						"tufas": {"gesto": "repouso", "expressao": "espantado", "olha": "verdete"},
+						"rosa": {"gesto": "repouso", "olha": "verdete"},
+						"poupas": {"gesto": "repouso", "expressao": "espantado", "olha": "verdete"},
+						"belzebino": {"gesto": "repouso", "expressao": "espantado", "olha": "verdete"}
+					}
+				},
+				{
+					"momento": "O Morcão entra a voar.",
+					"dura": 1.7,
+					"plano": "geral",
+					"som": {"nome": "asas", "volume": -6},
+					"actores": {
+						"morcao": {"anda": [590, 240], "dura": 1.5},
+						"tufas": {"olha": "morcao"},
+						"rosa": {"olha": "morcao"},
+						"poupas": {"olha": "morcao"},
+						"belzebino": {"olha": "morcao"}
+					}
+				},
+				{
+					"personagem": "morcao",
+					"plano": "fim",
+					"vozes": {
+						"pt-PT": {"fala": "Se ele não quer o papel, fico eu com ele.", "audio": "vozes/pt-PT/08_morcao.mp3"},
+						"en": {"fala": "If he doesn't want the part, I'll take it."}
+					}
+				},
+				{
+					"momento": "Todos saltam de alegria, menos o Tufas.",
+					"dura": 1.8,
+					"plano": "geral",
+					"actores": {
+						"tufas": {"expressao": "farto", "olha": "camara"},
+						"rosa": {"expressao": "contente", "accao": "saltar", "gesto": "bracos_no_ar"},
+						"poupas": {"expressao": "contente", "accao": "saltar", "gesto": "bracos_no_ar"},
+						"belzebino": {"expressao": "contente", "accao": "saltar", "gesto": "bracos_no_ar"}
+					}
+				}
+			]
+		}
+	]
+}

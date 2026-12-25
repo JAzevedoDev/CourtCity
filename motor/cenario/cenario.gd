@@ -109,8 +109,7 @@ func montar() -> void:
 		Recorte.montar(pecas.map(func(p: Dictionary) -> Dictionary: return _traduzir(p, textos)), no, paleta)
 	_chao(Recorte.ler_cor(d.chao, paleta))
 	for a: Dictionary in d.get("actores", []):
-		var p := Personagem.new()
-		p.id = a.id
+		var p := BonecoDeImagens.criar(a.id)
 		if a.has("expressao"):
 			p.expressao = a.expressao
 		_novo(p, str(a.id).capitalize())

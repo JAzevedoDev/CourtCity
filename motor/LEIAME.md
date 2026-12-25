@@ -78,6 +78,8 @@ Cada boneco tem `pernas`, `corpo`, `cabeca`, `cara` e `bracos`, feitos de peças
 | `accoes` | Sequências: `[{"gesto": "…", "som": "…", "abana": 0.05, "dura": 0.1}]` |
 | `segura_esq`, `segura_dir` | Adereços nas mãos |
 
+Um boneco também pode ser feito de imagens PNG: [imagens/LEIAME.md](imagens/LEIAME.md).
+
 Expressões: `neutro`, `zangado`, `berros`, `desconfiado`, `farto`, `espantado`, `triste`,
 `contente`, `gozao`, `mentir`, `nojo`, `dormir`.
 
