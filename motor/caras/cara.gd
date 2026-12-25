@@ -30,6 +30,8 @@ var _sobrancelhas: Node3D
 var _boca: Node3D
 var _extras: Node3D
 var _boca_actual := ""
+## Centro, medida (1 é o olho normal) e lado (-1, 0 ou 1) de cada olho.
+var _olhos: Array[Dictionary] = []
 
 
 static func _pasta() -> String:
@@ -54,21 +56,33 @@ func montar(cfg: Dictionary, pele: Color, paleta: Dictionary) -> void:
 	_paleta = paleta.duplicate()
 	_paleta.merge({"labio": "#4a1a22", "dente": "#f7f4ea", "lingua": "#d2605a",
 		"sombra_pele": pele.darkened(0.14).to_html(false), "labio_claro": "#a5574f"})
+	var traco: Dictionary = _paleta.get("_traco", {})
+	# O traço é para as peças do corpo. Na cara só os olhos levam contorno.
+	_paleta.erase("_traco")
+	_ler_olhos()
 	var olhos := _grupo(0)
-	for lado in [-1, 1]:
-		var branco := Recorte.folha([Recorte.elipse(Vector2.ZERO, Vector2(RAIO, RAIO))], BRANCO)
-		branco.position = _em(lado * AFASTAMENTO, _olhos_y())
-		olhos.add_child(branco)
-		var pupila := Recorte.folha([Recorte.elipse(Vector2.ZERO, Vector2(10.5, 10.5), 8)], TINTA, 1.6)
+	var lados := 16 if traco.is_empty() else 32
+	for o in _olhos:
+		if _com_branco():
+			var raio: Vector2 = o.medida * RAIO
+			if traco.get("contorno", 0) > 0:
+				var aro := Recorte.folha([Recorte.elipse(Vector2.ZERO, raio + Vector2.ONE * 9.0, lados)], TINTA)
+				aro.position = _em(o.em.x, o.em.y, -0.3)
+				olhos.add_child(aro)
+			var branco := Recorte.folha([Recorte.elipse(Vector2.ZERO, raio, lados)], BRANCO)
+			branco.position = _em(o.em.x, o.em.y)
+			olhos.add_child(branco)
+		var grande: float = 10.5 * float(_cfg.get("pupila", 1.0)) * maxf(1.0, o.medida.x)
+		var pupila := Recorte.folha([Recorte.elipse(Vector2.ZERO, Vector2(grande, grande), 8 if traco.is_empty() else 20)], TINTA, 1.6)
 		olhos.add_child(pupila)
 		_pupilas.append(pupila)
 	_palpebras = _grupo(5.5)
 	_sobrancelhas = _grupo(6)
 	_boca = _grupo(3)
 	_extras = _grupo(9)
-	var nariz := _grupo(8)
-	var n: Array = cfg.get("nariz", [13, 12])
-	Recorte.peca({"elipse": [0, _olhos_y() - 31, n[0], n[1]], "lados": 10, "cor": "sombra_pele"}, nariz, _paleta, 0)
+	if cfg.get("nariz", true):
+		var n: Array = cfg.get("nariz", [13, 12])
+		Recorte.peca({"elipse": [cfg.get("nariz_x", 0), _olhos_y() - 31, n[0], n[1]], "lados": 10, "cor": "sombra_pele"}, _grupo(8), _paleta, 0)
 	mostrar(expressao)
 
 
@@ -94,9 +108,10 @@ func actualizar() -> void:
 
 func _por_pupilas(r: Dictionary) -> void:
 	var o := (olhar + Recorte.v2(r.get("olhar", [0, 0]))).limit_length(1.0)
-	for i in 2:
-		var lado := -1 if i == 0 else 1
-		_pupilas[i].position = _em(lado * AFASTAMENTO + o.x * CURSO_PUPILA.x, _olhos_y() + o.y * CURSO_PUPILA.y, 3)
+	for i in _pupilas.size():
+		var olho := _olhos[i]
+		var curso: Vector2 = CURSO_PUPILA * olho.medida * (1.0 if _com_branco() else 0.35)
+		_pupilas[i].position = _em(olho.em.x + o.x * curso.x, olho.em.y + o.y * curso.y, 3)
 		_pupilas[i].scale = Vector3.ONE * float(r.get("pupila", 1.0))
 
 
@@ -110,20 +125,31 @@ func _por_palpebras(r: Dictionary) -> void:
 	var baixo := _par(r.get("baixo", 0))
 	var inclina := _par(r.get("inclina", 0))
 	var cor := _pele.darkened(0.12)
-	for i in 2:
-		var lado := -1 if i == 0 else 1
-		var c := Vector2(lado * AFASTAMENTO, _olhos_y())
-		if olhos_fechados or cima[i] >= 0.97:
-			Recorte.peca({"elipse": [c.x, c.y, RAIO + 2, RAIO + 2], "cor": cor.to_html(false)}, _palpebras, {}, 0)
-			Recorte.peca({"linha": [[c.x - 27, c.y - 4], [c.x - 12, c.y - 14], [c.x + 12, c.y - 14], [c.x + 27, c.y - 4]],
-				"largura": 6, "cor": TINTA.to_html(false)}, _palpebras, {}, 3)
+	for i in _olhos.size():
+		var olho := _olhos[i]
+		var par := i % 2
+		var fechado: bool = olhos_fechados or cima[par] >= 0.97
+		if not _com_branco():
+			_pupilas[i].visible = not fechado
+			if fechado:
+				Recorte.peca({"linha": [[olho.em.x - 15, olho.em.y], [olho.em.x + 15, olho.em.y]], "largura": 7, "cor": TINTA.to_html(false)}, _palpebras, {}, 0)
+			continue
+		# A pálpebra faz-se para o olho normal e estica-se até à medida deste.
+		var no := Node3D.new()
+		no.position = _em(olho.em.x, olho.em.y)
+		no.scale = Vector3(olho.medida.x, olho.medida.y, 1)
+		_palpebras.add_child(no)
+		if fechado:
+			Recorte.peca({"elipse": [0, 0, RAIO + 2, RAIO + 2], "cor": cor.to_html(false)}, no, {}, 0)
+			Recorte.peca({"linha": [[-27, -4], [-12, -14], [12, -14], [27, -4]],
+				"largura": 6, "cor": TINTA.to_html(false)}, no, {}, 3)
 			continue
 		# Inclinação positiva = zangado: a pálpebra desce para o nariz.
-		_palpebra(c, cima[i], deg_to_rad(inclina[i]) * lado, true, cor)
-		_palpebra(c, baixo[i], 0.0, false, cor)
+		_palpebra(no, cima[par], deg_to_rad(inclina[par]) * olho.lado, true, cor)
+		_palpebra(no, baixo[par], 0.0, false, cor)
 
 
-func _palpebra(c: Vector2, tapa: float, ang: float, de_cima: bool, cor: Color) -> void:
+func _palpebra(pai: Node3D, tapa: float, ang: float, de_cima: bool, cor: Color) -> void:
 	if tapa <= 0.0:
 		return
 	var r := RAIO + 2.0
@@ -139,13 +165,13 @@ func _palpebra(c: Vector2, tapa: float, ang: float, de_cima: bool, cor: Color) -
 	if polis.is_empty():
 		return
 	var no := Recorte.folha(polis, cor)
-	no.position = _em(c.x, c.y, 0.0 if de_cima else 0.4)
-	_palpebras.add_child(no)
+	no.position = _em(0, 0, 0.0 if de_cima else 0.4)
+	pai.add_child(no)
 	if de_cima:
 		var meia := maxf(sqrt(maxf(r * r - altura * altura, 0.0)), 14.0) + 2.0
 		var traco := Recorte.folha(Recorte.linha(PackedVector2Array([meio - dir * meia, meio + dir * meia]), 5.0, false), TINTA)
-		traco.position = _em(c.x, c.y, 1.5)
-		_palpebras.add_child(traco)
+		traco.position = _em(0, 0, 1.5)
+		pai.add_child(traco)
 
 
 func _por_sobrancelhas(r: Dictionary) -> void:
@@ -154,15 +180,16 @@ func _por_sobrancelhas(r: Dictionary) -> void:
 	var cor := Recorte.ler_cor(_cfg.sobrancelha, _paleta)
 	if _sobrancelhas.get_child_count() == 0:
 		var g: float = _cfg.get("grossura", 11)
-		for i in 2:
-			_sobrancelhas.add_child(Recorte.folha(Recorte.linha(PackedVector2Array([Vector2(-24, 0), Vector2(24, 0)]), g), cor))
+		for o in _olhos:
+			var meia: float = 24.0 * o.medida.x
+			_sobrancelhas.add_child(Recorte.folha(Recorte.linha(PackedVector2Array([Vector2(-meia, 0), Vector2(meia, 0)]), g), cor))
 	var sobe := _par(r.get("sobe", 0))
 	var ang := _par(r.get("sobrancelhas", 0))
-	for i in 2:
-		var lado := -1 if i == 0 else 1
+	for i in _olhos.size():
+		var olho := _olhos[i]
 		var no: Node3D = _sobrancelhas.get_child(i)
-		no.position = _em(lado * (AFASTAMENTO + 1), _olhos_y() + float(_cfg.get("sobrancelha_y", 50)) + sobe[i])
-		no.rotation.z = deg_to_rad(ang[i]) * lado
+		no.position = _em(olho.em.x + olho.lado, olho.em.y + float(_cfg.get("sobrancelha_y", 50)) + sobe[i % 2] + (olho.medida.y - 1.0) * RAIO)
+		no.rotation.z = deg_to_rad(ang[i % 2]) * olho.lado
 
 
 func _por_boca(nome: String) -> void:
@@ -174,6 +201,8 @@ func _por_boca(nome: String) -> void:
 		return
 	_boca_actual = chave
 	_limpar(_boca)
+	var medida := Recorte.v2(_cfg.get("boca_medida", [1, 1]))
+	_boca.scale = Vector3(medida.x, medida.y, 1)
 	_boca.position = _em(_cfg.get("boca_x", 0), float(_cfg.get("boca_y", _olhos_y() - 70)), 3)
 	var z := 0.0
 	for d: Dictionary in bocas()[nome]:
@@ -197,6 +226,21 @@ func _por_extras(r: Dictionary) -> void:
 	_limpar(_extras)
 	Recorte.montar(r.get("extras", []), _extras, _paleta)
 	_extras.position.y = _olhos_y() * Recorte.ESCALA
+
+
+## "olhos": [[x, y, raio_x, raio_y], …], tantos quantos forem. Sem isso, os dois olhos do costume.
+func _ler_olhos() -> void:
+	_olhos.clear()
+	var lista: Array = _cfg.get("olhos", [[-AFASTAMENTO, _olhos_y(), RAIO, RAIO], [AFASTAMENTO, _olhos_y(), RAIO, RAIO]])
+	for i in lista.size():
+		var o: Array = lista[i]
+		_olhos.append({"em": Vector2(o[0], o[1]), "medida": Vector2(o[2], o[3]) / RAIO,
+			"lado": 0.0 if lista.size() == 1 else (-1.0 if i % 2 == 0 else 1.0)})
+
+
+## Com "branco": false, os olhos são só dois pontos.
+func _com_branco() -> bool:
+	return _cfg.get("branco", true)
 
 
 func _olhos_y() -> float:

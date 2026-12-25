@@ -103,6 +103,8 @@ func montar() -> void:
 	_pisca_em = _acaso.randi_range(15, 50)
 	var paleta: Dictionary = dados.get("cores", {}).duplicate()
 	paleta["pele"] = dados.pele
+	if dados.has("traco"):
+		paleta["_traco"] = dados.traco
 
 	_pernas = Pernas.new()
 	_pernas.set_meta("recorte", true)
@@ -549,20 +551,26 @@ func _montar_bracos(paleta: Dictionary) -> void:
 		return
 	var comp: Array = b.get("comprimento", [85, 68])
 	var larg: float = b.get("largura", 44)
+	# Braços soltos: só se vêem as mãos, no ar.
+	var soltos: bool = b.get("soltos", false)
+	var m: Dictionary = b.get("mao", {})
+	var raio: float = m.get("raio", 20)
 	for lado: String in ["esq", "dir"]:
 		var s := -1.0 if lado == "esq" else 1.0
 		var frente: float = b.get("z_" + lado, 0)
 		var ombro := _grupo("Braco_" + lado, Z_BRACOS + frente)
 		ombro.position += Vector3(s * float(b.ombro[0]), b.ombro[1], 0) * Recorte.ESCALA
-		Recorte.peca({"linha": [[0, 0], [comp[0], 0]], "largura": larg, "cor": b.cor}, ombro, paleta, 0)
+		if not soltos:
+			Recorte.peca({"linha": [[0, 0], [comp[0], 0]], "largura": larg, "cor": b.cor}, ombro, paleta, 0)
 		var cotovelo := Node3D.new()
 		cotovelo.position = Vector3(comp[0], 0, 0) * Recorte.ESCALA
 		ombro.add_child(cotovelo)
-		Recorte.peca({"linha": [[0, 0], [float(comp[1]) - 14.0, 0]], "largura": larg * 0.92, "cor": b.cor}, cotovelo, paleta, 1.5)
+		if not soltos:
+			Recorte.peca({"linha": [[0, 0], [float(comp[1]) - 14.0, 0]], "largura": larg * 0.92, "cor": b.cor}, cotovelo, paleta, 1.5)
 		var mao := Node3D.new()
 		mao.position = Vector3(comp[1], 0, 0) * Recorte.ESCALA
 		cotovelo.add_child(mao)
-		Recorte.peca({"elipse": [0, 0, 20, 20], "lados": 11, "cor": "pele"}, mao, paleta, 7)
+		Recorte.peca({"elipse": [0, 0, raio, raio], "lados": 11 if m.is_empty() else 24, "cor": m.get("cor", "pele")}, mao, paleta, 7)
 		var objecto := Node3D.new()
 		mao.add_child(objecto)
 		if b.get("dedo", "") == lado:
@@ -570,8 +578,11 @@ func _montar_bracos(paleta: Dictionary) -> void:
 		if b.has("segura_" + lado):
 			var nome: String = b["segura_" + lado]
 			var ad := Serie.ler("aderecos", nome)
-			Recorte.montar(ad.get("tras", []), objecto, ad.get("cores", {}), 4)
-			Recorte.montar(ad.get("frente", []), objecto, ad.get("cores", {}), 10)
+			var cores: Dictionary = ad.get("cores", {}).duplicate()
+			if paleta.has("_traco"):
+				cores["_traco"] = paleta._traco
+			Recorte.montar(ad.get("tras", []), objecto, cores, 4)
+			Recorte.montar(ad.get("frente", []), objecto, cores, 10)
 		_bracos[lado] = {"s": s, "a": float(comp[0]), "b": float(comp[1]), "ombro": ombro, "cotovelo": cotovelo, "objecto": objecto,
 			"ang": deg_to_rad(float(b.get("angulo_" + lado, 0))), "z": ombro.position.z, "solto": 0.0, "solto_vel": 0.0,
 			"pendura": float(Serie.ler("aderecos", b["segura_" + lado]).get("pendura", 0.35)) if b.has("segura_" + lado) else 0.0}

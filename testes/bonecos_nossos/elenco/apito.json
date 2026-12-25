@@ -1,0 +1,45 @@
+{
+	"nome": "Agente Apito",
+	"papel": "multa primeiro, pergunta depois",
+	"pele": "#e3aa82",
+	"expressao": "zangado",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {
+		"tinta": "#0f0c12",
+		"farda": "#2f4f86",
+		"cinto": "#1c1c24",
+		"ouro": "#efc23f",
+		"calca": "#263a62",
+		"sapato": "#17171d",
+		"pala": "#17171d",
+		"bigode": "#3a231a"
+	},
+	"pernas": [
+		{"ret": [-38, 69.0, 34, 98], "cor": "calca", "vezes": [[0, 0], [76, 0]]},
+		{"elipse": [-42, 20, 40, 18], "cor": "sapato", "vezes": [[0, 0], [84, 0]]}
+	],
+	"corpo": [
+		{"pontos": [[0, 270], [84, 262], [98, 150], [90, 102], [0, 98]], "espelho": true, "cor": "farda"},
+		{"ret": [0, 120, 186, 24], "canto": 4, "cor": "cinto"},
+		{"ret": [0, 120, 34, 28], "canto": 4, "cor": "ouro"},
+		{"pontos": [[-44, 232], [-28, 218], [-32, 194], [-44, 186], [-56, 194], [-60, 218]], "cor": "ouro"},
+		{"linha": [[0, 252], [0, 140]], "largura": 4, "cor": "calca", "contorno": 0, "sombra": null}
+	],
+	"cabeca": {
+		"y": 356,
+		"tras": [{"elipse": [-108, -14, 20, 26], "cor": "pele"}, {"elipse": [108, -14, 20, 26], "cor": "pele"}],
+		"pecas": [{"elipse": [0, -6, 108, 106], "cor": "pele"}],
+		"frente_z": 14,
+		"frente": [
+			{"pontos": [[0, -30], [30, -24], [58, -34], [62, -54], [0, -54]], "espelho": true, "cor": "bigode"},
+			{"pontos": [[0, 164], [86, 152], [142, 112], [108, 74], [0, 70]], "espelho": true, "cor": "farda"},
+			{"ret": [0, 72, 218, 26], "canto": 6, "cor": "calca"},
+			{"pontos": [[0, 64], [104, 62], [92, 40], [50, 28], [0, 26]], "espelho": true, "cor": "pala"},
+			{"pontos": [[0, 136], [20, 126], [16, 100], [0, 90]], "espelho": true, "cor": "ouro"}
+		]
+	},
+	"cara": {"olhos": [[-31, -2, 28, 30], [31, -2, 28, 30]], "pupila": 1, "boca_y": -76, "boca_medida": [0.75, 0.75], "nariz": [17, 15]},
+	"bracos": {"ombro": [92, 232], "comprimento": [76, 64], "largura": 42, "mao": {"raio": 23, "cor": "pele"}, "cor": "farda"},
+	"pose": {"esq": [22, -112]},
+	"andar": {"passada": 1.1, "pe": 30, "ginga": 3, "inclina": -3, "bracos": 46}
+}

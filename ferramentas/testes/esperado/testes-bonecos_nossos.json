@@ -1,0 +1,62 @@
+{
+	"fotos:1": {
+		"tempo": 3.0,
+		"cenario": "Cenario",
+		"plano": "g1",
+		"actores": {
+			"bolota": "- em -396, 0, 0.0",
+			"faneca": "- em 0, 0, 0.0",
+			"tonho": "- em 396, 0, 0.0"
+		}
+	},
+	"fotos:2": {
+		"tempo": 6.1,
+		"cenario": "Cenario",
+		"plano": "g2",
+		"actores": {
+			"palito": "- em -396, 0, 0.0",
+			"zarolho": "- em 0, 0, 0.0",
+			"cebola": "- em 396, 0, 0.0"
+		}
+	},
+	"fotos:3": {
+		"tempo": 9.1,
+		"cenario": "Cenario",
+		"plano": "g3",
+		"actores": {
+			"caixote": "- em -396, 0, 0.0",
+			"ervilha": "- em 0, 0, 0.0",
+			"gertrudes": "- em 396, 0, 0.0"
+		}
+	},
+	"fotos:4": {
+		"tempo": 12.2,
+		"cenario": "Cenario",
+		"plano": "g4",
+		"actores": {
+			"perucas": "- em -396, 0, 0.0",
+			"rufia": "- em 0, 0, 0.0",
+			"panca": "- em 396, 0, 0.0"
+		}
+	},
+	"fotos:5": {
+		"tempo": 15.2,
+		"cenario": "Cenario",
+		"plano": "g5",
+		"actores": {
+			"anacleto": "- em -396, 0, 0.0",
+			"bidao": "- em 0, 0, 0.0",
+			"apito": "- em 396, 0, 0.0"
+		}
+	},
+	"fotos:6": {
+		"tempo": 18.3,
+		"cenario": "Cenario",
+		"plano": "g6",
+		"actores": {
+			"pilula": "- em -396, 0, 0.0",
+			"refogado": "- em 0, 0, 0.0",
+			"gazua": "- em 396, 0, 0.0"
+		}
+	}
+}

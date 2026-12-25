@@ -1,0 +1,56 @@
+{
+	"nome": "Senhor Anacleto",
+	"papel": "no tempo dele era melhor",
+	"pele": "#ecbf9d",
+	"expressao": "desconfiado",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {
+		"tinta": "#0f0c12",
+		"cabelo": "#e6e2da",
+		"colete": "#7c5a3a",
+		"camisa": "#dfe5e8",
+		"laco": "#a5282f",
+		"calca": "#5a5650",
+		"sapato": "#2c2522"
+	},
+	"pernas": [
+		{"ret": [-32, 61.0, 26, 82], "cor": "calca", "vezes": [[0, 0], [64, 0]]},
+		{"elipse": [-36, 18, 34, 16], "cor": "sapato", "vezes": [[0, 0], [72, 0]]}
+	],
+	"corpo": [
+		{"pontos": [[0, 254], [62, 246], [84, 140], [74, 86], [0, 82]], "espelho": true, "cor": "camisa"},
+		{"pontos": [[14, 240], [62, 246], [84, 140], [74, 86], [10, 84]], "cor": "colete"},
+		{"pontos": [[-14, 240], [-62, 246], [-84, 140], [-74, 86], [-10, 84]], "cor": "colete"},
+		{"pontos": [[0, 246], [-32, 264], [-32, 226]], "cor": "laco"},
+		{"pontos": [[0, 246], [32, 264], [32, 226]], "cor": "laco"}
+	],
+	"cabeca": {
+		"y": 344,
+		"tras": [
+			{"elipse": [-108, 8, 38, 44], "cor": "cabelo"},
+			{"elipse": [108, 8, 38, 44], "cor": "cabelo"},
+			{"elipse": [-110, -34, 26, 28], "cor": "cabelo"},
+			{"elipse": [110, -34, 26, 28], "cor": "cabelo"}
+		],
+		"pecas": [
+			{"pontos": [[0, 132], [70, 116], [108, 40], [100, -52], [54, -104], [0, -110]], "espelho": true, "curva": true, "cor": "pele"},
+			{"linha": [[-28, 96], [26, 96]], "largura": 5, "cor": "#c4916e", "contorno": 0, "sombra": null},
+			{"linha": [[-22, 80], [20, 80]], "largura": 5, "cor": "#c4916e", "contorno": 0, "sombra": null}
+		],
+		"frente_z": 14,
+		"frente": [{"pontos": [[0, -34], [30, -30], [62, -44], [70, -66], [40, -60], [0, -52]], "espelho": true, "curva": true, "cor": "cabelo"}]
+	},
+	"cara": {
+		"olhos": [[-31, 14, 28, 28], [31, 14, 28, 28]],
+		"pupila": 0.95,
+		"sobrancelha": "cabelo",
+		"sobrancelha_y": 40,
+		"grossura": 20,
+		"boca_y": -78,
+		"boca_medida": [0.7, 0.7],
+		"nariz": [21, 20]
+	},
+	"bracos": {"ombro": [76, 220], "comprimento": [72, 60], "largura": 34, "mao": {"raio": 21, "cor": "pele"}, "cor": "camisa", "segura_dir": "bengala"},
+	"pose": {"dir": [62, -74]},
+	"andar": {"passada": 0.6, "pe": 8, "salto": 3, "ginga": 6, "inclina": 12, "bracos": 12}
+}

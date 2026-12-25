@@ -1,0 +1,38 @@
+{
+	"nome": "Gertrudes",
+	"papel": "sabe da vida de todos",
+	"pele": "#edbd97",
+	"expressao": "desconfiado",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {"tinta": "#0f0c12", "cabelo": "#c9c4cf", "roupa": "#7a4a93", "gola": "#efe6f2", "oculos": "#c63f5b", "sapato": "#46304f"},
+	"pernas": [
+		{"ret": [-34, 58.0, 22, 76], "cor": "pele", "vezes": [[0, 0], [68, 0]]},
+		{"elipse": [-38, 18, 32, 16], "cor": "sapato", "vezes": [[0, 0], [76, 0]]}
+	],
+	"corpo": [
+		{"pontos": [[0, 262], [62, 254], [118, 90], [104, 74], [0, 70]], "espelho": true, "cor": "roupa"},
+		{"pontos": [[0, 266], [52, 256], [30, 228], [0, 240]], "espelho": true, "cor": "gola"}
+	],
+	"cabeca": {
+		"y": 350,
+		"tras": [{"elipse": [0, 150, 56, 48], "cor": "cabelo", "mole": {"pivo": [0, 120], "forca": 0.6}}, {"elipse": [0, 18, 134, 122], "cor": "cabelo"}],
+		"pecas": [{"elipse": [0, -6, 112, 112], "cor": "pele"}],
+		"frente_z": 10,
+		"frente": [
+			{"pontos": [[-118, 14], [-110, 82], [-54, 122], [0, 128], [54, 122], [110, 82], [118, 14], [70, 64], [0, 86], [-70, 64]], "cor": "cabelo"},
+			{"anel": [-38, 2, 44, 44, 10], "cor": "oculos", "contorno": 0, "sombra": null},
+			{"anel": [44, 2, 44, 44, 10], "cor": "oculos", "z": 3, "contorno": 0, "sombra": null}
+		]
+	},
+	"cara": {
+		"olhos": [[-38, 2, 31, 31], [44, 2, 31, 31]],
+		"pupila": 1,
+		"sobrancelha": "cabelo",
+		"sobrancelha_y": 50,
+		"boca_y": -66,
+		"boca_medida": [0.8, 0.9],
+		"nariz": [13, 13],
+		"nariz_x": 3
+	},
+	"bracos": {"ombro": [66, 232], "comprimento": [70, 62], "largura": 34, "mao": {"raio": 21, "cor": "pele"}, "cor": "roupa"}
+}

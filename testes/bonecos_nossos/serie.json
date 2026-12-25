@@ -1,0 +1,11 @@
+{
+	"nome": "Bonecos nossos",
+	"lingua": "pt-PT",
+	"elenco": "elenco",
+	"aderecos": "res://aderecos",
+	"sons": "res://recursos/sons",
+	"volumes": {
+		"sons": -7
+	},
+	"acabamento": "cinema"
+}

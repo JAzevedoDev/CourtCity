@@ -1,0 +1,39 @@
+{
+	"nome": "Doutor Pança",
+	"papel": "fala à percentagem",
+	"pele": "#eeb08c",
+	"expressao": "gozao",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {"tinta": "#0f0c12", "fato": "#46506b", "camisa": "#f2ede1", "gravata": "#c9372c", "bigode": "#4a2d1c", "sapato": "#1f1a1e"},
+	"pernas": [
+		{"ret": [-42, 51.0, 30, 62], "cor": "fato", "vezes": [[0, 0], [84, 0]]},
+		{"elipse": [-46, 19, 38, 17], "cor": "sapato", "vezes": [[0, 0], [92, 0]]}
+	],
+	"corpo": [
+		{"elipse": [0, 186, 146, 126], "cor": "fato"},
+		{"pontos": [[0, 300], [42, 296], [56, 190], [0, 74]], "espelho": true, "cor": "camisa"},
+		{"pontos": [[-15, 290], [15, 290], [8, 268], [24, 176], [0, 146], [-24, 176], [-8, 268]], "cor": "gravata"}
+	],
+	"cabeca": {
+		"y": 376,
+		"tras": [{"elipse": [-98, -4, 20, 26], "cor": "pele"}, {"elipse": [98, -4, 20, 26], "cor": "pele"}],
+		"pecas": [{"elipse": [0, 0, 98, 94], "cor": "pele"}],
+		"frente_z": 12,
+		"frente": [
+			{"pontos": [[0, -20], [36, -14], [76, -30], [92, -10], [78, -50], [34, -56], [0, -42]], "espelho": true, "curva": true, "cor": "bigode"},
+			{"pontos": [[-82, 62], [-60, 92], [-8, 112], [52, 100], [84, 60], [40, 80], [-20, 84]], "cor": "bigode"}
+		]
+	},
+	"cara": {
+		"olhos": [[-29, 22, 26, 29], [29, 22, 26, 29]],
+		"pupila": 0.95,
+		"sobrancelha": "bigode",
+		"sobrancelha_y": 42,
+		"grossura": 13,
+		"boca_y": -66,
+		"boca_medida": [0.7, 0.75],
+		"nariz": [19, 17]
+	},
+	"bracos": {"ombro": [128, 244], "comprimento": [74, 62], "largura": 42, "mao": {"raio": 22, "cor": "pele"}, "cor": "fato"},
+	"andar": {"passada": 0.8, "salto": 6, "ginga": 10, "inclina": -2, "bracos": 18}
+}

@@ -73,6 +73,9 @@ static func montar(pecas: Array, pai: Node3D, paleta: Dictionary, z_base := 0.0)
 
 
 static func peca(d: Dictionary, pai: Node3D, paleta: Dictionary, z: float) -> void:
+	# O "traco" de um boneco dá o contorno, a sombra e o resto que a peça não disser.
+	if paleta.has("_traco"):
+		d = paleta._traco.merged(d, true)
 	var cor := ler_cor(d.get("cor", "#eeebe4" if d.has("efeito") else "#ff00ff"), paleta)
 	if d.has("texto"):
 		_texto(d, pai, cor, z)
@@ -86,10 +89,20 @@ static func peca(d: Dictionary, pai: Node3D, paleta: Dictionary, z: float) -> vo
 		var p := v2(d.mole.pivo)
 		d["vezes"] = d.get("vezes", [[0, 0]]).map(func(v: Array) -> Array: return [v[0] - p.x, v[1] - p.y])
 	var polis := poligonos(d)
+	var espessura := float(d.get("espessura", ESPESSURA))
+	# O contorno fica logo atrás da peça e a sombra um nadinha à frente.
+	var camadas: Array = [[polis, cor, 0.0]]
+	if float(d.get("contorno", 0)) > 0.0:
+		camadas.append([_engrossar(polis, float(d.contorno)), ler_cor(d.get("cor_contorno", "#0f0c12"), paleta), -0.2])
+	if d.get("sombra"):
+		camadas.append([_lado_escuro(polis, v2(d.sombra)), cor.darkened(0.3), 0.3])
 	for desvio: Array in d.get("vezes", [[0, 0]]):
-		var no := folha(polis, cor, float(d.get("espessura", ESPESSURA)))
-		no.position = Vector3(desvio[0], desvio[1], z) * ESCALA
-		pai.add_child(no)
+		for c: Array in camadas:
+			if c[0].is_empty():
+				continue
+			var no := folha(c[0], c[1], espessura)
+			no.position = Vector3(desvio[0], desvio[1], z + c[2]) * ESCALA
+			pai.add_child(no)
 
 
 static func folha(polis: Array[PackedVector2Array], cor: Color, espessura := ESPESSURA) -> MeshInstance3D:
@@ -269,6 +282,34 @@ static func _flor(f: Array) -> PackedVector2Array:
 		var a := TAU * i / 20.0
 		p.append(Vector2(f[0], f[1]) + Vector2(cos(a), sin(a)) * float(f[2]) * (0.86 + 0.18 * cos(a * 5.0)))
 	return p
+
+
+static func _engrossar(polis: Array[PackedVector2Array], quanto: float) -> Array[PackedVector2Array]:
+	var saida: Array[PackedVector2Array] = []
+	for p in polis:
+		if _area(p) < 0.0:
+			p = p.duplicate()
+			p.reverse()
+		for q in Geometry2D.offset_polygon(p, quanto, Geometry2D.JOIN_ROUND):
+			if not Geometry2D.is_polygon_clockwise(q):
+				saida.append(_simplificar(q))
+	return saida
+
+
+## O que sobra da peça quando se lhe tira a própria forma, desviada para onde vem a luz.
+## O desvio é uma parte da largura da peça, para servir a uma cabeça e a um braço.
+static func _lado_escuro(polis: Array[PackedVector2Array], luz: Vector2) -> Array[PackedVector2Array]:
+	var saida: Array[PackedVector2Array] = []
+	for p in polis:
+		var caixa := Rect2(p[0], Vector2.ZERO)
+		for q in p:
+			caixa = caixa.expand(q)
+		var clara := Transform2D(0.0, luz * minf(caixa.size.x, caixa.size.y)) * p
+		for q in Geometry2D.clip_polygons(p, clara):
+			q = _simplificar(q)
+			if not Geometry2D.is_polygon_clockwise(q) and absf(_area(q)) > 30.0:
+				saida.append(q)
+	return saida
 
 
 static func _centro(p: PackedVector2Array) -> Vector2:

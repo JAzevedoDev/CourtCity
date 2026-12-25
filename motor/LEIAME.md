@@ -84,6 +84,15 @@ Cada boneco tem `pernas`, `corpo`, `cabeca`, `cara` e `bracos`, feitos de peças
 
 Para andar com joelhos, cada peça de `pernas` tem duas `vezes`, uma por perna.
 
+`traco` dá a todas as peças do boneco um contorno e uma sombra, como nos desenhos animados:
+`{"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36}`. A sombra diz para onde vem a
+luz, em partes da largura da peça. Uma peça pode trocar ou tirar qualquer um deles, com
+`"contorno": 0` ou `"sombra": null`.
+
+Na `cara`, `olhos` são quantos se quiser, `[[x, y, raio_x, raio_y], …]`; `"branco": false` faz deles
+dois pontos, `pupila` é a medida das pupilas, `boca_medida` a da boca, e `"nariz": false` tira-o.
+Nos `bracos`, `mao` é `{"raio": 25, "cor": "pele"}`, e `"soltos": true` deixa só as mãos, no ar.
+
 Uma peça da cabeça ou do corpo com `"mole": {"pivo": [x, y], "forca": 1}` fica solta: abana atrás
 do movimento à volta desse ponto. Serve para cabelos, laços e pompons.
 

@@ -1,0 +1,54 @@
+{
+	"titulo": {"pt-PT": "Bonecos nossos"},
+	"cenario": "fundo",
+	"cenarios": {
+		"fundo": {
+			"nome": "Fotos",
+			"cores": {"parede": "#a9c3bd"},
+			"chao": "#9f9a86",
+			"planos": {
+				"geral": {"centro": [0, 300], "altura": 700},
+				"g1": {"centro": [0, 292], "altura": 690, "sem": ["palito", "zarolho", "cebola", "caixote", "ervilha", "gertrudes", "perucas", "rufia", "panca", "anacleto", "bidao", "apito", "pilula", "refogado", "gazua"]},
+				"g2": {"centro": [0, 292], "altura": 690, "sem": ["bolota", "faneca", "tonho", "caixote", "ervilha", "gertrudes", "perucas", "rufia", "panca", "anacleto", "bidao", "apito", "pilula", "refogado", "gazua"]},
+				"g3": {"centro": [0, 292], "altura": 690, "sem": ["bolota", "faneca", "tonho", "palito", "zarolho", "cebola", "perucas", "rufia", "panca", "anacleto", "bidao", "apito", "pilula", "refogado", "gazua"]},
+				"g4": {"centro": [0, 292], "altura": 690, "sem": ["bolota", "faneca", "tonho", "palito", "zarolho", "cebola", "caixote", "ervilha", "gertrudes", "anacleto", "bidao", "apito", "pilula", "refogado", "gazua"]},
+				"g5": {"centro": [0, 292], "altura": 690, "sem": ["bolota", "faneca", "tonho", "palito", "zarolho", "cebola", "caixote", "ervilha", "gertrudes", "perucas", "rufia", "panca", "pilula", "refogado", "gazua"]},
+				"g6": {"centro": [0, 292], "altura": 690, "sem": ["bolota", "faneca", "tonho", "palito", "zarolho", "cebola", "caixote", "ervilha", "gertrudes", "perucas", "rufia", "panca", "anacleto", "bidao", "apito"]}
+			},
+			"grupos": [{"nome": "Fundo", "z": -3.5, "pecas": [{"ret": [0, 700, 6000, 1900], "tremor": 0, "cor": "parede"}]}],
+			"actores": [
+				{"id": "bolota", "marcas": {"geral": {"em": [-396, 0], "z": 0, "escala": 0.9}}},
+				{"id": "faneca", "marcas": {"geral": {"em": [0, 0], "z": 0, "escala": 0.9}}},
+				{"id": "tonho", "marcas": {"geral": {"em": [396, 0], "z": 0, "escala": 0.9}}},
+				{"id": "palito", "marcas": {"geral": {"em": [-396, 0], "z": 0, "escala": 0.9}}},
+				{"id": "zarolho", "marcas": {"geral": {"em": [0, 0], "z": 0, "escala": 0.9}}},
+				{"id": "cebola", "marcas": {"geral": {"em": [396, 0], "z": 0, "escala": 0.9}}},
+				{"id": "caixote", "marcas": {"geral": {"em": [-396, 0], "z": 0, "escala": 0.9}}},
+				{"id": "ervilha", "marcas": {"geral": {"em": [0, 0], "z": 0, "escala": 0.9}}},
+				{"id": "gertrudes", "marcas": {"geral": {"em": [396, 0], "z": 0, "escala": 0.9}}},
+				{"id": "perucas", "marcas": {"geral": {"em": [-396, 0], "z": 0, "escala": 0.9}}},
+				{"id": "rufia", "marcas": {"geral": {"em": [0, 0], "z": 0, "escala": 0.9}}},
+				{"id": "panca", "marcas": {"geral": {"em": [396, 0], "z": 0, "escala": 0.9}}},
+				{"id": "anacleto", "marcas": {"geral": {"em": [-396, 0], "z": 0, "escala": 0.9}}},
+				{"id": "bidao", "marcas": {"geral": {"em": [0, 0], "z": 0, "escala": 0.9}}},
+				{"id": "apito", "marcas": {"geral": {"em": [396, 0], "z": 0, "escala": 0.9}}},
+				{"id": "pilula", "marcas": {"geral": {"em": [-396, 0], "z": 0, "escala": 0.9}}},
+				{"id": "refogado", "marcas": {"geral": {"em": [0, 0], "z": 0, "escala": 0.9}}},
+				{"id": "gazua", "marcas": {"geral": {"em": [396, 0], "z": 0, "escala": 0.9}}}
+			]
+		}
+	},
+	"partes": [
+		{
+			"nome": "fotos",
+			"falas": [
+				{"momento": "Sem braços nem pernas", "dura": 3.0, "plano": "g1"},
+				{"momento": "Com pernas", "dura": 3.0, "plano": "g2"},
+				{"momento": "Com braços e pernas", "dura": 3.0, "plano": "g3"},
+				{"momento": "Com roupa", "dura": 3.0, "plano": "g4"},
+				{"momento": "Velho, robô e polícia", "dura": 3.0, "plano": "g5"},
+				{"momento": "Médica, cozinheiro e ladrão", "dura": 3.0, "plano": "g6"}
+			]
+		}
+	]
+}

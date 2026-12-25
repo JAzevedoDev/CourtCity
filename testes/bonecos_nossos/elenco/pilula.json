@@ -1,0 +1,53 @@
+{
+	"nome": "Doutora Pílula",
+	"papel": "receita sopa para tudo",
+	"pele": "#a86f4b",
+	"expressao": "contente",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {
+		"tinta": "#0f0c12",
+		"bata": "#f3f3ef",
+		"roupa": "#4fa79a",
+		"cabelo": "#2b1a18",
+		"esteto": "#454b58",
+		"prata": "#cfd6da",
+		"calca": "#4fa79a",
+		"sapato": "#f3f3ef",
+		"bolso": "#c63f3f"
+	},
+	"pernas": [
+		{"ret": [-32, 62.0, 26, 84], "cor": "calca", "vezes": [[0, 0], [64, 0]]},
+		{"elipse": [-36, 18, 32, 16], "cor": "sapato", "vezes": [[0, 0], [72, 0]]}
+	],
+	"corpo": [
+		{"pontos": [[0, 262], [50, 256], [60, 90], [0, 86]], "espelho": true, "cor": "roupa"},
+		{"pontos": [[22, 262], [70, 252], [98, 72], [14, 68], [30, 170]], "cor": "bata"},
+		{"pontos": [[-22, 262], [-70, 252], [-98, 72], [-14, 68], [-30, 170]], "cor": "bata"},
+		{"linha": [[-34, 258], [-30, 196], [0, 176], [30, 196], [34, 258]], "largura": 9, "cor": "esteto", "contorno": 0, "sombra": null},
+		{"elipse": [0, 170, 13, 13], "cor": "prata"},
+		{"ret": [50, 186, 8, 26], "cor": "bolso", "contorno": 0, "sombra": null},
+		{"ret": [50, 186, 26, 8], "cor": "bolso", "contorno": 0, "sombra": null}
+	],
+	"cabeca": {
+		"y": 352,
+		"tras": [
+			{"elipse": [-92, 72, 62, 60], "cor": "cabelo"},
+			{"elipse": [92, 72, 62, 60], "cor": "cabelo"},
+			{"elipse": [0, 28, 124, 118], "cor": "cabelo"}
+		],
+		"pecas": [{"elipse": [0, -6, 110, 110], "cor": "pele"}],
+		"frente_z": 12,
+		"frente": [{"pontos": [[0, 124], [70, 104], [112, 30], [74, 58], [0, 72]], "espelho": true, "curva": true, "cor": "cabelo"}]
+	},
+	"cara": {
+		"olhos": [[-35, -2, 31, 37], [35, -2, 31, 37]],
+		"pupila": 1.2,
+		"sobrancelha": "cabelo",
+		"sobrancelha_y": 48,
+		"grossura": 9,
+		"boca_y": -68,
+		"boca_medida": [0.85, 0.9],
+		"nariz": [12, 11]
+	},
+	"bracos": {"ombro": [74, 230], "comprimento": [72, 62], "largura": 36, "mao": {"raio": 21, "cor": "pele"}, "cor": "bata"}
+}
