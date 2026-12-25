@@ -578,7 +578,7 @@ func _montar_bracos(paleta: Dictionary) -> void:
 
 
 func _por_maos(g: Dictionary) -> void:
-	for lado: String in ["esq", "dir"]:
+	for lado: String in _bracos:
 		if g.has(lado):
 			_alvo_mao[lado] = _sitio(lado, g[lado])
 

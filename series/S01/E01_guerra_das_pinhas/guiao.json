@@ -195,7 +195,7 @@
 				"vozes": {
 					"pt-PT": {"fala": "Não viu! Ouviram? Ela não viu! Está tudo a ouvir? Não viu!", "audio": "vozes/pt-PT/5_10_artur.mp3"}
 				}},
-			{"personagem": "graca", "expressao": "berros", "tipo": "piada", "olha": "artur", "entra": -2.3, "gesto": "apontar", "cortes": [{"em": 0.5, "som": "risos", "actores": {"lurdes": {"expressao": "contente"}, "hugo": {"expressao": "espantado"}, "joaquim": {"expressao": "contente"}}}],
+			{"personagem": "graca", "expressao": "berros", "tipo": "piada", "olha": "artur", "entra": -2.3, "gesto": "apontar_raiva", "cortes": [{"em": 0.5, "som": "risos", "actores": {"lurdes": {"expressao": "contente"}, "hugo": {"expressao": "espantado"}, "joaquim": {"expressao": "contente"}}}],
 				"vozes": {
 					"pt-PT": {"fala": "Cale-se, homem, que isto é comigo! Vá comer o seu documento!", "audio": "vozes/pt-PT/5_11_graca.mp3"}
 				}},
@@ -259,7 +259,7 @@
 				"vozes": {
 					"pt-PT": {"fala": "Os ramos.", "audio": "vozes/pt-PT/5_26_juiz.mp3"}
 				}},
-			{"personagem": "graca", "expressao": "triste", "tipo": "por_confirmar", "plano": "graca_plateia", "antes": 0.7, "cortes": [{"em": 0.95, "som": {"nome": "espanto", "volume": -3}, "plano": "artur_plateia", "actores": {"artur": {"expressao": "contente", "olha": "camara"}}}], "depois": 0.75,
+			{"personagem": "graca", "expressao": "triste", "tipo": "por_confirmar", "plano": "graca_plateia", "gesto": "mao_no_peito", "antes": 0.7, "cortes": [{"em": 0.95, "som": {"nome": "espanto", "volume": -3}, "plano": "artur_plateia", "actores": {"artur": {"expressao": "contente", "olha": "camara"}}}], "depois": 0.75,
 				"vozes": {
 					"pt-PT": {"fala": "Os ramos... não calhou.", "audio": "vozes/pt-PT/5_27_graca.mp3"}
 				}},
@@ -295,11 +295,11 @@
 				"vozes": {
 					"pt-PT": {"fala": "Senhor Artur!", "audio": "vozes/pt-PT/5_35_juiz.mp3"}
 				}},
-			{"personagem": "artur", "expressao": "mentir", "tipo": "piada", "plano": "artur_plateia", "entra": -0.05,
+			{"personagem": "artur", "expressao": "mentir", "tipo": "piada", "plano": "artur_plateia", "gesto": "cocar_cabeca", "entra": -0.05,
 				"vozes": {
 					"pt-PT": {"fala": "Nunca as contei!", "audio": "vozes/pt-PT/5_36_artur.mp3"}
 				}},
-			{"personagem": "graca", "expressao": "berros", "tipo": "piada", "plano": "partes", "olha": "artur", "entra": -0.2, "gesto": "apontar", "agitacao": 0.9,
+			{"personagem": "graca", "expressao": "berros", "tipo": "piada", "plano": "partes", "olha": "artur", "entra": -0.2, "gesto": "apontar_raiva", "agitacao": 0.9,
 				"vozes": {
 					"pt-PT": {"fala": "Nunca as contou?! Aquilo é granizo com casca!", "audio": "vozes/pt-PT/5_37_graca.mp3"}
 				}},
@@ -331,7 +331,7 @@
 				"vozes": {
 					"pt-PT": {"fala": "Uma rede para as pinhas não descerem ou para a Dona Graça não subir?", "audio": "vozes/pt-PT/5_44_artur.mp3"}
 				}},
-			{"personagem": "graca", "expressao": "berros", "tipo": "piada", "plano": "graca_plateia", "olha": "artur", "entra": -0.15,
+			{"personagem": "graca", "expressao": "berros", "tipo": "piada", "plano": "graca_plateia", "olha": "artur", "gesto": "murro_no_ar", "entra": -0.15,
 				"vozes": {
 					"pt-PT": {"fala": "Olhe que eu subo!", "audio": "vozes/pt-PT/5_45_graca.mp3"}
 				}},

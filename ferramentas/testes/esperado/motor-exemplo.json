@@ -1,0 +1,38 @@
+{
+	"unica:1": {
+		"tempo": 2.6,
+		"cenario": "Cenario",
+		"plano": "atras_do_quadrado",
+		"actores": {
+			"bola": "- em -360, 0, 0.0",
+			"quadrado": "- em -60, 0, 0.0"
+		}
+	},
+	"unica:2": {
+		"tempo": 5.9,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"bola": "contente em -360, 0, 0.0",
+			"quadrado": "- em -60, 0, 0.0"
+		}
+	},
+	"unica:3": {
+		"tempo": 7.1,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"bola": "contente em -360, 0, 0.0",
+			"quadrado": "farto em -60, 0, 0.0"
+		}
+	},
+	"unica:4": {
+		"tempo": 9.2,
+		"cenario": "Cenario",
+		"plano": "bola",
+		"actores": {
+			"bola": "triste em -360, 0, 0.0",
+			"quadrado": "farto em -60, 0, 0.0"
+		}
+	}
+}

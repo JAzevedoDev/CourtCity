@@ -51,6 +51,9 @@ func comecar(d: Variant) -> void:
 	var pedido: Dictionary = d if d is Dictionary else {"nome": d}
 	var nome: String = pedido.nome
 	var dura := float(pedido.get("dura", DURACAO.get(nome, 0.8)))
+	if DisplayServer.get_name() == "headless":
+		await get_tree().process_frame
+		return  # sem imagem não há nada para fotografar
 	await RenderingServer.frame_post_draw
 	var foto := ImageTexture.create_from_image(get_viewport().get_texture().get_image())
 	if _tween:

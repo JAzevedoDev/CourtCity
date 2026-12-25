@@ -98,6 +98,21 @@ para quem lê) e `dura`, em segundos.
 | `vira`, `tomba`, `de_pe` | Espelha, inclina em graus, levanta |
 | `usa` | Um adereço na cabeça. `null` tira-o |
 
+## Ensaiar
+
+Com o episódio a correr (F6 em `motor/episodio/episodio.tscn`), guardar um JSON faz recomeçar na
+fala em que se ia, já com a mudança. Um erro fica escrito no ecrã até se corrigir.
+
+| Tecla | O que faz |
+|---|---|
+| → ← | Fala seguinte ou anterior |
+| R | Repete a fala |
+| Espaço | Pára e continua |
+| Home | Volta ao princípio |
+
+Para abrir logo numa fala, escreve-a em `fala` no Inspector, por exemplo `audiencia:12`. Na linha
+de comandos é `-- fala=audiencia:12 ate=audiencia:20`, que também serve para gravar só um bocado.
+
 ## Uma memória
 
 A voz continua e a imagem muda para o que se conta:

@@ -1,0 +1,1971 @@
+{
+	"caso:1": {
+		"tempo": 1.6,
+		"cenario": "Cenario",
+		"plano": "quintal",
+		"actores": {
+			"apresentadora": "neutro em -60, 0, 0.0"
+		}
+	},
+	"caso:2": {
+		"tempo": 4.9,
+		"cenario": "Cenario",
+		"plano": "quintal",
+		"actores": {
+			"apresentadora": "neutro em -60, 0, 0.0"
+		}
+	},
+	"caso:3": {
+		"tempo": 9.9,
+		"cenario": "Cenario",
+		"plano": "quintal_perto",
+		"actores": {
+			"apresentadora": "farto em -60, 0, 0.0"
+		}
+	},
+	"caso:4": {
+		"tempo": 11.8,
+		"cenario": "Cenario",
+		"plano": "quintal",
+		"actores": {
+			"apresentadora": "desconfiado em -60, 0, 0.0"
+		}
+	},
+	"caso:5": {
+		"tempo": 14.3,
+		"cenario": "Cenario",
+		"plano": "quintal_perto",
+		"actores": {
+			"apresentadora": "farto em -60, 0, 0.0"
+		}
+	},
+	"caso:6": {
+		"tempo": 17.2,
+		"cenario": "Cenario",
+		"plano": "quintal_perto",
+		"actores": {
+			"apresentadora": "neutro em -60, 0, 0.0"
+		}
+	},
+	"chegada:1": {
+		"tempo": 19.9,
+		"cenario": "Cenario",
+		"plano": "fachada",
+		"actores": {
+			"pinheiro": "- em 1300, 30, -1.6"
+		}
+	},
+	"entrevistas:1": {
+		"tempo": 22.9,
+		"cenario": "Tribunal",
+		"plano": "partes",
+		"actores": {
+			"apresentadora": "neutro em -195, 0, 0.2",
+			"graca": "zangado em -425, 0, 0.0",
+			"artur": "desconfiado em 425, 0, 0.0",
+			"lurdes": "zangado em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "desconfiado em -105, 290, -2.8",
+			"ivo": "neutro em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:2": {
+		"tempo": 24.4,
+		"cenario": "Tribunal",
+		"plano": "entrevista_graca",
+		"actores": {
+			"apresentadora": "neutro em -195, 0, 0.2",
+			"graca": "zangado em -425, 0, 0.0",
+			"artur": "desconfiado em 425, 0, 0.0",
+			"lurdes": "zangado em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "desconfiado em -105, 290, -2.8",
+			"ivo": "neutro em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:3": {
+		"tempo": 26.3,
+		"cenario": "Tribunal",
+		"plano": "entrevista_graca",
+		"actores": {
+			"apresentadora": "neutro em -195, 0, 0.2",
+			"graca": "zangado em -425, 0, 0.0",
+			"artur": "desconfiado em 425, 0, 0.0",
+			"lurdes": "zangado em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "desconfiado em -105, 290, -2.8",
+			"ivo": "neutro em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:4": {
+		"tempo": 28.1,
+		"cenario": "Tribunal",
+		"plano": "entrevista_graca",
+		"actores": {
+			"apresentadora": "neutro em -195, 0, 0.2",
+			"graca": "zangado em -425, 0, 0.0",
+			"artur": "desconfiado em 425, 0, 0.0",
+			"lurdes": "zangado em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "desconfiado em -105, 290, -2.8",
+			"ivo": "neutro em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:5": {
+		"tempo": 33.3,
+		"cenario": "Tribunal",
+		"plano": "entrevista_graca",
+		"actores": {
+			"apresentadora": "neutro em -195, 0, 0.2",
+			"graca": "zangado em -425, 0, 0.0",
+			"artur": "desconfiado em 425, 0, 0.0",
+			"lurdes": "zangado em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "desconfiado em -105, 290, -2.8",
+			"ivo": "neutro em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:6": {
+		"tempo": 34.3,
+		"cenario": "Tribunal",
+		"plano": "plateia_perto",
+		"actores": {
+			"lurdes": "berros em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "desconfiado em -105, 290, -2.8",
+			"ivo": "neutro em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:7": {
+		"tempo": 35.6,
+		"cenario": "Tribunal",
+		"plano": "entrevista_graca",
+		"actores": {
+			"apresentadora": "espantado em -195, 0, 0.2",
+			"graca": "zangado em -425, 0, 0.0",
+			"artur": "desconfiado em 425, 0, 0.0",
+			"lurdes": "berros em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "desconfiado em -105, 290, -2.8",
+			"ivo": "neutro em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:8": {
+		"tempo": 38.3,
+		"cenario": "Tribunal",
+		"plano": "plateia_perto",
+		"actores": {
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:9": {
+		"tempo": 39.6,
+		"cenario": "Tribunal",
+		"plano": "entrevista_graca",
+		"actores": {
+			"apresentadora": "neutro em -195, 0, 0.2",
+			"graca": "zangado em -425, 0, 0.0",
+			"artur": "desconfiado em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:10": {
+		"tempo": 42.8,
+		"cenario": "Tribunal",
+		"plano": "graca_plateia",
+		"actores": {
+			"apresentadora": "neutro em -195, 0, 0.2",
+			"graca": "desconfiado em -425, 0, 0.0",
+			"artur": "desconfiado em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:11": {
+		"tempo": 43.0,
+		"cenario": "Tribunal",
+		"plano": "artur_plateia",
+		"actores": {
+			"apresentadora": "neutro em -195, 0, 0.2",
+			"graca": "desconfiado em -425, 0, 0.0",
+			"artur": "espantado em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:12": {
+		"tempo": 44.2,
+		"cenario": "Tribunal",
+		"plano": "partes",
+		"actores": {
+			"apresentadora": "neutro em -195, 0, 0.2",
+			"graca": "berros em -425, 0, 0.0",
+			"artur": "espantado em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:13": {
+		"tempo": 48.0,
+		"cenario": "Tribunal",
+		"plano": "entrevista_graca",
+		"actores": {
+			"apresentadora": "farto em -195, 0, 0.2",
+			"graca": "zangado em -425, 0, 0.0",
+			"artur": "espantado em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:14": {
+		"tempo": 51.3,
+		"cenario": "Tribunal",
+		"plano": "travessia",
+		"actores": {
+			"apresentadora": "neutro em 5, 0, 0.2",
+			"graca": "zangado em -425, 0, 0.0",
+			"artur": "espantado em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:15": {
+		"tempo": 52.6,
+		"cenario": "Tribunal",
+		"plano": "travessia",
+		"actores": {
+			"apresentadora": "espantado em 5, 0, 0.2",
+			"graca": "zangado em -425, 0, 0.0",
+			"artur": "espantado em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:16": {
+		"tempo": 54.4,
+		"cenario": "Tribunal",
+		"plano": "travessia",
+		"actores": {
+			"apresentadora": "farto a andar",
+			"graca": "zangado em -425, 0, 0.0",
+			"artur": "espantado em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "triste em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:17": {
+		"tempo": 56.4,
+		"cenario": "Tribunal",
+		"plano": "entrevista_artur",
+		"actores": {
+			"apresentadora": "neutro em 195, 0, 0.2",
+			"graca": "zangado em -425, 0, 0.0",
+			"artur": "espantado em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "triste em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:18": {
+		"tempo": 58.9,
+		"cenario": "Tribunal",
+		"plano": "entrevista_artur",
+		"actores": {
+			"apresentadora": "neutro em 195, 0, 0.2",
+			"graca": "zangado em -425, 0, 0.0",
+			"artur": "farto em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "triste em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:19": {
+		"tempo": 59.8,
+		"cenario": "Tribunal",
+		"plano": "entrevista_artur",
+		"actores": {
+			"apresentadora": "neutro em 195, 0, 0.2",
+			"graca": "zangado em -425, 0, 0.0",
+			"artur": "farto em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "triste em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:20": {
+		"tempo": 66.4,
+		"cenario": "Cenario",
+		"plano": "sonho",
+		"actores": {
+			"graca": "contente em -60, 0, -0.2",
+			"artur": "espantado em 310, 0, -0.2",
+			"pinheiro": "espantado em 560, 10, -1.6"
+		}
+	},
+	"entrevistas:21": {
+		"tempo": 69.1,
+		"cenario": "Tribunal",
+		"plano": "graca_plateia",
+		"actores": {
+			"apresentadora": "neutro em 195, 0, 0.2",
+			"graca": "berros em -425, 0, 0.0",
+			"artur": "neutro em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "triste em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:22": {
+		"tempo": 71.2,
+		"cenario": "Tribunal",
+		"plano": "entrevista_artur",
+		"actores": {
+			"apresentadora": "neutro em 195, 0, 0.2",
+			"graca": "berros em -425, 0, 0.0",
+			"artur": "triste em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "triste em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:23": {
+		"tempo": 72.4,
+		"cenario": "Tribunal",
+		"plano": "entrevista_artur",
+		"actores": {
+			"apresentadora": "desconfiado em 195, 0, 0.2",
+			"graca": "berros em -425, 0, 0.0",
+			"artur": "espantado em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "triste em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:24": {
+		"tempo": 74.3,
+		"cenario": "Tribunal",
+		"plano": "entrevista_artur",
+		"actores": {
+			"apresentadora": "desconfiado em 195, 0, 0.2",
+			"graca": "berros em -425, 0, 0.0",
+			"artur": "mentir em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "triste em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:25": {
+		"tempo": 74.8,
+		"cenario": "Tribunal",
+		"plano": "entrevista_artur",
+		"actores": {
+			"apresentadora": "farto em 195, 0, 0.2",
+			"graca": "berros em -425, 0, 0.0",
+			"artur": "mentir em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "triste em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:26": {
+		"tempo": 77.1,
+		"cenario": "Tribunal",
+		"plano": "plateia_perto",
+		"actores": {
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "contente em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"entrevistas:27": {
+		"tempo": 80.2,
+		"cenario": "Tribunal",
+		"plano": "partes",
+		"actores": {
+			"apresentadora": "espantado em 195, 0, 0.2",
+			"graca": "berros em -425, 0, 0.0",
+			"artur": "mentir em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "gozao em 672, 90, -1.6",
+			"piedade": "contente em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"abertura:1": {
+		"tempo": 84.1,
+		"cenario": "Tribunal",
+		"plano": "juiz_entra",
+		"actores": {
+			"juiz": "farto em 38, 130, -2.8"
+		}
+	},
+	"abertura:2": {
+		"tempo": 85.9,
+		"cenario": "Tribunal",
+		"plano": "plateia_perto",
+		"actores": {
+			"lurdes": "zangado em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "farto em -105, 290, -2.8",
+			"ivo": "neutro em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"abertura:3": {
+		"tempo": 87.6,
+		"cenario": "Tribunal",
+		"plano": "juiz_mesa",
+		"actores": {
+			"juiz": "farto em 38, 130, -2.8"
+		}
+	},
+	"abertura:4": {
+		"tempo": 89.0,
+		"cenario": "Tribunal",
+		"plano": "partes",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "neutro em -425, 0, 0.0",
+			"artur": "neutro em 425, 0, 0.0",
+			"lurdes": "zangado em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "farto em -105, 290, -2.8",
+			"ivo": "neutro em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"abertura:5": {
+		"tempo": 92.7,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "farto em 38, 130, -2.8"
+		}
+	},
+	"abertura:6": {
+		"tempo": 98.8,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "farto em 38, 130, -2.8"
+		}
+	},
+	"audiencia:1": {
+		"tempo": 102.5,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "neutro em 38, 130, -2.8"
+		}
+	},
+	"audiencia:2": {
+		"tempo": 108.7,
+		"cenario": "Cenario",
+		"plano": "sonho",
+		"actores": {
+			"graca": "espantado em -150, 0, -0.2",
+			"artur": "espantado em 2000, 0, -0.2",
+			"pinheiro": "mentir em 560, 10, -1.6"
+		}
+	},
+	"audiencia:3": {
+		"tempo": 109.3,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "zangado em 38, 130, -2.8"
+		}
+	},
+	"audiencia:4": {
+		"tempo": 109.5,
+		"cenario": "Tribunal",
+		"plano": "graca_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "zangado em -425, 0, 0.0",
+			"artur": "neutro em 425, 0, 0.0",
+			"lurdes": "zangado em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "farto em -105, 290, -2.8",
+			"ivo": "neutro em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:5": {
+		"tempo": 110.1,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "farto em 38, 130, -2.8"
+		}
+	},
+	"audiencia:6": {
+		"tempo": 111.4,
+		"cenario": "Tribunal",
+		"plano": "graca_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "desconfiado em -425, 0, 0.0",
+			"artur": "neutro em 425, 0, 0.0",
+			"lurdes": "zangado em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "farto em -105, 290, -2.8",
+			"ivo": "neutro em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:7": {
+		"tempo": 112.9,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "farto em 38, 130, -2.8"
+		}
+	},
+	"audiencia:8": {
+		"tempo": 114.7,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "desconfiado em 38, 130, -2.8"
+		}
+	},
+	"audiencia:9": {
+		"tempo": 116.5,
+		"cenario": "Tribunal",
+		"plano": "graca_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "desconfiado em -425, 0, 0.0",
+			"artur": "neutro em 425, 0, 0.0",
+			"lurdes": "zangado em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "farto em -105, 290, -2.8",
+			"ivo": "neutro em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:10": {
+		"tempo": 117.6,
+		"cenario": "Tribunal",
+		"plano": "partes",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "desconfiado em -425, 0, 0.0",
+			"artur": "contente em 425, 0, 0.0",
+			"lurdes": "zangado em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "farto em -105, 290, -2.8",
+			"ivo": "neutro em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:11": {
+		"tempo": 119.0,
+		"cenario": "Tribunal",
+		"plano": "partes",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "berros em -425, 0, 0.0",
+			"artur": "contente em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "espantado em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "neutro em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:12": {
+		"tempo": 119.6,
+		"cenario": "Tribunal",
+		"plano": "partes",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "berros em -425, 0, 0.0",
+			"artur": "contente em 425, 0, 0.0",
+			"lurdes": "berros em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "espantado em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "neutro em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:13": {
+		"tempo": 122.5,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "berros em 38, 130, -2.8"
+		}
+	},
+	"audiencia:14": {
+		"tempo": 123.8,
+		"cenario": "Tribunal",
+		"plano": "plateia_perto",
+		"actores": {
+			"lurdes": "berros em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "espantado em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "triste em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:15": {
+		"tempo": 126.4,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "neutro em 38, 130, -2.8"
+		}
+	},
+	"audiencia:16": {
+		"tempo": 129.0,
+		"cenario": "Tribunal",
+		"plano": "graca_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "desconfiado em -425, 0, 0.0",
+			"artur": "neutro em 425, 0, 0.0",
+			"lurdes": "berros em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "espantado em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "triste em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:17": {
+		"tempo": 129.8,
+		"cenario": "Tribunal",
+		"plano": "graca_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "desconfiado em -425, 0, 0.0",
+			"artur": "neutro em 425, 0, 0.0",
+			"lurdes": "berros em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "espantado em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "triste em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:18": {
+		"tempo": 131.0,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "desconfiado em 38, 130, -2.8"
+		}
+	},
+	"audiencia:19": {
+		"tempo": 131.8,
+		"cenario": "Tribunal",
+		"plano": "plateia_perto",
+		"actores": {
+			"lurdes": "neutro em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "espantado em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "triste em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:20": {
+		"tempo": 133.1,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "farto em 38, 130, -2.8"
+		}
+	},
+	"audiencia:21": {
+		"tempo": 135.3,
+		"cenario": "Tribunal",
+		"plano": "plateia_perto",
+		"actores": {
+			"lurdes": "gozao em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "triste em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:22": {
+		"tempo": 138.9,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "neutro em 38, 130, -2.8"
+		}
+	},
+	"audiencia:23": {
+		"tempo": 141.0,
+		"cenario": "Tribunal",
+		"plano": "graca_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "zangado em -425, 0, 0.0",
+			"artur": "neutro em 425, 0, 0.0",
+			"lurdes": "gozao em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "triste em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:24": {
+		"tempo": 142.2,
+		"cenario": "Tribunal",
+		"plano": "graca_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "zangado em -425, 0, 0.0",
+			"artur": "neutro em 425, 0, 0.0",
+			"lurdes": "gozao em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "triste em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:25": {
+		"tempo": 144.5,
+		"cenario": "Tribunal",
+		"plano": "graca_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "zangado em -425, 0, 0.0",
+			"artur": "neutro em 425, 0, 0.0",
+			"lurdes": "gozao em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "triste em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:26": {
+		"tempo": 145.5,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "zangado em 38, 130, -2.8"
+		}
+	},
+	"audiencia:27": {
+		"tempo": 147.8,
+		"cenario": "Tribunal",
+		"plano": "artur_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "triste em -425, 0, 0.0",
+			"artur": "contente em 425, 0, 0.0",
+			"lurdes": "gozao em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "triste em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:28": {
+		"tempo": 150.4,
+		"cenario": "Tribunal",
+		"plano": "artur_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "triste em -425, 0, 0.0",
+			"artur": "espantado em 425, 0, 0.0",
+			"lurdes": "gozao em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "triste em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:29": {
+		"tempo": 151.6,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "neutro em 38, 130, -2.8"
+		}
+	},
+	"audiencia:30": {
+		"tempo": 160.7,
+		"cenario": "Cenario",
+		"plano": "sonho",
+		"actores": {
+			"graca": "espantado em -1200, 0, -0.2",
+			"artur": "espantado em 250, 0, -0.2",
+			"pinheiro": "farto em 560, 10, -1.6"
+		}
+	},
+	"audiencia:31": {
+		"tempo": 162.5,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "desconfiado em 38, 130, -2.8"
+		}
+	},
+	"audiencia:32": {
+		"tempo": 166.8,
+		"cenario": "Tribunal",
+		"plano": "artur_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "triste em -425, 0, 0.0",
+			"artur": "gozao em 425, 0, 0.0",
+			"lurdes": "gozao em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "triste em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:33": {
+		"tempo": 168.6,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "neutro em 38, 130, -2.8"
+		}
+	},
+	"audiencia:34": {
+		"tempo": 172.9,
+		"cenario": "Tribunal",
+		"plano": "plateia_perto",
+		"actores": {
+			"lurdes": "zangado em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:35": {
+		"tempo": 173.5,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "zangado em 38, 130, -2.8"
+		}
+	},
+	"audiencia:36": {
+		"tempo": 174.2,
+		"cenario": "Tribunal",
+		"plano": "artur_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "triste em -425, 0, 0.0",
+			"artur": "mentir em 425, 0, 0.0",
+			"lurdes": "zangado em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:37": {
+		"tempo": 175.4,
+		"cenario": "Tribunal",
+		"plano": "partes",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "berros em -425, 0, 0.0",
+			"artur": "mentir em 425, 0, 0.0",
+			"lurdes": "zangado em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:38": {
+		"tempo": 176.2,
+		"cenario": "Tribunal",
+		"plano": "partes",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "berros em -425, 0, 0.0",
+			"artur": "zangado em 425, 0, 0.0",
+			"lurdes": "zangado em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:39": {
+		"tempo": 177.6,
+		"cenario": "Tribunal",
+		"plano": "graca_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "berros em -425, 0, 0.0",
+			"artur": "zangado em 425, 0, 0.0",
+			"lurdes": "zangado em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:40": {
+		"tempo": 178.5,
+		"cenario": "Tribunal",
+		"plano": "artur_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "berros em -425, 0, 0.0",
+			"artur": "mentir em 425, 0, 0.0",
+			"lurdes": "zangado em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "neutro em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:41": {
+		"tempo": 180.2,
+		"cenario": "Tribunal",
+		"plano": "partes",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "desconfiado em -425, 0, 0.0",
+			"artur": "mentir em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "contente em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:42": {
+		"tempo": 183.4,
+		"cenario": "Tribunal",
+		"plano": "juiz_mesa",
+		"actores": {
+			"juiz": "zangado em 38, 130, -2.8"
+		}
+	},
+	"audiencia:43": {
+		"tempo": 185.4,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "neutro em 38, 130, -2.8"
+		}
+	},
+	"audiencia:44": {
+		"tempo": 187.9,
+		"cenario": "Tribunal",
+		"plano": "artur_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "desconfiado em -425, 0, 0.0",
+			"artur": "gozao em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "contente em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:45": {
+		"tempo": 188.3,
+		"cenario": "Tribunal",
+		"plano": "graca_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "berros em -425, 0, 0.0",
+			"artur": "gozao em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "contente em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:46": {
+		"tempo": 191.3,
+		"cenario": "Tribunal",
+		"plano": "artur_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "berros em -425, 0, 0.0",
+			"artur": "gozao em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "contente em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:47": {
+		"tempo": 192.0,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "espantado em 38, 130, -2.8"
+		}
+	},
+	"audiencia:48": {
+		"tempo": 194.9,
+		"cenario": "Tribunal",
+		"plano": "artur_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "berros em -425, 0, 0.0",
+			"artur": "gozao em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "contente em 672, 90, -1.6",
+			"piedade": "contente em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:49": {
+		"tempo": 196.4,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "zangado em 38, 130, -2.8"
+		}
+	},
+	"audiencia:50": {
+		"tempo": 200.6,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "farto em 38, 130, -2.8"
+		}
+	},
+	"audiencia:51": {
+		"tempo": 203.3,
+		"cenario": "Tribunal",
+		"plano": "artur_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "berros em -425, 0, 0.0",
+			"artur": "espantado em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "triste em 672, 90, -1.6",
+			"piedade": "contente em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"audiencia:52": {
+		"tempo": 207.4,
+		"cenario": "Tribunal",
+		"plano": "partes",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "zangado em -425, 0, 0.0",
+			"artur": "desconfiado em 425, 0, 0.0",
+			"lurdes": "contente em -222, 90, -1.6",
+			"rui": "triste em 672, 90, -1.6",
+			"piedade": "contente em 135, 90, -1.6",
+			"hugo": "contente em -40, 90, -1.6",
+			"joaquim": "contente em -105, 290, -2.8",
+			"ivo": "contente em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"juri:1": {
+		"tempo": 210.0,
+		"cenario": "Tribunal",
+		"plano": "juri",
+		"actores": {
+			"apresentadora": "neutro em -790, -10, 0.0",
+			"americo": "neutro em 285, 90, -1.9",
+			"sonia": "neutro em 515, 90, -1.9",
+			"nelson": "neutro em -515, 90, -1.9",
+			"carla": "farto em -285, 90, -1.9"
+		}
+	},
+	"juri:2": {
+		"tempo": 213.4,
+		"cenario": "Tribunal",
+		"plano": "juri_esquerda",
+		"actores": {
+			"apresentadora": "farto em -790, -10, 0.0",
+			"americo": "neutro em 285, 90, -1.9",
+			"sonia": "neutro em 515, 90, -1.9",
+			"nelson": "neutro em -515, 90, -1.9",
+			"carla": "farto em -285, 90, -1.9"
+		}
+	},
+	"juri:3": {
+		"tempo": 214.9,
+		"cenario": "Tribunal",
+		"plano": "juri_esquerda",
+		"actores": {
+			"apresentadora": "neutro em -790, -10, 0.0",
+			"americo": "neutro em 285, 90, -1.9",
+			"sonia": "neutro em 515, 90, -1.9",
+			"nelson": "neutro em -515, 90, -1.9",
+			"carla": "farto em -285, 90, -1.9"
+		}
+	},
+	"juri:4": {
+		"tempo": 216.8,
+		"cenario": "Tribunal",
+		"plano": "juri_esquerda",
+		"actores": {
+			"apresentadora": "neutro em -790, -10, 0.0",
+			"americo": "neutro em 285, 90, -1.9",
+			"sonia": "neutro em 515, 90, -1.9",
+			"nelson": "neutro em -515, 90, -1.9",
+			"carla": "farto em -285, 90, -1.9"
+		}
+	},
+	"juri:5": {
+		"tempo": 217.7,
+		"cenario": "Tribunal",
+		"plano": "juri_esquerda",
+		"actores": {
+			"apresentadora": "espantado em -790, -10, 0.0",
+			"americo": "neutro em 285, 90, -1.9",
+			"sonia": "neutro em 515, 90, -1.9",
+			"nelson": "neutro em -515, 90, -1.9",
+			"carla": "farto em -285, 90, -1.9"
+		}
+	},
+	"juri:6": {
+		"tempo": 222.0,
+		"cenario": "Tribunal",
+		"plano": "juri_esquerda",
+		"actores": {
+			"apresentadora": "espantado em -790, -10, 0.0",
+			"americo": "neutro em 285, 90, -1.9",
+			"sonia": "neutro em 515, 90, -1.9",
+			"nelson": "contente em -515, 90, -1.9",
+			"carla": "farto em -285, 90, -1.9"
+		}
+	},
+	"juri:7": {
+		"tempo": 224.7,
+		"cenario": "Tribunal",
+		"plano": "juri_segue",
+		"actores": {
+			"apresentadora": "farto a andar",
+			"americo": "neutro em 285, 90, -1.9",
+			"sonia": "neutro em 515, 90, -1.9",
+			"nelson": "contente em -515, 90, -1.9",
+			"carla": "farto em -285, 90, -1.9"
+		}
+	},
+	"juri:8": {
+		"tempo": 226.3,
+		"cenario": "Tribunal",
+		"plano": "juri_meio",
+		"actores": {
+			"apresentadora": "neutro em -45, -10, 0.0",
+			"americo": "neutro em 285, 90, -1.9",
+			"sonia": "neutro em 515, 90, -1.9",
+			"nelson": "contente em -515, 90, -1.9",
+			"carla": "farto em -285, 90, -1.9"
+		}
+	},
+	"juri:9": {
+		"tempo": 230.8,
+		"cenario": "Tribunal",
+		"plano": "juri_meio",
+		"actores": {
+			"apresentadora": "neutro em -45, -10, 0.0",
+			"americo": "neutro em 285, 90, -1.9",
+			"sonia": "neutro em 515, 90, -1.9",
+			"nelson": "contente em -515, 90, -1.9",
+			"carla": "neutro em -285, 90, -1.9"
+		}
+	},
+	"juri:10": {
+		"tempo": 231.6,
+		"cenario": "Tribunal",
+		"plano": "juri_esquerda",
+		"actores": {
+			"apresentadora": "neutro em -45, -10, 0.0",
+			"americo": "neutro em 285, 90, -1.9",
+			"sonia": "neutro em 515, 90, -1.9",
+			"nelson": "desconfiado em -515, 90, -1.9",
+			"carla": "neutro em -285, 90, -1.9"
+		}
+	},
+	"juri:11": {
+		"tempo": 234.3,
+		"cenario": "Tribunal",
+		"plano": "juri_meio",
+		"actores": {
+			"apresentadora": "neutro em -45, -10, 0.0",
+			"americo": "neutro em 285, 90, -1.9",
+			"sonia": "neutro em 515, 90, -1.9",
+			"nelson": "desconfiado em -515, 90, -1.9",
+			"carla": "farto em -285, 90, -1.9"
+		}
+	},
+	"juri:12": {
+		"tempo": 235.8,
+		"cenario": "Tribunal",
+		"plano": "juri_direita",
+		"actores": {
+			"apresentadora": "neutro em 45, -10, 0.0",
+			"americo": "neutro em 285, 90, -1.9",
+			"sonia": "neutro em 515, 90, -1.9",
+			"nelson": "desconfiado em -515, 90, -1.9",
+			"carla": "farto em -285, 90, -1.9"
+		}
+	},
+	"juri:13": {
+		"tempo": 241.0,
+		"cenario": "Tribunal",
+		"plano": "juri_direita",
+		"actores": {
+			"apresentadora": "neutro em 45, -10, 0.0",
+			"americo": "desconfiado em 285, 90, -1.9",
+			"sonia": "neutro em 515, 90, -1.9",
+			"nelson": "desconfiado em -515, 90, -1.9",
+			"carla": "farto em -285, 90, -1.9"
+		}
+	},
+	"juri:14": {
+		"tempo": 241.8,
+		"cenario": "Tribunal",
+		"plano": "juri_direita",
+		"actores": {
+			"apresentadora": "espantado em 45, -10, 0.0",
+			"americo": "desconfiado em 285, 90, -1.9",
+			"sonia": "neutro em 515, 90, -1.9",
+			"nelson": "desconfiado em -515, 90, -1.9",
+			"carla": "farto em -285, 90, -1.9"
+		}
+	},
+	"juri:15": {
+		"tempo": 242.3,
+		"cenario": "Tribunal",
+		"plano": "juri_direita",
+		"actores": {
+			"apresentadora": "espantado em 45, -10, 0.0",
+			"americo": "desconfiado em 285, 90, -1.9",
+			"sonia": "neutro em 515, 90, -1.9",
+			"nelson": "desconfiado em -515, 90, -1.9",
+			"carla": "farto em -285, 90, -1.9"
+		}
+	},
+	"juri:16": {
+		"tempo": 244.3,
+		"cenario": "Tribunal",
+		"plano": "juri_segue",
+		"actores": {
+			"apresentadora": "espantado a andar",
+			"americo": "desconfiado em 285, 90, -1.9",
+			"sonia": "gozao em 515, 90, -1.9",
+			"nelson": "desconfiado em -515, 90, -1.9",
+			"carla": "farto em -285, 90, -1.9"
+		}
+	},
+	"juri:17": {
+		"tempo": 245.3,
+		"cenario": "Tribunal",
+		"plano": "juri_ponta",
+		"actores": {
+			"apresentadora": "neutro em 790, -10, 0.0",
+			"americo": "desconfiado em 285, 90, -1.9",
+			"sonia": "gozao em 515, 90, -1.9",
+			"nelson": "desconfiado em -515, 90, -1.9",
+			"carla": "farto em -285, 90, -1.9"
+		}
+	},
+	"juri:18": {
+		"tempo": 247.8,
+		"cenario": "Tribunal",
+		"plano": "juri",
+		"actores": {
+			"apresentadora": "neutro em 790, -10, 0.0",
+			"americo": "espantado em 285, 90, -1.9",
+			"sonia": "contente em 515, 90, -1.9",
+			"nelson": "espantado em -515, 90, -1.9",
+			"carla": "espantado em -285, 90, -1.9"
+		}
+	},
+	"juri:19": {
+		"tempo": 248.6,
+		"cenario": "Tribunal",
+		"plano": "juri",
+		"actores": {
+			"apresentadora": "neutro em 790, -10, 0.0",
+			"americo": "berros em 285, 90, -1.9",
+			"sonia": "contente em 515, 90, -1.9",
+			"nelson": "espantado em -515, 90, -1.9",
+			"carla": "espantado em -285, 90, -1.9"
+		}
+	},
+	"juri:20": {
+		"tempo": 249.5,
+		"cenario": "Tribunal",
+		"plano": "juri",
+		"actores": {
+			"apresentadora": "neutro em 790, -10, 0.0",
+			"americo": "berros em 285, 90, -1.9",
+			"sonia": "contente em 515, 90, -1.9",
+			"nelson": "espantado em -515, 90, -1.9",
+			"carla": "espantado em -285, 90, -1.9"
+		}
+	},
+	"juri:21": {
+		"tempo": 250.3,
+		"cenario": "Tribunal",
+		"plano": "juri",
+		"actores": {
+			"apresentadora": "neutro em 790, -10, 0.0",
+			"americo": "berros em 285, 90, -1.9",
+			"sonia": "contente em 515, 90, -1.9",
+			"nelson": "espantado em -515, 90, -1.9",
+			"carla": "berros em -285, 90, -1.9"
+		}
+	},
+	"juri:22": {
+		"tempo": 251.5,
+		"cenario": "Tribunal",
+		"plano": "juri_ponta",
+		"actores": {
+			"apresentadora": "farto em 790, -10, 0.0",
+			"americo": "berros em 285, 90, -1.9",
+			"sonia": "contente em 515, 90, -1.9",
+			"nelson": "espantado em -515, 90, -1.9",
+			"carla": "berros em -285, 90, -1.9"
+		}
+	},
+	"juri:23": {
+		"tempo": 254.1,
+		"cenario": "Tribunal",
+		"plano": "juri_ponta",
+		"actores": {
+			"apresentadora": "neutro em 790, -10, 0.0",
+			"americo": "berros em 285, 90, -1.9",
+			"sonia": "contente em 515, 90, -1.9",
+			"nelson": "espantado em -515, 90, -1.9",
+			"carla": "berros em -285, 90, -1.9"
+		}
+	},
+	"rua:1": {
+		"tempo": 256.5,
+		"cenario": "Cenario",
+		"plano": "rua_perto",
+		"actores": {
+			"reporter": "contente em -300, 0, 0.0",
+			"alzira": "- em 1500, 0, 0.0",
+			"fernando": "- em 1500, 0, 0.0",
+			"ciclista": "- em -1300, 6, -1.3",
+			"pinheiro": "- em 1300, 6, -1.3"
+		}
+	},
+	"rua:2": {
+		"tempo": 258.4,
+		"cenario": "Cenario",
+		"plano": "rua_perto",
+		"actores": {
+			"reporter": "contente em -300, 0, 0.0",
+			"alzira": "- em 1500, 0, 0.0",
+			"fernando": "- em 1500, 0, 0.0",
+			"ciclista": "- em -1300, 6, -1.3",
+			"pinheiro": "- em 1300, 6, -1.3"
+		}
+	},
+	"rua:3": {
+		"tempo": 263.0,
+		"cenario": "Cenario",
+		"plano": "rua",
+		"actores": {
+			"reporter": "contente em -300, 0, 0.0",
+			"alzira": "neutro a andar",
+			"fernando": "- em 1500, 0, 0.0",
+			"ciclista": "- em -1300, 6, -1.3",
+			"pinheiro": "- em 1300, 6, -1.3"
+		}
+	},
+	"rua:4": {
+		"tempo": 265.3,
+		"cenario": "Cenario",
+		"plano": "rua_perto",
+		"actores": {
+			"reporter": "contente em -300, 0, 0.0",
+			"alzira": "neutro em -40, 0, 0.0",
+			"fernando": "- em 1500, 0, 0.0",
+			"ciclista": "- em -1300, 6, -1.3",
+			"pinheiro": "- em 1300, 6, -1.3"
+		}
+	},
+	"rua:5": {
+		"tempo": 267.9,
+		"cenario": "Cenario",
+		"plano": "rua_perto",
+		"actores": {
+			"reporter": "contente em -300, 0, 0.0",
+			"alzira": "neutro em -40, 0, 0.0",
+			"fernando": "- em 1500, 0, 0.0",
+			"ciclista": "- em -1300, 6, -1.3",
+			"pinheiro": "- em 1300, 6, -1.3"
+		}
+	},
+	"rua:6": {
+		"tempo": 269.3,
+		"cenario": "Cenario",
+		"plano": "rua_perto",
+		"actores": {
+			"reporter": "neutro em -300, 0, 0.0",
+			"alzira": "neutro em -40, 0, 0.0",
+			"fernando": "- em 1500, 0, 0.0",
+			"ciclista": "- em -1300, 6, -1.3",
+			"pinheiro": "- em 1300, 6, -1.3"
+		}
+	},
+	"rua:7": {
+		"tempo": 272.1,
+		"cenario": "Cenario",
+		"plano": "rua_perto",
+		"actores": {
+			"reporter": "neutro em -300, 0, 0.0",
+			"alzira": "farto em -40, 0, 0.0",
+			"fernando": "- em 1500, 0, 0.0",
+			"ciclista": "- em -1300, 6, -1.3",
+			"pinheiro": "- em 1300, 6, -1.3"
+		}
+	},
+	"rua:8": {
+		"tempo": 273.3,
+		"cenario": "Cenario",
+		"plano": "rua_perto",
+		"actores": {
+			"reporter": "contente em -300, 0, 0.0",
+			"alzira": "farto em 1500, 0, 0.0",
+			"fernando": "neutro em -30, 0, 0.0",
+			"ciclista": "- em -1300, 6, -1.3",
+			"pinheiro": "- em 1300, 6, -1.3"
+		}
+	},
+	"rua:9": {
+		"tempo": 279.9,
+		"cenario": "Cenario",
+		"plano": "rua",
+		"actores": {
+			"reporter": "contente em -300, 0, 0.0",
+			"alzira": "farto em 1500, 0, 0.0",
+			"fernando": "neutro em -30, 0, 0.0",
+			"ciclista": "espantado em 262, 6, -1.3",
+			"pinheiro": "- em 1300, 6, -1.3"
+		}
+	},
+	"rua:10": {
+		"tempo": 281.2,
+		"cenario": "Cenario",
+		"plano": "rua_perto",
+		"actores": {
+			"reporter": "espantado em -300, 0, 0.0",
+			"alzira": "farto em 1500, 0, 0.0",
+			"fernando": "farto em -30, 0, 0.0",
+			"ciclista": "espantado em 262, 6, -1.3",
+			"pinheiro": "- em 1300, 6, -1.3"
+		}
+	},
+	"rua:11": {
+		"tempo": 282.3,
+		"cenario": "Cenario",
+		"plano": "rua",
+		"actores": {
+			"reporter": "espantado em -300, 0, 0.0",
+			"alzira": "farto em 1500, 0, 0.0",
+			"fernando": "farto em -30, 0, 0.0",
+			"ciclista": "espantado em 262, 6, -1.3",
+			"pinheiro": "- em 1300, 6, -1.3"
+		}
+	},
+	"rua:12": {
+		"tempo": 283.6,
+		"cenario": "Cenario",
+		"plano": "poste",
+		"actores": {
+			"reporter": "espantado em -300, 0, 0.0",
+			"alzira": "farto em 1500, 0, 0.0",
+			"fernando": "farto em -30, 0, 0.0",
+			"ciclista": "triste em 262, 6, -1.3",
+			"pinheiro": "- em 1300, 6, -1.3"
+		}
+	},
+	"rua:13": {
+		"tempo": 287.9,
+		"cenario": "Cenario",
+		"plano": "rua_perto",
+		"actores": {
+			"reporter": "espantado em -300, 0, 0.0",
+			"alzira": "farto em 1500, 0, 0.0",
+			"fernando": "farto em -30, 0, 0.0",
+			"ciclista": "triste em 262, 6, -1.3",
+			"pinheiro": "- em 1300, 6, -1.3"
+		}
+	},
+	"rua:14": {
+		"tempo": 289.5,
+		"cenario": "Cenario",
+		"plano": "rua_perto",
+		"actores": {
+			"reporter": "neutro em -300, 0, 0.0",
+			"alzira": "farto em 1500, 0, 0.0",
+			"fernando": "farto em -30, 0, 0.0",
+			"ciclista": "triste em 262, 6, -1.3",
+			"pinheiro": "- em 1300, 6, -1.3"
+		}
+	},
+	"rua:15": {
+		"tempo": 291.3,
+		"cenario": "Cenario",
+		"plano": "poste",
+		"actores": {
+			"reporter": "neutro em -300, 0, 0.0",
+			"alzira": "farto em 1500, 0, 0.0",
+			"fernando": "farto em -30, 0, 0.0",
+			"ciclista": "berros em 262, 6, -1.3",
+			"pinheiro": "- em 1300, 6, -1.3"
+		}
+	},
+	"rua:16": {
+		"tempo": 293.0,
+		"cenario": "Cenario",
+		"plano": "rua_perto",
+		"actores": {
+			"reporter": "neutro em -300, 0, 0.0",
+			"alzira": "farto em 1500, 0, 0.0",
+			"fernando": "farto em -30, 0, 0.0",
+			"ciclista": "berros em 262, 6, -1.3",
+			"pinheiro": "- em 1300, 6, -1.3"
+		}
+	},
+	"rua:17": {
+		"tempo": 296.2,
+		"cenario": "Cenario",
+		"plano": "rua_perto",
+		"actores": {
+			"reporter": "neutro em -300, 0, 0.0",
+			"alzira": "farto em 1500, 0, 0.0",
+			"fernando": "neutro em -30, 0, 0.0",
+			"ciclista": "berros em 262, 6, -1.3",
+			"pinheiro": "- a andar"
+		}
+	},
+	"rua:18": {
+		"tempo": 298.9,
+		"cenario": "Cenario",
+		"plano": "rua",
+		"actores": {
+			"reporter": "contente em -300, 0, 0.0",
+			"alzira": "farto em 1500, 0, 0.0",
+			"fernando": "neutro em -30, 0, 0.0",
+			"ciclista": "berros em 262, 6, -1.3",
+			"pinheiro": "- em 168, 6, -1.3"
+		}
+	},
+	"rua:19": {
+		"tempo": 302.0,
+		"cenario": "Cenario",
+		"plano": "rua",
+		"actores": {
+			"reporter": "contente em -300, 0, 0.0",
+			"alzira": "farto em 1500, 0, 0.0",
+			"fernando": "espantado em -30, 0, 0.0",
+			"ciclista": "berros em 262, 6, -1.3",
+			"pinheiro": "desconfiado a andar"
+		}
+	},
+	"volta:1": {
+		"tempo": 305.2,
+		"cenario": "Cenario",
+		"plano": "fachada",
+		"actores": {
+			"pinheiro": "neutro em 40, 30, -1.6"
+		}
+	},
+	"espera:1": {
+		"tempo": 306.1,
+		"cenario": "Tribunal",
+		"plano": "juri",
+		"actores": {
+			"apresentadora": "farto em 790, -10, 0.0",
+			"americo": "berros em 285, 90, -1.9",
+			"sonia": "contente em 515, 90, -1.9",
+			"nelson": "espantado em -515, 90, -1.9",
+			"carla": "berros em -285, 90, -1.9"
+		}
+	},
+	"espera:2": {
+		"tempo": 309.1,
+		"cenario": "Tribunal",
+		"plano": "juri_ponta",
+		"actores": {
+			"apresentadora": "farto em 790, -10, 0.0",
+			"americo": "berros em 285, 90, -1.9",
+			"sonia": "contente em 515, 90, -1.9",
+			"nelson": "espantado em -515, 90, -1.9",
+			"carla": "berros em -285, 90, -1.9"
+		}
+	},
+	"espera:3": {
+		"tempo": 313.2,
+		"cenario": "Tribunal",
+		"plano": "juri_ponta",
+		"actores": {
+			"apresentadora": "neutro em 790, -10, 0.0",
+			"americo": "berros em 285, 90, -1.9",
+			"sonia": "contente em 515, 90, -1.9",
+			"nelson": "espantado em -515, 90, -1.9",
+			"carla": "berros em -285, 90, -1.9"
+		}
+	},
+	"espera:4": {
+		"tempo": 315.7,
+		"cenario": "Tribunal",
+		"plano": "juri",
+		"actores": {
+			"apresentadora": "espantado em 790, -10, 0.0",
+			"americo": "berros em 285, 90, -1.9",
+			"sonia": "contente em 515, 90, -1.9",
+			"nelson": "espantado em -515, 90, -1.9",
+			"carla": "berros em -285, 90, -1.9"
+		}
+	},
+	"sentenca:1": {
+		"tempo": 319.1,
+		"cenario": "Tribunal",
+		"plano": "juiz_entra",
+		"actores": {
+			"juiz": "farto em 38, 130, -2.8"
+		}
+	},
+	"sentenca:2": {
+		"tempo": 323.5,
+		"cenario": "Tribunal",
+		"plano": "juiz_mesa",
+		"actores": {
+			"juiz": "farto em 38, 130, -2.8"
+		}
+	},
+	"sentenca:3": {
+		"tempo": 329.5,
+		"cenario": "Tribunal",
+		"plano": "graca_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "neutro em -425, 0, 0.0",
+			"artur": "neutro em 425, 0, 0.0",
+			"lurdes": "neutro em -222, 90, -1.6",
+			"rui": "neutro em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "neutro em -105, 290, -2.8",
+			"ivo": "triste em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"sentenca:4": {
+		"tempo": 334.4,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "neutro em 38, 130, -2.8"
+		}
+	},
+	"sentenca:5": {
+		"tempo": 335.5,
+		"cenario": "Tribunal",
+		"plano": "graca_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "contente em -425, 0, 0.0",
+			"artur": "neutro em 425, 0, 0.0",
+			"lurdes": "neutro em -222, 90, -1.6",
+			"rui": "neutro em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "neutro em -105, 290, -2.8",
+			"ivo": "triste em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"sentenca:6": {
+		"tempo": 340.1,
+		"cenario": "Tribunal",
+		"plano": "artur_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "contente em -425, 0, 0.0",
+			"artur": "neutro em 425, 0, 0.0",
+			"lurdes": "neutro em -222, 90, -1.6",
+			"rui": "neutro em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "neutro em -105, 290, -2.8",
+			"ivo": "triste em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"sentenca:7": {
+		"tempo": 340.5,
+		"cenario": "Tribunal",
+		"plano": "artur_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "contente em -425, 0, 0.0",
+			"artur": "contente em 425, 0, 0.0",
+			"lurdes": "neutro em -222, 90, -1.6",
+			"rui": "neutro em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "neutro em -105, 290, -2.8",
+			"ivo": "triste em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"sentenca:8": {
+		"tempo": 342.3,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "farto em 38, 130, -2.8"
+		}
+	},
+	"sentenca:9": {
+		"tempo": 346.9,
+		"cenario": "Tribunal",
+		"plano": "graca_plateia",
+		"actores": {
+			"apresentadora": "neutro em -700, 30, -0.5",
+			"graca": "desconfiado em -425, 0, 0.0",
+			"artur": "contente em 425, 0, 0.0",
+			"lurdes": "neutro em -222, 90, -1.6",
+			"rui": "neutro em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "neutro em -105, 290, -2.8",
+			"ivo": "triste em 110, 290, -2.8",
+			"pinheiro": "- em 1600, 290, -3.0"
+		}
+	},
+	"sentenca:10": {
+		"tempo": 348.4,
+		"cenario": "Tribunal",
+		"plano": "plateia_perto",
+		"actores": {
+			"lurdes": "neutro em -222, 90, -1.6",
+			"rui": "neutro em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "neutro em -105, 290, -2.8",
+			"ivo": "espantado em 110, 290, -2.8",
+			"pinheiro": "neutro em 8, 300, -3.0"
+		}
+	},
+	"sentenca:11": {
+		"tempo": 350.7,
+		"cenario": "Tribunal",
+		"plano": "plateia_perto",
+		"actores": {
+			"lurdes": "neutro em -222, 90, -1.6",
+			"rui": "neutro em 672, 90, -1.6",
+			"piedade": "triste em 135, 90, -1.6",
+			"hugo": "neutro em -40, 90, -1.6",
+			"joaquim": "neutro em -105, 290, -2.8",
+			"ivo": "triste em 110, 290, -2.8",
+			"pinheiro": "neutro em 8, 300, -3.0"
+		}
+	},
+	"sentenca:12": {
+		"tempo": 355.5,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "neutro em 38, 130, -2.8"
+		}
+	},
+	"sentenca:13": {
+		"tempo": 361.8,
+		"cenario": "Tribunal",
+		"plano": "juiz_perto",
+		"actores": {
+			"juiz": "farto em 38, 130, -2.8"
+		}
+	},
+	"sentenca:14": {
+		"tempo": 365.8,
+		"cenario": "Tribunal",
+		"plano": "juiz_mesa",
+		"actores": {
+			"juiz": "farto em 38, 130, -2.8"
+		}
+	}
+}

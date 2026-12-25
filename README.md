@@ -23,6 +23,11 @@ Abre `cenarios/tribunal/tribunal.tscn` e carrega em **F6**.
 | M | O juiz bate o martelo |
 | L | Troca os letreiros entre português e inglês |
 
+**Testes.** `godot --headless --path . --fixed-fps 24 ferramentas/testes/testes.tscn` passa todos os
+guiões sem imagem, em segundos, e diz o que ficou diferente de antes: tempos, planos, lugares e
+caras. Se a mudança for de propósito, junta-se `-- aceitar`. No GitHub correm sozinhos em cada
+pull request.
+
 `ferramentas/elenco/elenco.tscn` mostra os personagens lado a lado.
 
 Para ver o episódio, abre `motor/episodio/episodio.tscn` e carrega em F6. O genérico está em
