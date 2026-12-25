@@ -1,0 +1,7 @@
+{
+	"cores": {"capa": "#8a5bb0", "letra": "#f3ecd9"},
+	"tras": [
+		{"ret": [0, 14, 84, 108], "canto": 6, "cor": "capa", "z": -3, "tremor": 0, "contorno": 5, "cor_contorno": "#f0dcb4"},
+		{"pontos": [[0, 2], [24, 30], [12, 42], [0, 32]], "espelho": true, "cor": "letra", "contorno": 0, "sombra": null, "z": 0, "tremor": 0}
+	]
+}

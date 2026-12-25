@@ -1,0 +1,6 @@
+{
+	"cores": {"pau": "#5e3d28"},
+	"tras": [
+		{"linha": [[2, -238], [0, 6], [10, 28], [40, 30], [48, 8]], "largura": 14, "cor": "pau", "tremor": 0, "contorno": 5, "cor_contorno": "#f0dcb4"}
+	]
+}

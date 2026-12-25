@@ -1,0 +1,8 @@
+{
+	"cores": {"pau": "#9a6236", "elastico": "#d8402f"},
+	"tras": [
+		{"linha": [[-30, 96], [-26, 62], [0, 40], [26, 62], [30, 96]], "largura": 13, "cor": "pau", "z": -6, "tremor": 0, "contorno": 6, "cor_contorno": "#f0dcb4"},
+		{"linha": [[0, -24], [0, 44]], "largura": 15, "cor": "pau", "z": -3, "tremor": 0, "contorno": 6, "cor_contorno": "#f0dcb4"},
+		{"linha": [[-30, 92], [0, 70], [30, 92]], "largura": 6, "cor": "elastico", "contorno": 0, "sombra": null, "z": 0, "tremor": 0}
+	]
+}

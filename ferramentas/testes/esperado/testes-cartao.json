@@ -1,0 +1,62 @@
+{
+	"fotos:1": {
+		"tempo": 2.0,
+		"cenario": "Cenario",
+		"plano": "g1",
+		"actores": {
+			"pingo": "- em -400, 0, 0.0",
+			"rita": "- em 0, 0, 0.0",
+			"tome": "- em 400, 0, 0.0"
+		}
+	},
+	"fotos:2": {
+		"tempo": 4.0,
+		"cenario": "Cenario",
+		"plano": "g2",
+		"actores": {
+			"kika": "- em -400, 0, 0.0",
+			"nevoa": "- em 0, 0, 0.0",
+			"soneca": "- em 400, 0, 0.0"
+		}
+	},
+	"fotos:3": {
+		"tempo": 6.0,
+		"cenario": "Cenario",
+		"plano": "g3",
+		"actores": {
+			"proveta": "- em -400, 0, 0.0",
+			"concha": "- em 0, 0, 0.0",
+			"esfregona": "- em 400, 0, 0.0"
+		}
+	},
+	"fotos:4": {
+		"tempo": 8.0,
+		"cenario": "Cenario",
+		"plano": "g4",
+		"actores": {
+			"perucas": "- em -400, 0, 0.0",
+			"palpite": "- em 0, 0, 0.0",
+			"apito": "- em 400, 0, 0.0"
+		}
+	},
+	"fotos:5": {
+		"tempo": 10.0,
+		"cenario": "Cenario",
+		"plano": "g5",
+		"actores": {
+			"gazua": "- em -400, 0, 0.0",
+			"anacleto": "- em 0, 0, 0.0",
+			"gertrudes": "- em 400, 0, 0.0"
+		}
+	},
+	"fotos:6": {
+		"tempo": 12.0,
+		"cenario": "Cenario",
+		"plano": "g6",
+		"actores": {
+			"bidao": "- em -400, 0, 0.0",
+			"palito": "- em 0, 0, 0.0",
+			"refogado": "- em 360, 0, 0.0"
+		}
+	}
+}

@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://motor/episodio/episodio.tscn" id="1"]
+
+[node name="Episodio" instance=ExtResource("1")]
+pasta = "res://testes/cartao"
+com_generico = false

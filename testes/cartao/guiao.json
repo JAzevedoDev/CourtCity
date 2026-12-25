@@ -1,0 +1,78 @@
+{
+	"titulo": {"pt-PT": "Bonecos de cartão"},
+	"cenario": "fundo",
+	"cenarios": {
+		"fundo": {
+			"nome": "Fotos",
+			"cores": {"parede": "#a9c3bd"},
+			"chao": "#9f9a86",
+			"planos": {
+				"geral": {"centro": [0, 300], "altura": 720},
+				"g1": {
+					"centro": [0, 292],
+					"altura": 715,
+					"sem": ["kika", "nevoa", "soneca", "proveta", "concha", "esfregona", "perucas", "palpite", "apito", "gazua", "anacleto", "gertrudes", "bidao", "palito", "refogado"]
+				},
+				"g2": {
+					"centro": [0, 292],
+					"altura": 715,
+					"sem": ["pingo", "rita", "tome", "proveta", "concha", "esfregona", "perucas", "palpite", "apito", "gazua", "anacleto", "gertrudes", "bidao", "palito", "refogado"]
+				},
+				"g3": {
+					"centro": [0, 292],
+					"altura": 715,
+					"sem": ["pingo", "rita", "tome", "kika", "nevoa", "soneca", "perucas", "palpite", "apito", "gazua", "anacleto", "gertrudes", "bidao", "palito", "refogado"]
+				},
+				"g4": {
+					"centro": [0, 292],
+					"altura": 715,
+					"sem": ["pingo", "rita", "tome", "kika", "nevoa", "soneca", "proveta", "concha", "esfregona", "gazua", "anacleto", "gertrudes", "bidao", "palito", "refogado"]
+				},
+				"g5": {
+					"centro": [0, 292],
+					"altura": 715,
+					"sem": ["pingo", "rita", "tome", "kika", "nevoa", "soneca", "proveta", "concha", "esfregona", "perucas", "palpite", "apito", "bidao", "palito", "refogado"]
+				},
+				"g6": {
+					"centro": [0, 325],
+					"altura": 800,
+					"sem": ["pingo", "rita", "tome", "kika", "nevoa", "soneca", "proveta", "concha", "esfregona", "perucas", "palpite", "apito", "gazua", "anacleto", "gertrudes"]
+				}
+			},
+			"grupos": [{"nome": "Fundo", "z": -3.5, "pecas": [{"ret": [0, 700, 6000, 1900], "tremor": 0, "cor": "parede"}]}],
+			"actores": [
+				{"id": "pingo", "marcas": {"geral": {"em": [-400, 0], "z": 0}}},
+				{"id": "rita", "marcas": {"geral": {"em": [0, 0], "z": 0}}},
+				{"id": "tome", "marcas": {"geral": {"em": [400, 0], "z": 0}}},
+				{"id": "kika", "marcas": {"geral": {"em": [-400, 0], "z": 0}}},
+				{"id": "nevoa", "marcas": {"geral": {"em": [0, 0], "z": 0}}},
+				{"id": "soneca", "marcas": {"geral": {"em": [400, 0], "z": 0}}},
+				{"id": "proveta", "marcas": {"geral": {"em": [-400, 0], "z": 0}}},
+				{"id": "concha", "marcas": {"geral": {"em": [0, 0], "z": 0}}},
+				{"id": "esfregona", "marcas": {"geral": {"em": [400, 0], "z": 0}}},
+				{"id": "perucas", "marcas": {"geral": {"em": [-400, 0], "z": 0}}},
+				{"id": "palpite", "marcas": {"geral": {"em": [0, 0], "z": 0}}},
+				{"id": "apito", "marcas": {"geral": {"em": [400, 0], "z": 0}}},
+				{"id": "gazua", "marcas": {"geral": {"em": [-400, 0], "z": 0}}},
+				{"id": "anacleto", "marcas": {"geral": {"em": [0, 0], "z": 0}}},
+				{"id": "gertrudes", "marcas": {"geral": {"em": [400, 0], "z": 0}}},
+				{"id": "bidao", "marcas": {"geral": {"em": [-400, 0], "z": 0}}},
+				{"id": "palito", "marcas": {"geral": {"em": [0, 0], "z": 0}}},
+				{"id": "refogado", "marcas": {"geral": {"em": [360, 0], "z": 0}}}
+			]
+		}
+	},
+	"partes": [
+		{
+			"nome": "fotos",
+			"falas": [
+				{"momento": "pingo, rita, tome", "dura": 2.0, "plano": "g1"},
+				{"momento": "kika, nevoa, soneca", "dura": 2.0, "plano": "g2"},
+				{"momento": "proveta, concha, esfregona", "dura": 2.0, "plano": "g3"},
+				{"momento": "perucas, palpite, apito", "dura": 2.0, "plano": "g4"},
+				{"momento": "gazua, anacleto, gertrudes", "dura": 2.0, "plano": "g5"},
+				{"momento": "bidao, palito, refogado", "dura": 2.0, "plano": "g6"}
+			]
+		}
+	]
+}

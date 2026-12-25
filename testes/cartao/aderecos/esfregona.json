@@ -1,0 +1,8 @@
+{
+	"cores": {"pau": "#d9a441", "peca": "#3f7fa8", "fio": "#ece6d8"},
+	"tras": [
+		{"ret": [0, 70, 15, 300], "cor": "pau", "z": -6, "tremor": 0, "contorno": 5, "cor_contorno": "#f0dcb4"},
+		{"pontos": [[0, -66], [26, -72], [52, -112], [34, -106], [20, -116], [0, -108]], "espelho": true, "cor": "fio", "z": -3, "tremor": 0, "contorno": 5, "cor_contorno": "#c79a62"},
+		{"ret": [0, -68, 50, 20], "canto": 5, "cor": "peca", "z": 0, "tremor": 0, "contorno": 5, "cor_contorno": "#f0dcb4"}
+	]
+}
