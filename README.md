@@ -33,6 +33,9 @@ pull request.
 Para ver o episódio, abre `motor/episodio/episodio.tscn` e carrega em F6. O genérico está em
 `cenarios/abertura/abertura.tscn`.
 
+**Gravar.** `motor/gravar/gravar.tscn` (F6) grava tudo com um botão: cada língua, deitado e ao
+alto, com legendas e miniatura ([como](motor/episodio/LEIAME.md#gravar-tudo)).
+
 ## Pastas
 
 O `motor/` é independente da série e pode ir para outro projecto ([como](motor/LEIAME.md)).
@@ -46,6 +49,7 @@ O `serie.json` diz-lhe onde está o conteúdo do CourtCity.
 | `motor/camara/` | Planos, cortes e aproximações |
 | `motor/cenario/` | Monta um cenário a partir do seu JSON |
 | `motor/episodio/` | Passa e grava um episódio a partir do guião ([campos](motor/episodio/LEIAME.md)) |
+| `motor/gravar/` | Grava tudo o que é preciso para publicar, com um botão |
 | `motor/exemplo/` | Um episódio mínimo num só ficheiro |
 | `elenco/` | Um JSON por personagem ([como criar um novo](elenco/LEIAME.md)) |
 | `aderecos/` | Um JSON por objecto |

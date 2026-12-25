@@ -35,6 +35,11 @@ const ATROPELO := 0.22
 ## Acaba nesta fala, sem o fecho.
 @export var ate := ""
 
+## Ficheiro onde escrever as legendas (.srt) no fim.
+var srt := ""
+## Em vez de passar o episódio, guarda uma fotografia do meio da primeira fala, com o título.
+var foto := ""
+
 var cenario: Cenario
 
 var _cenarios := {}
@@ -71,6 +76,13 @@ func _ready() -> void:
 			partes = arg.trim_prefix("partes=")
 		elif arg.begins_with("acabamento="):
 			estilo = arg.trim_prefix("acabamento=")
+		elif arg.begins_with("srt="):
+			srt = arg.trim_prefix("srt=")
+		elif arg.begins_with("foto="):
+			foto = arg.trim_prefix("foto=")
+			fala = fala if fala != "" else "?"
+		elif arg == "sem_legendas":
+			legendas = false
 		elif arg == "planos=auto":
 			planos_auto = true
 		elif arg.begins_with("fala="):
@@ -94,7 +106,7 @@ func _ready() -> void:
 	Serie.embutir(guiao)
 	_acabamento.usar(estilo if estilo != null else guiao.get("acabamento", Serie.dado("acabamento", "")))
 	var verificador := Verificador.new()
-	if not OS.has_feature("movie") and get_tree().current_scene == self:
+	if not OS.has_feature("movie") and foto == "" and get_tree().current_scene == self:
 		_ensaiar()
 	if guiao.is_empty() or not verificador.aprovar(guiao, lingua, pasta):
 		if _ensaio:
@@ -105,12 +117,17 @@ func _ready() -> void:
 			get_tree().quit(1)
 		return
 	aprovado = true
+	if foto != "":
+		com_generico = false
+		_fotografar(guiao)
 	if com_generico and fala == "":
 		await _generico("generico")
 	await _passar_guiao(guiao)
 	if com_generico and ate == "":
 		_ecra.creditos(_na_lingua(guiao.get("creditos", {}), []))
 		await _generico("fecho")
+	if srt != "":
+		FileAccess.open(srt, FileAccess.WRITE).store_string(_ecra.srt())
 	acabou.emit()
 	if OS.has_feature("movie"):
 		# Liberta os sons antes de fechar.
@@ -146,6 +163,11 @@ func _passar_guiao(guiao: Dictionary) -> void:
 					f["lado"] = parte.lado
 				f["_onde"] = "%s:%d" % [parte.nome, i + 1]
 				fila.append(f)
+	var ecra := get_viewport().get_visible_rect().size
+	# Ao alto não cabem os planos feitos para um ecrã deitado.
+	var ao_alto := ecra.y > ecra.x
+	if ao_alto:
+		planos_auto = true
 	var nomes := PackedStringArray(fila.map(func(f: Dictionary) -> String: return f._onde))
 	if _ensaio:
 		_ensaio.falas = nomes
@@ -218,6 +240,29 @@ static func _sem_planos(f: Dictionary) -> void:
 		var alguem_anda: bool = c.get("actores", {}).values().any(func(a: Dictionary) -> bool: return a.has("anda"))
 		if not fora and not c.has("cenario") and not alguem_anda:
 			c.erase("plano")
+
+
+## A miniatura vem de "miniatura", no guião: {"fala": "audiencia:37", "em": 0.5, "plano": …,
+## "texto": {"pt-PT": …}}. Sem isso, serve a primeira fala, com o título.
+func _fotografar(guiao: Dictionary) -> void:
+	var m: Dictionary = guiao.get("miniatura", {})
+	fala = str(m.get("fala", ""))
+	for parte: Dictionary in guiao.partes:
+		for i: int in parte.falas.size():
+			var f: Dictionary = parte.falas[i]
+			if fala == "" and f.has("personagem"):
+				fala = "%s:%d" % [parte.nome, i + 1]
+			if fala == "%s:%d" % [parte.nome, i + 1]:
+				f.erase("oraculo")
+				if m.has("plano"):
+					f["plano"] = m.plano
+	ate = fala
+	await _esperar(float(m.get("em", 0.9)))
+	_ecra.cartaz(str(_na_lingua(m.get("texto", guiao.get("titulo", {})), "")))
+	await RenderingServer.frame_post_draw
+	await RenderingServer.frame_post_draw
+	get_viewport().get_texture().get_image().save_png(foto)
+	get_tree().quit()
 
 
 func _ensaiar() -> void:
