@@ -3,12 +3,13 @@ extends RefCounted
 ## Lê o guião inteiro antes de começar e diz tudo o que está mal, com a parte e o número da
 ## linha. Um nome trocado aparece logo aqui, e não a meio de uma gravação.
 
-const CAMPOS := ["personagem", "momento", "vozes", "expressao", "tipo", "fonte", "plano", "cenario", "zoom",
+const CAMPOS := ["personagem", "momento", "vozes", "expressao", "tipo", "fonte", "plano", "leva", "lado", "cenario", "zoom",
 	"reaccoes", "gesto", "olha", "antes", "depois", "entra", "interrompe", "voz_off", "volume", "dura", "em", "actores",
 	"cortes", "levantar", "agitacao", "mover", "ambiente", "som", "oraculo", "marca", "cartao", "transicao",
 	"filtro", "efeitos"]
 const DO_ACTOR := ["expressao", "gesto", "accao", "acena", "olha", "cochicha", "anda", "dura", "ao_chegar",
-	"em", "vira", "de_pe", "tomba", "usa"]
+	"em", "vira", "de_pe", "tomba", "usa", "vista", "de_lado", "segura", "da", "atira", "larga", "agarra"]
+const VISTAS := ["frente", "costas", "esquerda", "direita"]
 
 var _erros := PackedStringArray()
 var _aqui := ""
@@ -51,7 +52,13 @@ func _ver(d: Dictionary, cenario: String, pasta := "") -> void:
 	var c := _cenario(cenario)
 	if c.is_empty():
 		return
-	if d.has("plano") and not c.planos.has(d.plano):
+	if d.has("plano") and d.plano is Dictionary:
+		for id: Variant in (d.plano.quem if d.plano.get("quem") is Array else [d.plano.get("quem")]):
+			if id != "todos" and not id in c.ids:
+				_erro("o plano enquadra %s, que não está no cenário %s" % [id, cenario])
+		if not Realizador.TAMANHOS.has(d.plano.get("como", "perto")):
+			_erro("tamanho de plano desconhecido \"%s\"; há: %s" % [d.plano.como, ", ".join(PackedStringArray(Realizador.TAMANHOS.keys()))])
+	elif d.has("plano") and not c.planos.has(d.plano):
 		_erro("o cenário %s não tem o plano \"%s\"" % [cenario, d.plano])
 	if d.has("personagem"):
 		_ver_fala(d, c, cenario, pasta)
@@ -117,6 +124,24 @@ func _ver_actor(id: String, d: Dictionary, c: Dictionary, cenario: String) -> vo
 		_erro("%s: acção desconhecida \"%s\"" % [id, d.accao])
 	if d.get("usa") and not Serie.existe("aderecos", str(d.usa)):
 		_erro("%s: não há o adereço \"%s\"" % [id, d.usa])
+	if d.has("vista") and not d.vista in VISTAS:
+		_erro("%s: vista desconhecida \"%s\"; há: %s" % [id, d.vista, ", ".join(PackedStringArray(VISTAS))])
+	for lado: String in d.get("segura", {}):
+		var coisa: Variant = d.segura[lado]
+		var nome := str(coisa.get("nome", "") if coisa is Dictionary else coisa if coisa else "")
+		if not lado in ["esq", "dir"]:
+			_erro("%s: segura-se com \"esq\" ou \"dir\", não com \"%s\"" % [id, lado])
+		elif nome != "" and not Serie.existe("aderecos", nome):
+			_erro("%s: não há o adereço \"%s\"" % [id, nome])
+	for verbo: String in ["da", "atira"]:
+		if d.has(verbo):
+			var pedido: Dictionary = d[verbo] if d[verbo] is Dictionary else {"a": d[verbo]}
+			if pedido.has("a") and not pedido.a in c.ids:
+				_erro("%s: \"%s\" aponta para %s, que não está no cenário %s" % [id, verbo, pedido.a, cenario])
+			elif not pedido.has("a") and (verbo == "da" or not pedido.has("em")):
+				_erro("%s: falta dizer a quem \"%s\"" % [id, verbo])
+			if pedido.has("ao_chegar"):
+				_ver(pedido.ao_chegar, cenario)
 	for alvo: String in ["olha", "cochicha"]:
 		if d.get(alvo) != null and d[alvo] != "camara" and not d[alvo] in c.ids:
 			_erro("%s: \"%s\" aponta para %s, que não está no cenário %s" % [id, alvo, d[alvo], cenario])

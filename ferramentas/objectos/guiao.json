@@ -1,0 +1,556 @@
+{
+	"titulo": {
+		"pt-PT": "Vistas e objectos"
+	},
+	"cenario": "passeio",
+	"cenarios": {
+		"passeio": {
+			"nome": "Passeio",
+			"cores": {
+				"ceu": "#b9d2d6",
+				"relva": "#7f9a60",
+				"casa": "#d9a08c"
+			},
+			"chao": "#b8a88c",
+			"planos": {
+				"geral": {
+					"centro": [
+						0,
+						310
+					],
+					"altura": 800
+				},
+				"perto": {
+					"centro": [
+						0,
+						330
+					],
+					"altura": 660
+				}
+			},
+			"grupos": [
+				{
+					"nome": "Fundo",
+					"z": -4.0,
+					"pecas": [
+						{
+							"ret": [
+								0,
+								600,
+								3600,
+								1400
+							],
+							"tremor": 0,
+							"cor": "ceu"
+						},
+						{
+							"pontos": [
+								[
+									-1700,
+									0
+								],
+								[
+									-1700,
+									230
+								],
+								[
+									-700,
+									300
+								],
+								[
+									200,
+									220
+								],
+								[
+									1000,
+									310
+								],
+								[
+									1700,
+									240
+								],
+								[
+									1700,
+									0
+								]
+							],
+							"cor": "relva"
+						}
+					]
+				}
+			],
+			"actores": [
+				{
+					"id": "graca",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "artur",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "juiz",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "nelson",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "apresentadora",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "hugo",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "lurdes",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "sonia",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "piedade",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				}
+			]
+		}
+	},
+	"partes": [
+		{
+			"nome": "mostra",
+			"titulo": "Vistas e objectos",
+			"falas": [
+				{
+					"momento": "de frente",
+					"dura": 0.8,
+					"plano": "geral",
+					"actores": {
+						"graca": {
+							"em": {
+								"geral": [
+									-480
+								]
+							},
+							"gesto": "pose",
+							"expressao": "neutro"
+						},
+						"artur": {
+							"em": {
+								"geral": [
+									-160
+								]
+							},
+							"gesto": "pose",
+							"expressao": "neutro"
+						},
+						"juiz": {
+							"em": {
+								"geral": [
+									170
+								]
+							},
+							"gesto": "pose",
+							"expressao": "neutro"
+						},
+						"nelson": {
+							"em": {
+								"geral": [
+									490
+								]
+							},
+							"gesto": "pose",
+							"expressao": "neutro"
+						}
+					},
+					"marca": {
+						"pt-PT": "DAR A VOLTA"
+					}
+				},
+				{
+					"momento": "direita",
+					"dura": 1.3,
+					"actores": {
+						"graca": {
+							"vista": "direita"
+						},
+						"artur": {
+							"vista": "direita"
+						},
+						"juiz": {
+							"vista": "direita"
+						},
+						"nelson": {
+							"vista": "direita"
+						}
+					}
+				},
+				{
+					"momento": "costas",
+					"dura": 1.3,
+					"actores": {
+						"graca": {
+							"vista": "costas"
+						},
+						"artur": {
+							"vista": "costas"
+						},
+						"juiz": {
+							"vista": "costas"
+						},
+						"nelson": {
+							"vista": "costas"
+						}
+					}
+				},
+				{
+					"momento": "esquerda",
+					"dura": 1.3,
+					"actores": {
+						"graca": {
+							"vista": "esquerda"
+						},
+						"artur": {
+							"vista": "esquerda"
+						},
+						"juiz": {
+							"vista": "esquerda"
+						},
+						"nelson": {
+							"vista": "esquerda"
+						}
+					}
+				},
+				{
+					"momento": "frente",
+					"dura": 0.8,
+					"actores": {
+						"graca": {
+							"vista": "frente"
+						},
+						"artur": {
+							"vista": "frente"
+						},
+						"juiz": {
+							"vista": "frente"
+						},
+						"nelson": {
+							"vista": "frente"
+						}
+					}
+				},
+				{
+					"momento": "saem",
+					"dura": 0.05,
+					"actores": {
+						"graca": {
+							"em": {
+								"geral": null
+							},
+							"vista": "frente"
+						},
+						"artur": {
+							"em": {
+								"geral": null
+							},
+							"vista": "frente"
+						},
+						"juiz": {
+							"em": {
+								"geral": null
+							},
+							"vista": "frente"
+						},
+						"nelson": {
+							"em": {
+								"geral": null
+							},
+							"vista": "frente"
+						}
+					}
+				},
+				{
+					"momento": "de perfil",
+					"dura": 4.2,
+					"plano": "geral",
+					"actores": {
+						"hugo": {
+							"em": {
+								"geral": [
+									-800
+								]
+							},
+							"anda": [
+								800
+							],
+							"dura": 4.2,
+							"de_lado": true,
+							"expressao": "contente"
+						},
+						"sonia": {
+							"em": {
+								"geral": [
+									800
+								]
+							},
+							"anda": [
+								-800
+							],
+							"dura": 4.2,
+							"de_lado": true
+						},
+						"piedade": {
+							"em": {
+								"geral": [
+									-1100
+								]
+							},
+							"anda": [
+								100
+							],
+							"dura": 4.2,
+							"de_lado": true
+						}
+					},
+					"marca": {
+						"pt-PT": "ANDAR DE LADO"
+					}
+				},
+				{
+					"momento": "saem",
+					"dura": 0.05,
+					"actores": {
+						"hugo": {
+							"em": {
+								"geral": null
+							},
+							"vista": "frente"
+						},
+						"sonia": {
+							"em": {
+								"geral": null
+							},
+							"vista": "frente"
+						},
+						"piedade": {
+							"em": {
+								"geral": null
+							},
+							"vista": "frente"
+						}
+					}
+				},
+				{
+					"momento": "lugares",
+					"dura": 0.7,
+					"plano": "geral",
+					"actores": {
+						"artur": {
+							"em": {
+								"geral": [
+									-330
+								]
+							},
+							"gesto": "pose",
+							"expressao": "contente",
+							"olha": "graca"
+						},
+						"graca": {
+							"em": {
+								"geral": [
+									10
+								]
+							},
+							"gesto": "pose",
+							"expressao": "desconfiado",
+							"segura": {
+								"esq": ""
+							},
+							"olha": "artur"
+						},
+						"nelson": {
+							"em": {
+								"geral": [
+									360
+								]
+							},
+							"gesto": "pose",
+							"expressao": "neutro",
+							"segura": {
+								"esq": ""
+							},
+							"olha": "graca"
+						}
+					},
+					"marca": {
+						"pt-PT": "COISAS NAS MÃOS"
+					}
+				},
+				{
+					"momento": "dá",
+					"dura": 1.5,
+					"actores": {
+						"artur": {
+							"da": "graca"
+						}
+					}
+				},
+				{
+					"momento": "olha",
+					"dura": 0.7,
+					"actores": {
+						"graca": {
+							"expressao": "nojo"
+						}
+					}
+				},
+				{
+					"momento": "atira",
+					"dura": 1.7,
+					"actores": {
+						"graca": {
+							"expressao": "zangado",
+							"atira": {
+								"a": "artur",
+								"ao_chegar": {
+									"actores": {
+										"nelson": {
+											"expressao": "contente"
+										}
+									}
+								}
+							}
+						}
+					}
+				},
+				{
+					"momento": "vira-se",
+					"dura": 0.6,
+					"actores": {
+						"artur": {
+							"expressao": "zangado",
+							"vista": "direita"
+						}
+					}
+				},
+				{
+					"momento": "apanha",
+					"dura": 1.3,
+					"actores": {
+						"artur": {
+							"agarra": "papo_seco"
+						}
+					}
+				},
+				{
+					"momento": "devolve",
+					"dura": 1.6,
+					"actores": {
+						"artur": {
+							"atira": {
+								"a": "nelson",
+								"dura": 0.7,
+								"arco": 190,
+								"apanha": true
+							}
+						},
+						"graca": {
+							"olha": "nelson"
+						}
+					}
+				},
+				{
+					"momento": "fim",
+					"dura": 1.3,
+					"actores": {
+						"nelson": {
+							"expressao": "contente"
+						},
+						"artur": {
+							"vista": "frente",
+							"expressao": "farto"
+						},
+						"graca": {
+							"expressao": "farto"
+						}
+					}
+				}
+			]
+		}
+	]
+}

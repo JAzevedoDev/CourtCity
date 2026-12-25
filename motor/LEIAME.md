@@ -44,6 +44,8 @@ Os caminhos são relativos à pasta do `serie.json`. É opcional.
 | `cenarios` | Pasta com `<nome>/<nome>.json` e, se for preciso luz própria, `<nome>/<nome>.tscn` |
 | `volumes` | Em decibéis, para toda a série: `{"vozes": 0, "sons": -7}`. `sons` são os efeitos, os fundos e a música das passagens |
 | `acabamento` | O estilo de toda a imagem: um nome de `motor/efeitos/estilos/`, ou `{"nome": "cinema", "forca": 0.8}` |
+| `camara` | `{"mao": 0.35}`: quanto treme a câmara, como se alguém a segurasse. 0 é parada |
+| `planos` | `"auto"` para o motor escolher os planos das falas que não os tragam |
 | `reaccoes` | `false` para ninguém reagir sozinho |
 | `generico`, `fecho` | Cenas antes e depois do episódio: `{"cena": "…tscn", "comecar_em": 5.9}` |
 
@@ -108,6 +110,15 @@ sequência: cada um tem `dura` e pode ter `mola` (estica ou encolhe o corpo), `s
 `murro_no_ar`, `tapar_ouvidos`, `mao_no_peito`, `maos_na_anca`, `mao_na_anca`, `apontar`,
 `apontar_esq`, `encolher`, `bracos_no_ar`, `erguer_objecto`, `esconder`, `repouso`.
 Vêem-se todos a mexer com `-- pasta=res://ferramentas/gestos`, e os andares com `ferramentas/andar`.
+
+### De lado e de costas
+
+O motor arruma as mesmas peças: de lado vê-se um olho, o nariz sai da cara e os braços ficam um à
+frente do outro; de costas vê-se o que está atrás. Se uma peça de `cabeca.frente` ficar mal de lado,
+`"na_cara": true` fá-la andar com a cara (óculos, bigodes) e `false` deixa-a na cabeça (chapéus).
+`perfil_x`, em `cara`, é onde fica o nariz de lado (94 se faltar).
+
+Um adereço pode ter `"na_mao": 0.36`, o tamanho com que se segura. `ferramentas/objectos` mostra tudo.
 
 ### O que fazem sozinhos
 

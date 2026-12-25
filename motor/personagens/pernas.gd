@@ -21,6 +21,14 @@ var balanco := 0.0
 var marcha := 0.0
 var sentido := 1.0
 var estilo := NORMAL
+## De lado: 1 ou -1. As pernas ficam uma atrás da outra e os pés apontam para lá.
+var perfil := 0:
+	set(v):
+		perfil = v
+		if v:
+			sentido = v
+		if marcha <= 0.0:
+			_parar()
 
 var _pernas: Array[Dictionary] = []
 var _fase := 0.0
@@ -126,7 +134,7 @@ func animar(andado: float, a_andar: bool) -> void:
 	balanco = cos(_fase * TAU) * marcha
 	for i in 2:
 		var k := _pernas[i]
-		var junta: float = lerpf(k.x, k.x * 0.45, marcha)
+		var junta: float = _junta(k, marcha)
 		var pe: Vector2 = postos[i][0] * marcha + Vector2(junta, k.y)
 		_por(k, pe, postos[i][1] * marcha, junta, altura)
 
@@ -137,12 +145,17 @@ func _parar() -> void:
 	balanco = 0.0
 	_fase = 0.0
 	for k in _pernas:
-		_por(k, Vector2(k.x, k.y), 0.0, k.x, 0.0)
+		var x := _junta(k, 0.0)
+		_por(k, Vector2(x, k.y), 0.0, x, 0.0)
+
+
+func _junta(k: Dictionary, m: float) -> float:
+	return k.x * (0.3 if perfil else lerpf(1.0, 0.45, m))
 
 
 ## Põe o pé num sítio e dobra a perna até lá, com o joelho para a frente.
 func _por(k: Dictionary, pe: Vector2, roda: float, anca_x: float, sobe: float) -> void:
-	k.pe.position = Vector3(pe.x + lerpf(k.fora, 9.0 * sentido, marcha), pe.y, 0) * Recorte.ESCALA
+	k.pe.position = Vector3(pe.x + lerpf(k.fora, 9.0 * sentido, 1.0 if perfil else marcha), pe.y, 0) * Recorte.ESCALA
 	k.pe.rotation.z = roda
 	if k.coxa == null:
 		return

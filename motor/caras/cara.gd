@@ -6,6 +6,8 @@ extends Node3D
 
 const RAIO := 33.0
 const AFASTAMENTO := 37.0
+const OLHO_DE_LADO := 48.0
+const BOCA_DE_LADO := 50.0
 const CURSO_PUPILA := Vector2(17, 13)
 const TINTA := Color("#241d33")
 const BRANCO := Color("#f7f4ea")
@@ -18,13 +20,26 @@ var boca := ""
 ## Bocas com os cantos para baixo, para falar zangado.
 var boca_zangada := false
 var olhos_fechados := false
+## Quanto abre a boca de quem fala. As bocas de expressão ficam sempre iguais.
+var abertura := 1.0
 ## De -1 a 1 em cada eixo.
 var olhar := Vector2.ZERO
+
+## De lado: 1 virado para a direita, -1 para a esquerda, 0 de frente. Vê-se um olho só.
+var perfil := 0:
+	set(v):
+		if perfil != v:
+			perfil = v
+			_boca_actual = ""
+			_por_nariz()
+			actualizar()
 
 var _cfg: Dictionary
 var _paleta: Dictionary
 var _pele: Color
 var _pupilas: Array[Node3D] = []
+var _brancos: Array[Node3D] = []
+var _nariz: Node3D
 var _palpebras: Node3D
 var _sobrancelhas: Node3D
 var _boca: Node3D
@@ -63,15 +78,17 @@ func montar(cfg: Dictionary, pele: Color, paleta: Dictionary) -> void:
 	var olhos := _grupo(0)
 	var lados := 16 if traco.is_empty() else 32
 	for o in _olhos:
+		var branco: Node3D = null
 		if _com_branco():
 			var raio: Vector2 = o.medida * RAIO
-			if traco.get("contorno", 0) > 0:
-				var aro := Recorte.folha([Recorte.elipse(Vector2.ZERO, raio + Vector2.ONE * 9.0, lados)], TINTA)
-				aro.position = _em(o.em.x, o.em.y, -0.3)
-				olhos.add_child(aro)
-			var branco := Recorte.folha([Recorte.elipse(Vector2.ZERO, raio, lados)], BRANCO)
+			branco = Recorte.folha([Recorte.elipse(Vector2.ZERO, raio, lados)], BRANCO)
 			branco.position = _em(o.em.x, o.em.y)
 			olhos.add_child(branco)
+			if traco.get("contorno", 0) > 0:
+				var aro := Recorte.folha([Recorte.elipse(Vector2.ZERO, raio + Vector2.ONE * 9.0, lados)], TINTA)
+				aro.position = _em(0, 0, -0.3)
+				branco.add_child(aro)
+		_brancos.append(branco)
 		var grande: float = 10.5 * float(_cfg.get("pupila", 1.0)) * maxf(1.0, o.medida.x)
 		var pupila := Recorte.folha([Recorte.elipse(Vector2.ZERO, Vector2(grande, grande), 8 if traco.is_empty() else 20)], TINTA, 1.6)
 		olhos.add_child(pupila)
@@ -81,8 +98,9 @@ func montar(cfg: Dictionary, pele: Color, paleta: Dictionary) -> void:
 	_boca = _grupo(3)
 	_extras = _grupo(9)
 	if cfg.get("nariz", true):
+		_nariz = _grupo(8)
 		var n: Array = cfg.get("nariz", [13, 12])
-		Recorte.peca({"elipse": [cfg.get("nariz_x", 0), _olhos_y() - 31, n[0], n[1]], "lados": 10, "cor": "sombra_pele"}, _grupo(8), _paleta, 0)
+		Recorte.peca({"elipse": [cfg.get("nariz_x", 0), _olhos_y() - 31, n[0], n[1]], "lados": 10, "cor": "sombra_pele"}, _nariz, _paleta, 0)
 	mostrar(expressao)
 
 
@@ -106,17 +124,44 @@ func actualizar() -> void:
 	_por_extras(r)
 
 
+func _olho_x(i: int) -> float:
+	return _olhos[i].em.x if perfil == 0 else perfil * OLHO_DE_LADO
+
+
+## De lado só se vê um olho: o que estiver mais para esse lado.
+func _ve_se(i: int) -> bool:
+	if perfil == 0:
+		return true
+	for o in _olhos:
+		if o.em.x * perfil > _olhos[i].em.x * perfil:
+			return false
+	return true
+
+
+## De lado, o nariz sai da cara.
+func _por_nariz() -> void:
+	if _nariz:
+		_nariz.position.x = perfil * float(_cfg.get("perfil_x", 94)) * Recorte.ESCALA
+		_nariz.scale = Vector3.ONE * (1.3 if perfil else 1.0)
+
+
 func _por_pupilas(r: Dictionary) -> void:
 	var o := (olhar + Recorte.v2(r.get("olhar", [0, 0]))).limit_length(1.0)
+	if perfil:
+		o.x = (0.35 + 0.65 * absf(o.x)) * perfil
 	for i in _pupilas.size():
 		var olho := _olhos[i]
 		var curso: Vector2 = CURSO_PUPILA * olho.medida * (1.0 if _com_branco() else 0.35)
-		_pupilas[i].position = _em(olho.em.x + o.x * curso.x, olho.em.y + o.y * curso.y, 3)
+		_pupilas[i].visible = _ve_se(i) and (_com_branco() or not _de_olhos_fechados(r, i))
+		if _brancos[i]:
+			_brancos[i].visible = _ve_se(i)
+			_brancos[i].position.x = _olho_x(i) * Recorte.ESCALA
+		_pupilas[i].position = _em(_olho_x(i) + o.x * curso.x, olho.em.y + o.y * curso.y, 3)
 		_pupilas[i].scale = Vector3.ONE * float(r.get("pupila", 1.0))
 
 
 func _por_palpebras(r: Dictionary) -> void:
-	var chave := "%s %s" % [expressao, olhos_fechados]
+	var chave := "%s %s %d" % [expressao, olhos_fechados, perfil]
 	if _palpebras.get_meta("chave", "") == chave:
 		return
 	_palpebras.set_meta("chave", chave)
@@ -126,17 +171,19 @@ func _por_palpebras(r: Dictionary) -> void:
 	var inclina := _par(r.get("inclina", 0))
 	var cor := _pele.darkened(0.12)
 	for i in _olhos.size():
+		if not _ve_se(i):
+			continue
 		var olho := _olhos[i]
 		var par := i % 2
-		var fechado: bool = olhos_fechados or cima[par] >= 0.97
+		var x := _olho_x(i)
+		var fechado := _de_olhos_fechados(r, i)
 		if not _com_branco():
-			_pupilas[i].visible = not fechado
 			if fechado:
-				Recorte.peca({"linha": [[olho.em.x - 15, olho.em.y], [olho.em.x + 15, olho.em.y]], "largura": 7, "cor": TINTA.to_html(false)}, _palpebras, {}, 0)
+				Recorte.peca({"linha": [[x - 15, olho.em.y], [x + 15, olho.em.y]], "largura": 7, "cor": TINTA.to_html(false)}, _palpebras, {}, 0)
 			continue
 		# A pálpebra faz-se para o olho normal e estica-se até à medida deste.
 		var no := Node3D.new()
-		no.position = _em(olho.em.x, olho.em.y)
+		no.position = _em(x, olho.em.y)
 		no.scale = Vector3(olho.medida.x, olho.medida.y, 1)
 		_palpebras.add_child(no)
 		if fechado:
@@ -188,11 +235,14 @@ func _por_sobrancelhas(r: Dictionary) -> void:
 	for i in _olhos.size():
 		var olho := _olhos[i]
 		var no: Node3D = _sobrancelhas.get_child(i)
-		no.position = _em(olho.em.x + olho.lado, olho.em.y + float(_cfg.get("sobrancelha_y", 50)) + sobe[i % 2] + (olho.medida.y - 1.0) * RAIO)
+		no.visible = _ve_se(i)
+		no.position = _em(_olho_x(i) + olho.lado, olho.em.y + float(_cfg.get("sobrancelha_y", 50)) + sobe[i % 2] + (olho.medida.y - 1.0) * RAIO)
 		no.rotation.z = deg_to_rad(ang[i % 2]) * olho.lado
 
 
 func _por_boca(nome: String) -> void:
+	var medida := Recorte.v2(_cfg.get("boca_medida", [1, 1]))
+	_boca.scale = Vector3(medida.x * (0.62 if perfil else 1.0), medida.y * (abertura if boca != "" and not nome in ["fechada", "mbp"] else 1.0), 1)
 	var chave := nome + ("!" if boca_zangada else "")
 	if chave == _boca_actual:
 		return
@@ -201,9 +251,7 @@ func _por_boca(nome: String) -> void:
 		return
 	_boca_actual = chave
 	_limpar(_boca)
-	var medida := Recorte.v2(_cfg.get("boca_medida", [1, 1]))
-	_boca.scale = Vector3(medida.x, medida.y, 1)
-	_boca.position = _em(_cfg.get("boca_x", 0), float(_cfg.get("boca_y", _olhos_y() - 70)), 3)
+	_boca.position = _em(float(_cfg.get("boca_x", 0)) * (0.0 if perfil else 1.0) + perfil * BOCA_DE_LADO, float(_cfg.get("boca_y", _olhos_y() - 70)), 3)
 	var z := 0.0
 	for d: Dictionary in bocas()[nome]:
 		var polis := Recorte.poligonos(d)
@@ -236,6 +284,10 @@ func _ler_olhos() -> void:
 		var o: Array = lista[i]
 		_olhos.append({"em": Vector2(o[0], o[1]), "medida": Vector2(o[2], o[3]) / RAIO,
 			"lado": 0.0 if lista.size() == 1 else (-1.0 if i % 2 == 0 else 1.0)})
+
+
+func _de_olhos_fechados(r: Dictionary, i: int) -> bool:
+	return olhos_fechados or _par(r.get("palpebras", 0))[i % 2] >= 0.97
 
 
 ## Com "branco": false, os olhos são só dois pontos.

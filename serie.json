@@ -8,6 +8,7 @@
 	"sons": "recursos/sons",
 	"volumes": {"sons": -7},
 	"acabamento": "cinema",
+	"camara": {"mao": 0.35},
 	"generico": {"cena": "cenarios/abertura/abertura.tscn"},
 	"fecho": {"cena": "cenarios/abertura/abertura.tscn", "comecar_em": 5.9}
 }

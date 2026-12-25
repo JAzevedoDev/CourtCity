@@ -70,6 +70,7 @@ para quem lê) e `dura`, em segundos.
 | Campo | O que faz |
 |---|---|
 | `plano`, `zoom` | Corte de câmara. `zoom: 0.9` aproxima devagar até 90 % da altura (só fora de cortes) |
+| `leva` | Com `plano`: em vez de cortar, a câmara vai até lá nesses segundos |
 | `cenario` | Muda de cenário. A fala seguinte volta sozinha ao da parte |
 | `transicao` | `sonho`, `rasgao`, `folha`, `mistura` ou `{"nome": "adereco", "adereco": "pinha"}`. Aceita `dura`, e `cor` na folha |
 | `filtro` | `memoria` ou `preto_e_branco`. A fala seguinte tira-o |
@@ -96,7 +97,28 @@ para quem lê) e `dura`, em segundos.
 | `ao_chegar` | O que acontece quando chega, com os campos todos de um corte |
 | `em` | Aparece logo num sítio: `{"rua": [300]}`. `null` devolve-o à marca |
 | `vira`, `tomba`, `de_pe` | Espelha, inclina em graus, levanta |
+| `vista` | `frente`, `costas`, `esquerda` ou `direita`. Dá a volta como um cartão. As peças são as mesmas |
+| `de_lado` | Com `anda`: vai de perfil e volta a virar-se quando chega |
+| `segura` | O que tem em cada mão: `{"dir": "pinha", "esq": null}`. Ou `{"dir": {"nome": "pinha", "tamanho": 0.5}}` |
+| `da` | Passa o que tem na mão a outro: `"graca"`. Com as duas mãos ocupadas, `{"a": "graca", "coisa": "chaves"}` diz qual |
+| `atira` | `"artur"`, ou `{"a", "dura", "arco", "gira", "apanha", "ao_chegar"}`. Sem `apanha`, leva com ela na cabeça e a coisa cai. `{"em": [x, y]}` atira para um sítio |
+| `larga`, `agarra` | `true` deixa cair. `"agarra": "pinha"` baixa-se e apanha a que estiver no chão |
 | `usa` | Um adereço na cabeça. `null` tira-o |
+
+## Planos sem fazer contas
+
+Em vez do nome de um plano do cenário, pode pedir-se quem se quer ver, e o motor enquadra:
+
+`"plano": {"quem": ["graca", "artur"], "como": "perto"}`
+
+`como` é `rosto`, `perto`, `meio` ou `inteiro`. Com `"seguir": true` a câmara vai atrás, e com
+`"limpo": true` sai da frente quem tapar essa pessoa. `"quem": "todos"` é o plano geral.
+
+**Deixar o motor escolher.** `"planos": "auto"` no guião, numa parte ou no `serie.json`: mostra quem
+fala, junta os dois nas respostas curtas, abre de vez em quando para a sala toda e, a meio de uma fala
+comprida, corta para a cara de quem ouve. Uma fala que tenha `plano` fica com o dela, por isso só se
+corrige o que não estiver bem. `lado`, na parte ou na fala, diz de que lado da sala se vê.
+Para experimentar num episódio que já tem planos: `-- planos=auto`.
 
 ## Ensaiar
 

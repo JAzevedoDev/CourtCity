@@ -8,7 +8,7 @@
 		}
 	},
 	"caso:2": {
-		"tempo": 4.9,
+		"tempo": 5.0,
 		"cenario": "Cenario",
 		"plano": "quintal",
 		"actores": {
@@ -16,7 +16,7 @@
 		}
 	},
 	"caso:3": {
-		"tempo": 9.9,
+		"tempo": 10.0,
 		"cenario": "Cenario",
 		"plano": "quintal_perto",
 		"actores": {
@@ -32,7 +32,7 @@
 		}
 	},
 	"caso:5": {
-		"tempo": 14.3,
+		"tempo": 14.5,
 		"cenario": "Cenario",
 		"plano": "quintal_perto",
 		"actores": {
@@ -40,7 +40,7 @@
 		}
 	},
 	"caso:6": {
-		"tempo": 17.2,
+		"tempo": 17.3,
 		"cenario": "Cenario",
 		"plano": "quintal_perto",
 		"actores": {
@@ -48,7 +48,7 @@
 		}
 	},
 	"chegada:1": {
-		"tempo": 19.9,
+		"tempo": 20.0,
 		"cenario": "Cenario",
 		"plano": "fachada",
 		"actores": {
@@ -56,7 +56,7 @@
 		}
 	},
 	"entrevistas:1": {
-		"tempo": 22.9,
+		"tempo": 23.1,
 		"cenario": "Tribunal",
 		"plano": "partes",
 		"actores": {
@@ -73,7 +73,7 @@
 		}
 	},
 	"entrevistas:2": {
-		"tempo": 24.4,
+		"tempo": 24.6,
 		"cenario": "Tribunal",
 		"plano": "entrevista_graca",
 		"actores": {
@@ -90,7 +90,7 @@
 		}
 	},
 	"entrevistas:3": {
-		"tempo": 26.3,
+		"tempo": 26.6,
 		"cenario": "Tribunal",
 		"plano": "entrevista_graca",
 		"actores": {
@@ -107,7 +107,7 @@
 		}
 	},
 	"entrevistas:4": {
-		"tempo": 28.1,
+		"tempo": 28.3,
 		"cenario": "Tribunal",
 		"plano": "entrevista_graca",
 		"actores": {
@@ -124,7 +124,7 @@
 		}
 	},
 	"entrevistas:5": {
-		"tempo": 33.3,
+		"tempo": 33.6,
 		"cenario": "Tribunal",
 		"plano": "entrevista_graca",
 		"actores": {
@@ -141,7 +141,7 @@
 		}
 	},
 	"entrevistas:6": {
-		"tempo": 34.3,
+		"tempo": 34.5,
 		"cenario": "Tribunal",
 		"plano": "plateia_perto",
 		"actores": {
@@ -155,7 +155,7 @@
 		}
 	},
 	"entrevistas:7": {
-		"tempo": 35.6,
+		"tempo": 35.8,
 		"cenario": "Tribunal",
 		"plano": "entrevista_graca",
 		"actores": {
@@ -172,7 +172,7 @@
 		}
 	},
 	"entrevistas:8": {
-		"tempo": 38.3,
+		"tempo": 38.6,
 		"cenario": "Tribunal",
 		"plano": "plateia_perto",
 		"actores": {
@@ -186,7 +186,7 @@
 		}
 	},
 	"entrevistas:9": {
-		"tempo": 39.6,
+		"tempo": 40.0,
 		"cenario": "Tribunal",
 		"plano": "entrevista_graca",
 		"actores": {
@@ -203,7 +203,7 @@
 		}
 	},
 	"entrevistas:10": {
-		"tempo": 42.8,
+		"tempo": 43.2,
 		"cenario": "Tribunal",
 		"plano": "graca_plateia",
 		"actores": {
@@ -220,7 +220,7 @@
 		}
 	},
 	"entrevistas:11": {
-		"tempo": 43.0,
+		"tempo": 43.5,
 		"cenario": "Tribunal",
 		"plano": "artur_plateia",
 		"actores": {
@@ -237,7 +237,7 @@
 		}
 	},
 	"entrevistas:12": {
-		"tempo": 44.2,
+		"tempo": 44.6,
 		"cenario": "Tribunal",
 		"plano": "partes",
 		"actores": {
@@ -254,7 +254,7 @@
 		}
 	},
 	"entrevistas:13": {
-		"tempo": 48.0,
+		"tempo": 48.5,
 		"cenario": "Tribunal",
 		"plano": "entrevista_graca",
 		"actores": {
@@ -271,7 +271,7 @@
 		}
 	},
 	"entrevistas:14": {
-		"tempo": 51.3,
+		"tempo": 51.8,
 		"cenario": "Tribunal",
 		"plano": "travessia",
 		"actores": {
@@ -288,7 +288,7 @@
 		}
 	},
 	"entrevistas:15": {
-		"tempo": 52.6,
+		"tempo": 53.0,
 		"cenario": "Tribunal",
 		"plano": "travessia",
 		"actores": {
@@ -305,7 +305,7 @@
 		}
 	},
 	"entrevistas:16": {
-		"tempo": 54.4,
+		"tempo": 54.8,
 		"cenario": "Tribunal",
 		"plano": "travessia",
 		"actores": {
@@ -322,7 +322,7 @@
 		}
 	},
 	"entrevistas:17": {
-		"tempo": 56.4,
+		"tempo": 56.9,
 		"cenario": "Tribunal",
 		"plano": "entrevista_artur",
 		"actores": {
@@ -339,7 +339,7 @@
 		}
 	},
 	"entrevistas:18": {
-		"tempo": 58.9,
+		"tempo": 59.5,
 		"cenario": "Tribunal",
 		"plano": "entrevista_artur",
 		"actores": {
@@ -356,7 +356,7 @@
 		}
 	},
 	"entrevistas:19": {
-		"tempo": 59.8,
+		"tempo": 60.4,
 		"cenario": "Tribunal",
 		"plano": "entrevista_artur",
 		"actores": {
@@ -373,7 +373,7 @@
 		}
 	},
 	"entrevistas:20": {
-		"tempo": 66.4,
+		"tempo": 67.0,
 		"cenario": "Cenario",
 		"plano": "sonho",
 		"actores": {
@@ -383,7 +383,7 @@
 		}
 	},
 	"entrevistas:21": {
-		"tempo": 69.1,
+		"tempo": 69.7,
 		"cenario": "Tribunal",
 		"plano": "graca_plateia",
 		"actores": {
@@ -400,7 +400,7 @@
 		}
 	},
 	"entrevistas:22": {
-		"tempo": 71.2,
+		"tempo": 71.8,
 		"cenario": "Tribunal",
 		"plano": "entrevista_artur",
 		"actores": {
@@ -417,7 +417,7 @@
 		}
 	},
 	"entrevistas:23": {
-		"tempo": 72.4,
+		"tempo": 73.0,
 		"cenario": "Tribunal",
 		"plano": "entrevista_artur",
 		"actores": {
@@ -434,7 +434,7 @@
 		}
 	},
 	"entrevistas:24": {
-		"tempo": 74.3,
+		"tempo": 74.9,
 		"cenario": "Tribunal",
 		"plano": "entrevista_artur",
 		"actores": {
@@ -451,7 +451,7 @@
 		}
 	},
 	"entrevistas:25": {
-		"tempo": 74.8,
+		"tempo": 75.4,
 		"cenario": "Tribunal",
 		"plano": "entrevista_artur",
 		"actores": {
@@ -468,7 +468,7 @@
 		}
 	},
 	"entrevistas:26": {
-		"tempo": 77.1,
+		"tempo": 77.7,
 		"cenario": "Tribunal",
 		"plano": "plateia_perto",
 		"actores": {
@@ -482,7 +482,7 @@
 		}
 	},
 	"entrevistas:27": {
-		"tempo": 80.2,
+		"tempo": 80.8,
 		"cenario": "Tribunal",
 		"plano": "partes",
 		"actores": {
@@ -499,7 +499,7 @@
 		}
 	},
 	"abertura:1": {
-		"tempo": 84.1,
+		"tempo": 84.7,
 		"cenario": "Tribunal",
 		"plano": "juiz_entra",
 		"actores": {
@@ -507,7 +507,7 @@
 		}
 	},
 	"abertura:2": {
-		"tempo": 85.9,
+		"tempo": 86.5,
 		"cenario": "Tribunal",
 		"plano": "plateia_perto",
 		"actores": {
@@ -521,7 +521,7 @@
 		}
 	},
 	"abertura:3": {
-		"tempo": 87.6,
+		"tempo": 88.2,
 		"cenario": "Tribunal",
 		"plano": "juiz_mesa",
 		"actores": {
@@ -529,7 +529,7 @@
 		}
 	},
 	"abertura:4": {
-		"tempo": 89.0,
+		"tempo": 89.5,
 		"cenario": "Tribunal",
 		"plano": "partes",
 		"actores": {
@@ -546,7 +546,7 @@
 		}
 	},
 	"abertura:5": {
-		"tempo": 92.7,
+		"tempo": 93.3,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -554,7 +554,7 @@
 		}
 	},
 	"abertura:6": {
-		"tempo": 98.8,
+		"tempo": 99.5,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -562,7 +562,7 @@
 		}
 	},
 	"audiencia:1": {
-		"tempo": 102.5,
+		"tempo": 103.2,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -570,7 +570,7 @@
 		}
 	},
 	"audiencia:2": {
-		"tempo": 108.7,
+		"tempo": 109.3,
 		"cenario": "Cenario",
 		"plano": "sonho",
 		"actores": {
@@ -580,7 +580,7 @@
 		}
 	},
 	"audiencia:3": {
-		"tempo": 109.3,
+		"tempo": 109.9,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -588,7 +588,7 @@
 		}
 	},
 	"audiencia:4": {
-		"tempo": 109.5,
+		"tempo": 110.2,
 		"cenario": "Tribunal",
 		"plano": "graca_plateia",
 		"actores": {
@@ -605,7 +605,7 @@
 		}
 	},
 	"audiencia:5": {
-		"tempo": 110.1,
+		"tempo": 110.8,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -613,7 +613,7 @@
 		}
 	},
 	"audiencia:6": {
-		"tempo": 111.4,
+		"tempo": 112.1,
 		"cenario": "Tribunal",
 		"plano": "graca_plateia",
 		"actores": {
@@ -630,7 +630,7 @@
 		}
 	},
 	"audiencia:7": {
-		"tempo": 112.9,
+		"tempo": 113.6,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -638,7 +638,7 @@
 		}
 	},
 	"audiencia:8": {
-		"tempo": 114.7,
+		"tempo": 115.4,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -646,7 +646,7 @@
 		}
 	},
 	"audiencia:9": {
-		"tempo": 116.5,
+		"tempo": 117.2,
 		"cenario": "Tribunal",
 		"plano": "graca_plateia",
 		"actores": {
@@ -663,7 +663,7 @@
 		}
 	},
 	"audiencia:10": {
-		"tempo": 117.6,
+		"tempo": 118.3,
 		"cenario": "Tribunal",
 		"plano": "partes",
 		"actores": {
@@ -680,7 +680,7 @@
 		}
 	},
 	"audiencia:11": {
-		"tempo": 119.0,
+		"tempo": 119.8,
 		"cenario": "Tribunal",
 		"plano": "partes",
 		"actores": {
@@ -697,7 +697,7 @@
 		}
 	},
 	"audiencia:12": {
-		"tempo": 119.6,
+		"tempo": 120.3,
 		"cenario": "Tribunal",
 		"plano": "partes",
 		"actores": {
@@ -714,7 +714,7 @@
 		}
 	},
 	"audiencia:13": {
-		"tempo": 122.5,
+		"tempo": 123.3,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -722,7 +722,7 @@
 		}
 	},
 	"audiencia:14": {
-		"tempo": 123.8,
+		"tempo": 124.6,
 		"cenario": "Tribunal",
 		"plano": "plateia_perto",
 		"actores": {
@@ -736,7 +736,7 @@
 		}
 	},
 	"audiencia:15": {
-		"tempo": 126.4,
+		"tempo": 127.3,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -744,7 +744,7 @@
 		}
 	},
 	"audiencia:16": {
-		"tempo": 129.0,
+		"tempo": 129.9,
 		"cenario": "Tribunal",
 		"plano": "graca_plateia",
 		"actores": {
@@ -761,7 +761,7 @@
 		}
 	},
 	"audiencia:17": {
-		"tempo": 129.8,
+		"tempo": 130.8,
 		"cenario": "Tribunal",
 		"plano": "graca_plateia",
 		"actores": {
@@ -778,7 +778,7 @@
 		}
 	},
 	"audiencia:18": {
-		"tempo": 131.0,
+		"tempo": 132.0,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -786,7 +786,7 @@
 		}
 	},
 	"audiencia:19": {
-		"tempo": 131.8,
+		"tempo": 132.8,
 		"cenario": "Tribunal",
 		"plano": "plateia_perto",
 		"actores": {
@@ -800,7 +800,7 @@
 		}
 	},
 	"audiencia:20": {
-		"tempo": 133.1,
+		"tempo": 134.2,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -808,7 +808,7 @@
 		}
 	},
 	"audiencia:21": {
-		"tempo": 135.3,
+		"tempo": 136.3,
 		"cenario": "Tribunal",
 		"plano": "plateia_perto",
 		"actores": {
@@ -822,7 +822,7 @@
 		}
 	},
 	"audiencia:22": {
-		"tempo": 138.9,
+		"tempo": 140.0,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -830,7 +830,7 @@
 		}
 	},
 	"audiencia:23": {
-		"tempo": 141.0,
+		"tempo": 142.1,
 		"cenario": "Tribunal",
 		"plano": "graca_plateia",
 		"actores": {
@@ -847,7 +847,7 @@
 		}
 	},
 	"audiencia:24": {
-		"tempo": 142.2,
+		"tempo": 143.4,
 		"cenario": "Tribunal",
 		"plano": "graca_plateia",
 		"actores": {
@@ -864,7 +864,7 @@
 		}
 	},
 	"audiencia:25": {
-		"tempo": 144.5,
+		"tempo": 145.6,
 		"cenario": "Tribunal",
 		"plano": "graca_plateia",
 		"actores": {
@@ -881,7 +881,7 @@
 		}
 	},
 	"audiencia:26": {
-		"tempo": 145.5,
+		"tempo": 146.7,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -889,7 +889,7 @@
 		}
 	},
 	"audiencia:27": {
-		"tempo": 147.8,
+		"tempo": 149.0,
 		"cenario": "Tribunal",
 		"plano": "artur_plateia",
 		"actores": {
@@ -906,7 +906,7 @@
 		}
 	},
 	"audiencia:28": {
-		"tempo": 150.4,
+		"tempo": 151.6,
 		"cenario": "Tribunal",
 		"plano": "artur_plateia",
 		"actores": {
@@ -923,7 +923,7 @@
 		}
 	},
 	"audiencia:29": {
-		"tempo": 151.6,
+		"tempo": 152.8,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -931,7 +931,7 @@
 		}
 	},
 	"audiencia:30": {
-		"tempo": 160.7,
+		"tempo": 161.9,
 		"cenario": "Cenario",
 		"plano": "sonho",
 		"actores": {
@@ -941,7 +941,7 @@
 		}
 	},
 	"audiencia:31": {
-		"tempo": 162.5,
+		"tempo": 163.8,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -949,7 +949,7 @@
 		}
 	},
 	"audiencia:32": {
-		"tempo": 166.8,
+		"tempo": 168.0,
 		"cenario": "Tribunal",
 		"plano": "artur_plateia",
 		"actores": {
@@ -966,7 +966,7 @@
 		}
 	},
 	"audiencia:33": {
-		"tempo": 168.6,
+		"tempo": 170.1,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -974,7 +974,7 @@
 		}
 	},
 	"audiencia:34": {
-		"tempo": 172.9,
+		"tempo": 174.4,
 		"cenario": "Tribunal",
 		"plano": "plateia_perto",
 		"actores": {
@@ -988,7 +988,7 @@
 		}
 	},
 	"audiencia:35": {
-		"tempo": 173.5,
+		"tempo": 175.0,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -996,7 +996,7 @@
 		}
 	},
 	"audiencia:36": {
-		"tempo": 174.2,
+		"tempo": 175.7,
 		"cenario": "Tribunal",
 		"plano": "artur_plateia",
 		"actores": {
@@ -1013,7 +1013,7 @@
 		}
 	},
 	"audiencia:37": {
-		"tempo": 175.4,
+		"tempo": 176.9,
 		"cenario": "Tribunal",
 		"plano": "partes",
 		"actores": {
@@ -1030,7 +1030,7 @@
 		}
 	},
 	"audiencia:38": {
-		"tempo": 176.2,
+		"tempo": 177.7,
 		"cenario": "Tribunal",
 		"plano": "partes",
 		"actores": {
@@ -1047,7 +1047,7 @@
 		}
 	},
 	"audiencia:39": {
-		"tempo": 177.6,
+		"tempo": 179.1,
 		"cenario": "Tribunal",
 		"plano": "graca_plateia",
 		"actores": {
@@ -1064,7 +1064,7 @@
 		}
 	},
 	"audiencia:40": {
-		"tempo": 178.5,
+		"tempo": 180.0,
 		"cenario": "Tribunal",
 		"plano": "artur_plateia",
 		"actores": {
@@ -1081,7 +1081,7 @@
 		}
 	},
 	"audiencia:41": {
-		"tempo": 180.2,
+		"tempo": 181.8,
 		"cenario": "Tribunal",
 		"plano": "partes",
 		"actores": {
@@ -1098,7 +1098,7 @@
 		}
 	},
 	"audiencia:42": {
-		"tempo": 183.4,
+		"tempo": 185.0,
 		"cenario": "Tribunal",
 		"plano": "juiz_mesa",
 		"actores": {
@@ -1106,7 +1106,7 @@
 		}
 	},
 	"audiencia:43": {
-		"tempo": 185.4,
+		"tempo": 187.1,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -1114,7 +1114,7 @@
 		}
 	},
 	"audiencia:44": {
-		"tempo": 187.9,
+		"tempo": 189.5,
 		"cenario": "Tribunal",
 		"plano": "artur_plateia",
 		"actores": {
@@ -1131,7 +1131,7 @@
 		}
 	},
 	"audiencia:45": {
-		"tempo": 188.3,
+		"tempo": 190.0,
 		"cenario": "Tribunal",
 		"plano": "graca_plateia",
 		"actores": {
@@ -1148,7 +1148,7 @@
 		}
 	},
 	"audiencia:46": {
-		"tempo": 191.3,
+		"tempo": 193.0,
 		"cenario": "Tribunal",
 		"plano": "artur_plateia",
 		"actores": {
@@ -1165,7 +1165,7 @@
 		}
 	},
 	"audiencia:47": {
-		"tempo": 192.0,
+		"tempo": 193.7,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -1173,7 +1173,7 @@
 		}
 	},
 	"audiencia:48": {
-		"tempo": 194.9,
+		"tempo": 196.7,
 		"cenario": "Tribunal",
 		"plano": "artur_plateia",
 		"actores": {
@@ -1190,7 +1190,7 @@
 		}
 	},
 	"audiencia:49": {
-		"tempo": 196.4,
+		"tempo": 198.2,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -1198,7 +1198,7 @@
 		}
 	},
 	"audiencia:50": {
-		"tempo": 200.6,
+		"tempo": 202.4,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -1206,7 +1206,7 @@
 		}
 	},
 	"audiencia:51": {
-		"tempo": 203.3,
+		"tempo": 205.1,
 		"cenario": "Tribunal",
 		"plano": "artur_plateia",
 		"actores": {
@@ -1223,7 +1223,7 @@
 		}
 	},
 	"audiencia:52": {
-		"tempo": 207.4,
+		"tempo": 209.2,
 		"cenario": "Tribunal",
 		"plano": "partes",
 		"actores": {
@@ -1240,7 +1240,7 @@
 		}
 	},
 	"juri:1": {
-		"tempo": 210.0,
+		"tempo": 211.8,
 		"cenario": "Tribunal",
 		"plano": "juri",
 		"actores": {
@@ -1252,7 +1252,7 @@
 		}
 	},
 	"juri:2": {
-		"tempo": 213.4,
+		"tempo": 215.2,
 		"cenario": "Tribunal",
 		"plano": "juri_esquerda",
 		"actores": {
@@ -1264,7 +1264,7 @@
 		}
 	},
 	"juri:3": {
-		"tempo": 214.9,
+		"tempo": 216.7,
 		"cenario": "Tribunal",
 		"plano": "juri_esquerda",
 		"actores": {
@@ -1276,7 +1276,7 @@
 		}
 	},
 	"juri:4": {
-		"tempo": 216.8,
+		"tempo": 218.7,
 		"cenario": "Tribunal",
 		"plano": "juri_esquerda",
 		"actores": {
@@ -1288,7 +1288,7 @@
 		}
 	},
 	"juri:5": {
-		"tempo": 217.7,
+		"tempo": 219.7,
 		"cenario": "Tribunal",
 		"plano": "juri_esquerda",
 		"actores": {
@@ -1300,7 +1300,7 @@
 		}
 	},
 	"juri:6": {
-		"tempo": 222.0,
+		"tempo": 224.0,
 		"cenario": "Tribunal",
 		"plano": "juri_esquerda",
 		"actores": {
@@ -1312,7 +1312,7 @@
 		}
 	},
 	"juri:7": {
-		"tempo": 224.7,
+		"tempo": 226.7,
 		"cenario": "Tribunal",
 		"plano": "juri_segue",
 		"actores": {
@@ -1324,7 +1324,7 @@
 		}
 	},
 	"juri:8": {
-		"tempo": 226.3,
+		"tempo": 228.3,
 		"cenario": "Tribunal",
 		"plano": "juri_meio",
 		"actores": {
@@ -1336,7 +1336,7 @@
 		}
 	},
 	"juri:9": {
-		"tempo": 230.8,
+		"tempo": 232.9,
 		"cenario": "Tribunal",
 		"plano": "juri_meio",
 		"actores": {
@@ -1348,7 +1348,7 @@
 		}
 	},
 	"juri:10": {
-		"tempo": 231.6,
+		"tempo": 233.7,
 		"cenario": "Tribunal",
 		"plano": "juri_esquerda",
 		"actores": {
@@ -1360,7 +1360,7 @@
 		}
 	},
 	"juri:11": {
-		"tempo": 234.3,
+		"tempo": 236.3,
 		"cenario": "Tribunal",
 		"plano": "juri_meio",
 		"actores": {
@@ -1372,7 +1372,7 @@
 		}
 	},
 	"juri:12": {
-		"tempo": 235.8,
+		"tempo": 237.9,
 		"cenario": "Tribunal",
 		"plano": "juri_direita",
 		"actores": {
@@ -1384,7 +1384,7 @@
 		}
 	},
 	"juri:13": {
-		"tempo": 241.0,
+		"tempo": 243.2,
 		"cenario": "Tribunal",
 		"plano": "juri_direita",
 		"actores": {
@@ -1396,7 +1396,7 @@
 		}
 	},
 	"juri:14": {
-		"tempo": 241.8,
+		"tempo": 244.0,
 		"cenario": "Tribunal",
 		"plano": "juri_direita",
 		"actores": {
@@ -1408,7 +1408,7 @@
 		}
 	},
 	"juri:15": {
-		"tempo": 242.3,
+		"tempo": 244.6,
 		"cenario": "Tribunal",
 		"plano": "juri_direita",
 		"actores": {
@@ -1420,7 +1420,7 @@
 		}
 	},
 	"juri:16": {
-		"tempo": 244.3,
+		"tempo": 246.6,
 		"cenario": "Tribunal",
 		"plano": "juri_segue",
 		"actores": {
@@ -1432,7 +1432,7 @@
 		}
 	},
 	"juri:17": {
-		"tempo": 245.3,
+		"tempo": 247.7,
 		"cenario": "Tribunal",
 		"plano": "juri_ponta",
 		"actores": {
@@ -1444,7 +1444,7 @@
 		}
 	},
 	"juri:18": {
-		"tempo": 247.8,
+		"tempo": 250.2,
 		"cenario": "Tribunal",
 		"plano": "juri",
 		"actores": {
@@ -1456,7 +1456,7 @@
 		}
 	},
 	"juri:19": {
-		"tempo": 248.6,
+		"tempo": 251.0,
 		"cenario": "Tribunal",
 		"plano": "juri",
 		"actores": {
@@ -1468,7 +1468,7 @@
 		}
 	},
 	"juri:20": {
-		"tempo": 249.5,
+		"tempo": 251.8,
 		"cenario": "Tribunal",
 		"plano": "juri",
 		"actores": {
@@ -1480,7 +1480,7 @@
 		}
 	},
 	"juri:21": {
-		"tempo": 250.3,
+		"tempo": 252.6,
 		"cenario": "Tribunal",
 		"plano": "juri",
 		"actores": {
@@ -1492,7 +1492,7 @@
 		}
 	},
 	"juri:22": {
-		"tempo": 251.5,
+		"tempo": 253.9,
 		"cenario": "Tribunal",
 		"plano": "juri_ponta",
 		"actores": {
@@ -1504,7 +1504,7 @@
 		}
 	},
 	"juri:23": {
-		"tempo": 254.1,
+		"tempo": 256.5,
 		"cenario": "Tribunal",
 		"plano": "juri_ponta",
 		"actores": {
@@ -1516,7 +1516,7 @@
 		}
 	},
 	"rua:1": {
-		"tempo": 256.5,
+		"tempo": 259.0,
 		"cenario": "Cenario",
 		"plano": "rua_perto",
 		"actores": {
@@ -1528,7 +1528,7 @@
 		}
 	},
 	"rua:2": {
-		"tempo": 258.4,
+		"tempo": 260.9,
 		"cenario": "Cenario",
 		"plano": "rua_perto",
 		"actores": {
@@ -1540,7 +1540,7 @@
 		}
 	},
 	"rua:3": {
-		"tempo": 263.0,
+		"tempo": 265.5,
 		"cenario": "Cenario",
 		"plano": "rua",
 		"actores": {
@@ -1552,7 +1552,7 @@
 		}
 	},
 	"rua:4": {
-		"tempo": 265.3,
+		"tempo": 268.0,
 		"cenario": "Cenario",
 		"plano": "rua_perto",
 		"actores": {
@@ -1564,7 +1564,7 @@
 		}
 	},
 	"rua:5": {
-		"tempo": 267.9,
+		"tempo": 270.5,
 		"cenario": "Cenario",
 		"plano": "rua_perto",
 		"actores": {
@@ -1576,7 +1576,7 @@
 		}
 	},
 	"rua:6": {
-		"tempo": 269.3,
+		"tempo": 271.9,
 		"cenario": "Cenario",
 		"plano": "rua_perto",
 		"actores": {
@@ -1588,7 +1588,7 @@
 		}
 	},
 	"rua:7": {
-		"tempo": 272.1,
+		"tempo": 274.7,
 		"cenario": "Cenario",
 		"plano": "rua_perto",
 		"actores": {
@@ -1600,7 +1600,7 @@
 		}
 	},
 	"rua:8": {
-		"tempo": 273.3,
+		"tempo": 275.9,
 		"cenario": "Cenario",
 		"plano": "rua_perto",
 		"actores": {
@@ -1612,7 +1612,7 @@
 		}
 	},
 	"rua:9": {
-		"tempo": 279.9,
+		"tempo": 282.5,
 		"cenario": "Cenario",
 		"plano": "rua",
 		"actores": {
@@ -1624,7 +1624,7 @@
 		}
 	},
 	"rua:10": {
-		"tempo": 281.2,
+		"tempo": 283.8,
 		"cenario": "Cenario",
 		"plano": "rua_perto",
 		"actores": {
@@ -1636,7 +1636,7 @@
 		}
 	},
 	"rua:11": {
-		"tempo": 282.3,
+		"tempo": 285.0,
 		"cenario": "Cenario",
 		"plano": "rua",
 		"actores": {
@@ -1648,7 +1648,7 @@
 		}
 	},
 	"rua:12": {
-		"tempo": 283.6,
+		"tempo": 286.3,
 		"cenario": "Cenario",
 		"plano": "poste",
 		"actores": {
@@ -1660,7 +1660,7 @@
 		}
 	},
 	"rua:13": {
-		"tempo": 287.9,
+		"tempo": 290.6,
 		"cenario": "Cenario",
 		"plano": "rua_perto",
 		"actores": {
@@ -1672,7 +1672,7 @@
 		}
 	},
 	"rua:14": {
-		"tempo": 289.5,
+		"tempo": 292.3,
 		"cenario": "Cenario",
 		"plano": "rua_perto",
 		"actores": {
@@ -1684,7 +1684,7 @@
 		}
 	},
 	"rua:15": {
-		"tempo": 291.3,
+		"tempo": 294.0,
 		"cenario": "Cenario",
 		"plano": "poste",
 		"actores": {
@@ -1696,7 +1696,7 @@
 		}
 	},
 	"rua:16": {
-		"tempo": 293.0,
+		"tempo": 295.7,
 		"cenario": "Cenario",
 		"plano": "rua_perto",
 		"actores": {
@@ -1708,7 +1708,7 @@
 		}
 	},
 	"rua:17": {
-		"tempo": 296.2,
+		"tempo": 298.9,
 		"cenario": "Cenario",
 		"plano": "rua_perto",
 		"actores": {
@@ -1720,7 +1720,7 @@
 		}
 	},
 	"rua:18": {
-		"tempo": 298.9,
+		"tempo": 301.6,
 		"cenario": "Cenario",
 		"plano": "rua",
 		"actores": {
@@ -1732,7 +1732,7 @@
 		}
 	},
 	"rua:19": {
-		"tempo": 302.0,
+		"tempo": 304.7,
 		"cenario": "Cenario",
 		"plano": "rua",
 		"actores": {
@@ -1744,7 +1744,7 @@
 		}
 	},
 	"volta:1": {
-		"tempo": 305.2,
+		"tempo": 307.9,
 		"cenario": "Cenario",
 		"plano": "fachada",
 		"actores": {
@@ -1752,7 +1752,7 @@
 		}
 	},
 	"espera:1": {
-		"tempo": 306.1,
+		"tempo": 308.8,
 		"cenario": "Tribunal",
 		"plano": "juri",
 		"actores": {
@@ -1764,7 +1764,7 @@
 		}
 	},
 	"espera:2": {
-		"tempo": 309.1,
+		"tempo": 311.8,
 		"cenario": "Tribunal",
 		"plano": "juri_ponta",
 		"actores": {
@@ -1776,7 +1776,7 @@
 		}
 	},
 	"espera:3": {
-		"tempo": 313.2,
+		"tempo": 316.0,
 		"cenario": "Tribunal",
 		"plano": "juri_ponta",
 		"actores": {
@@ -1788,7 +1788,7 @@
 		}
 	},
 	"espera:4": {
-		"tempo": 315.7,
+		"tempo": 318.5,
 		"cenario": "Tribunal",
 		"plano": "juri",
 		"actores": {
@@ -1800,7 +1800,7 @@
 		}
 	},
 	"sentenca:1": {
-		"tempo": 319.1,
+		"tempo": 321.9,
 		"cenario": "Tribunal",
 		"plano": "juiz_entra",
 		"actores": {
@@ -1808,7 +1808,7 @@
 		}
 	},
 	"sentenca:2": {
-		"tempo": 323.5,
+		"tempo": 326.3,
 		"cenario": "Tribunal",
 		"plano": "juiz_mesa",
 		"actores": {
@@ -1816,7 +1816,7 @@
 		}
 	},
 	"sentenca:3": {
-		"tempo": 329.5,
+		"tempo": 332.4,
 		"cenario": "Tribunal",
 		"plano": "graca_plateia",
 		"actores": {
@@ -1833,7 +1833,7 @@
 		}
 	},
 	"sentenca:4": {
-		"tempo": 334.4,
+		"tempo": 337.3,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -1841,7 +1841,7 @@
 		}
 	},
 	"sentenca:5": {
-		"tempo": 335.5,
+		"tempo": 338.4,
 		"cenario": "Tribunal",
 		"plano": "graca_plateia",
 		"actores": {
@@ -1858,7 +1858,7 @@
 		}
 	},
 	"sentenca:6": {
-		"tempo": 340.1,
+		"tempo": 343.1,
 		"cenario": "Tribunal",
 		"plano": "artur_plateia",
 		"actores": {
@@ -1875,7 +1875,7 @@
 		}
 	},
 	"sentenca:7": {
-		"tempo": 340.5,
+		"tempo": 343.7,
 		"cenario": "Tribunal",
 		"plano": "artur_plateia",
 		"actores": {
@@ -1892,7 +1892,7 @@
 		}
 	},
 	"sentenca:8": {
-		"tempo": 342.3,
+		"tempo": 345.5,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -1900,7 +1900,7 @@
 		}
 	},
 	"sentenca:9": {
-		"tempo": 346.9,
+		"tempo": 350.0,
 		"cenario": "Tribunal",
 		"plano": "graca_plateia",
 		"actores": {
@@ -1917,7 +1917,7 @@
 		}
 	},
 	"sentenca:10": {
-		"tempo": 348.4,
+		"tempo": 351.5,
 		"cenario": "Tribunal",
 		"plano": "plateia_perto",
 		"actores": {
@@ -1931,7 +1931,7 @@
 		}
 	},
 	"sentenca:11": {
-		"tempo": 350.7,
+		"tempo": 353.8,
 		"cenario": "Tribunal",
 		"plano": "plateia_perto",
 		"actores": {
@@ -1945,7 +1945,7 @@
 		}
 	},
 	"sentenca:12": {
-		"tempo": 355.5,
+		"tempo": 358.7,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -1953,7 +1953,7 @@
 		}
 	},
 	"sentenca:13": {
-		"tempo": 361.8,
+		"tempo": 364.9,
 		"cenario": "Tribunal",
 		"plano": "juiz_perto",
 		"actores": {
@@ -1961,7 +1961,7 @@
 		}
 	},
 	"sentenca:14": {
-		"tempo": 365.8,
+		"tempo": 369.0,
 		"cenario": "Tribunal",
 		"plano": "juiz_mesa",
 		"actores": {
