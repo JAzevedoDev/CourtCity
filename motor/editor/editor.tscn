@@ -1,0 +1,219 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://motor/editor/editor.gd" id="1"]
+[ext_resource type="Script" path="res://motor/editor/linha_do_tempo.gd" id="2"]
+
+[node name="Editor" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1")
+
+[node name="Fundo" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.16, 0.17, 0.2, 1)
+
+[node name="V" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+
+[node name="Cima" type="HFlowContainer" parent="V"]
+
+[node name="Pasta" type="OptionButton" parent="V/Cima"]
+unique_name_in_owner = true
+focus_mode = 0
+fit_to_longest_item = false
+
+[node name="Lingua" type="OptionButton" parent="V/Cima"]
+unique_name_in_owner = true
+focus_mode = 0
+tooltip_text = "Língua das falas"
+
+[node name="Guardar" type="Button" parent="V/Cima"]
+unique_name_in_owner = true
+focus_mode = 0
+text = "Guardar"
+tooltip_text = "Ctrl+S"
+
+[node name="Desfazer" type="Button" parent="V/Cima"]
+unique_name_in_owner = true
+focus_mode = 0
+text = "Desfazer"
+tooltip_text = "Ctrl+Z"
+
+[node name="Refazer" type="Button" parent="V/Cima"]
+unique_name_in_owner = true
+focus_mode = 0
+text = "Refazer"
+tooltip_text = "Ctrl+Y"
+
+[node name="S1" type="VSeparator" parent="V/Cima"]
+
+[node name="Tocar" type="Button" parent="V/Cima"]
+unique_name_in_owner = true
+focus_mode = 0
+text = "Ver daqui"
+tooltip_text = "Espaço"
+
+[node name="SoEsta" type="Button" parent="V/Cima"]
+unique_name_in_owner = true
+focus_mode = 0
+text = "Só esta fala"
+tooltip_text = "R"
+
+[node name="AoAlto" type="CheckBox" parent="V/Cima"]
+unique_name_in_owner = true
+focus_mode = 0
+text = "Ao alto"
+tooltip_text = "Ver como fica num Short"
+
+[node name="Aviso" type="Label" parent="V"]
+unique_name_in_owner = true
+visible = false
+theme_override_colors/font_color = Color(1, 0.55, 0.45, 1)
+autowrap_mode = 3
+
+[node name="Divide" type="VSplitContainer" parent="V"]
+size_flags_vertical = 3
+split_offset = -20
+
+[node name="Meio" type="HSplitContainer" parent="V/Divide"]
+size_flags_vertical = 3
+size_flags_stretch_ratio = 2.4
+
+[node name="Moldura" type="AspectRatioContainer" parent="V/Divide/Meio"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(320, 180)
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 2.0
+ratio = 1.7778
+
+[node name="Caixa" type="SubViewportContainer" parent="V/Divide/Meio/Moldura"]
+stretch = true
+mouse_filter = 2
+
+[node name="Ecra" type="SubViewport" parent="V/Divide/Meio/Moldura/Caixa"]
+unique_name_in_owner = true
+own_world_3d = true
+handle_input_locally = false
+positional_shadow_atlas_size = 4096
+size = Vector2i(1152, 648)
+render_target_update_mode = 4
+
+[node name="Lado" type="VSplitContainer" parent="V/Divide/Meio"]
+custom_minimum_size = Vector2(360, 0)
+size_flags_horizontal = 3
+
+[node name="Em" type="VBoxContainer" parent="V/Divide/Meio/Lado"]
+size_flags_vertical = 3
+size_flags_stretch_ratio = 2.2
+
+[node name="Titulo" type="Label" parent="V/Divide/Meio/Lado/Em"]
+unique_name_in_owner = true
+theme_override_font_sizes/font_size = 18
+
+[node name="Rola" type="ScrollContainer" parent="V/Divide/Meio/Lado/Em"]
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Campos" type="VBoxContainer" parent="V/Divide/Meio/Lado/Em/Rola"]
+unique_name_in_owner = true
+size_flags_horizontal = 3
+
+[node name="Tudo" type="VBoxContainer" parent="V/Divide/Meio/Lado"]
+size_flags_vertical = 3
+
+[node name="H" type="HBoxContainer" parent="V/Divide/Meio/Lado/Tudo"]
+
+[node name="L" type="Label" parent="V/Divide/Meio/Lado/Tudo/H"]
+size_flags_horizontal = 3
+text = "Tudo, em JSON"
+
+[node name="Aplicar" type="Button" parent="V/Divide/Meio/Lado/Tudo/H"]
+unique_name_in_owner = true
+focus_mode = 0
+text = "Aplicar"
+
+[node name="Json" type="TextEdit" parent="V/Divide/Meio/Lado/Tudo"]
+unique_name_in_owner = true
+size_flags_vertical = 3
+wrap_mode = 1
+theme_override_font_sizes/font_size = 13
+
+[node name="Baixo" type="VBoxContainer" parent="V/Divide"]
+size_flags_vertical = 3
+
+[node name="Barra" type="HFlowContainer" parent="V/Divide/Baixo"]
+
+[node name="Partes" type="OptionButton" parent="V/Divide/Baixo/Barra"]
+unique_name_in_owner = true
+focus_mode = 0
+custom_minimum_size = Vector2(260, 0)
+clip_text = true
+fit_to_longest_item = false
+
+[node name="NovaFala" type="Button" parent="V/Divide/Baixo/Barra"]
+unique_name_in_owner = true
+focus_mode = 0
+text = "+ Fala"
+
+[node name="NovoMomento" type="Button" parent="V/Divide/Baixo/Barra"]
+unique_name_in_owner = true
+focus_mode = 0
+text = "+ Momento"
+tooltip_text = "Alguma coisa que acontece sem ninguém falar"
+
+[node name="NovoCorte" type="Button" parent="V/Divide/Baixo/Barra"]
+unique_name_in_owner = true
+focus_mode = 0
+text = "+ Corte"
+tooltip_text = "Outro plano a meio desta fala"
+
+[node name="Copiar" type="Button" parent="V/Divide/Baixo/Barra"]
+unique_name_in_owner = true
+focus_mode = 0
+text = "Duplicar"
+tooltip_text = "Ctrl+D"
+
+[node name="Subir" type="Button" parent="V/Divide/Baixo/Barra"]
+unique_name_in_owner = true
+focus_mode = 0
+text = "Para trás"
+
+[node name="Descer" type="Button" parent="V/Divide/Baixo/Barra"]
+unique_name_in_owner = true
+focus_mode = 0
+text = "Para a frente"
+
+[node name="Apagar" type="Button" parent="V/Divide/Baixo/Barra"]
+unique_name_in_owner = true
+focus_mode = 0
+text = "Apagar"
+tooltip_text = "Delete"
+
+[node name="Rola" type="ScrollContainer" parent="V/Divide/Baixo"]
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Linha" type="Control" parent="V/Divide/Baixo/Rola"]
+unique_name_in_owner = true
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("2")
+
+[node name="Sair" type="ConfirmationDialog" parent="."]
+unique_name_in_owner = true
+title = "Há mudanças por guardar"
+ok_button_text = "Guardar"
+cancel_button_text = "Cancelar"
+dialog_text = "Queres guardar o que mudaste neste episódio?"

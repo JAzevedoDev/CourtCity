@@ -222,4 +222,4 @@ func _apagar(o: Dictionary) -> void:
 
 
 func _esperar(s: float) -> void:
-	await get_tree().create_timer(s).timeout
+	await get_tree().create_timer(s, false).timeout

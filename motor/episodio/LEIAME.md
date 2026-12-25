@@ -146,6 +146,8 @@ Para experimentar num episódio que já tem planos: `-- planos=auto`.
 
 ## Ensaiar
 
+Para mudar o guião com o rato, há o [editor](../editor/LEIAME.md).
+
 Com o episódio a correr (F6 em `motor/episodio/episodio.tscn`), guardar um JSON faz recomeçar na
 fala em que se ia, já com a mudança. Um erro fica escrito no ecrã até se corrigir.
 

@@ -77,6 +77,10 @@ func _testar(pasta: String, aceitar: bool) -> void:
 	else:
 		_dizer(nome + ": como antes", _comparar(Recorte.ler_json(ficheiro), visto))
 
+	_ouvinte.erros.clear()
+	var editor: Array[String] = await load("res://ferramentas/testes/teste_do_editor.gd").new().correr(self, pasta, visto)
+	_dizer(nome + ": no editor", editor + _ouvinte.erros)
+
 	# Com os planos todos escolhidos pelo motor também não pode haver erros.
 	await _correr(pasta, "", true)
 	_dizer(nome + ": realizado pelo motor", _ouvinte.erros)

@@ -9,6 +9,8 @@ extends Node
 ## A partir de uma fala, e até outra: -- fala=audiencia:12 ate=audiencia:20
 ## Ver motor/episodio/LEIAME.md para os campos do guião.
 
+## Vai começar uma fala ou um momento, por exemplo "audiencia:12".
+signal comecou(onde: String)
 ## Acabou uma fala ou um momento, por exemplo "audiencia:12".
 signal passou(onde: String)
 signal acabou
@@ -39,6 +41,11 @@ const ATROPELO := 0.22
 var srt := ""
 ## Em vez de passar o episódio, guarda uma fotografia do meio da primeira fala, com o título.
 var foto := ""
+
+## O guião já lido, para quem o tem em memória, como o editor. Vazio: lê-se o da pasta.
+var guiao_dado := {}
+## No fim, deixa a última imagem no ecrã.
+var ficar := false
 
 var cenario: Cenario
 
@@ -102,7 +109,7 @@ func _ready() -> void:
 	_ecra.legendas = legendas
 	_reaccoes.ligadas = Serie.dado("reaccoes", true)
 	_preparar_som()
-	var guiao := Recorte.ler_json(pasta.path_join("guiao.json"))
+	var guiao := guiao_dado.duplicate(true) if not guiao_dado.is_empty() else Recorte.ler_json(pasta.path_join("guiao.json"))
 	Serie.embutir(guiao)
 	_acabamento.usar(estilo if estilo != null else guiao.get("acabamento", Serie.dado("acabamento", "")))
 	var verificador := Verificador.new()
@@ -182,6 +189,7 @@ func _passar_guiao(guiao: Dictionary) -> void:
 	for i in range(primeira, fila.size()):
 		if _ensaio:
 			_ensaio.vai_em(i)
+		comecou.emit(fila[i]._onde)
 		# Uma fala com "entra" negativo começa antes de a anterior acabar.
 		var seguinte: Dictionary = fila[i + 1] if i + 1 < fila.size() else {}
 		var ultima: bool = fila[i]._onde == ate
@@ -189,6 +197,8 @@ func _passar_guiao(guiao: Dictionary) -> void:
 		passou.emit(fila[i]._onde)
 		if ultima:
 			break
+	if ficar:
+		return
 	_som.calar_tudo()
 	_ecra.tirar_cartao()
 	_ecra.tirar_oraculo()
@@ -197,6 +207,14 @@ func _passar_guiao(guiao: Dictionary) -> void:
 		c.free()
 	_cenarios.clear()
 	cenario = null
+
+
+## Os cenários que não estão a ser vistos estão fora da árvore, e ninguém os apagava.
+func _exit_tree() -> void:
+	for c: Cenario in _cenarios.values():
+		if is_instance_valid(c) and c.get_parent() == null:
+			c.free()
+	_cenarios.clear()
 
 
 ## Cada parte pode ter o seu cenário. O que sai de cena fica guardado tal como estava.
@@ -550,7 +568,7 @@ func _na_lingua(textos: Dictionary, omissao: Variant) -> Variant:
 
 func _esperar(s: float) -> void:
 	if s > 0.0:
-		await get_tree().create_timer(s).timeout
+		await get_tree().create_timer(s, false).timeout
 
 
 ## As vozes sobem um pouco e um limitador evita que distorçam.

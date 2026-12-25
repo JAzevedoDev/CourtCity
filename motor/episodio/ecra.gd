@@ -69,7 +69,7 @@ func legenda(quem: String, texto: String, segundos := 0.0) -> void:
 			return
 		fala.texto = bocado
 		_escrever()
-		await get_tree().create_timer(maxf(segundos * bocado.length() / texto.length(), 0.01)).timeout
+		await get_tree().create_timer(maxf(segundos * bocado.length() / texto.length(), 0.01), false).timeout
 
 
 ## Parte um texto comprido no fim das frases ou, à falta delas, nas vírgulas e nos espaços.
