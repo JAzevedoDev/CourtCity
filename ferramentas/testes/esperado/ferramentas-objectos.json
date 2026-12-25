@@ -1,0 +1,258 @@
+{
+	"mostra:1": {
+		"tempo": 0.8,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"graca": "neutro em -480, 0, -0.3",
+			"artur": "neutro em -160, 0, -0.3",
+			"juiz": "neutro em 170, 0, -0.3",
+			"nelson": "neutro em 490, 0, -0.3",
+			"apresentadora": "- em -1500, 0, -0.3",
+			"hugo": "- em -1500, 0, -0.3",
+			"lurdes": "- em -1500, 0, -0.3",
+			"sonia": "- em -1500, 0, -0.3",
+			"piedade": "- em -1500, 0, -0.3"
+		}
+	},
+	"mostra:2": {
+		"tempo": 2.2,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"graca": "neutro, direita em -480, 0, -0.3",
+			"artur": "neutro, direita em -160, 0, -0.3",
+			"juiz": "neutro, direita em 170, 0, -0.3",
+			"nelson": "neutro, direita em 490, 0, -0.3",
+			"apresentadora": "- em -1500, 0, -0.3",
+			"hugo": "- em -1500, 0, -0.3",
+			"lurdes": "- em -1500, 0, -0.3",
+			"sonia": "- em -1500, 0, -0.3",
+			"piedade": "- em -1500, 0, -0.3"
+		}
+	},
+	"mostra:3": {
+		"tempo": 3.5,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"graca": "neutro, costas em -480, 0, -0.3",
+			"artur": "neutro, costas em -160, 0, -0.3",
+			"juiz": "neutro, costas em 170, 0, -0.3",
+			"nelson": "neutro, costas em 490, 0, -0.3",
+			"apresentadora": "- em -1500, 0, -0.3",
+			"hugo": "- em -1500, 0, -0.3",
+			"lurdes": "- em -1500, 0, -0.3",
+			"sonia": "- em -1500, 0, -0.3",
+			"piedade": "- em -1500, 0, -0.3"
+		}
+	},
+	"mostra:4": {
+		"tempo": 4.8,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"graca": "neutro, esquerda em -480, 0, -0.3",
+			"artur": "neutro, esquerda em -160, 0, -0.3",
+			"juiz": "neutro, esquerda em 170, 0, -0.3",
+			"nelson": "neutro, esquerda em 490, 0, -0.3",
+			"apresentadora": "- em -1500, 0, -0.3",
+			"hugo": "- em -1500, 0, -0.3",
+			"lurdes": "- em -1500, 0, -0.3",
+			"sonia": "- em -1500, 0, -0.3",
+			"piedade": "- em -1500, 0, -0.3"
+		}
+	},
+	"mostra:5": {
+		"tempo": 5.7,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"graca": "neutro em -480, 0, -0.3",
+			"artur": "neutro em -160, 0, -0.3",
+			"juiz": "neutro em 170, 0, -0.3",
+			"nelson": "neutro em 490, 0, -0.3",
+			"apresentadora": "- em -1500, 0, -0.3",
+			"hugo": "- em -1500, 0, -0.3",
+			"lurdes": "- em -1500, 0, -0.3",
+			"sonia": "- em -1500, 0, -0.3",
+			"piedade": "- em -1500, 0, -0.3"
+		}
+	},
+	"mostra:6": {
+		"tempo": 5.8,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"graca": "neutro em -1500, 0, -0.3",
+			"artur": "neutro em -1500, 0, -0.3",
+			"juiz": "neutro em -1500, 0, -0.3",
+			"nelson": "neutro em -1500, 0, -0.3",
+			"apresentadora": "- em -1500, 0, -0.3",
+			"hugo": "- em -1500, 0, -0.3",
+			"lurdes": "- em -1500, 0, -0.3",
+			"sonia": "- em -1500, 0, -0.3",
+			"piedade": "- em -1500, 0, -0.3"
+		}
+	},
+	"mostra:7": {
+		"tempo": 10.0,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"graca": "neutro em -1500, 0, -0.3",
+			"artur": "neutro em -1500, 0, -0.3",
+			"juiz": "neutro em -1500, 0, -0.3",
+			"nelson": "neutro em -1500, 0, -0.3",
+			"apresentadora": "- em -1500, 0, -0.3",
+			"hugo": "contente, direita a andar",
+			"lurdes": "- em -1500, 0, -0.3",
+			"sonia": "-, esquerda a andar",
+			"piedade": "-, direita a andar"
+		}
+	},
+	"mostra:8": {
+		"tempo": 10.0,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"graca": "neutro em -1500, 0, -0.3",
+			"artur": "neutro em -1500, 0, -0.3",
+			"juiz": "neutro em -1500, 0, -0.3",
+			"nelson": "neutro em -1500, 0, -0.3",
+			"apresentadora": "- em -1500, 0, -0.3",
+			"hugo": "contente em -1500, 0, -0.3",
+			"lurdes": "- em -1500, 0, -0.3",
+			"sonia": "- em -1500, 0, -0.3",
+			"piedade": "- em -1500, 0, -0.3"
+		}
+	},
+	"mostra:9": {
+		"tempo": 10.8,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"graca": "desconfiado, na mão esq nada em 10, 0, -0.3",
+			"artur": "contente em -330, 0, -0.3",
+			"juiz": "neutro em -1500, 0, -0.3",
+			"nelson": "neutro, na mão esq nada em 360, 0, -0.3",
+			"apresentadora": "- em -1500, 0, -0.3",
+			"hugo": "contente em -1500, 0, -0.3",
+			"lurdes": "- em -1500, 0, -0.3",
+			"sonia": "- em -1500, 0, -0.3",
+			"piedade": "- em -1500, 0, -0.3"
+		}
+	},
+	"mostra:10": {
+		"tempo": 12.3,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"graca": "desconfiado, na mão esq papo_seco em 10, 0, -0.3",
+			"artur": "contente, na mão esq nada em -330, 0, -0.3",
+			"juiz": "neutro em -1500, 0, -0.3",
+			"nelson": "neutro, na mão esq nada em 360, 0, -0.3",
+			"apresentadora": "- em -1500, 0, -0.3",
+			"hugo": "contente em -1500, 0, -0.3",
+			"lurdes": "- em -1500, 0, -0.3",
+			"sonia": "- em -1500, 0, -0.3",
+			"piedade": "- em -1500, 0, -0.3"
+		}
+	},
+	"mostra:11": {
+		"tempo": 13.0,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"graca": "nojo, na mão esq papo_seco em 10, 0, -0.3",
+			"artur": "contente, na mão esq nada em -330, 0, -0.3",
+			"juiz": "neutro em -1500, 0, -0.3",
+			"nelson": "neutro, na mão esq nada em 360, 0, -0.3",
+			"apresentadora": "- em -1500, 0, -0.3",
+			"hugo": "contente em -1500, 0, -0.3",
+			"lurdes": "- em -1500, 0, -0.3",
+			"sonia": "- em -1500, 0, -0.3",
+			"piedade": "- em -1500, 0, -0.3"
+		}
+	},
+	"mostra:12": {
+		"tempo": 14.7,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"graca": "zangado, na mão esq nada em 10, 0, -0.3",
+			"artur": "contente, na mão esq nada em -330, 0, -0.3",
+			"juiz": "neutro em -1500, 0, -0.3",
+			"nelson": "contente, na mão esq nada em 360, 0, -0.3",
+			"apresentadora": "- em -1500, 0, -0.3",
+			"hugo": "contente em -1500, 0, -0.3",
+			"lurdes": "- em -1500, 0, -0.3",
+			"sonia": "- em -1500, 0, -0.3",
+			"piedade": "- em -1500, 0, -0.3"
+		}
+	},
+	"mostra:13": {
+		"tempo": 15.3,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"graca": "zangado, na mão esq nada em 10, 0, -0.3",
+			"artur": "zangado, na mão esq nada, direita em -330, 0, -0.3",
+			"juiz": "neutro em -1500, 0, -0.3",
+			"nelson": "contente, na mão esq nada em 360, 0, -0.3",
+			"apresentadora": "- em -1500, 0, -0.3",
+			"hugo": "contente em -1500, 0, -0.3",
+			"lurdes": "- em -1500, 0, -0.3",
+			"sonia": "- em -1500, 0, -0.3",
+			"piedade": "- em -1500, 0, -0.3"
+		}
+	},
+	"mostra:14": {
+		"tempo": 16.6,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"graca": "zangado, na mão esq nada em 10, 0, -0.3",
+			"artur": "zangado, direita em -330, 0, -0.3",
+			"juiz": "neutro em -1500, 0, -0.3",
+			"nelson": "contente, na mão esq nada em 360, 0, -0.3",
+			"apresentadora": "- em -1500, 0, -0.3",
+			"hugo": "contente em -1500, 0, -0.3",
+			"lurdes": "- em -1500, 0, -0.3",
+			"sonia": "- em -1500, 0, -0.3",
+			"piedade": "- em -1500, 0, -0.3"
+		}
+	},
+	"mostra:15": {
+		"tempo": 18.3,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"graca": "zangado, na mão esq nada em 10, 0, -0.3",
+			"artur": "zangado, na mão esq nada, direita em -330, 0, -0.3",
+			"juiz": "neutro em -1500, 0, -0.3",
+			"nelson": "contente, na mão esq papo_seco em 360, 0, -0.3",
+			"apresentadora": "- em -1500, 0, -0.3",
+			"hugo": "contente em -1500, 0, -0.3",
+			"lurdes": "- em -1500, 0, -0.3",
+			"sonia": "- em -1500, 0, -0.3",
+			"piedade": "- em -1500, 0, -0.3"
+		}
+	},
+	"mostra:16": {
+		"tempo": 19.6,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"graca": "farto, na mão esq nada em 10, 0, -0.3",
+			"artur": "farto, na mão esq nada em -330, 0, -0.3",
+			"juiz": "neutro em -1500, 0, -0.3",
+			"nelson": "contente, na mão esq papo_seco em 360, 0, -0.3",
+			"apresentadora": "- em -1500, 0, -0.3",
+			"hugo": "contente em -1500, 0, -0.3",
+			"lurdes": "- em -1500, 0, -0.3",
+			"sonia": "- em -1500, 0, -0.3",
+			"piedade": "- em -1500, 0, -0.3"
+		}
+	}
+}
