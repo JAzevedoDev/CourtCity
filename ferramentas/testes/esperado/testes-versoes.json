@@ -1,0 +1,52 @@
+{
+	"fotos:1": {
+		"tempo": 2.0,
+		"cenario": "Cenario",
+		"plano": "hoje",
+		"actores": {
+			"regua_hoje": "- em -410, 0, 0.0",
+			"xico_hoje": "- em -50, 0, 0.0",
+			"calhau_hoje": "- em 345, 0, 0.0"
+		}
+	},
+	"fotos:2": {
+		"tempo": 4.0,
+		"cenario": "Cenario",
+		"plano": "olhos",
+		"actores": {
+			"regua_olhos": "- em -410, 0, 0.0",
+			"xico_olhos": "- em -50, 0, 0.0",
+			"calhau_olhos": "- em 345, 0, 0.0"
+		}
+	},
+	"fotos:3": {
+		"tempo": 6.0,
+		"cenario": "Cenario",
+		"plano": "tesoura",
+		"actores": {
+			"regua_tesoura": "- em -410, 0, 0.0",
+			"xico_tesoura": "- em -50, 0, 0.0",
+			"calhau_tesoura": "- em 345, 0, 0.0"
+		}
+	},
+	"fotos:4": {
+		"tempo": 8.0,
+		"cenario": "Cenario",
+		"plano": "cartao",
+		"actores": {
+			"regua_cartao": "- em -410, 0, 0.0",
+			"xico_cartao": "- em -50, 0, 0.0",
+			"calhau_cartao": "- em 345, 0, 0.0"
+		}
+	},
+	"fotos:5": {
+		"tempo": 10.0,
+		"cenario": "Cenario",
+		"plano": "marioneta",
+		"actores": {
+			"regua_marioneta": "- em -410, 0, 0.0",
+			"xico_marioneta": "- em -50, 0, 0.0",
+			"calhau_marioneta": "- em 345, 0, 0.0"
+		}
+	}
+}
