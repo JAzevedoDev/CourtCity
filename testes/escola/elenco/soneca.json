@@ -3,6 +3,7 @@
 	"papel": "ainda não acordou desde Setembro",
 	"pele": "#e6b48c",
 	"expressao": "dormir",
+	"reage": 0,
 	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
 	"cores": {"tinta": "#0f0c12", "capuz": "#6f86a8", "corda": "#efe9dc", "sapato": "#efe9dc", "cabelo": "#4a3426"},
 	"pernas": [{"elipse": [-32, 16, 27, 14], "cor": "sapato", "vezes": [[0, 0], [64, 0]]}],

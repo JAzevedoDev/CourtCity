@@ -90,17 +90,18 @@ static func peca(d: Dictionary, pai: Node3D, paleta: Dictionary, z: float) -> vo
 		d["vezes"] = d.get("vezes", [[0, 0]]).map(func(v: Array) -> Array: return [v[0] - p.x, v[1] - p.y])
 	var polis := poligonos(d)
 	var espessura := float(d.get("espessura", ESPESSURA))
-	# O contorno fica logo atrás da peça e a sombra um nadinha à frente.
-	var camadas: Array = [[polis, cor, 0.0]]
+	# O contorno é um pouco mais fino do que a peça, para ficar atrás dela tanto de frente como
+	# de costas. A sombra fica um nadinha à frente.
+	var camadas: Array = [[polis, cor, 0.0, espessura]]
 	if float(d.get("contorno", 0)) > 0.0:
-		camadas.append([_engrossar(polis, float(d.contorno)), ler_cor(d.get("cor_contorno", "#0f0c12"), paleta), -0.2])
+		camadas.append([_engrossar(polis, float(d.contorno)), ler_cor(d.get("cor_contorno", "#0f0c12"), paleta), 0.2, espessura - 0.4])
 	if d.get("sombra"):
-		camadas.append([_lado_escuro(polis, v2(d.sombra)), cor.darkened(0.3), 0.3])
+		camadas.append([_lado_escuro(polis, v2(d.sombra)), cor.darkened(0.3), 0.3, espessura])
 	for desvio: Array in d.get("vezes", [[0, 0]]):
 		for c: Array in camadas:
 			if c[0].is_empty():
 				continue
-			var no := folha(c[0], c[1], espessura)
+			var no := folha(c[0], c[1], c[3])
 			no.position = Vector3(desvio[0], desvio[1], z + c[2]) * ESCALA
 			pai.add_child(no)
 

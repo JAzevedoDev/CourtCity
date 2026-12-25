@@ -1,0 +1,13 @@
+{
+	"nome": "Sala de aula",
+	"lingua": "pt-PT",
+	"elenco": "res://testes/escola/elenco",
+	"aderecos": "res://testes/escola/aderecos",
+	"sons": "res://recursos/sons",
+	"volumes": {
+		"sons": -7
+	},
+	"camara": {
+		"mao": 0.2
+	}
+}

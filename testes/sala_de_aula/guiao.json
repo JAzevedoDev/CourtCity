@@ -1,0 +1,311 @@
+{
+	"titulo": {"pt-PT": "Quem foi?", "en": "Who did it?"},
+	"cenario": "sala",
+	"elenco": {
+		"palito": {
+			"nome": "Palito",
+			"papel": "chega sempre primeiro",
+			"pele": "#f0c39a",
+			"expressao": "gozao",
+			"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+			"cores": {"tinta": "#0f0c12", "cabelo": "#6b3f24", "roupa": "#c4473a", "calca": "#2d3f63", "sapato": "#efe9dc"},
+			"pernas": [
+				{"ret": [-24, 150.0, 24, 260], "cor": "calca", "vezes": [[0, 0], [48, 0]]},
+				{"elipse": [-28, 19, 36, 17], "cor": "sapato", "vezes": [[0, 0], [56, 0]]}
+			],
+			"corpo": [{"pontos": [[0, 372], [46, 366], [52, 262], [0, 254]], "espelho": true, "cor": "roupa"}],
+			"cabeca": {
+				"y": 476,
+				"tras": [{"elipse": [-96, -8, 20, 26], "cor": "pele"}, {"elipse": [96, -8, 20, 26], "cor": "pele"}],
+				"pecas": [{"elipse": [0, 0, 92, 128], "cor": "pele"}],
+				"frente_z": 4,
+				"frente": [{"pontos": [[-88, 56], [-70, 128], [0, 160], [66, 138], [118, 168], [96, 96], [84, 50], [40, 88], [-30, 94]], "cor": "cabelo"}]
+			},
+			"cara": {
+				"olhos": [[-31, 12, 29, 36], [31, 12, 29, 36]],
+				"pupila": 1.1,
+				"sobrancelha": "tinta",
+				"sobrancelha_y": 50,
+				"boca_y": -72,
+				"nariz": [12, 20]
+			},
+			"bracos": {"ombro": [74, 400], "soltos": true, "mao": {"raio": 24, "cor": "pele"}, "cor": "pele"},
+			"andar": {"passada": 1.15, "pe": 46, "salto": 14, "ginga": 5, "inclina": 8}
+		}
+	},
+	"cenarios": {
+		"sala": {
+			"nome": "Sala de aula",
+			"textos": {"pt-PT": {"LICAO": "Hoje:", "CONTA": "o silêncio"}, "en": {"LICAO": "Today:", "CONTA": "silence"}},
+			"cores": {
+				"tinta": "#0f0c12",
+				"parede": "#e9d3a4",
+				"lambril": "#8fb0a0",
+				"risca": "#6f8f80",
+				"caixilho": "#f6efe0",
+				"ceu": "#a9d6e6",
+				"nuvem": "#fdfbf4",
+				"lousa": "#2f5a4c",
+				"giz": "#f3efe0",
+				"xico": "#d8541f",
+				"mesa": "#c98a4b",
+				"mesa2": "#a86d38",
+				"perna": "#5a6068",
+				"estrado": "#a07b56",
+				"estrado2": "#b98f66"
+			},
+			"chao": "#b9a27c",
+			"planos": {
+				"geral": {"centro": [160, 400], "altura": 1030},
+				"quadro": {"centro": [-330, 390], "altura": 640},
+				"turma": {"centro": [540, 370], "altura": 800},
+				"frente": {"centro": [-45, 350], "altura": 780}
+			},
+			"grupos": [
+				{
+					"nome": "Parede",
+					"z": -3.2,
+					"pecas": [{"ret": [200, 700, 5200, 1500], "cor": "parede", "tremor": 0}, {"ret": [200, 100, 5200, 240], "cor": "lambril", "tremor": 0}, {"ret": [200, 222, 5200, 12], "cor": "risca", "tremor": 0}]
+				},
+				{
+					"nome": "Janelas",
+					"z": -3.0,
+					"pecas": [{"ret": [290, 560, 250, 270], "cor": "caixilho", "contorno": 9}, {"ret": [290, 560, 214, 234], "cor": "ceu", "tremor": 0}, {"elipse": [250, 590, 46, 20], "cor": "nuvem"}, {"elipse": [282, 602, 40, 24], "cor": "nuvem"}, {"ret": [290, 560, 12, 234], "cor": "caixilho"}, {"ret": [290, 560, 214, 12], "cor": "caixilho"}, {"ret": [290, 418, 274, 20], "cor": "caixilho", "contorno": 9}, {"ret": [650, 560, 250, 270], "cor": "caixilho", "contorno": 9}, {"ret": [650, 560, 214, 234], "cor": "ceu", "tremor": 0}, {"elipse": [610, 590, 46, 20], "cor": "nuvem"}, {"elipse": [642, 602, 40, 24], "cor": "nuvem"}, {"ret": [650, 560, 12, 234], "cor": "caixilho"}, {"ret": [650, 560, 214, 12], "cor": "caixilho"}, {"ret": [650, 418, 274, 20], "cor": "caixilho", "contorno": 9}, {"ret": [1010, 560, 250, 270], "cor": "caixilho", "contorno": 9}, {"ret": [1010, 560, 214, 234], "cor": "ceu", "tremor": 0}, {"elipse": [970, 590, 46, 20], "cor": "nuvem"}, {"elipse": [1002, 602, 40, 24], "cor": "nuvem"}, {"ret": [1010, 560, 12, 234], "cor": "caixilho"}, {"ret": [1010, 560, 214, 12], "cor": "caixilho"}, {"ret": [1010, 418, 274, 20], "cor": "caixilho", "contorno": 9}, {"elipse": [-90, 740, 52, 52], "cor": "nuvem", "lados": 36, "contorno": 9}, {"linha": [[-90, 740], [-90, 774]], "largura": 7, "cor": "tinta"}, {"linha": [[-90, 740], [-66, 732]], "largura": 7, "cor": "tinta"}]
+				},
+				{
+					"nome": "Quadro",
+					"z": -2.6,
+					"pecas": [{"ret": [-470, 480, 560, 370], "canto": 6, "cor": "mesa", "contorno": 9}, {"ret": [-470, 480, 516, 326], "cor": "lousa", "tremor": 0}, {"texto": "LICAO", "em": [-560, 590], "tamanho": 40, "cor": "giz"}, {"texto": "CONTA", "em": [-560, 500], "tamanho": 56, "cor": "giz"}, {"ret": [-470, 288, 510, 16], "cor": "mesa", "contorno": 9}, {"ret": [-690, 302, 40, 10], "cor": "giz"}, {"ret": [-430, 304, 60, 16], "cor": "xico"}]
+				},
+				{
+					"nome": "Estrado",
+					"z": -0.75,
+					"pecas": [{"ret": [660, 120, 1130, 240], "cor": "estrado", "contorno": 9}, {"ret": [660, 230, 1112, 14], "cor": "estrado2"}, {"ret": [660, 120, 1112, 8], "cor": "estrado2"}]
+				},
+				{
+					"nome": "Mesa de tome",
+					"z": -0.8500000000000001,
+					"pecas": [{"ret": [202, 285, 16, 90], "cor": "perna", "contorno": 9}, {"ret": [378, 285, 16, 90], "cor": "perna", "contorno": 9}, {"ret": [290, 312, 206, 56], "canto": 6, "cor": "mesa2", "contorno": 9}, {"ret": [290, 346, 236, 22], "canto": 8, "cor": "mesa", "contorno": 9}]
+				},
+				{
+					"nome": "Mesa de rita",
+					"z": -0.8500000000000001,
+					"pecas": [{"ret": [522, 285, 16, 90], "cor": "perna", "contorno": 9}, {"ret": [698, 285, 16, 90], "cor": "perna", "contorno": 9}, {"ret": [610, 312, 206, 56], "canto": 6, "cor": "mesa2", "contorno": 9}, {"ret": [610, 346, 236, 22], "canto": 8, "cor": "mesa", "contorno": 9}]
+				},
+				{
+					"nome": "Mesa de calhau",
+					"z": -0.8500000000000001,
+					"pecas": [{"ret": [842, 285, 16, 90], "cor": "perna", "contorno": 9}, {"ret": [1018, 285, 16, 90], "cor": "perna", "contorno": 9}, {"ret": [930, 312, 206, 56], "canto": 6, "cor": "mesa2", "contorno": 9}, {"ret": [930, 346, 236, 22], "canto": 8, "cor": "mesa", "contorno": 9}]
+				},
+				{
+					"nome": "Mesa de pingo",
+					"z": 0.45,
+					"pecas": [{"ret": [42, 45, 16, 90], "cor": "perna", "contorno": 9}, {"ret": [218, 45, 16, 90], "cor": "perna", "contorno": 9}, {"ret": [130, 72, 206, 56], "canto": 6, "cor": "mesa2", "contorno": 9}, {"ret": [130, 106, 236, 22], "canto": 8, "cor": "mesa", "contorno": 9}]
+				},
+				{
+					"nome": "Mesa de xico",
+					"z": 0.45,
+					"pecas": [{"ret": [362, 45, 16, 90], "cor": "perna", "contorno": 9}, {"ret": [538, 45, 16, 90], "cor": "perna", "contorno": 9}, {"ret": [450, 72, 206, 56], "canto": 6, "cor": "mesa2", "contorno": 9}, {"ret": [450, 106, 236, 22], "canto": 8, "cor": "mesa", "contorno": 9}]
+				},
+				{
+					"nome": "Mesa de soneca",
+					"z": 0.45,
+					"pecas": [{"ret": [682, 45, 16, 90], "cor": "perna", "contorno": 9}, {"ret": [858, 45, 16, 90], "cor": "perna", "contorno": 9}, {"ret": [770, 72, 206, 56], "canto": 6, "cor": "mesa2", "contorno": 9}, {"ret": [770, 106, 236, 22], "canto": 8, "cor": "mesa", "contorno": 9}]
+				}
+			],
+			"actores": [
+				{"id": "regua", "marcas": {"geral": {"em": [-300, 0], "z": 0}}},
+				{"id": "pingo", "marcas": {"geral": {"em": [130, 0], "z": 0.2}}},
+				{"id": "xico", "marcas": {"geral": {"em": [450, 0], "z": 0.2}}},
+				{"id": "soneca", "marcas": {"geral": {"em": [770, 0], "z": 0.2}}},
+				{"id": "tome", "marcas": {"geral": {"em": [290, 240], "z": -1.1}}},
+				{"id": "rita", "marcas": {"geral": {"em": [610, 240], "z": -1.1}}},
+				{"id": "calhau", "marcas": {"geral": {"em": [930, 240], "z": -1.1}}},
+				{"id": "palito", "marcas": {"geral": {"em": [1600, 0], "z": 0.95}}}
+			]
+		}
+	},
+	"partes": [
+		{
+			"nome": "aula",
+			"titulo": "Quem foi?",
+			"falas": [
+				{
+					"momento": "A professora escreve no quadro. A Rita espera a vez dela.",
+					"dura": 0.9,
+					"plano": "geral",
+					"actores": {"regua": {"vista": "costas", "gesto": "apontar_esq"}, "soneca": {"expressao": "dormir"}, "rita": {"expressao": "gozao", "olha": "regua"}}
+				},
+				{
+					"personagem": "regua",
+					"plano": "geral",
+					"depois": 0.1,
+					"vozes": {"pt-PT": {"fala": "Hoje vamos medir o silêncio.", "audio": "vozes/pt-PT/01_regua.mp3"}, "en": {"fala": "Today we are going to measure silence."}}
+				},
+				{
+					"momento": "A Rita atira a bola.",
+					"dura": 1.5,
+					"plano": "geral",
+					"actores": {"rita": {"atira": {"a": "regua", "dura": 0.55, "arco": 110, "ao_chegar": {"som": "pinha"}}, "expressao": "contente"}}
+				},
+				{
+					"momento": "Ninguém respira.",
+					"dura": 1.0,
+					"plano": "turma",
+					"actores": {"xico": {"expressao": "espantado", "olha": "regua"}, "tome": {"expressao": "espantado", "olha": "regua"}, "calhau": {"expressao": "espantado", "olha": "regua"}, "pingo": {"expressao": "espantado", "olha": "regua"}, "rita": {"expressao": "neutro", "olha": "camara"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "berros",
+					"plano": "quadro",
+					"gesto": "apontar",
+					"olha": "rita",
+					"actores": {"regua": {"vista": "frente"}},
+					"vozes": {"pt-PT": {"fala": "Quem foi?!", "audio": "vozes/pt-PT/02_regua.mp3"}, "en": {"fala": "Who did that?!"}}
+				},
+				{
+					"personagem": "rita",
+					"expressao": "mentir",
+					"plano": {"quem": ["rita"], "como": "perto"},
+					"olha": "camara",
+					"gesto": "encolher",
+					"vozes": {"pt-PT": {"fala": "Qual bola?", "audio": "vozes/pt-PT/03_rita.mp3"}, "en": {"fala": "What ball?"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "desconfiado",
+					"plano": {"quem": ["regua"], "como": "perto"},
+					"olha": "rita",
+					"depois": 0.4,
+					"cortes": [{"em": "fim", "dura": 0.8, "plano": {"quem": ["rita"], "como": "rosto"}, "actores": {"rita": {"expressao": "espantado"}}}],
+					"vozes": {"pt-PT": {"fala": "Eu não falei em bola nenhuma.", "audio": "vozes/pt-PT/04_regua.mp3"}, "en": {"fala": "I never mentioned a ball."}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "berros",
+					"plano": {"quem": ["xico"], "como": "perto"},
+					"gesto": "apontar_esq",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "Foi o outro!", "audio": "vozes/pt-PT/05_xico.mp3"}, "en": {"fala": "It was the other one!"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "zangado",
+					"plano": "quadro",
+					"olha": "xico",
+					"entra": -0.1,
+					"vozes": {"pt-PT": {"fala": "Qual outro?", "audio": "vozes/pt-PT/06_regua.mp3"}, "en": {"fala": "Which other one?"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "gozao",
+					"plano": {"quem": ["xico"], "como": "perto"},
+					"gesto": "pensar",
+					"olha": "camara",
+					"depois": 0.2,
+					"cortes": [{"em": "fim", "dura": 0.1, "actores": {"xico": {"gesto": "pose"}}}],
+					"vozes": {"pt-PT": {"fala": "Ainda não escolhi.", "audio": "vozes/pt-PT/07_xico.mp3"}, "en": {"fala": "I haven't picked one yet."}}
+				},
+				{
+					"personagem": "calhau",
+					"expressao": "contente",
+					"plano": {"quem": ["calhau"], "como": "perto"},
+					"gesto": "mao_no_peito",
+					"olha": "regua",
+					"cortes": [{"em": "fim", "dura": 0.1, "actores": {"calhau": {"gesto": "repouso"}, "rita": {"gesto": "repouso"}}}],
+					"vozes": {"pt-PT": {"fala": "Se fosse eu, tinha comido a bola.", "audio": "vozes/pt-PT/08_calhau.mp3"}, "en": {"fala": "If it were me, I'd have eaten the ball."}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "zangado",
+					"plano": {"quem": ["regua"], "como": "perto"},
+					"olha": "soneca",
+					"vozes": {"pt-PT": {"fala": "Soneca! Viste alguma coisa?", "audio": "vozes/pt-PT/09_regua.mp3"}, "en": {"fala": "Soneca! Did you see anything?"}}
+				},
+				{
+					"personagem": "soneca",
+					"expressao": "dormir",
+					"plano": {"quem": ["soneca"], "como": "rosto"},
+					"depois": 0.7,
+					"vozes": {"pt-PT": {"fala": "Vi, sim. Um pónei.", "audio": "vozes/pt-PT/10_soneca.mp3"}, "en": {"fala": "I did. A pony."}}
+				},
+				{
+					"momento": "Entra o Palito, com todo o tempo do mundo.",
+					"dura": 2.9,
+					"plano": "geral",
+					"som": {"nome": "porta", "volume": -3},
+					"actores": {"palito": {"anda": [-70], "dura": 2.7, "expressao": "gozao"}, "pingo": {"olha": "palito"}, "xico": {"olha": "palito"}, "tome": {"olha": "palito"}, "rita": {"olha": "palito"}, "calhau": {"olha": "palito"}, "regua": {"expressao": "farto", "olha": "palito", "gesto": "pose"}}
+				},
+				{
+					"personagem": "palito",
+					"expressao": "contente",
+					"plano": "frente",
+					"gesto": "bracos_no_ar",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "Cheguei primeiro!", "audio": "vozes/pt-PT/11_palito.mp3"}, "en": {"fala": "I'm first!"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "farto",
+					"plano": "frente",
+					"olha": "palito",
+					"cortes": [{"em": 0.5, "actores": {"palito": {"gesto": "repouso"}}}],
+					"vozes": {"pt-PT": {"fala": "A aula começou há quarenta minutos.", "audio": "vozes/pt-PT/12_regua.mp3"}, "en": {"fala": "Class started forty minutes ago."}}
+				},
+				{
+					"personagem": "palito",
+					"expressao": "gozao",
+					"plano": {"quem": ["palito"], "como": "perto"},
+					"olha": "camara",
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Primeiro dos atrasados.", "audio": "vozes/pt-PT/13_palito.mp3"}, "en": {"fala": "First of the late ones."}}
+				},
+				{
+					"personagem": "pingo",
+					"expressao": "triste",
+					"plano": {"quem": ["pingo"], "como": "rosto", "limpo": true},
+					"olha": "regua",
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Fui eu, mãe.", "audio": "vozes/pt-PT/14_pingo.mp3"}, "en": {"fala": "It was me, Mum."}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "espantado",
+					"plano": {"quem": ["regua"], "como": "perto"},
+					"olha": "pingo",
+					"gesto": "mao_no_peito",
+					"vozes": {"pt-PT": {"fala": "Eu não sou tua mãe!", "audio": "vozes/pt-PT/15_regua.mp3"}, "en": {"fala": "I am not your mum!"}}
+				},
+				{
+					"personagem": "palito",
+					"expressao": "farto",
+					"plano": "frente",
+					"olha": "camara",
+					"depois": 0.9,
+					"cortes": [{"em": "fim", "dura": 1.1, "plano": "turma", "som": {"nome": "risinhos", "volume": -6}, "actores": {"xico": {"expressao": "contente", "olha": "regua"}, "tome": {"expressao": "contente", "olha": "regua"}, "calhau": {"expressao": "contente", "olha": "regua"}, "rita": {"expressao": "contente", "olha": "regua"}}}],
+					"vozes": {"pt-PT": {"fala": "Pois não. É a minha.", "audio": "vozes/pt-PT/16_palito.mp3"}, "en": {"fala": "No. She's mine."}}
+				},
+				{
+					"personagem": "tome",
+					"expressao": "gozao",
+					"plano": {"quem": ["tome"], "como": "perto", "limpo": true},
+					"gesto": "apontar",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "O silêncio mediu três segundos.", "audio": "vozes/pt-PT/17_tome.mp3"}, "en": {"fala": "The silence measured three seconds."}}
+				},
+				{
+					"momento": "A professora apanha a bola.",
+					"dura": 0.9,
+					"plano": "geral",
+					"actores": {"regua": {"agarra": "bola", "expressao": "desconfiado"}}
+				},
+				{
+					"momento": "E devolve-a.",
+					"dura": 3.2,
+					"plano": "geral",
+					"actores": {"regua": {"atira": {"a": "tome", "coisa": "bola", "dura": 0.5, "arco": 80, "ao_chegar": {"som": "pinha", "actores": {"rita": {"expressao": "contente", "gesto": "bater_palmas"}, "palito": {"expressao": "espantado"}, "regua": {"expressao": "contente", "olha": "camara"}}}}}}
+				}
+			]
+		}
+	]
+}
