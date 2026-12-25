@@ -1,0 +1,8 @@
+{
+	"cores": {"aco": "#6d7a5c", "aco_escuro": "#525d44", "correia": "#4a3a2c"},
+	"frente": [
+		{"linha": [[-104, 40], [-70, -84], [0, -112], [70, -84], [104, 40]], "largura": 10, "cor": "correia"},
+		{"pontos": [[0, 190], [84, 172], [128, 110], [132, 58], [0, 58]], "espelho": true, "curva": true, "cor": "aco"},
+		{"pontos": [[-150, 70], [150, 70], [140, 44], [-140, 44]], "cor": "aco_escuro"}
+	]
+}

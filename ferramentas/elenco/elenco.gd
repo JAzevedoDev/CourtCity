@@ -11,7 +11,7 @@ var _expressao := -1
 
 func _ready() -> void:
 	var ids: Array[String] = []
-	for f in DirAccess.get_files_at("res://elenco"):
+	for f in DirAccess.get_files_at(Serie.pasta("elenco")):
 		if f.ends_with(".json"):
 			ids.append(f.get_basename())
 	for i in ids.size():

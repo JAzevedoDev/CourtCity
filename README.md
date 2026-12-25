@@ -11,15 +11,27 @@ Abre `cenarios/tribunal/tribunal.tscn` e carrega em **F6**.
 
 | Tecla | O que faz |
 |---|---|
-| 1 a 5 | Planos: geral, Graça, Artur, juiz, jornalista |
+| 1 a 5 | Todos juntos: geral, Graça, Artur, juiz, apresentadora |
+| 6 a 8 | As partes com a plateia por trás: os dois, Graça, Artur |
+| 9 | O júri |
+| 0 | O juiz na sua mesa, visto pelas partes |
+| J | A apresentadora à frente do júri |
 | ← → | Muda a expressão de quem está em plano |
 | F | Essa pessoa fala e os outros olham para ela |
+| A | A apresentadora vai de uma parte à outra, com a câmara atrás |
+| P | Toda a gente de pé, ou sentada |
 | M | O juiz bate o martelo |
 | L | Troca os letreiros entre português e inglês |
 
-`ferramentas/elenco/elenco.tscn` mostra os 14 personagens lado a lado.
+`ferramentas/elenco/elenco.tscn` mostra os personagens lado a lado.
+
+Para ver o episódio, abre `motor/episodio/episodio.tscn` e carrega em F6. O genérico está em
+`cenarios/abertura/abertura.tscn`.
 
 ## Pastas
+
+O `motor/` é independente da série e pode ir para outro projecto ([como](motor/LEIAME.md)).
+O `serie.json` diz-lhe onde está o conteúdo do CourtCity.
 
 | Pasta | Conteúdo |
 |---|---|
@@ -28,14 +40,22 @@ Abre `cenarios/tribunal/tribunal.tscn` e carrega em **F6**.
 | `motor/personagens/` | Montagem dos bonecos, gestos, piscar, olhar e falar |
 | `motor/camara/` | Planos, cortes e aproximações |
 | `motor/cenario/` | Monta um cenário a partir do seu JSON |
+| `motor/episodio/` | Passa e grava um episódio a partir do guião ([campos](motor/episodio/LEIAME.md)) |
+| `motor/exemplo/` | Um episódio mínimo num só ficheiro |
 | `elenco/` | Um JSON por personagem ([como criar um novo](elenco/LEIAME.md)) |
 | `aderecos/` | Um JSON por objecto |
 | `cenarios/` | Um cenário por pasta |
-| `ferramentas/` | Cenas de apoio |
+| `recursos/sons/` | Música, efeitos e ambientes, feitos por `ferramentas/sons/` |
+| `ferramentas/` | Cenas e scripts de apoio |
 | `series/S01/E01_…/` | Só conteúdo: guião, fonte, vozes, vídeo |
 
 **Regra:** um episódio só tem conteúdo, nunca código.
 
 ## Git LFS
 
-Vídeos e áudios vão por Git LFS. Uma vez por computador: `git lfs install`.
+Vídeos e `.wav` vão por Git LFS. Uma vez por computador: `git lfs install`. As falas (`.mp3`) e os
+sons (`.ogg`) são pequenos e vão no Git normal.
+
+As vozes que lá estão são só guias, de um sintetizador livre (Piper, voz "tugão", CC0), para
+acertar o ritmo. As definitivas entram com os mesmos nomes: ver
+`series/S01/E01_guerra_das_pinhas/vozes/pt-PT/LEIAME.md`.

@@ -1,6 +1,6 @@
 {
 	"nome": "Juiz", "papel": "está farto disto", "pele": "#e6b288", "expressao": "farto",
-	"cores": {"cabelo": "#ddd6cb", "toga": "#2b2633", "gola": "#454050", "peito": "#efeadf", "sapato": "#1f1b24"},
+	"cores": {"cabelo": "#e9e4da", "sobrancelha": "#cfc7ba", "caracol": "#f6f2ea", "sulco": "#bdb4a6", "toga": "#2b2633", "gola": "#454050", "peito": "#efeadf", "sapato": "#1f1b24"},
 	"pernas": [{"elipse": [-40, 16, 36, 17], "vezes": [[0, 0], [80, 0]], "cor": "sapato"}],
 	"corpo": [
 		{"pontos": [[0, 352], [60, 350], [120, 312], [160, 246], [178, 150], [186, 20], [0, 16]], "espelho": true, "curva": true, "cor": "toga"},
@@ -8,11 +8,33 @@
 		{"pontos": [[-28, 352], [28, 352], [38, 270], [10, 252], [0, 268], [-10, 252], [-38, 270]], "cor": "peito"}
 	],
 	"cabeca": {"y": 440,
+		"tras": [
+			{"pontos": [[0, 168], [70, 160], [124, 112], [146, 30], [150, -70], [142, -150], [96, -172], [60, -120], [0, -110]], "espelho": true, "curva": true, "cor": "sulco"}
+		],
 		"pecas": [
-			{"elipse": [-88, -2, 34, 74], "vezes": [[0, 0], [176, 0]], "cor": "cabelo"},
-			{"pontos": [[0, 112], [66, 106], [88, 50], [90, -30], [54, -92], [0, -110]], "espelho": true, "curva": true, "cor": "pele"}]},
-	"cara": {"olhos_y": 4, "sobrancelha": "cabelo", "sobrancelha_y": 50, "boca_y": -62, "nariz": [13, 13]},
+			{"pontos": [[0, 112], [66, 106], [88, 50], [90, -30], [54, -92], [0, -110]], "espelho": true, "curva": true, "cor": "pele"}],
+		"frente_z": 6,
+		"frente": [
+			{"pontos": [[0, 172], [64, 164], [112, 122], [122, 62], [100, 50], [84, 74], [44, 92], [6, 78], [0, 84]], "espelho": true, "curva": true, "cor": "cabelo"},
+			{"linha": [[0, 166], [0, 92]], "largura": 5, "cor": "sulco"},
+			{"linha": [[30, 158], [44, 104]], "largura": 5, "cor": "sulco", "z": 3},
+			{"linha": [[-30, 158], [-44, 104]], "largura": 5, "cor": "sulco", "z": 3},
+			{"linha": [[66, 148], [86, 88]], "largura": 5, "cor": "sulco", "z": 3},
+			{"linha": [[-66, 148], [-86, 88]], "largura": 5, "cor": "sulco", "z": 3},
+			{"elipse": [-114, 52, 37, 25], "lados": 12, "vezes": [[0, 0], [-6, -44], [-8, -88], [-4, -132], [4, -174], [228, 0], [234, -44], [236, -88], [232, -132], [224, -174]], "cor": "caracol", "z": 9},
+			{"anel": [-114, 52, 20, 13, 5], "lados": 12, "vezes": [[0, 0], [-6, -44], [-8, -88], [-4, -132], [4, -174], [228, 0], [234, -44], [236, -88], [232, -132], [224, -174]], "cor": "sulco", "z": 12}
+		]},
+	"cara": {"olhos_y": 4, "sobrancelha": "sobrancelha", "sobrancelha_y": 50, "boca_y": -62, "nariz": [13, 13]},
 	"bracos": {"ombro": [116, 286], "comprimento": [86, 68], "largura": 56, "cor": "toga", "segura_dir": "martelo", "angulo_dir": -8},
 	"pose": {"esq": [-26, -58], "dir": [72, 26]},
-	"gestos": {"martelo_alto": {"dir": [84, 92]}, "martelo_bate": {"dir": [92, -30]}}
+	"gestos": {"martelo_alto": {"dir": [84, 92]}, "martelo_bate": {"dir": [92, -30]}},
+	"accoes": {"martelo": [
+		{"gesto": "martelo_alto", "dura": 0.33},
+		{"gesto": "martelo_bate", "dura": 0.08},
+		{"som": "martelo", "abana": 0.05, "dura": 0.12},
+		{"gesto": "martelo_alto", "dura": 0.12},
+		{"gesto": "martelo_bate", "dura": 0.08},
+		{"som": "martelo", "abana": 0.05, "dura": 0.42},
+		{"gesto": "pose"}
+	]}
 }

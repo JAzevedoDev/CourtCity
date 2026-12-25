@@ -1,6 +1,6 @@
 {
 	"nome": "Prova A: a telha partida e a pinha",
-	"textos": {"pt": {"PROVA_A": "PROVA A"}, "en": {"PROVA_A": "EXHIBIT A"}},
+	"textos": {"pt-PT": {"PROVA_A": "PROVA A"}, "en": {"PROVA_A": "EXHIBIT A"}},
 	"cores": {"mesa": "#573522", "mesa_clara": "#6b432c", "telha": "#b5532f", "pinha": "#6b4327", "escama": "#b98a4e", "papel": "#efe9d8", "letras": "#8f3a3a"},
 	"frente": [
 		{"pontos": [[-60, 110], [-44, 110], [-49, 6], [-67, 6]], "cor": "mesa"},

@@ -1,0 +1,9 @@
+{
+	"cores": {"papel": "#cdb58a", "dobra": "#b39b70", "pao": "#d59a4e"},
+	"tras": [
+		{"elipse": [-12, 34, 17, 40], "lados": 10, "rodar": 12, "cor": "pao"},
+		{"elipse": [18, 28, 17, 40], "lados": 10, "rodar": -10, "cor": "pao"},
+		{"pontos": [[-42, 14], [44, 10], [38, -92], [-36, -92]], "cor": "papel"},
+		{"pontos": [[-42, 14], [44, 10], [43, -8], [-41, -4]], "cor": "dobra"}
+	]
+}

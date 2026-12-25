@@ -1,0 +1,22 @@
+{
+	"nome": "Sr. Fernando", "papel": "veio de Setúbal ver uma máquina de lavar", "pele": "#d79c6c", "expressao": "neutro",
+	"cores": {"boina": "#3f5268", "bigode": "#b9b2a8", "camisola": "#8c3f3a", "losango": "#d8b26a", "calca": "#4a4640", "sapato": "#2c2622", "colarinho": "#e6e0d0"},
+	"pernas": [
+		{"ret": [-36, 68, 50, 106], "vezes": [[0, 0], [72, 0]], "cor": "calca"},
+		{"elipse": [-42, 18, 40, 19], "vezes": [[0, 0], [84, 0]], "cor": "sapato"}
+	],
+	"corpo": [
+		{"pontos": [[0, 334], [78, 322], [118, 240], [124, 130], [92, 104], [0, 100]], "espelho": true, "curva": true, "cor": "camisola"},
+		{"pontos": [[0, 34], [26, 0], [0, -34], [-26, 0]], "vezes": [[-62, 214], [0, 214], [62, 214]], "cor": "losango"},
+		{"pontos": [[0, 340], [44, 330], [0, 286]], "espelho": true, "cor": "colarinho"}
+	],
+	"cabeca": {"y": 424,
+		"pecas": [
+			{"elipse": [-100, 0, 17, 25], "vezes": [[0, 0], [200, 0]], "lados": 11, "cor": "pele"},
+			{"pontos": [[0, 100], [76, 94], [98, 34], [102, -44], [66, -92], [0, -106]], "espelho": true, "curva": true, "cor": "pele"}],
+		"frente": [
+			{"pontos": [[-112, 72], [-120, 110], [-70, 152], [30, 164], [118, 126], [126, 84], [60, 80], [0, 76], [-60, 78]], "curva": true, "cor": "boina"}]},
+	"cara": {"olhos_y": 16, "sobrancelha": "bigode", "sobrancelha_y": 44, "boca_y": -58, "nariz": [19, 15]},
+	"bracos": {"ombro": [92, 280], "comprimento": [88, 66], "largura": 52, "cor": "camisola", "segura_dir": "saco_pao"},
+	"pose": {"esq": [16, -114], "dir": [24, -96]}
+}

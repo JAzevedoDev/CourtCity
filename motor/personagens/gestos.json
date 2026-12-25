@@ -7,7 +7,5 @@
 	"encolher":       {"esq": [98, -30], "dir": [98, -30]},
 	"bracos_no_ar":   {"esq": [70, 110], "dir": [70, 110]},
 	"erguer_objecto": {"esq": [88, 4], "dir": [62, 24]},
-	"esconder":       {"esq": [-30, -100]},
-	"martelo_alto":   {"dir": [84, 92]},
-	"martelo_bate":   {"dir": [96, -40]}
+	"esconder":       {"esq": [-30, -100]}
 }

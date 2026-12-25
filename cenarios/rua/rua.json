@@ -1,0 +1,117 @@
+{
+	"nome": "Rua",
+	"_ajuda": "Directos da rua. Medidas como no tribunal. O pombo e a roda são grupos que o guião move com \"mover\".",
+	"textos": {"pt-PT": {"CAFE": "CAFÉ CENTRAL", "TALHO": "TALHO", "TRIBUNAL": "TRIBUNAL"}, "en": {"CAFE": "CENTRAL CAFÉ", "TALHO": "BUTCHER", "TRIBUNAL": "COURTHOUSE"}},
+	"cores": {"ceu": "#a9c4c9", "nuvem": "#eef0ea", "amarelo": "#d6b777", "rosa": "#c08e80", "azul": "#8fa5ae", "creme": "#e6dcc4", "telhado": "#a14e33", "janela": "#5e7580", "porta": "#6b4630", "toldo": "#b5452f", "toldo_claro": "#efe6d2", "letras": "#2b2130", "passeio": "#b9b0a0", "passeio_escuro": "#9a9183", "estrada": "#6f6c70", "poste": "#4d5358", "luz": "#f0dfa0", "pombo": "#8d93a0", "pombo_escuro": "#666c7a", "bico": "#d99a3a", "pneu": "#2b2a30", "raio": "#b9bcc0", "carro": "#4f8a7c", "carro_escuro": "#3d6c61", "roupa": "#dfe5e6", "roupa_azul": "#6f8fae", "pedra": "#ddd3bd", "pedra_escura": "#b9ad94", "sombra": "#5d5348", "latao": "#ab8d42", "relva": "#6f8a55"},
+	"chao": "#b9b0a0",
+	"planos": {
+		"geral":     {"lado": "rua", "centro": [0, 390], "altura": 900},
+		"rua":       {"centro": [30, 385], "altura": 800},
+		"rua_perto": {"centro": [40, 415], "altura": 600},
+		"poste":     {"centro": [330, 380], "altura": 500},
+		"fachada":   {"lado": "fachada", "centro": [0, 400], "altura": 860}
+	},
+	"grupos": [
+		{"nome": "Ceu", "lado": "todos", "z": -4.0, "pecas": [
+			{"ret": [0, 600, 2800, 1300], "tremor": 0, "cor": "ceu"},
+			{"pontos": [[200, 800], [250, 850], [330, 838], [390, 866], [460, 826], [440, 796]], "curva": true, "cor": "nuvem"}
+		]},
+		{"nome": "Predios", "z": -3.4, "pecas": [
+			{"ret": [-900, 400, 520, 760], "cor": "azul"},
+			{"ret": [-430, 370, 440, 700], "cor": "amarelo", "z": 3},
+			{"ret": [20, 420, 470, 800], "cor": "rosa", "z": 0},
+			{"ret": [470, 360, 440, 680], "cor": "creme", "z": 3},
+			{"ret": [940, 410, 510, 780], "cor": "azul", "z": 0},
+			{"ret": [-430, 728, 470, 34], "cor": "telhado", "z": 8},
+			{"ret": [470, 708, 470, 34], "cor": "telhado", "z": 8},
+			{"ret": [-530, 590, 76, 112], "vezes": [[0, 0], [200, 0], [450, 40], [650, 40], [910, -10], [1090, -10], [-330, 20], [-470, 20], [1380, 20]], "cor": "toldo_claro", "z": 9},
+			{"ret": [-530, 590, 56, 92], "vezes": [[0, 0], [200, 0], [450, 40], [650, 40], [910, -10], [1090, -10], [-330, 20], [-470, 20], [1380, 20]], "cor": "janela", "z": 12},
+			{"linha": [[-80, 470], [120, 462]], "largura": 4, "cor": "letras", "z": 14},
+			{"ret": [-46, 436, 44, 60], "vezes": [[0, 0], [104, -2]], "cor": "roupa", "z": 16},
+			{"ret": [6, 440, 40, 50], "cor": "roupa_azul", "z": 16}
+		]},
+		{"nome": "Lojas", "z": -3.2, "pecas": [
+			{"ret": [-430, 210, 330, 250], "cor": "porta"},
+			{"ret": [-480, 220, 180, 170], "cor": "janela"},
+			{"ret": [-330, 190, 76, 210], "cor": "creme"},
+			{"pontos": [[-606, 384], [-254, 384], [-234, 316], [-626, 316]], "cor": "toldo", "z": 20},
+			{"pontos": [[-560, 384], [-516, 384], [-510, 316], [-562, 316]], "vezes": [[0, 0], [88, 0], [176, 0], [264, 0]], "cor": "toldo_claro", "z": 23},
+			{"ret": [-430, 420, 330, 48], "cor": "creme", "z": 10},
+			{"texto": "CAFE", "em": [-430, 420], "tamanho": 28, "cor": "letras", "z": 13},
+			{"ret": [480, 200, 300, 240], "cor": "porta", "z": 0},
+			{"ret": [520, 210, 180, 160], "cor": "janela", "z": 3},
+			{"ret": [480, 362, 300, 52], "cor": "toldo", "z": 6},
+			{"texto": "TALHO", "em": [480, 362], "tamanho": 30, "cor": "toldo_claro", "z": 9},
+			{"ret": [20, 190, 110, 230], "cor": "porta", "z": 0}
+		]},
+		{"nome": "Estrada", "z": -2.6, "pecas": [
+			{"ret": [0, 30, 3000, 60], "tremor": 0, "cor": "estrada"}
+		]},
+		{"nome": "Carro", "z": -2.4, "pivo": [0, 40], "pecas": [
+			{"pontos": [[-190, 20], [-196, 84], [-120, 96], [-74, 158], [70, 158], [120, 98], [190, 86], [196, 20]], "cor": "carro"},
+			{"pontos": [[-98, 98], [-62, 144], [-8, 144], [-8, 98]], "cor": "janela"},
+			{"pontos": [[8, 98], [8, 144], [60, 144], [98, 98]], "cor": "janela", "z": 3},
+			{"elipse": [-112, 18, 34, 34], "lados": 14, "vezes": [[0, 0], [226, 0]], "cor": "pneu"},
+			{"elipse": [-112, 18, 15, 15], "lados": 10, "vezes": [[0, 0], [226, 0]], "cor": "raio"},
+			{"ret": [-202, 26, 30, 12], "cor": "poste", "z": -2},
+			{"efeito": "fumo", "em": [-216, 24], "tamanho": [190, 260], "cor": "#d9d5cf", "z": -1}
+		]},
+		{"nome": "Passeio", "lado": "todos", "z": -1.9, "pecas": [
+			{"ret": [0, 14, 3000, 34], "tremor": 0, "cor": "passeio_escuro"}
+		]},
+		{"nome": "Tribunal", "lado": "fachada", "z": -3.2, "pecas": [
+			{"pontos": [[-1400, 0], [-1400, 210], [-1000, 250], [-640, 200], [640, 200], [1000, 250], [1400, 210], [1400, 0]], "cor": "relva"},
+			{"ret": [0, 330, 1080, 480], "cor": "pedra_escura"},
+			{"ret": [0, 290, 170, 330], "cor": "porta", "z": 6},
+			{"linha": [[0, 130], [0, 450]], "largura": 5, "cor": "sombra", "z": 9},
+			{"ret": [-330, 330, 90, 170], "vezes": [[0, 0], [660, 0]], "cor": "janela", "z": 6},
+			{"ret": [-460, 330, 62, 430], "vezes": [[0, 0], [230, 0], [690, 0], [920, 0]], "cor": "pedra", "z": 28},
+			{"ret": [-460, 552, 92, 26], "vezes": [[0, 0], [230, 0], [690, 0], [920, 0]], "cor": "pedra", "z": 32},
+			{"ret": [0, 594, 1160, 72], "cor": "pedra", "z": 36},
+			{"texto": "TRIBUNAL", "em": [0, 594], "tamanho": 44, "cor": "letras", "z": 40},
+			{"pontos": [[-610, 632], [610, 632], [0, 800]], "cor": "pedra", "z": 34},
+			{"pontos": [[-490, 648], [490, 648], [0, 778]], "cor": "pedra_escura", "z": 37},
+			{"linha": [[-90, 716], [90, 716]], "largura": 10, "cor": "latao", "z": 42},
+			{"ret": [0, 700, 10, 70], "cor": "latao", "z": 42},
+			{"pontos": [[-116, 690], [-64, 690], [-78, 672], [-102, 672]], "vezes": [[0, 0], [180, 0]], "cor": "latao", "z": 42},
+			{"ret": [0, 100, 1200, 34], "cor": "pedra", "z": 44},
+			{"ret": [0, 68, 1300, 34], "cor": "pedra_escura", "z": 54},
+			{"ret": [0, 36, 1400, 34], "cor": "pedra", "z": 64}
+		]},
+		{"nome": "CarroDaFachada", "lado": "fachada", "z": -0.6, "pivo": [0, 40], "pecas": [
+			{"pontos": [[-190, 20], [-196, 84], [-120, 96], [-74, 158], [70, 158], [120, 98], [190, 86], [196, 20]], "cor": "toldo"},
+			{"pontos": [[-98, 98], [-62, 144], [-8, 144], [-8, 98]], "cor": "janela"},
+			{"pontos": [[8, 98], [8, 144], [60, 144], [98, 98]], "cor": "janela", "z": 3},
+			{"elipse": [-112, 18, 34, 34], "lados": 14, "vezes": [[0, 0], [226, 0]], "cor": "pneu"},
+			{"elipse": [-112, 18, 15, 15], "lados": 10, "vezes": [[0, 0], [226, 0]], "cor": "raio"},
+			{"ret": [-202, 26, 30, 12], "cor": "poste", "z": -2},
+			{"efeito": "fumo", "em": [-216, 24], "tamanho": [190, 260], "cor": "#d9d5cf", "z": -1}
+		]},
+		{"nome": "Poste", "z": -1.1, "pecas": [
+			{"ret": [430, 400, 26, 820], "cor": "poste"},
+			{"ret": [430, 24, 60, 48], "cor": "poste"},
+			{"linha": [[430, 790], [430, 812], [340, 812]], "largura": 18, "cor": "poste"},
+			{"pontos": [[300, 806], [380, 806], [364, 770], [316, 770]], "cor": "luz"}
+		]},
+		{"nome": "Pombo", "z": -1.0, "pivo": [512, 30], "pecas": [
+			{"linha": [[-6, 0], [-6, -22]], "largura": 5, "vezes": [[0, 0], [14, 0]], "cor": "bico"},
+			{"pontos": [[-62, 14], [-20, -8], [24, -4], [40, 26], [34, 50], [4, 36], [-30, 28]], "curva": true, "cor": "pombo"},
+			{"pontos": [[-54, 18], [-10, 2], [14, 10], [0, 30], [-30, 28]], "cor": "pombo_escuro"},
+			{"elipse": [38, 56, 19, 19], "lados": 12, "cor": "pombo_escuro"},
+			{"pontos": [[54, 60], [74, 54], [54, 50]], "cor": "bico"},
+			{"elipse": [42, 60, 5, 5], "lados": 8, "cor": "toldo_claro"}
+		]},
+		{"nome": "Roda", "z": -0.8, "pivo": [420, 54], "pecas": [
+			{"anel": [0, 0, 52, 52, 9], "cor": "pneu"},
+			{"linha": [[-44, 0], [44, 0]], "largura": 4, "cor": "raio"},
+			{"linha": [[0, -44], [0, 44]], "largura": 4, "cor": "raio"}
+		]}
+	],
+	"actores": [
+		{"id": "reporter", "marcas": {"rua": {"em": [-300, 0], "z": 0}}},
+		{"id": "alzira", "marcas": {"rua": {"em": [-40, 0], "z": 0}}},
+		{"id": "fernando", "marcas": {"rua": {"em": [-30, 0], "z": 0}}},
+		{"id": "ciclista", "marcas": {"rua": {"em": [-1300, 6], "z": -1.3, "escala": 0.86}}},
+		{"id": "pinheiro", "marcas": {"rua": {"em": [1300, 6], "z": -1.3, "escala": 1.0}, "fachada": {"em": [1300, 30], "z": -1.6, "escala": 0.62}}}
+	]
+}

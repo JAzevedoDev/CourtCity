@@ -1,0 +1,24 @@
+{
+	"nome": "Dona Alzira", "papel": "ia só comprar pão", "pele": "#e8b48c", "expressao": "neutro",
+	"cores": {"cabelo": "#8a6fa0", "cabelo_claro": "#a48bb8", "casaco": "#7d9a72", "gola": "#5f7a57", "saia": "#5a5160", "botao": "#e9dfc6", "sapato": "#3a3036"},
+	"pernas": [
+		{"ret": [-28, 60, 28, 80], "vezes": [[0, 0], [56, 0]], "cor": "pele"},
+		{"elipse": [-31, 16, 30, 17], "vezes": [[0, 0], [62, 0]], "cor": "sapato"}
+	],
+	"corpo": [
+		{"pontos": [[0, 160], [92, 150], [100, 80], [0, 74]], "espelho": true, "cor": "saia"},
+		{"pontos": [[0, 312], [66, 304], [102, 236], [112, 130], [0, 122]], "espelho": true, "curva": true, "cor": "casaco"},
+		{"pontos": [[0, 318], [50, 312], [38, 270], [0, 250]], "espelho": true, "cor": "gola"},
+		{"elipse": [0, 230, 9, 9], "lados": 8, "vezes": [[0, 0], [0, -40], [0, -80]], "cor": "botao"}
+	],
+	"cabeca": {"y": 400,
+		"tras": [{"elipse": [0, 40, 128, 112], "lados": 14, "cor": "cabelo"}],
+		"pecas": [{"pontos": [[0, 96], [70, 88], [96, 30], [98, -32], [60, -84], [0, -96]], "espelho": true, "curva": true, "cor": "pele"}],
+		"frente": [
+			{"elipse": [-74, 92, 42, 36], "lados": 10, "cor": "cabelo_claro"},
+			{"elipse": [76, 90, 42, 36], "lados": 10, "cor": "cabelo_claro", "z": 0},
+			{"elipse": [0, 112, 58, 40], "lados": 11, "cor": "cabelo"}]},
+	"cara": {"olhos_y": 14, "sobrancelha": "cabelo", "sobrancelha_y": 46, "boca_y": -52, "nariz": [15, 13]},
+	"bracos": {"ombro": [80, 270], "comprimento": [84, 64], "largura": 48, "cor": "casaco", "segura_esq": "mala"},
+	"pose": {"esq": [30, -84], "dir": [16, -112]}
+}
