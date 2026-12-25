@@ -1,0 +1,340 @@
+class_name Episodio
+extends Node
+## Passa um episódio do princípio ao fim a partir do guião: genérico, falas, momentos e fecho.
+##
+## Gravar em vídeo:
+##   godot --path . --write-movie saida.avi --fixed-fps 24 motor/episodio/episodio.tscn
+## Outra língua ou episódio: acrescentar  -- lingua=en pasta=res://series/...
+## Só uma parte: -- partes=entrevistas,juri
+## Ver motor/episodio/LEIAME.md para os campos do guião.
+
+const CENARIO := preload("../cenario/cenario.tscn")
+const ZANGADAS := ["zangado", "berros"]
+## Quanto dura a voz de quem é interrompido depois de o outro começar.
+const ATROPELO := 0.22
+
+## Pasta com o guiao.json. Vazio: a que estiver em "episodio" no serie.json.
+@export_dir var pasta := ""
+## Muda tudo de uma vez: falas, áudios, legendas e letreiros. Vazio: a do serie.json.
+@export var lingua := ""
+@export var legendas := true
+@export var com_generico := true
+## Nomes de partes do guião, separados por vírgulas. Vazio: todas.
+@export var partes := ""
+
+var cenario: Cenario
+
+var _cenarios := {}
+## O que acontece quando cada actor acabar de andar.
+var _ao_chegar := {}
+var _vozes := {}
+## O boneco que está a mexer a boca com cada voz. Pode ter ficado noutro cenário.
+var _quem_fala := {}
+var _ultimo := ""
+
+@onready var _som: SomDeSala = $Som
+@onready var _ecra: EcraDoEpisodio = $Ecra
+@onready var _transicoes: Transicoes = $Transicoes
+
+
+func _ready() -> void:
+	for arg in OS.get_cmdline_user_args():
+		if arg.begins_with("pasta="):
+			pasta = arg.trim_prefix("pasta=")
+		elif arg.begins_with("lingua="):
+			lingua = arg.trim_prefix("lingua=")
+		elif arg.begins_with("partes="):
+			partes = arg.trim_prefix("partes=")
+		elif arg == "sem_generico":
+			com_generico = false
+	if pasta == "":
+		pasta = Serie.caminho(str(Serie.dado("episodio", "")))
+	Serie.usar(pasta)
+	if lingua == "":
+		lingua = str(Serie.dado("lingua", "pt-PT"))
+	_ecra.legendas = legendas
+	_preparar_som()
+	var guiao := Recorte.ler_json(pasta.path_join("guiao.json"))
+	Serie.embutir(guiao)
+	if guiao.is_empty() or not Verificador.new().aprovar(guiao, lingua, pasta):
+		if OS.has_feature("movie"):
+			get_tree().quit(1)
+		return
+	if com_generico:
+		await _generico("generico")
+	await _passar_guiao(guiao)
+	if com_generico:
+		_ecra.creditos(_na_lingua(guiao.get("creditos", {}), []))
+		await _generico("fecho")
+	if OS.has_feature("movie"):
+		# Liberta os sons antes de fechar.
+		_som.free()
+		await get_tree().process_frame
+		get_tree().quit()
+
+
+## A cena vem do serie.json. Tem de ter o sinal "terminou"; "lingua" e "comecar_em" são opcionais.
+func _generico(qual: String) -> void:
+	var d: Dictionary = Serie.dado(qual, {})
+	if d.is_empty():
+		return
+	var cena: Node = load(Serie.caminho(d.cena)).instantiate()
+	for campo: String in ["lingua", "comecar_em"]:
+		if campo in cena:
+			cena.set(campo, lingua if campo == "lingua" else d.get(campo, 0.0))
+	add_child(cena)
+	await cena.terminou
+	cena.queue_free()
+
+
+func _passar_guiao(guiao: Dictionary) -> void:
+	var fila: Array = []
+	for parte: Dictionary in guiao.partes:
+		if partes == "" or parte.nome in partes.split(","):
+			for f: Dictionary in parte.falas:
+				f["_cenario"] = parte.get("cenario", guiao.cenario)
+				fila.append(f)
+	for i in fila.size():
+		# Uma fala com "entra" negativo começa antes de a anterior acabar.
+		var seguinte: Dictionary = fila[i + 1] if i + 1 < fila.size() else {}
+		await _passar(fila[i], minf(float(seguinte.get("entra", 0.0)), 0.0))
+	_som.calar_tudo()
+	_ecra.tirar_cartao()
+	_ecra.tirar_oraculo()
+	_ecra.marca("")
+	for c: Cenario in _cenarios.values():
+		c.free()
+	_cenarios.clear()
+	cenario = null
+
+
+## Cada parte pode ter o seu cenário. O que sai de cena fica guardado tal como estava.
+func _abrir_cenario(nome: String) -> void:
+	if _cenarios.has(nome) and _cenarios[nome] == cenario:
+		return
+	if cenario:
+		remove_child(cenario)
+	if not _cenarios.has(nome):
+		# Um cenário só precisa do JSON. Se tiver cena própria, com luz ou código seus, usa-se essa.
+		var cena := Serie.ficheiro("cenarios", nome).get_basename() + ".tscn"
+		var c: Cenario = (load(cena) if ResourceLoader.exists(cena) else CENARIO).instantiate()
+		if not ResourceLoader.exists(cena):
+			c.nome_na_serie = nome
+		c.lingua = lingua
+		if "ensaio" in c:
+			c.ensaio = false
+		c.pediu_som.connect(func(som: String) -> void: _som.tocar(som))
+		c.chegou.connect(_chegou)
+		_cenarios[nome] = c
+	cenario = _cenarios[nome]
+	add_child(cenario)
+	cenario.camara.make_current()
+
+
+# --- Uma fala ou um momento sem falas ---------------------------------------
+
+func _passar(f: Dictionary, avanco: float) -> void:
+	_ecra.tirar_cartao()
+	await _encenar(f, f._cenario)
+	await _esperar(f.get("antes", 0.0))
+	var dura := float(f.get("dura", 0.0))
+	if f.has("personagem"):
+		dura = _dizer(f)
+	if f.has("zoom"):
+		cenario.camara.aproximar(f.zoom, dura)
+
+	var passou := 0.0
+	var no_fim: Array = []
+	for c: Dictionary in f.get("cortes", []):
+		if c.em is String:
+			no_fim.append(c)
+			continue
+		var em := float(c.em) * dura
+		if em > dura + avanco:
+			break
+		await _esperar(em - passou)
+		passou = maxf(em, passou)
+		_encenar(c)
+	if avanco < 0.0:
+		await _esperar(maxf(dura - passou + avanco, 0.1))
+		return
+	await _esperar(dura - passou + (0.12 if f.has("personagem") else 0.0))
+	for c: Dictionary in no_fim:
+		_encenar(c)
+		await _esperar(c.get("dura", 0.8))
+	await _esperar(f.get("depois", 0.15 if f.has("personagem") else 0.0))
+
+
+## Começa a fala e diz quanto dura. Não espera por ela, para as falas se poderem sobrepor.
+func _dizer(f: Dictionary) -> float:
+	var id: String = f.personagem
+	if f.get("interrompe", false) and _ultimo != id:
+		_calar(_ultimo, ATROPELO)
+	_calar(id)
+	# Quem não está neste cenário só se ouve, como a voz do estúdio num directo.
+	var quem: Personagem = null if f.get("voz_off", false) else cenario.actores.get(id)
+	if quem:
+		if f.has("expressao"):
+			quem.mostrar(f.expressao)
+		if f.has("gesto"):
+			quem.gesto(f.gesto)
+		_olhares(quem, str(f.get("olha", "camara")))
+
+	var dito: Dictionary = f.vozes[lingua]
+	var caminho := pasta.path_join(str(dito.get("audio", "")))
+	var voz: VozDoBoneco
+	var leitor := AudioStreamPlayer.new()
+	leitor.bus = "Vozes"
+	add_child(leitor)
+	if dito.has("audio") and ResourceLoader.exists(caminho):
+		leitor.stream = load(caminho)
+		voz = VozDoBoneco.de_audio(leitor.stream, dito.fala)
+		leitor.volume_db = float(f.get("volume", 0.0))
+		leitor.play(voz.inicio)
+	else:
+		voz = VozDoBoneco.de_texto(dito.fala)
+	if quem:
+		quem.falar_bocas(voz.bocas, quem.expressao in ZANGADAS)
+	_ecra.legenda(id, dito.fala, voz.duracao)
+	_vozes[id] = leitor
+	_quem_fala[id] = quem
+	_ultimo = id
+	_acabar(id, leitor, voz.duracao)
+	return voz.duracao
+
+
+func _acabar(id: String, leitor: AudioStreamPlayer, dura: float) -> void:
+	await _esperar(dura + 0.1)
+	if is_instance_valid(leitor) and _vozes.get(id) == leitor:
+		_calar(id)
+
+
+func _calar(id: String, daqui_a := 0.0) -> void:
+	if not _vozes.has(id):
+		return
+	var leitor: AudioStreamPlayer = _vozes[id]
+	if daqui_a > 0.0:
+		await _esperar(daqui_a)
+		if _vozes.get(id) != leitor:
+			return
+	_vozes.erase(id)
+	_ecra.tirar_legenda(id)
+	if is_instance_valid(_quem_fala.get(id)):
+		_quem_fala[id].calar()
+	_quem_fala.erase(id)
+	var t := create_tween()
+	t.tween_property(leitor, "volume_db", -40.0, 0.08)
+	t.tween_callback(leitor.queue_free)
+
+
+## Tudo o que pode acontecer numa fala, num momento ou num corte a meio deles.
+func _encenar(d: Dictionary, onde := "") -> void:
+	if d.has("transicao"):
+		# A fotografia da imagem antiga leva-se sem letras, senão a legenda ficava lá dentro.
+		_ecra.hide()
+		await _transicoes.comecar(d.transicao)
+		_ecra.show()
+	if d.has("cenario") or onde != "":
+		_abrir_cenario(d.get("cenario", onde))
+	# Uma fala nova sem "filtro" volta ao aspecto normal; um corte a meio mantém o que está.
+	if d.has("filtro") or onde != "":
+		_transicoes.filtrar(d.get("filtro", ""))
+	# Os lugares vêm antes do corte, para ninguém saltar à vista.
+	var actores: Dictionary = d.get("actores", {})
+	for id: String in actores:
+		if actores[id].has("em"):
+			for lado: String in actores[id].em:
+				cenario.por_em(id, lado, actores[id].em[lado])
+	if d.has("plano"):
+		cenario.cortar(d.plano)
+	for id: String in actores:
+		_dirigir(cenario.actores[id], actores[id])
+	if d.has("levantar"):
+		cenario.levantar(d.levantar)
+	if d.has("agitacao"):
+		cenario.agitacao = float(d.agitacao)
+	if d.has("mover"):
+		for m: Dictionary in (d.mover if d.mover is Array else [d.mover]):
+			cenario.mover(m)
+	if d.has("ambiente"):
+		_som.ambiente(d.ambiente)
+	if d.has("som"):
+		for s: Variant in (d.som if d.som is Array else [d.som]):
+			if s is Dictionary:
+				_som.tocar(s.nome, float(s.get("volume", 0.0)))
+			else:
+				_som.tocar(s)
+	if d.has("oraculo"):
+		var o: Array = _na_lingua(d.oraculo, ["", ""])
+		_ecra.oraculo(o[0], o[1])
+	if d.has("marca"):
+		_ecra.marca(str(_na_lingua(d.marca, "")) if d.marca else "")
+	if d.has("cartao"):
+		var o: Array = _na_lingua(d.cartao, ["", ""])
+		_ecra.cartao(o[0], o[1])
+
+
+func _dirigir(p: Personagem, d: Dictionary) -> void:
+	if d.has("expressao"):
+		p.mostrar(d.expressao)
+	if d.has("gesto"):
+		if d.gesto == "pose":
+			p.pose_inicial()
+		else:
+			p.gesto(d.gesto)
+	if d.has("vira"):
+		cenario.virar(p.id, d.vira)
+	if d.has("tomba"):
+		p.tombar(float(d.tomba))
+	if d.has("usa"):
+		p.usar(d.usa if d.usa else "")
+	if d.has("accao"):
+		p.accao(d.accao)
+	if d.has("acena"):
+		p.acenar(d.acena)
+	if d.has("olha"):
+		p.olhar_para(cenario.actores.get(d.olha))
+	if d.has("cochicha"):
+		p.cochichar(cenario.actores[d.cochicha])
+	if d.has("anda"):
+		_ao_chegar[p.id] = d.get("ao_chegar", {})
+		cenario.andar(p.id, d.anda, float(d.get("dura", 2.0)))
+	if d.has("de_pe"):
+		cenario.levantar(d.de_pe, [p.id])
+
+
+func _chegou(id: String) -> void:
+	var d: Dictionary = _ao_chegar.get(id, {})
+	_ao_chegar.erase(id)
+	_encenar(d)
+
+
+## Todos olham para quem fala. Quem fala olha para o alvo; "camara" é olhar em frente.
+func _olhares(quem: Personagem, alvo: String) -> void:
+	for id: String in cenario.actores:
+		if cenario.actores[id] != quem:
+			cenario.actores[id].olhar_para(quem)
+	quem.olhar_para(cenario.actores.get(alvo))
+
+
+func _na_lingua(textos: Dictionary, omissao: Variant) -> Variant:
+	var t: Variant = Recorte.da_lingua(textos, lingua)
+	return t if t != null else omissao
+
+
+func _esperar(s: float) -> void:
+	if s > 0.0:
+		await get_tree().create_timer(s).timeout
+
+
+## As vozes sobem um pouco e um limitador evita que distorçam.
+func _preparar_som() -> void:
+	if AudioServer.get_bus_index("Vozes") >= 0:
+		return
+	AudioServer.add_bus()
+	var i := AudioServer.bus_count - 1
+	AudioServer.set_bus_name(i, "Vozes")
+	AudioServer.set_bus_volume_db(i, 6.0)
+	var limite := AudioEffectHardLimiter.new()
+	limite.ceiling_db = -1.0
+	AudioServer.add_bus_effect(0, limite)

@@ -1,0 +1,11 @@
+{
+	"nome": "CourtCity",
+	"lingua": "pt-PT",
+	"episodio": "series/S01/E01_guerra_das_pinhas",
+	"elenco": "elenco",
+	"aderecos": "aderecos",
+	"cenarios": "cenarios",
+	"sons": "recursos/sons",
+	"generico": {"cena": "cenarios/abertura/abertura.tscn"},
+	"fecho": {"cena": "cenarios/abertura/abertura.tscn", "comecar_em": 5.9}
+}

@@ -1,25 +1,42 @@
 {
 	"nome": "Sala de audiências",
-	"_ajuda": "Medidas do plano geral (1600 x 900): x = 0 ao centro, y = 0 na linha dos pés. z em metros, negativo para o fundo.",
-	"textos": {"pt": {"SILENCIO": "SILÊNCIO"}, "en": {"SILENCIO": "SILENCE"}},
-	"cores": {"parede": "#9dafa2", "madeira": "#6b4630", "madeira_escura": "#4d3021", "madeira_media": "#5d3b28", "frincha": "#39241a", "veludo": "#7f3230", "creme": "#ddd0b4", "relogio": "#f2ecdc", "tinta": "#241d33", "ceu": "#a9c4c9", "monte": "#6d8262", "pinheiro": "#35573c", "pinheiro_escuro": "#2a4731", "tronco": "#5a3a28", "pinha": "#8a5330", "latao": "#ab8d42", "letras": "#2b2130"},
+	"_ajuda": "Medidas do plano geral (1600 x 900): x = 0 ao centro, y = 0 na linha dos pés. z em metros, negativo para o fundo. Lados: juiz (todos juntos), plateia (as partes com a plateia atrás), juri, mesa (o juiz visto pelas partes). Quem tem \"senta\" está sentado na marca; \"figurante\": false não se levanta com os outros.",
+	"textos": {"pt-PT": {"SILENCIO": "SILÊNCIO", "SAIDA": "SAÍDA"}, "en": {"SILENCIO": "SILENCE", "SAIDA": "EXIT"}},
+	"cores": {"parede": "#9dafa2", "madeira": "#6b4630", "madeira_escura": "#4d3021", "madeira_media": "#5d3b28", "frincha": "#39241a", "veludo": "#7f3230", "creme": "#ddd0b4", "relogio": "#f2ecdc", "tinta": "#241d33", "ceu": "#a9c4c9", "monte": "#6d8262", "pinheiro": "#35573c", "pinheiro_escuro": "#2a4731", "tronco": "#5a3a28", "pinha": "#8a5330", "latao": "#ab8d42", "letras": "#2b2130", "madeira_clara": "#8a6142", "madeira_mel": "#7a5338", "porta": "#5a3a2a", "verde": "#3f6b4f"},
 	"chao": "#b0906a",
 	"planos": {
-		"geral":      {"centro": [0, 390],    "altura": 900},
+		"geral":      {"lado": "juiz", "centro": [0, 390],    "altura": 900},
 		"graca":      {"centro": [-176, 382], "altura": 500},
 		"artur":      {"centro": [326, 483],  "altura": 484},
 		"juiz":       {"centro": [57, 568],   "altura": 485},
-		"jornalista": {"centro": [-490, 450], "altura": 460}
+		"apresentadora": {"centro": [-490, 450], "altura": 460},
+		"partes":         {"lado": "plateia", "centro": [0, 390],    "altura": 900},
+		"graca_plateia":  {"lado": "plateia", "centro": [-330, 420], "altura": 500, "angulo": 7, "desfoque": true},
+		"artur_plateia":  {"lado": "plateia", "centro": [320, 460],  "altura": 520, "angulo": -7, "desfoque": true},
+		"juri":            {"lado": "juri", "centro": [0, 385], "altura": 830},
+		"apresentadora_juri": {"lado": "juri", "centro": [0, 420], "altura": 560, "desfoque": true},
+		"juiz_mesa":       {"lado": "mesa", "centro": [52, 400], "altura": 820},
+		"juiz_perto":      {"lado": "mesa", "centro": [60, 575], "altura": 470},
+		"plateia_perto":   {"lado": "plateia", "centro": [-15, 470], "altura": 350, "sem": ["apresentadora", "graca", "artur"]},
+		"juiz_entra":      {"lado": "mesa", "centro": [300, 430], "altura": 760, "seguir": "juiz", "limites": [52, 420]},
+		"entrevista_graca": {"lado": "plateia", "centro": [-290, 420], "altura": 560, "desfoque": true},
+		"entrevista_artur": {"lado": "plateia", "centro": [295, 430], "altura": 580, "desfoque": true},
+		"travessia":       {"lado": "plateia", "centro": [0, 425], "altura": 570, "seguir": "apresentadora", "limites": [-290, 295], "desfoque": true},
+		"juri_segue":      {"lado": "juri", "centro": [0, 425], "altura": 590, "seguir": "apresentadora", "limites": [-600, 600], "desfoque": false},
+		"juri_esquerda":   {"lado": "juri", "centro": [-620, 425], "altura": 540},
+		"juri_meio":       {"lado": "juri", "centro": [-170, 430], "altura": 520},
+		"juri_direita":    {"lado": "juri", "centro": [175, 430], "altura": 520},
+		"juri_ponta":      {"lado": "juri", "centro": [620, 425], "altura": 540}
 	},
 	"grupos": [
-		{"nome": "Parede", "z": -3.4, "pecas": [
+		{"nome": "Parede", "lado": "todos", "z": -3.4, "pecas": [
 			{"ret": [0, 700, 2600, 1100], "tremor": 0, "cor": "parede"},
 			{"ret": [0, 225, 2600, 260], "tremor": 0, "cor": "frincha"},
 			{"ret": [-1159, 225, 85, 230], "tremor": 0.6, "cor": "madeira", "vezes": [[0, 0], [87, 0], [174, 0], [261, 0], [348, 0], [435, 0], [522, 0], [609, 0], [696, 0], [783, 0], [870, 0], [957, 0], [1044, 0], [1131, 0], [1218, 0], [1305, 0], [1392, 0], [1479, 0], [1566, 0], [1653, 0], [1740, 0], [1827, 0], [1914, 0], [2001, 0], [2088, 0], [2175, 0], [2262, 0], [2349, 0]]},
 			{"ret": [0, 350, 2600, 24], "tremor": 0, "cor": "madeira_media"},
 			{"ret": [0, 98, 2600, 66], "tremor": 0, "cor": "madeira_media"}
 		]},
-		{"nome": "Janela", "z": -3.3, "pecas": [
+		{"nome": "Janela", "lado": ["juiz", "mesa"], "z": -3.3, "pecas": [
 			{"ret": [583, 580, 252, 296], "cor": "ceu"},
 			{"pontos": [[458, 500], [520, 540], [600, 510], [708, 530], [708, 434], [458, 434]], "cor": "monte"},
 			{"ret": [632, 450, 44, 40], "cor": "tronco"},
@@ -35,18 +52,18 @@
 			{"ret": [581, 580, 17, 310], "cor": "creme", "z": 25},
 			{"ret": [583, 402, 338, 20], "cor": "creme", "z": 30}
 		]},
-		{"nome": "Relogio", "z": -3.3, "pecas": [
+		{"nome": "Relogio", "lado": ["juiz", "mesa"], "z": -3.3, "pecas": [
 			{"elipse": [-370, 635, 71, 71], "lados": 18, "cor": "madeira_media"},
 			{"elipse": [-372, 635, 60, 60], "lados": 18, "cor": "relogio"},
 			{"linha": [[-375, 636], [-375, 680]], "largura": 10, "cor": "tinta"},
 			{"linha": [[-375, 636], [-344, 618]], "largura": 10, "cor": "tinta"},
 			{"elipse": [-375, 636, 6, 6], "lados": 8, "cor": "tinta"}
 		]},
-		{"nome": "Cadeirao", "z": -3.2, "pecas": [
+		{"nome": "Cadeirao", "lado": ["juiz", "mesa"], "z": -3.2, "pecas": [
 			{"pontos": [[-102, 300], [-102, 722], [-54, 770], [146, 770], [192, 722], [192, 300]], "cor": "madeira_escura"},
 			{"pontos": [[-78, 300], [-78, 712], [-44, 748], [138, 748], [168, 712], [168, 300]], "cor": "veludo"}
 		]},
-		{"nome": "Bancada", "z": -2.1, "pecas": [
+		{"nome": "Bancada", "lado": ["juiz", "mesa"], "z": -2.1, "pecas": [
 			{"pontos": [[-186, 52], [-180, 330], [286, 330], [298, 52]], "cor": "madeira"},
 			{"ret": [-128, 192, 116, 200], "cor": "madeira_escura"},
 			{"ret": [228, 192, 130, 198], "cor": "madeira_escura", "z": 3},
@@ -57,12 +74,76 @@
 			{"ret": [35, 257, 226, 64], "cor": "latao", "z": 6},
 			{"texto": "SILENCIO", "em": [35, 257], "tamanho": 26, "cor": "letras", "z": 9}
 		]},
-		{"nome": "ProvaA", "z": -0.2, "adereco": "prova_a_pinhas"}
+		{"nome": "Estrado", "lado": "mesa", "z": -2.45, "pecas": [
+			{"ret": [0, 170, 2600, 236], "tremor": 0, "cor": "madeira"},
+			{"ret": [-1130, 172, 170, 160], "vezes": [[0, 0], [205, 0], [410, 0], [615, 0], [1230, 0], [1435, 0], [1640, 0], [1845, 0], [2050, 0], [2255, 0]], "cor": "madeira_media"},
+			{"ret": [0, 292, 2600, 22], "tremor": 0, "cor": "madeira_escura"}
+		]},
+		{"nome": "ProvaA", "lado": ["juiz", "mesa"], "z": -0.2, "adereco": "prova_a_pinhas"},
+
+		{"nome": "Porta", "lado": "plateia", "z": -3.25, "pecas": [
+			{"ret": [0, 440, 330, 640], "cor": "madeira_escura"},
+			{"ret": [-72, 430, 138, 610], "vezes": [[0, 0], [144, 0]], "cor": "porta"},
+			{"ret": [-72, 640, 92, 130], "vezes": [[0, 0], [144, 0]], "cor": "madeira_escura"},
+			{"ret": [0, 794, 150, 44], "cor": "verde"},
+			{"texto": "SAIDA", "em": [0, 794], "tamanho": 17, "cor": "creme"}
+		]},
+		{"nome": "Fila2", "lado": "plateia", "z": -2.1, "pecas": [
+			{"ret": [0, 230, 2000, 330], "tremor": 0, "cor": "madeira"},
+			{"ret": [0, 398, 2000, 24], "tremor": 0, "cor": "madeira_media"}
+		]},
+		{"nome": "Fila1", "lado": "plateia", "z": -1.0, "pecas": [
+			{"ret": [0, 130, 2000, 200], "tremor": 0, "cor": "madeira"},
+			{"ret": [-930, 132, 150, 130], "vezes": [[0, 0], [186, 0], [372, 0], [558, 0], [744, 0], [930, 0], [1116, 0], [1302, 0], [1488, 0], [1674, 0], [1860, 0]], "cor": "madeira_media"},
+			{"ret": [0, 236, 2000, 26], "tremor": 0, "cor": "madeira_escura"},
+			{"ret": [0, 38, 2000, 34], "tremor": 0, "cor": "madeira_escura", "z": 6}
+		]},
+		{"nome": "Pulpitos", "lado": "plateia", "z": 0.75, "pecas": [
+			{"pontos": [[-576, -14], [-566, 214], [-284, 214], [-274, -14]], "cor": "madeira_mel"},
+			{"pontos": [[576, -14], [566, 214], [284, 214], [274, -14]], "cor": "madeira_mel", "z": 0},
+			{"ret": [-425, 98, 210, 150], "vezes": [[0, 0], [850, 0]], "cor": "madeira", "z": 3},
+			{"ret": [-425, 98, 180, 122], "vezes": [[0, 0], [850, 0]], "cor": "madeira_clara", "z": 6},
+			{"ret": [-425, 220, 320, 28], "vezes": [[0, 0], [850, 0]], "cor": "madeira_media", "z": 6},
+			{"ret": [-425, -4, 322, 26], "vezes": [[0, 0], [850, 0]], "cor": "madeira_media", "z": 6}
+		]},
+
+		{"nome": "Balanca", "lado": "juri", "z": -3.3, "pecas": [
+			{"ret": [0, 640, 620, 330], "cor": "creme"},
+			{"ret": [0, 640, 590, 300], "cor": "relogio"},
+			{"ret": [0, 640, 14, 210], "cor": "latao"},
+			{"pontos": [[0, 566], [30, 556], [62, 532], [0, 530]], "espelho": true, "cor": "latao"},
+			{"linha": [[-150, 716], [150, 716]], "largura": 14, "cor": "latao"},
+			{"elipse": [0, 746, 16, 16], "lados": 10, "cor": "latao"},
+			{"linha": [[-190, 632], [-150, 716], [-110, 632]], "largura": 5, "vezes": [[0, 0], [300, 0]], "cor": "tinta"},
+			{"pontos": [[-206, 634], [-94, 634], [-116, 604], [-150, 594], [-184, 604]], "vezes": [[0, 0], [300, 0]], "cor": "latao"}
+		]},
+		{"nome": "CostasJuri", "lado": "juri", "z": -2.6, "pecas": [
+			{"ret": [0, 230, 1500, 330], "tremor": 0.5, "cor": "madeira"},
+			{"ret": [0, 398, 1520, 24], "tremor": 0.5, "cor": "madeira_media"}
+		]},
+		{"nome": "BancadaJuri", "lado": "juri", "z": -1.2, "pecas": [
+			{"ret": [0, 130, 1400, 220], "tremor": 0.5, "cor": "madeira_mel"},
+			{"ret": [-540, 132, 230, 140], "vezes": [[0, 0], [270, 0], [540, 0], [810, 0], [1080, 0]], "cor": "madeira"},
+			{"ret": [-540, 132, 200, 112], "vezes": [[0, 0], [270, 0], [540, 0], [810, 0], [1080, 0]], "cor": "madeira_mel"},
+			{"ret": [0, 246, 1440, 30], "tremor": 0.5, "cor": "madeira_media", "z": 8},
+			{"ret": [0, 34, 1430, 30], "tremor": 0.5, "cor": "madeira_media", "z": 8}
+		]}
 	],
 	"actores": [
-		{"id": "juiz",       "em": [0.45, 0.80, -2.75],  "escala": 1.19},
-		{"id": "jornalista", "em": [-6.10, 0, -0.77],    "escala": 1.054},
-		{"id": "graca",      "em": [-2.72, 0, 0],        "escala": 1.0, "expressao": "berros"},
-		{"id": "artur",      "em": [4.13, 0, 0.1],       "escala": 1.0}
+		{"id": "juiz", "marcas": {"juiz": {"em": [38, 130], "z": -2.75, "escala": 0.998}, "mesa": {"em": [38, 130], "z": -2.75, "escala": 0.998}}, "senta": true, "figurante": false},
+		{"id": "apresentadora", "marcas": {"juiz": {"em": [-579, 20], "z": -0.77, "escala": 1.0}, "plateia": {"em": [-700, 30], "z": -0.5, "escala": 0.93}, "juri": {"em": [0, -10], "z": 0, "escala": 1.0}}},
+		{"id": "graca", "expressao": "berros", "marcas": {"juiz": {"em": [-272, 0], "z": 0, "escala": 1.0}, "plateia": {"em": [-425, 0], "z": 0}}},
+		{"id": "artur", "marcas": {"juiz": {"em": [416, -3], "z": 0.1, "escala": 1.007}, "plateia": {"em": [425, 0], "z": 0}}},
+		{"id": "lurdes", "senta": true, "expressao": "zangado", "marcas": {"plateia": {"em": [-222, 90], "z": -1.6, "escala": 0.7}}},
+		{"id": "americo", "senta": true, "expressao": "neutro", "marcas": {"juri": {"em": [285, 90], "z": -1.9, "escala": 0.86}}},
+		{"id": "sonia", "senta": true, "expressao": "neutro", "marcas": {"juri": {"em": [515, 90], "z": -1.9, "escala": 0.86}}},
+		{"id": "rui", "senta": true, "expressao": "gozao", "marcas": {"plateia": {"em": [672, 90], "z": -1.6, "escala": 0.7}}},
+		{"id": "nelson", "senta": true, "expressao": "neutro", "marcas": {"juri": {"em": [-515, 90], "z": -1.9, "escala": 0.86}}},
+		{"id": "piedade", "senta": true, "expressao": "triste", "marcas": {"plateia": {"em": [135, 90], "z": -1.6, "escala": 0.7}}},
+		{"id": "carla", "senta": true, "expressao": "farto", "marcas": {"juri": {"em": [-285, 90], "z": -1.9, "escala": 0.86}}},
+		{"id": "hugo", "senta": true, "expressao": "neutro", "marcas": {"plateia": {"em": [-40, 90], "z": -1.6, "escala": 0.7}}},
+		{"id": "joaquim", "senta": true, "expressao": "desconfiado", "marcas": {"plateia": {"em": [-105, 290], "z": -2.75, "escala": 0.6}}},
+		{"id": "ivo", "senta": true, "expressao": "neutro", "marcas": {"plateia": {"em": [110, 290], "z": -2.75, "escala": 0.6}}},
+		{"id": "pinheiro", "marcas": {"plateia": {"em": [1600, 290], "z": -2.95, "escala": 0.62}}}
 	]
 }

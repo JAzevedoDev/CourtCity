@@ -1,0 +1,30 @@
+{
+	"nome": "Tiago", "papel": "repórter na rua, sempre contente", "pele": "#e9b78f", "expressao": "contente",
+	"cores": {"cabelo": "#3c2c26", "gabardina": "#c2a469", "gabardina_escura": "#9c8250", "camisa": "#e8ecec", "gravata": "#3f6a8a", "calca": "#3d4351", "sapato": "#2a2326"},
+	"pernas": [
+		{"ret": [-28, 75, 44, 120], "vezes": [[0, 0], [56, 0]], "cor": "calca"},
+		{"elipse": [-32, 17, 36, 18], "vezes": [[0, 0], [64, 0]], "cor": "sapato"}
+	],
+	"corpo": [
+		{"ret": [0, 342, 42, 50], "cor": "pele"},
+		{"pontos": [[0, 334], [70, 326], [90, 270], [84, 190], [104, 104], [0, 98]], "espelho": true, "cor": "gabardina"},
+		{"pontos": [[-26, 336], [26, 336], [0, 226]], "cor": "camisa"},
+		{"pontos": [[-9, 326], [9, 326], [13, 262], [0, 244], [-13, 262]], "cor": "gravata"},
+		{"pontos": [[-24, 340], [-60, 326], [-46, 280], [-4, 222]], "cor": "gabardina_escura"},
+		{"pontos": [[24, 340], [60, 326], [46, 280], [4, 222]], "cor": "gabardina_escura"},
+		{"ret": [0, 196, 172, 22], "cor": "gabardina_escura"}
+	],
+	"cabeca": {"y": 436,
+		"pecas": [
+			{"elipse": [-92, -4, 17, 24], "vezes": [[0, 0], [184, 0]], "lados": 11, "cor": "pele"},
+			{"pontos": [[0, 104], [68, 98], [92, 40], [90, -32], [56, -88], [0, -102]], "espelho": true, "curva": true, "cor": "pele"}],
+		"frente": [{"pontos": [[-98, 30], [-104, 92], [-66, 146], [10, 160], [84, 138], [106, 84], [96, 34], [78, 72], [40, 84], [-20, 70], [-74, 82]], "curva": true, "cor": "cabelo"}]},
+	"cara": {"olhos_y": 6, "sobrancelha": "cabelo", "sobrancelha_y": 50, "boca_y": -58},
+	"bracos": {"ombro": [70, 300], "comprimento": [90, 68], "largura": 46, "cor": "gabardina", "segura_dir": "microfone", "angulo_dir": -4},
+	"pose": {"esq": [20, -120], "dir": [40, 4]},
+	"gestos": {
+		"micro": {"dir": [40, 4]},
+		"micro_dir": {"dir": [138, -34]},
+		"auricular": {"esq": [44, 104]}
+	}
+}

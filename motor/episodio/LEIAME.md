@@ -1,0 +1,112 @@
+# Episódios
+
+`motor/episodio/episodio.tscn` (F6) passa um episódio inteiro: genérico, partes e fecho.
+A pasta, a língua e as partes escolhem-se no Inspector, no nó `Episodio`.
+
+Gravar em vídeo:
+
+    godot --path . --write-movie saida.avi --fixed-fps 24 motor/episodio/episodio.tscn
+
+No fim do comando, depois de `--`, pode vir:
+
+| Opção | O que faz |
+|---|---|
+| `lingua=en` | Muda falas, áudios, legendas e letreiros |
+| `pasta=res://series/…` | Outro episódio |
+| `partes=juri,rua` | Só estas partes, para ensaiar depressa |
+| `sem_generico` | Salta o genérico e o fecho |
+
+O vídeo sai com o tamanho da janela do projecto (Project Settings > Display > Window).
+
+Antes de começar, o guião é todo verificado. Se um nome estiver trocado, o episódio não
+arranca e o erro diz onde: `Guião (rua, 7): o cenário rua não tem o plano "poste"`.
+O número é a posição na lista `falas` dessa parte. Um áudio que falta é só um aviso: a fala
+passa sem som.
+
+## `guiao.json`
+
+| Campo | O que é |
+|---|---|
+| `titulo`, `creditos` | Um texto por língua |
+| `cenario` | O cenário por omissão |
+| `partes` | `{"nome", "titulo", "cenario", "falas"}`, por ordem |
+| `elenco`, `aderecos`, `cenarios` | Conteúdo escrito dentro do guião ([como](../LEIAME.md)) |
+
+`falas` mistura falas, que têm `personagem`, e momentos sem voz, que têm `momento` (uma nota
+para quem lê) e `dura`, em segundos.
+
+```json
+{"personagem": "juiz", "expressao": "farto", "plano": "juiz_mesa", "entra": -0.6, "interrompe": true,
+	"vozes": {
+		"pt-PT": {"fala": "Quantas telhas?", "audio": "vozes/pt-PT/5_08_juiz.mp3"},
+		"en": {"fala": "How many tiles?", "audio": "vozes/en/5_08_juiz.mp3"}
+	}}
+```
+
+### Só nas falas
+
+| Campo | O que faz |
+|---|---|
+| `vozes` | Texto e áudio em cada língua |
+| `expressao`, `gesto`, `olha` | De quem fala. Sem `olha`, olha em frente |
+| `tipo` | `facto` (obriga a ter `fonte`), `piada` ou `por_confirmar` |
+| `voz_off` | A voz ouve-se, mas o boneco não mexe a boca |
+| `volume` | Em decibéis |
+
+### Ritmo
+
+| Campo | O que faz |
+|---|---|
+| `entra` | Negativo: começa esses segundos antes de a anterior acabar, e ouvem-se as duas |
+| `interrompe` | Quem estava a falar cala-se |
+| `antes`, `depois` | Pausas em segundos |
+| `cortes` | O que muda a meio. `"em": 0.6` é a 60 % da fala; `"em": "fim"` vem depois dela e fica `dura` segundos |
+
+### Em falas, momentos e cortes
+
+| Campo | O que faz |
+|---|---|
+| `plano`, `zoom` | Corte de câmara. `zoom: 0.9` aproxima devagar até 90 % da altura (só fora de cortes) |
+| `cenario` | Muda de cenário. A fala seguinte volta sozinha ao da parte |
+| `transicao` | `sonho`, `rasgao`, `folha`, `mistura` ou `{"nome": "adereco", "adereco": "pinha"}`. Aceita `dura`, e `cor` na folha |
+| `filtro` | `memoria` ou `preto_e_branco`. A fala seguinte tira-o |
+| `actores` | O que fazem os outros (abaixo) |
+| `som` | Um nome, `{"nome": "risos", "volume": -4}` ou uma lista |
+| `ambiente` | Fundos em contínuo, de 0 a 1: `{"burburinho": 0.4}`. Ficam até mudarem |
+| `agitacao` | De 0 a 1: quanto cochicham os figurantes |
+| `levantar` | `true` ou `false`: todos os figurantes de pé, ou sentados |
+| `mover` | Desloca um grupo do cenário, ou uma lista deles: `{"grupo", "de", "para", "dura", "cai", "rodar"}` |
+| `oraculo`, `cartao`, `marca` | Nome em rodapé, cartão de ecrã inteiro e etiqueta no canto, por língua |
+
+### `actores`
+
+`{"artur": {"expressao": "mentir", "gesto": "esconder"}}`
+
+| Campo | O que faz |
+|---|---|
+| `expressao`, `gesto`, `olha` | `"gesto": "pose"` volta à pose inicial |
+| `accao` | Uma sequência do próprio boneco, como `martelo` no juiz |
+| `acena` | `sim` ou `nao` |
+| `cochicha` | Segreda a outro actor |
+| `anda`, `dura` | Vai a pé até `[x]` ou `[x, y, z]` |
+| `ao_chegar` | O que acontece quando chega, com os campos todos de um corte |
+| `em` | Aparece logo num sítio: `{"rua": [300]}`. `null` devolve-o à marca |
+| `vira`, `tomba`, `de_pe` | Espelha, inclina em graus, levanta |
+| `usa` | Um adereço na cabeça. `null` tira-o |
+
+## Uma memória
+
+A voz continua e a imagem muda para o que se conta:
+
+```json
+"cortes": [
+	{"em": 0.1, "transicao": "sonho", "cenario": "quintal", "filtro": "memoria", "plano": "sonho", "som": "harpa"},
+	{"em": 0.8, "transicao": "sonho", "cenario": "tribunal", "filtro": "", "plano": "graca_plateia"}
+]
+```
+
+## Áudios
+
+Uma pasta por língua, com os mesmos nomes em todas: parte, número da fala e personagem. Cada
+áudio é medido: corta-se o silêncio das pontas e tiram-se dele as bocas e os tempos. Trocar
+uma voz é só trocar o ficheiro.

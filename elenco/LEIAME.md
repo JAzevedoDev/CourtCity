@@ -28,3 +28,6 @@ e as sobrancelhas. O que for posto em `cabeca.frente` tapa a cara: chapéus, fra
 `pose` diz onde está cada mão a partir do ombro, `[para fora, para cima]`. O cotovelo dobra
 sozinho. `segura_esq` e `segura_dir` são nomes de ficheiros de `aderecos/`.
 `esq` e `dir` são os lados da imagem, não os do boneco.
+
+`gestos` junta gestos só deste boneco, e `accoes` são sequências com sons, como o martelo do
+juiz. Os campos todos estão em [motor/LEIAME.md](../motor/LEIAME.md).

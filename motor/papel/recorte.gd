@@ -10,7 +10,8 @@ const ESCALA := 0.01
 const ESPESSURA := 2.4
 ## Distância entre duas peças seguidas da mesma lista.
 const PASSO := 3.0
-const TIPO := "res://recursos/tipos/DejaVuSerif-Bold.ttf"
+const TIPO := preload("tipos/DejaVuSerif-Bold.ttf")
+const PAPEL := preload("papel.gdshader")
 
 static var _material: ShaderMaterial
 
@@ -18,7 +19,7 @@ static var _material: ShaderMaterial
 static func material() -> ShaderMaterial:
 	if _material == null:
 		_material = ShaderMaterial.new()
-		_material.shader = load("res://motor/papel/papel.gdshader")
+		_material.shader = PAPEL
 	return _material
 
 
@@ -32,6 +33,17 @@ static func ler_json(caminho: String) -> Dictionary:
 		push_error("%s, linha %d: %s" % [caminho, json.get_error_line(), json.get_error_message()])
 		return {}
 	return json.data
+
+
+## Escolhe o texto de uma língua num dicionário {"pt-PT": …, "en": …}. Se faltar, serve uma
+## variante da mesma língua (pt-BR usa pt-PT) e, à falta dela, a primeira que houver.
+static func da_lingua(textos: Dictionary, lingua: String) -> Variant:
+	if textos.has(lingua):
+		return textos[lingua]
+	for outra: String in textos:
+		if outra.get_slice("-", 0) == lingua.get_slice("-", 0):
+			return textos[outra]
+	return textos.values()[0] if not textos.is_empty() else null
 
 
 static func v2(a: Variant) -> Vector2:
@@ -87,7 +99,7 @@ static func pintar(no: MeshInstance3D, cor: Color) -> void:
 
 static func _texto(d: Dictionary, pai: Node3D, cor: Color, z: float) -> void:
 	var m := TextMesh.new()
-	m.font = load(TIPO)
+	m.font = TIPO
 	m.text = str(d.texto)
 	m.font_size = 64
 	m.pixel_size = float(d.get("tamanho", 26)) * ESCALA / 64.0

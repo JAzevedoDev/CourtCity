@@ -1,15 +1,21 @@
 @tool
 class_name Personagem
 extends Node3D
-## Um boneco de cartolina, montado a partir de elenco/<id>.json.
+## Um boneco de cartolina, montado a partir do <id>.json da pasta do elenco.
 ## Mexe-se a 12 imagens por segundo, como stop-motion.
 
 const PASSO_TEMPO := 1.0 / 12.0
+signal pediu_som(nome: String)
+signal pediu_abanao(forca: float)
+
+## Altura de onde as pernas balançam, em pontos.
+const ANCA := 130.0
 const Z_CORPO := 8.0
 const Z_BRACOS := 30.0
 const Z_CABECA := 40.0
+const COCHICHO := ["fechada", "mbp", "st", "ei", "u", "st"]
 
-@export var id := "graca":
+@export var id := "":
 	set(v):
 		id = v
 		if is_inside_tree():
@@ -24,6 +30,18 @@ var dados: Dictionary
 var cara: Cara
 var cabeca: Node3D
 
+## Quem está sentado ou de pé, e quem anda, é o Cenario que sabe. Aqui só se mexe o corpo.
+var a_andar := false:
+	set(v):
+		a_andar = v
+		if not v and _pernas:
+			_pernas.rotation.z = 0.0
+			rotation.z = _tombo
+
+## Espelha o boneco: o que tinha na mão direita da imagem passa para a esquerda.
+var virado := false
+
+var _pernas: Node3D
 var _bracos := {}
 var _alvo_mao := {}
 var _mao := {}
@@ -34,9 +52,16 @@ var _pisca_em := 20
 var _alvo_olhar: Node3D
 var _olhar_novo := Vector2.ZERO
 var _olhar_em := 0
+var _baloico := Vector2.ZERO
 var _fala := ""
 var _fala_passo := 0
 var _fala_bocas: PackedStringArray = []
+var _cochicho := 0
+var _cochicho_lado := 0.0
+var _tombo := 0.0
+var _tombo_alvo := 0.0
+var _acena := ""
+var _acena_passo := 0
 
 
 func _ready() -> void:
@@ -50,7 +75,9 @@ func montar() -> void:
 			f.queue_free()
 	_bracos.clear()
 	cara = null
-	dados = Recorte.ler_json("res://elenco/%s.json" % id)
+	if id == "":
+		return
+	dados = Serie.ler("elenco", id)
 	if dados.is_empty():
 		return
 	_acaso.seed = hash(id)
@@ -60,7 +87,13 @@ func montar() -> void:
 
 	var corpo := _grupo("Corpo", 0)
 	Recorte.montar(dados.get("tras", []), corpo, paleta, -6)
-	Recorte.montar(dados.get("pernas", []), corpo, paleta, 0)
+	_pernas = Node3D.new()
+	_pernas.position.y = ANCA * Recorte.ESCALA
+	corpo.add_child(_pernas)
+	var pernas := Node3D.new()
+	pernas.position.y = -ANCA * Recorte.ESCALA
+	_pernas.add_child(pernas)
+	Recorte.montar(dados.get("pernas", []), pernas, paleta, 0)
 	Recorte.montar(dados.get("corpo", []), corpo, paleta, Z_CORPO)
 
 	cabeca = _grupo("Cabeca", Z_CABECA)
@@ -96,7 +129,7 @@ func mostrar(nome: String) -> void:
 func gesto(nome: String) -> void:
 	var todos: Dictionary = dados.get("gestos", {})
 	if not todos.has(nome):
-		todos = Recorte.ler_json("res://motor/personagens/gestos.json")
+		todos = Recorte.ler_json((Personagem as Script).resource_path.get_base_dir().path_join("gestos.json"))
 	if todos.has(nome):
 		_por_maos(todos[nome])
 	else:
@@ -109,25 +142,111 @@ func pose_inicial() -> void:
 	_por_maos(dados.get("pose", {}))
 
 
+## Uma sequência do próprio boneco, em "accoes": gestos, sons e abanões, com tempos.
+func accao(nome: String) -> void:
+	if not dados.get("accoes", {}).has(nome):
+		push_error("%s não tem a acção %s" % [id, nome])
+		return
+	for p: Dictionary in dados.accoes[nome]:
+		if p.has("gesto"):
+			if p.gesto == "pose":
+				pose_inicial()
+			else:
+				gesto(p.gesto)
+		if p.has("expressao"):
+			mostrar(p.expressao)
+		if p.has("som"):
+			pediu_som.emit(p.som)
+		if p.has("abana"):
+			pediu_abanao.emit(float(p.abana))
+		if p.has("dura"):
+			await get_tree().create_timer(p.dura).timeout
+
+
+## Põe um adereço na cabeça, por cima do que lá estiver. "" tira-o.
+func usar(nome: String) -> void:
+	var antigo := cabeca.get_node_or_null("Usa")
+	if antigo:
+		cabeca.remove_child(antigo)
+		antigo.queue_free()
+	if nome == "":
+		return
+	var no := Node3D.new()
+	no.name = "Usa"
+	cabeca.add_child(no)
+	var ad := Serie.ler("aderecos", nome)
+	Recorte.montar(ad.get("tras", []), no, ad.get("cores", {}), -60)
+	Recorte.montar(ad.get("frente", []), no, ad.get("cores", {}), 46)
+
+
 func olhar_para(alvo: Node3D) -> void:
 	_alvo_olhar = alvo
-	_olhar_novo = Vector2.ZERO
-	if alvo:
-		var destino := alvo.global_position
-		if alvo is Personagem and alvo.cabeca:
-			destino = alvo.cabeca.global_position
-		var d := destino - cabeca.global_position
-		_olhar_novo = Vector2(d.x, d.y).normalized() * minf(Vector2(d.x, d.y).length() / 2.0, 1.0)
+	_olhar_novo = _direccao(alvo)
 	# Cada um reage com o seu atraso.
 	_olhar_em = _passo + _acaso.randi_range(1, 5)
 
 
+## Depois de um corte que muda as pessoas de sítio: acerta o olhar sem se ver o movimento.
+func rever_olhar() -> void:
+	if cara and _alvo_olhar:
+		_olhar_novo = _direccao(_alvo_olhar)
+		cara.olhar = _olhar_novo
+		cara.actualizar()
+
+
+func _direccao(alvo: Node3D) -> Vector2:
+	if alvo and alvo.visible:
+		var destino := alvo.global_position
+		if alvo is Personagem and alvo.cabeca:
+			destino = alvo.cabeca.global_position
+		var d := destino - cabeca.global_position
+		if virado:
+			d.x = -d.x
+		return Vector2(d.x, d.y).normalized() * minf(Vector2(d.x, d.y).length() / 2.0, 1.0)
+	return Vector2.ZERO
+
+
 ## Abre e fecha a boca a partir do texto. Serve para ensaiar sem áudio.
 func falar(texto: String, zangado := false) -> void:
-	_fala = texto
-	_fala_bocas = bocas_do_texto(texto)
+	falar_bocas(bocas_do_texto(texto), zangado)
+
+
+## Uma boca por passo (12 por segundo). Ver VozDoBoneco para as tirar de um áudio.
+func falar_bocas(bocas: PackedStringArray, zangado := false) -> void:
+	_fala = "sim"
+	_fala_bocas = bocas
 	_fala_passo = 0
 	cara.boca_zangada = zangado
+
+
+## Cala-se a meio.
+func calar() -> void:
+	_fala_passo = _fala_bocas.size()
+
+
+## Segreda qualquer coisa a quem está ao lado, sem som próprio.
+func cochichar(com: Personagem, passos := 14) -> void:
+	if _fala != "" or com == null:
+		return
+	_cochicho = passos
+	_cochicho_lado = signf(com.global_position.x - global_position.x) * (-1.0 if virado else 1.0)
+	_olhar_novo = Vector2(_cochicho_lado, 0)
+	_olhar_em = _passo
+
+
+func esta_a_cochichar() -> bool:
+	return _cochicho > 0
+
+
+## Inclina o boneco inteiro a partir dos pés. Positivo é para a esquerda da imagem.
+func tombar(graus: float) -> void:
+	_tombo_alvo = deg_to_rad(graus)
+
+
+## Acena com a cabeça: "sim" ou "nao".
+func acenar(resposta: String) -> void:
+	_acena = resposta
+	_acena_passo = 0
 
 
 func esta_a_falar() -> bool:
@@ -189,16 +308,57 @@ func _animar() -> void:
 		else:
 			cara.boca = _fala_bocas[_fala_passo]
 			_fala_passo += 1
-	# Quem fala dá saltinhos.
-	cabeca.position.y = (float(dados.cabeca.y) + (3.0 if _fala != "" and _passo % 4 < 2 else 0.0)) * Recorte.ESCALA
+	# Quem fala dá saltinhos. Quem berra salta o dobro e sacode a cabeça.
+	var salto := 9.0 if cara.boca_zangada else 5.0
+	var roda := 3.6 if cara.boca_zangada else 2.0
+	cabeca.position.y = (float(dados.cabeca.y) + (salto if _fala != "" and _passo % 4 < 2 else 0.0)) * Recorte.ESCALA
+	cabeca.rotation.z = deg_to_rad(roda * [0.0, 1.0, 0.0, -1.0][(_passo / 2) % 4]) if _fala != "" else 0.0
+	cabeca.position.x = 0.0
+	_animar_cochicho()
+	_animar_aceno()
+	if a_andar:
+		var balanco: float = [1.0, 0.4, -1.0, -0.4][(_passo / 2) % 4]
+		_pernas.rotation.z = deg_to_rad(9.0) * balanco
+		rotation.z = deg_to_rad(-1.8) * balanco
+	elif _tombo != _tombo_alvo:
+		_tombo = move_toward(_tombo, _tombo_alvo, deg_to_rad(9.0))
+		rotation.z = _tombo
 	cara.actualizar()
 
 	for lado: String in _bracos:
+		if _fala != "" or _baloico != Vector2.ZERO:
+			_baloico = Vector2(0, [0.0, 7.0, 3.0, -4.0][(_passo / 2) % 4]) * (2.4 if cara.boca_zangada else 1.5) if _fala != "" else Vector2.ZERO
+			_dobrar(lado)
 		if not _mao[lado].is_equal_approx(_alvo_mao[lado]):
 			_mao[lado] = _mao[lado].lerp(_alvo_mao[lado], 0.5)
 			if _mao[lado].distance_to(_alvo_mao[lado]) < 1.0:
 				_mao[lado] = _alvo_mao[lado]
 			_dobrar(lado)
+
+
+func _animar_cochicho() -> void:
+	if _cochicho <= 0:
+		return
+	_cochicho -= 1
+	cabeca.rotation.z -= deg_to_rad(6.0) * _cochicho_lado
+	cabeca.position.x = 9.0 * _cochicho_lado * Recorte.ESCALA
+	if _fala == "":
+		cara.boca = COCHICHO[_acaso.randi() % COCHICHO.size()] if _cochicho > 0 else ""
+	if _cochicho == 0:
+		_olhar_novo = _direccao(_alvo_olhar)
+
+
+func _animar_aceno() -> void:
+	if _acena == "":
+		return
+	var onda: float = [0.0, 1.0, 1.0, 0.0, -0.4, 0.0, 1.0, 1.0, 0.0, 0.0][_acena_passo]
+	if _acena == "sim":
+		cabeca.position.y -= 11.0 * onda * Recorte.ESCALA
+	else:
+		cabeca.position.x += [0.0, -9.0, -9.0, 0.0, 9.0, 9.0, 0.0, -9.0, -5.0, 0.0][_acena_passo] * Recorte.ESCALA
+	_acena_passo += 1
+	if _acena_passo >= 10:
+		_acena = ""
 
 
 # --- Braços ----------------------------------------------------------------
@@ -229,7 +389,7 @@ func _montar_bracos(paleta: Dictionary) -> void:
 			Recorte.peca({"linha": [[s * 10, 0], [s * 68, 0]], "largura": 17, "cor": "pele"}, objecto, paleta, 9)
 		if b.has("segura_" + lado):
 			var nome: String = b["segura_" + lado]
-			var ad := Recorte.ler_json("res://aderecos/%s.json" % nome)
+			var ad := Serie.ler("aderecos", nome)
 			Recorte.montar(ad.get("tras", []), objecto, ad.get("cores", {}), 4)
 			Recorte.montar(ad.get("frente", []), objecto, ad.get("cores", {}), 10)
 		_bracos[lado] = {"s": s, "a": float(comp[0]), "b": float(comp[1]), "ombro": ombro, "cotovelo": cotovelo, "objecto": objecto,
@@ -246,7 +406,7 @@ func _por_maos(g: Dictionary) -> void:
 ## mais para fora e para baixo.
 func _dobrar(lado: String) -> void:
 	var k: Dictionary = _bracos[lado]
-	var t: Vector2 = _mao[lado]
+	var t: Vector2 = _mao[lado] + _baloico
 	var d := clampf(t.length(), absf(k.a - k.b) + 1.0, k.a + k.b - 1.0)
 	var base := t.angle()
 	var abre := acos(clampf((k.a * k.a + d * d - k.b * k.b) / (2.0 * k.a * d), -1.0, 1.0))

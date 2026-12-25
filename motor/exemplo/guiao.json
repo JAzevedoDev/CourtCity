@@ -1,0 +1,72 @@
+{
+	"cenario": "jardim",
+	"titulo": {"pt-PT": "Exemplo", "en": "Example"},
+	"elenco": {
+		"bola": {
+			"nome": "Bola", "papel": "redonda", "pele": "#e9b78f", "expressao": "contente",
+			"cores": {"corpo": "#4f8a7c", "sapato": "#2a2326"},
+			"pernas": [{"elipse": [-34, 18, 34, 18], "vezes": [[0, 0], [68, 0]], "cor": "sapato"}],
+			"corpo": [{"elipse": [0, 170, 110, 150], "cor": "corpo"}],
+			"cabeca": {"y": 400, "pecas": [{"elipse": [0, 0, 110, 105], "cor": "pele"}]},
+			"cara": {"olhos_y": 10, "sobrancelha": "sapato", "boca_y": -56},
+			"bracos": {"ombro": [84, 250], "cor": "corpo"}
+		},
+		"quadrado": {
+			"nome": "Quadrado", "papel": "tem cantos", "pele": "#c98a58", "expressao": "neutro",
+			"cores": {"corpo": "#a5483c", "sapato": "#2a2326"},
+			"pernas": [{"ret": [-34, 60, 40, 110], "vezes": [[0, 0], [68, 0]], "cor": "sapato"}],
+			"corpo": [{"ret": [0, 220, 190, 230], "cor": "corpo"}],
+			"cabeca": {"y": 430, "pecas": [{"ret": [0, 0, 200, 200], "cor": "pele"}]},
+			"cara": {"olhos_y": 16, "sobrancelha": "sapato", "boca_y": -52},
+			"bracos": {"ombro": [88, 290], "cor": "corpo"}
+		}
+	},
+	"cenarios": {
+		"jardim": {
+			"nome": "Jardim",
+			"textos": {"pt-PT": {"PLACA": "JARDIM"}, "en": {"PLACA": "PARK"}},
+			"cores": {"ceu": "#a9c4c9", "relva": "#6f8a55", "madeira": "#7a5338", "letras": "#efe9d8"},
+			"chao": "#8fa06a",
+			"planos": {
+				"geral": {"centro": [0, 390], "altura": 900},
+				"bola": {"centro": [-300, 400], "altura": 520},
+				"atras_do_quadrado": {"centro": [0, 410], "altura": 600, "seguir": "quadrado", "limites": [-300, 400]}
+			},
+			"grupos": [
+				{"nome": "Fundo", "z": -3.0, "pecas": [
+					{"ret": [0, 600, 2600, 1300], "tremor": 0, "cor": "ceu"},
+					{"pontos": [[-1300, 0], [-1300, 260], [-500, 330], [300, 240], [1300, 320], [1300, 0]], "cor": "relva"}
+				]},
+				{"nome": "Placa", "z": -1.0, "pecas": [
+					{"ret": [0, 130, 24, 260], "cor": "madeira"},
+					{"ret": [0, 280, 260, 90], "cor": "madeira"},
+					{"texto": "PLACA", "em": [0, 280], "tamanho": 30, "cor": "letras"}
+				]}
+			],
+			"actores": [
+				{"id": "bola", "marcas": {"geral": {"em": [-360, 0]}}},
+				{"id": "quadrado", "marcas": {"geral": {"em": [500, 0]}}}
+			]
+		}
+	},
+	"partes": [
+		{"nome": "unica", "titulo": "Andar, seguir, interromper", "falas": [
+			{"momento": "O Quadrado chega. A câmara vai com ele.", "dura": 2.6, "plano": "atras_do_quadrado", "actores": {"quadrado": {"anda": [-60], "dura": 2.4}}},
+			{"personagem": "bola", "expressao": "contente", "plano": "geral", "olha": "quadrado",
+				"vozes": {
+					"pt-PT": {"fala": "Boa tarde! Hoje vou contar-lhe a história toda, desde o princípio."},
+					"en": {"fala": "Good afternoon! Today I will tell you the whole story, from the start."}
+				}},
+			{"personagem": "quadrado", "expressao": "farto", "olha": "bola", "entra": -1.2, "interrompe": true,
+				"vozes": {
+					"pt-PT": {"fala": "Outra vez?"},
+					"en": {"fala": "Again?"}
+				}},
+			{"personagem": "bola", "expressao": "triste", "plano": "bola", "zoom": 0.9, "depois": 0.6, "transicao": "rasgao",
+				"vozes": {
+					"pt-PT": {"fala": "Era só até ao meio."},
+					"en": {"fala": "Only up to the middle."}
+				}}
+		]}
+	]
+}

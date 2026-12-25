@@ -1,0 +1,105 @@
+{
+	"nome": "Os dois quintais",
+	"_ajuda": "Lado real: para apresentar o caso. Lado sonho: para as memórias, em que o pinheiro tem cara. Chuva1 a Chuva5, Raio e Dinossauro são grupos que o guião move com \"mover\".",
+	"cores": {"madeira_escura": "#4d3021", "creme": "#ddd0b4", "ceu": "#a9c4c9", "monte": "#6d8262", "pinheiro": "#35573c", "pinheiro_escuro": "#2a4731", "tronco": "#5a3a28", "pinha": "#8a5330", "latao": "#ab8d42", "dino": "#7d9a5a", "dino_escuro": "#5f7a42", "tinta": "#241d33", "branco": "#f7f4ea", "luz": "#f6e7a8", "relva": "#6f8a55", "relva_escura": "#57713f", "tijolo": "#9a5a42", "tijolo_escuro": "#7c4534", "telha": "#b5532f", "telha_escura": "#8f3f24", "muro": "#c9c0ab", "muro_topo": "#a89d86", "casa": "#e0d3b8", "nuvem": "#eef0ea", "sol": "#e2b04a", "fuligem": "#3a302e", "grelha": "#5b5a5e"},
+	"chao": "#b0906a",
+	"planos": {
+		"geral":         {"lado": "real", "centro": [0, 390], "altura": 900},
+		"quintal":       {"centro": [0, 400], "altura": 860},
+		"quintal_perto": {"centro": [-20, 400], "altura": 560},
+		"telheiro":      {"centro": [-420, 330], "altura": 480},
+		"sonho":         {"lado": "sonho", "centro": [0, 400], "altura": 860},
+		"sonho_graca":   {"lado": "sonho", "centro": [-230, 380], "altura": 620},
+		"sonho_artur":   {"lado": "sonho", "centro": [330, 400], "altura": 680},
+		"sonho_telhado": {"lado": "sonho", "centro": [-420, 470], "altura": 420}
+	},
+	"grupos": [
+		{"nome": "Ceu", "lado": "todos", "z": -3.3, "pecas": [
+			{"ret": [0, 620, 2600, 1300], "tremor": 0, "cor": "ceu"},
+			{"elipse": [-640, 740, 62, 62], "lados": 16, "cor": "sol"},
+			{"pontos": [[-1300, 330], [-900, 420], [-560, 340], [-200, 430], [180, 350], [560, 440], [980, 350], [1300, 420], [1300, 0], [-1300, 0]], "cor": "monte"}
+		]},
+		{"nome": "Nuvens", "lado": "todos", "z": -3.0, "pecas": [
+			{"pontos": [[-330, 700], [-290, 748], [-220, 740], [-170, 780], [-90, 762], [-50, 716], [-70, 694]], "curva": true, "cor": "nuvem"},
+			{"pontos": [[60, 780], [100, 820], [170, 812], [220, 838], [280, 800], [260, 772]], "curva": true, "cor": "nuvem"}
+		]},
+		{"nome": "Casa", "lado": "todos", "z": -2.6, "pecas": [
+			{"ret": [-960, 290, 560, 580], "cor": "casa"},
+			{"pontos": [[-1260, 560], [-640, 560], [-700, 690], [-1200, 690]], "cor": "telha_escura"},
+			{"ret": [-790, 390, 120, 150], "cor": "creme"},
+			{"ret": [-790, 390, 94, 124], "cor": "ceu"}
+		]},
+		{"nome": "Relva", "lado": "todos", "z": -2.2, "pecas": [
+			{"pontos": [[-1300, 0], [-1300, 78], [-1100, 92], [-900, 74], [-700, 90], [-480, 76], [-260, 92], [-40, 74], [180, 90], [400, 76], [640, 92], [860, 74], [1080, 90], [1300, 78], [1300, 0]], "cor": "relva"}
+		]},
+		{"nome": "Pinheiro", "lado": "real", "z": -1.6, "pecas": [
+			{"pontos": [[452, 0], [462, 470], [520, 470], [548, 0]], "cor": "tronco"},
+			{"linha": [[480, 420], [300, 560], [130, 620]], "largura": 26, "cor": "tronco"},
+			{"pontos": [[500, 480], [700, 420], [900, 440], [820, 540], [860, 610], [640, 620], [420, 600], [300, 520]], "cor": "pinheiro_escuro"},
+			{"pontos": [[60, 560], [40, 640], [120, 720], [280, 730], [380, 660], [330, 580], [200, 545]], "cor": "pinheiro_escuro"},
+			{"pontos": [[90, 600], [110, 690], [210, 712], [330, 680], [280, 610]], "cor": "pinheiro"},
+			{"pontos": [[340, 600], [400, 720], [360, 760], [520, 860], [700, 780], [660, 720], [780, 600], [560, 640]], "cor": "pinheiro"},
+			{"pontos": [[400, 740], [470, 860], [520, 960], [590, 860], [680, 760], [540, 790]], "cor": "pinheiro_escuro"},
+			{"elipse": [170, 590, 17, 25], "lados": 10, "vezes": [[0, 0], [110, 14], [330, -30], [480, 20], [560, -70], [250, 150], [390, 170]], "cor": "pinha"}
+		]},
+		{"nome": "Muro", "lado": "todos", "z": -1.3, "pecas": [
+			{"ret": [230, 120, 64, 250], "cor": "muro"},
+			{"ret": [230, 252, 88, 24], "cor": "muro_topo"},
+			{"linha": [[206, 180], [250, 172]], "largura": 4, "vezes": [[0, 0], [2, -70]], "cor": "muro_topo"}
+		]},
+		{"nome": "Churrasqueira", "lado": "todos", "z": -1.2, "pecas": [
+			{"ret": [-590, 230, 24, 460], "vezes": [[0, 0], [330, 0]], "cor": "madeira_escura"},
+			{"ret": [-425, 110, 250, 220], "cor": "tijolo"},
+			{"ret": [-490, 66, 58, 24], "vezes": [[0, 0], [68, 0], [130, 0], [34, 34], [100, 34]], "cor": "tijolo_escuro"},
+			{"ret": [-425, 176, 190, 72], "cor": "fuligem"},
+			{"ret": [-425, 178, 196, 8], "cor": "grelha"},
+			{"ret": [-425, 226, 280, 22], "cor": "muro_topo"},
+			{"ret": [-425, 330, 84, 190], "cor": "tijolo", "z": 2},
+			{"pontos": [[-660, 448], [-190, 448], [-240, 548], [-610, 548]], "cor": "telha_escura", "z": 12},
+			{"pontos": [[-655, 446], [-601, 446], [-585, 500], [-629, 500]], "vezes": [[0, 0], [58, 0], [174, 0], [232, 0], [348, 0]], "cor": "telha"},
+			{"pontos": [[-622, 500], [-572, 500], [-566, 548], [-605, 548]], "vezes": [[0, 0], [54, 0], [108, 0], [216, 0], [270, 0]], "cor": "telha", "z": 15},
+			{"pontos": [[-364, 450], [-350, 486], [-338, 462], [-322, 492], [-312, 450]], "cor": "telha", "z": 15}
+		]},
+		{"nome": "PinhaQueCai", "lado": "real", "z": 0.3, "pecas": [
+			{"elipse": [118, 24, 22, 30], "lados": 10, "cor": "pinha"},
+			{"pontos": [[-6, 6], [6, 6], [0, -7]], "vezes": [[106, 40], [120, 42], [132, 38], [102, 26], [116, 27], [130, 25], [108, 12], [122, 11]], "cor": "latao"}
+		]},
+		{"nome": "Chuva1", "lado": "sonho", "z": -0.9, "pivo": [-560, 520], "pecas": [
+			{"elipse": [0, 0, 24, 33], "lados": 10, "cor": "pinha"},
+			{"pontos": [[-7, 7], [7, 7], [0, -8]], "vezes": [[-12, 16], [2, 18], [14, 13], [-14, 1], [0, 2], [14, 0], [-8, -14], [6, -15]], "cor": "latao"}
+		]},
+		{"nome": "Chuva2", "lado": "sonho", "z": -0.8, "pivo": [-330, 540], "pecas": [
+			{"elipse": [0, 0, 24, 33], "lados": 10, "cor": "pinha"},
+			{"pontos": [[-7, 7], [7, 7], [0, -8]], "vezes": [[-12, 16], [2, 18], [14, 13], [-14, 1], [0, 2], [14, 0], [-8, -14], [6, -15]], "cor": "latao"}
+		]},
+		{"nome": "Chuva3", "lado": "sonho", "z": 0.4, "pivo": [-130, 30], "pecas": [
+			{"elipse": [0, 0, 24, 33], "lados": 10, "cor": "pinha"},
+			{"pontos": [[-7, 7], [7, 7], [0, -8]], "vezes": [[-12, 16], [2, 18], [14, 13], [-14, 1], [0, 2], [14, 0], [-8, -14], [6, -15]], "cor": "latao"}
+		]},
+		{"nome": "Chuva4", "lado": "sonho", "z": 0.3, "pivo": [-640, 30], "pecas": [
+			{"elipse": [0, 0, 24, 33], "lados": 10, "cor": "pinha"},
+			{"pontos": [[-7, 7], [7, 7], [0, -8]], "vezes": [[-12, 16], [2, 18], [14, 13], [-14, 1], [0, 2], [14, 0], [-8, -14], [6, -15]], "cor": "latao"}
+		]},
+		{"nome": "Chuva5", "lado": "sonho", "z": 0.2, "pivo": [60, 40], "pecas": [
+			{"elipse": [0, 0, 24, 33], "lados": 10, "cor": "pinha"},
+			{"pontos": [[-7, 7], [7, 7], [0, -8]], "vezes": [[-12, 16], [2, 18], [14, 13], [-14, 1], [0, 2], [14, 0], [-8, -14], [6, -15]], "cor": "latao"}
+		]},
+		{"nome": "Raio", "lado": "sonho", "z": -1.0, "pivo": [-337, 480], "pecas": [
+			{"pontos": [[-22, 0], [22, 0], [120, -470], [-120, -470]], "cor": "luz"}
+		]},
+		{"nome": "Dinossauro", "lado": "sonho", "z": -2.3, "pecas": [
+			{"pontos": [[-330, 60], [-250, 150], [-150, 230], [-20, 260], [90, 230], [150, 330], [180, 470], [250, 520], [340, 500], [350, 460], [260, 440], [230, 330], [200, 180], [130, 100], [-60, 90]], "curva": true, "cor": "dino"},
+			{"ret": [-70, 80, 52, 130], "vezes": [[0, 0], [150, 0]], "cor": "dino_escuro", "z": -4},
+			{"ret": [-120, 76, 52, 130], "vezes": [[0, 0], [150, 0]], "cor": "dino", "z": 2},
+			{"elipse": [276, 490, 15, 15], "lados": 10, "cor": "branco"},
+			{"elipse": [280, 490, 6, 6], "lados": 8, "cor": "tinta"},
+			{"elipse": [-90, 200, 22, 16], "vezes": [[0, 0], [60, 20], [120, -10]], "lados": 9, "cor": "dino_escuro", "z": 5}
+		]}
+	],
+	"actores": [
+		{"id": "apresentadora", "marcas": {"real": {"em": [-60, 0], "z": 0}}},
+		{"id": "graca", "marcas": {"sonho": {"em": [-150, 0], "z": -0.2}}},
+		{"id": "artur", "marcas": {"sonho": {"em": [310, 0], "z": -0.2}}},
+		{"id": "pinheiro", "marcas": {"sonho": {"em": [560, 10], "z": -1.6, "escala": 1.35}}}
+	]
+}

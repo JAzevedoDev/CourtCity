@@ -1,0 +1,34 @@
+{
+	"nome": "Beto", "papel": "ia a olhar para o repórter", "pele": "#e2a679", "expressao": "contente",
+	"cores": {"capacete": "#d8a531", "risca": "#8c5f1d", "camisola": "#3f7f86", "calcao": "#2f3440", "pneu": "#2b2a30", "raio": "#b9bcc0", "quadro": "#b5452f", "sapato": "#e6e0d4"},
+	"tras": [
+		{"anel": [-108, 62, 64, 64, 11], "cor": "pneu"},
+		{"linha": [[-160, 62], [-56, 62]], "largura": 4, "cor": "raio"},
+		{"linha": [[-108, 10], [-108, 114]], "largura": 4, "cor": "raio"},
+		{"anel": [112, 62, 64, 64, 11], "cor": "pneu", "z": 0},
+		{"linha": [[60, 62], [164, 62]], "largura": 4, "cor": "raio", "z": 3},
+		{"linha": [[112, 10], [112, 114]], "largura": 4, "cor": "raio", "z": 6},
+		{"linha": [[-108, 62], [-40, 150], [78, 150], [112, 62]], "largura": 13, "cor": "quadro"},
+		{"linha": [[-40, 150], [0, 58], [78, 150]], "largura": 12, "cor": "quadro"},
+		{"linha": [[80, 146], [72, 200], [104, 206]], "largura": 11, "cor": "pneu"}
+	],
+	"pernas": [
+		{"linha": [[-14, 156], [26, 104], [4, 50]], "largura": 34, "cor": "pele"},
+		{"elipse": [18, 40, 34, 16], "cor": "sapato"}
+	],
+	"corpo": [
+		{"pontos": [[-60, 200], [36, 200], [48, 134], [-62, 140]], "cor": "calcao"},
+		{"pontos": [[0, 334], [62, 322], [78, 250], [60, 176], [0, 170]], "espelho": true, "curva": true, "cor": "camisola"}
+	],
+	"cabeca": {"y": 418,
+		"pecas": [
+			{"pontos": [[0, 96], [66, 90], [90, 34], [88, -34], [54, -84], [0, -96]], "espelho": true, "curva": true, "cor": "pele"}],
+		"frente": [
+			{"pontos": [[-104, 44], [-98, 104], [-44, 146], [44, 146], [98, 104], [104, 44], [50, 62], [-50, 62]], "curva": true, "cor": "capacete"},
+			{"linha": [[-46, 78], [-34, 134]], "largura": 12, "vezes": [[0, 0], [40, 6]], "cor": "risca"},
+			{"linha": [[36, 134], [48, 78]], "largura": 12, "cor": "risca", "z": 3}]},
+	"cara": {"olhos_y": 4, "sobrancelha": "risca", "sobrancelha_y": 42, "boca_y": -56},
+	"bracos": {"ombro": [60, 290], "comprimento": [86, 64], "largura": 42, "cor": "camisola"},
+	"pose": {"esq": [-120, -92], "dir": [40, -88]},
+	"gestos": {"aflito": {"dir": [96, 84], "esq": [80, 70]}}
+}

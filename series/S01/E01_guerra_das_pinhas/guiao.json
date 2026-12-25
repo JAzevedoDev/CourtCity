@@ -1,0 +1,589 @@
+{
+	"cenario": "tribunal",
+	"estado": "rascunho: falta a sentença, e confirmar com ela as falas por_confirmar",
+	"titulo": {"pt-PT": "A guerra das pinhas"},
+	"creditos": {"pt-PT": ["Caso real. Disparates nossos.", "Vozes de ensaio: Piper, voz tugão (CC0)"]},
+	"partes": [
+		{"nome": "caso", "titulo": "A apresentadora explica o caso, nos quintais", "cenario": "quintal", "falas": [
+			{"momento": "O pinheiro e a churrasqueira, em silêncio.", "dura": 1.6, "plano": "quintal", "ambiente": {"quintal": 0.6}, "mover": {"grupo": "PinhaQueCai", "de": [0, 565], "para": [0, 565], "dura": 0}, "actores": {"apresentadora": {"expressao": "neutro", "olha": "camara"}}},
+			{"personagem": "apresentadora", "expressao": "neutro", "tipo": "por_confirmar", "plano": "quintal", "gesto": "micro", "oraculo": {"pt-PT": ["A guerra das pinhas", "Um pinheiro, uma churrasqueira, dois vizinhos"]},
+				"vozes": {
+					"pt-PT": {"fala": "Boa tarde. Deste lado do muro, uma churrasqueira. Do outro, um pinheiro.", "audio": "vozes/pt-PT/1_01_apresentadora.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "farto", "tipo": "por_confirmar", "plano": "telheiro", "cortes": [{"em": 0.52, "plano": "quintal_perto"}], "depois": 0.3,
+				"vozes": {
+					"pt-PT": {"fala": "A Dona Graça tem as telhas partidas e diz que foram as pinhas do vizinho. O senhor Artur diz que o pinheiro já lá estava.", "audio": "vozes/pt-PT/1_02_apresentadora.mp3"}
+				}},
+			{"momento": "Cai uma pinha ao pé dela. Ela olha.", "dura": 1.7, "plano": "quintal", "cortes": [{"em": 0.05, "mover": {"grupo": "PinhaQueCai", "de": [0, 565], "para": [0, 0], "dura": 0.42, "cai": true}}, {"em": 0.3, "som": "pinha", "actores": {"apresentadora": {"expressao": "espantado"}}}, {"em": 0.65, "actores": {"apresentadora": {"expressao": "desconfiado"}}}]},
+			{"personagem": "apresentadora", "expressao": "farto", "tipo": "piada", "plano": "quintal_perto", "depois": 0.3,
+				"vozes": {
+					"pt-PT": {"fala": "Esta não conta. Ainda não foi ouvida pelo tribunal.", "audio": "vozes/pt-PT/1_03_apresentadora.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "neutro", "tipo": "por_confirmar", "plano": "quintal_perto", "zoom": 0.9,
+				"vozes": {
+					"pt-PT": {"fala": "São duzentos e cinquenta euros, dois vizinhos e um muro. Vamos entrar.", "audio": "vozes/pt-PT/1_04_apresentadora.mp3"}
+				}}
+		]},
+		{"nome": "chegada", "titulo": "Vinheta: a fachada do tribunal", "cenario": "rua", "falas": [
+			{"momento": "Plano fixo do tribunal. Passa um carro.", "dura": 2.7, "plano": "fachada", "transicao": {"nome": "adereco", "adereco": "pinha"}, "som": {"nome": "passagem", "volume": -4}, "ambiente": {"quintal": 0, "rua": 0.35}, "mover": {"grupo": "CarroDaFachada", "de": [-1150, 0], "para": [1150, 0], "dura": 3.0}}
+		]},
+		{"nome": "entrevistas", "titulo": "A apresentadora fala com a queixosa, atravessa a sala e fala com o vizinho", "falas": [
+			{"momento": "A sala antes de o juiz chegar. Toda a gente conversa. A apresentadora vai ter com a Graça.", "dura": 3.0, "plano": "partes", "transicao": "folha", "ambiente": {"rua": 0, "burburinho": 0.34}, "agitacao": 0.85, "som": {"nome": "passos", "volume": -8}, "actores": {"apresentadora": {"em": {"plateia": [40, 0, 0.25]}, "anda": [-195], "dura": 2.2, "gesto": "micro", "expressao": "neutro", "vira": true}, "graca": {"expressao": "zangado", "olha": "artur"}, "artur": {"expressao": "desconfiado", "olha": "graca"}}, "cortes": [{"em": 0.8, "actores": {"graca": {"olha": "apresentadora"}}}]},
+			{"personagem": "apresentadora", "expressao": "neutro", "tipo": "piada", "plano": "entrevista_graca", "olha": "graca", "gesto": "micro_baixo", "ambiente": {"burburinho": 0.16}, "agitacao": 0.5, "oraculo": {"pt-PT": ["Dona Graça", "A queixosa. Tem resposta para tudo."]},
+				"vozes": {
+					"pt-PT": {"fala": "Dona Graça, está nervosa?", "audio": "vozes/pt-PT/3_01_apresentadora.mp3"}
+				}},
+			{"personagem": "graca", "expressao": "zangado", "tipo": "piada", "olha": "apresentadora", "cortes": [{"em": 0.95, "som": {"nome": "risinhos", "volume": -4}}],
+				"vozes": {
+					"pt-PT": {"fala": "Eu? Nervosa estava a telha, que a viu vir!", "audio": "vozes/pt-PT/3_02_graca.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "neutro", "tipo": "piada", "olha": "graca", "cortes": [{"em": 0.75, "actores": {"apresentadora": {"gesto": "micro_baixo"}}}],
+				"vozes": {
+					"pt-PT": {"fala": "Então conte lá. O que é que se passa?", "audio": "vozes/pt-PT/3_03_apresentadora.mp3"}
+				}},
+			{"personagem": "graca", "expressao": "zangado", "tipo": "por_confirmar", "olha": "apresentadora", "cortes": [{"em": 0.1, "transicao": "sonho", "cenario": "quintal", "filtro": "memoria", "som": {"nome": "harpa", "volume": -4}, "plano": "sonho_graca", "actores": {"graca": {"usa": "aureola", "expressao": "contente", "olha": "camara", "gesto": "pose"}, "artur": {"em": {"sonho": [2000]}}, "pinheiro": {"expressao": "desconfiado", "olha": "graca"}}, "mover": [{"grupo": "Chuva1", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva2", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva3", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva4", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva5", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Raio", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Dinossauro", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Muro", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Casa", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Churrasqueira", "de": [0, 0], "para": [0, 0], "dura": 0}]}, {"em": 0.42, "plano": "sonho", "som": {"nome": "bomba", "volume": -5}, "actores": {"pinheiro": {"expressao": "zangado"}}, "mover": {"grupo": "Chuva1", "de": [1100, 300], "para": [0, 0], "dura": 1.0, "cai": true, "rodar": -700}}, {"em": 0.5, "actores": {"graca": {"usa": "capacete", "expressao": "espantado", "olha": "pinheiro"}}, "som": {"nome": "bomba", "volume": -8}, "mover": {"grupo": "Chuva3", "de": [640, 620], "para": [0, 0], "dura": 0.9, "cai": true, "rodar": -600}}, {"em": 0.57, "mover": {"grupo": "Chuva2", "de": [880, 300], "para": [0, 0], "dura": 0.8, "cai": true, "rodar": -500}, "som": "pinha"}, {"em": 0.63, "plano": "sonho_graca", "mover": {"grupo": "Chuva4", "de": [900, 700], "para": [0, 0], "dura": 0.8, "cai": true, "rodar": -800}}, {"em": 0.7, "actores": {"graca": {"expressao": "berros", "gesto": "bracos_no_ar"}, "pinheiro": {"expressao": "gozao"}}, "mover": {"grupo": "Chuva5", "de": [500, 600], "para": [0, 0], "dura": 0.7, "cai": true, "rodar": 500}, "som": {"nome": "bomba", "volume": -10}}, {"em": 0.86, "transicao": "sonho", "cenario": "tribunal", "filtro": "", "plano": "entrevista_graca"}],
+				"vozes": {
+					"pt-PT": {"fala": "Passa-se que eu estava muito sossegada na minha churrasqueira, com telhinha e tudo, e aquele pinheiro bombardeia-me a casa de manhã à noite! Eu nem levanto a voz a ninguém!", "audio": "vozes/pt-PT/3_04_graca.mp3"}
+				}},
+			{"personagem": "lurdes", "expressao": "berros", "tipo": "piada", "plano": "plateia_perto", "entra": -0.7, "olha": "graca", "cortes": [{"em": 0.5, "actores": {"joaquim": {"acena": "sim"}, "piedade": {"acena": "sim"}}}],
+				"vozes": {
+					"pt-PT": {"fala": "É verdade! Parece a guerra!", "audio": "vozes/pt-PT/3_05_lurdes.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "espantado", "tipo": "piada", "plano": "entrevista_graca", "olha": "graca", "entra": -0.35, "interrompe": true, "gesto": "micro_baixo",
+				"vozes": {
+					"pt-PT": {"fala": "Mas já lhe acertou alguma?", "audio": "vozes/pt-PT/3_06_apresentadora.mp3"}
+				}},
+			{"personagem": "graca", "expressao": "zangado", "tipo": "piada", "olha": "apresentadora", "cortes": [{"em": 0.97, "som": "risos", "plano": "plateia_perto", "actores": {"lurdes": {"expressao": "contente"}, "joaquim": {"expressao": "contente"}, "ivo": {"expressao": "contente"}}}], "depois": 0.75,
+				"vozes": {
+					"pt-PT": {"fala": "Pinha, não. Já me acertou o orçamento das telhas!", "audio": "vozes/pt-PT/3_07_graca.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "neutro", "tipo": "piada", "plano": "entrevista_graca", "olha": "graca", "gesto": "micro_baixo",
+				"vozes": {
+					"pt-PT": {"fala": "E o que é que quer do tribunal?", "audio": "vozes/pt-PT/3_08_apresentadora.mp3"}
+				}},
+			{"personagem": "graca", "expressao": "desconfiado", "tipo": "por_confirmar", "olha": "apresentadora", "cortes": [{"em": 0.5, "plano": "graca_plateia"}],
+				"vozes": {
+					"pt-PT": {"fala": "Quero as telhas pagas. E que ele ponha uma rede, corte os ramos ou corte o pinheiro. Eu não sou esquisita.", "audio": "vozes/pt-PT/3_09_graca.mp3"}
+				}},
+			{"personagem": "artur", "expressao": "espantado", "tipo": "piada", "plano": "artur_plateia", "olha": "graca", "entra": -0.5,
+				"vozes": {
+					"pt-PT": {"fala": "Cortar o pinheiro?!", "audio": "vozes/pt-PT/3_10_artur.mp3"}
+				}},
+			{"personagem": "graca", "expressao": "berros", "tipo": "piada", "plano": "partes", "olha": "artur", "entra": -0.3, "interrompe": true, "gesto": "apontar", "som": {"nome": "uuuh", "volume": -6}, "agitacao": 0.8,
+				"vozes": {
+					"pt-PT": {"fala": "Não estou a falar consigo!", "audio": "vozes/pt-PT/3_11_graca.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "farto", "tipo": "piada", "plano": "entrevista_graca", "olha": "camara", "gesto": "micro", "ambiente": {"burburinho": 0.22}, "actores": {"graca": {"expressao": "zangado"}},
+				"vozes": {
+					"pt-PT": {"fala": "Telhas, uma rede, menos ramos ou menos pinheiro. Isto não é uma queixa, é uma lista de compras.", "audio": "vozes/pt-PT/3_12_apresentadora.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "neutro", "tipo": "piada", "plano": "travessia", "olha": "camara", "som": {"nome": "passos", "volume": -8}, "actores": {"apresentadora": {"anda": [5], "dura": 3.0, "vira": false}, "hugo": {"expressao": "contente"}}, "cortes": [{"em": 0.55, "som": {"nome": "risinhos", "volume": -6}}],
+				"vozes": {
+					"pt-PT": {"fala": "Vamos ouvir o outro lado. São só três metros, mas com estes dois devia haver alfândega.", "audio": "vozes/pt-PT/3_13_apresentadora.mp3"}
+				}},
+			{"personagem": "hugo", "expressao": "contente", "tipo": "piada", "olha": "apresentadora", "entra": -0.2, "actores": {"hugo": {"de_pe": true}, "apresentadora": {"expressao": "espantado"}},
+				"vozes": {
+					"pt-PT": {"fala": "Estou a aparecer? Estou a aparecer?", "audio": "vozes/pt-PT/3_14_hugo.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "farto", "tipo": "piada", "olha": "hugo", "entra": -0.15, "cortes": [{"em": 0.9, "actores": {"hugo": {"de_pe": false, "expressao": "triste"}, "apresentadora": {"anda": [195], "dura": 1.7}}, "som": {"nome": "passos", "volume": -10}}], "depois": 0.75,
+				"vozes": {
+					"pt-PT": {"fala": "Está, infelizmente.", "audio": "vozes/pt-PT/3_15_apresentadora.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "neutro", "tipo": "piada", "plano": "entrevista_artur", "olha": "artur", "gesto": "micro_dir", "ambiente": {"burburinho": 0.16}, "agitacao": 0.5, "oraculo": {"pt-PT": ["Senhor Artur", "O dono do pinheiro. Enterra-se sozinho."]},
+				"vozes": {
+					"pt-PT": {"fala": "Senhor Artur, ouviu o que disse a sua vizinha?", "audio": "vozes/pt-PT/3_16_apresentadora.mp3"}
+				}},
+			{"personagem": "artur", "expressao": "farto", "tipo": "piada", "olha": "apresentadora", "cortes": [{"em": 0.9, "som": {"nome": "risinhos", "volume": -5}}],
+				"vozes": {
+					"pt-PT": {"fala": "Ouvi eu e ouviu a freguesia toda, minha senhora.", "audio": "vozes/pt-PT/3_17_artur.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "neutro", "tipo": "piada", "olha": "artur",
+				"vozes": {
+					"pt-PT": {"fala": "E então as telhas?", "audio": "vozes/pt-PT/3_18_apresentadora.mp3"}
+				}},
+			{"personagem": "artur", "expressao": "neutro", "tipo": "por_confirmar", "olha": "apresentadora", "cortes": [{"em": 0.16, "transicao": "sonho", "cenario": "quintal", "filtro": "memoria", "som": {"nome": "harpa", "volume": -4}, "plano": "sonho_artur", "actores": {"artur": {"usa": "aureola", "em": {"sonho": null}, "expressao": "contente", "olha": "pinheiro", "gesto": "pose"}, "pinheiro": {"expressao": "dormir", "olha": "camara"}, "graca": {"em": {"sonho": [-1200]}, "usa": null, "gesto": "pose"}}, "mover": [{"grupo": "Chuva1", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva2", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva3", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva4", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva5", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Raio", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Dinossauro", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Muro", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Casa", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Churrasqueira", "de": [0, 1300], "para": [0, 1300], "dura": 0}]}, {"em": 0.46, "plano": "sonho", "actores": {"graca": {"usa": "capacete", "anda": [-60], "dura": 1.1, "expressao": "zangado", "olha": "artur"}}}, {"em": 0.55, "mover": {"grupo": "Churrasqueira", "de": [380, 1300], "para": [380, 0], "dura": 0.45, "cai": true}}, {"em": 0.63, "som": ["poste", {"nome": "levantar", "volume": -2}], "actores": {"artur": {"expressao": "espantado"}, "pinheiro": {"expressao": "espantado"}, "graca": {"expressao": "contente", "gesto": "apontar"}}}],
+				"vozes": {
+					"pt-PT": {"fala": "Das telhas não sei. O pinheiro está ali quieto desde sempre, a dormir. Ela é que foi fazer a churrasqueira mesmo por baixo, e agora queixa-se da natureza e do vento e...", "audio": "vozes/pt-PT/3_19_artur.mp3"}
+				}},
+			{"personagem": "graca", "expressao": "berros", "tipo": "piada", "plano": "graca_plateia", "transicao": "rasgao", "olha": "artur", "entra": -1.2, "interrompe": true, "gesto": "apontar", "som": {"nome": "rasgao", "volume": -2}, "cortes": [{"em": 0.95, "som": "risos"}],
+				"vozes": {
+					"pt-PT": {"fala": "Por baixo, não! Ao lado! O pinheiro é que se chega!", "audio": "vozes/pt-PT/3_20_graca.mp3"}
+				}},
+			{"personagem": "artur", "expressao": "triste", "tipo": "piada", "plano": "entrevista_artur", "olha": "apresentadora", "depois": 0.4,
+				"vozes": {
+					"pt-PT": {"fala": "Está a ver? É isto todos os dias.", "audio": "vozes/pt-PT/3_21_artur.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "desconfiado", "tipo": "piada", "olha": "artur", "actores": {"artur": {"expressao": "espantado"}},
+				"vozes": {
+					"pt-PT": {"fala": "E o que é isso que tem na mão?", "audio": "vozes/pt-PT/3_22_apresentadora.mp3"}
+				}},
+			{"personagem": "artur", "expressao": "mentir", "tipo": "piada", "olha": "camara", "zoom": 0.92, "depois": 0.5,
+				"vozes": {
+					"pt-PT": {"fala": "Isto? Isto é... um documento.", "audio": "vozes/pt-PT/3_23_artur.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "farto", "tipo": "piada", "olha": "artur",
+				"vozes": {
+					"pt-PT": {"fala": "Tem manteiga.", "audio": "vozes/pt-PT/3_24_apresentadora.mp3"}
+				}},
+			{"personagem": "artur", "expressao": "mentir", "tipo": "piada", "olha": "apresentadora", "entra": -0.05, "cortes": [{"em": 0.95, "som": "risos", "plano": "plateia_perto", "actores": {"lurdes": {"expressao": "contente"}, "hugo": {"expressao": "contente"}, "piedade": {"expressao": "contente"}, "joaquim": {"expressao": "contente"}}}], "depois": 0.75,
+				"vozes": {
+					"pt-PT": {"fala": "É um documento com manteiga!", "audio": "vozes/pt-PT/3_25_artur.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "espantado", "tipo": "piada", "plano": "partes", "olha": "camara", "som": {"nome": "porta", "volume": -3}, "actores": {"artur": {"gesto": "esconder"}}, "cortes": [{"em": 0.75, "levantar": true, "som": "levantar", "agitacao": 0, "ambiente": {"burburinho": 0.05}}],
+				"vozes": {
+					"pt-PT": {"fala": "Atenção, vem aí o senhor doutor juiz. Toda a gente de pé!", "audio": "vozes/pt-PT/3_26_apresentadora.mp3"}
+				}}
+		]},
+		{"nome": "abertura", "titulo": "O juiz entra e abre a audiência", "falas": [
+			{"momento": "O juiz entra sem pressa nenhuma.", "dura": 3.9, "plano": "juiz_entra", "som": [{"nome": "juiz_entra", "volume": -5}, {"nome": "passos", "volume": -8}], "ambiente": {"burburinho": 0}, "actores": {"juiz": {"em": {"mesa": [900, 130]}, "de_pe": true, "anda": [38], "dura": 3.7, "expressao": "farto", "olha": "camara"}, "apresentadora": {"em": {"plateia": null}, "gesto": "pose", "expressao": "neutro", "vira": false}}, "cortes": [{"em": 0.42, "plano": "partes", "actores": {"graca": {"expressao": "neutro"}, "artur": {"expressao": "neutro"}, "lurdes": {"expressao": "neutro"}, "hugo": {"expressao": "neutro"}, "piedade": {"expressao": "neutro"}, "joaquim": {"expressao": "neutro"}, "ivo": {"expressao": "neutro"}, "rui": {"expressao": "contente"}}}, {"em": 0.7, "plano": "juiz_entra"}]},
+			{"personagem": "joaquim", "expressao": "farto", "tipo": "piada", "plano": "plateia_perto", "entra": -0.1, "actores": {"lurdes": {"expressao": "zangado"}}, "cortes": [{"em": 0.9, "som": {"nome": "risinhos", "volume": -6}}],
+				"vozes": {
+					"pt-PT": {"fala": "Eu já estou de pé desde as nove.", "audio": "vozes/pt-PT/4_01_joaquim.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "farto", "tipo": "piada", "plano": "juiz_mesa", "actores": {"juiz": {"de_pe": false}}, "oraculo": {"pt-PT": ["O juiz", "Já viu pior. Não muito."]}, "cortes": [{"em": 0.8, "levantar": false, "som": "levantar"}], "depois": 0.2,
+				"vozes": {
+					"pt-PT": {"fala": "Boa tarde. Podem sentar-se.", "audio": "vozes/pt-PT/4_02_juiz.mp3"}
+				}},
+			{"momento": "Todos se sentam. A Graça e o Artur procuram uma cadeira que não há.", "dura": 1.3, "plano": "partes", "actores": {"graca": {"olha": "artur"}, "artur": {"olha": "graca"}}},
+			{"personagem": "juiz", "expressao": "farto", "tipo": "piada", "plano": "juiz_perto", "depois": 0.4,
+				"vozes": {
+					"pt-PT": {"fala": "Os senhores, não. Os senhores ficam de pé, a ver se isto anda.", "audio": "vozes/pt-PT/4_03_juiz.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "farto", "tipo": "piada", "plano": "juiz_mesa", "actores": {"juiz": {"accao": "martelo"}}, "antes": 0.95, "cortes": [{"em": 0.5, "plano": "juiz_perto"}, {"em": 0.97, "som": {"nome": "risinhos", "volume": -6}}], "depois": 0.5,
+				"vozes": {
+					"pt-PT": {"fala": "Está aberta a audiência. Temos um pinheiro, temos telhas partidas e temos dois adultos. Em princípio.", "audio": "vozes/pt-PT/4_04_juiz.mp3"}
+				}}
+		]},
+		{"nome": "audiencia", "titulo": "O juiz faz perguntas às duas partes, por cima das respostas se for preciso", "falas": [
+			{"personagem": "juiz", "expressao": "neutro", "tipo": "piada", "plano": "juiz_perto", "ambiente": {"burburinho": 0.05}, "agitacao": 0.15,
+				"vozes": {
+					"pt-PT": {"fala": "Dona Graça, comecemos pelo princípio. Como é que deu pelas telhas partidas?", "audio": "vozes/pt-PT/5_01_juiz.mp3"}
+				}},
+			{"personagem": "graca", "expressao": "espantado", "tipo": "piada", "plano": "graca_plateia", "cortes": [{"em": 0.14, "transicao": "sonho", "cenario": "quintal", "filtro": "memoria", "som": {"nome": "harpa", "volume": -4}, "plano": "sonho_graca", "actores": {"graca": {"em": {"sonho": [-150]}, "usa": "aureola", "expressao": "contente", "olha": "camara", "gesto": "pose"}, "artur": {"em": {"sonho": [2000]}}, "pinheiro": {"expressao": "neutro", "olha": "camara"}}, "mover": [{"grupo": "Chuva1", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva2", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva3", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva4", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva5", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Raio", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Dinossauro", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Muro", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Casa", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Churrasqueira", "de": [0, 0], "para": [0, 0], "dura": 0}]}, {"em": 0.42, "plano": "sonho", "mover": {"grupo": "Raio", "de": [0, 0], "para": [0, 0], "dura": 0}, "actores": {"graca": {"expressao": "espantado", "gesto": "bracos_no_ar"}}}, {"em": 0.62, "plano": "sonho_graca", "actores": {"pinheiro": {"olha": "graca", "expressao": "mentir"}}}, {"em": 0.8, "plano": "sonho", "som": {"nome": "harpa", "volume": -7}}],
+				"vozes": {
+					"pt-PT": {"fala": "Foi num dia de febras, senhor doutor. Eu ia acender o lume, olho para cima e vejo o céu. E pensei cá para mim, isto ontem tinha telhado. E ouvi uns anjos a cantar, e vai daí...", "audio": "vozes/pt-PT/5_02_graca.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "zangado", "tipo": "piada", "plano": "juiz_perto", "transicao": "rasgao", "som": [{"nome": "martelo", "volume": -2}, {"nome": "rasgao", "volume": -2}], "entra": -0.6, "interrompe": true,
+				"vozes": {
+					"pt-PT": {"fala": "Quantas telhas?", "audio": "vozes/pt-PT/5_03_juiz.mp3"}
+				}},
+			{"personagem": "graca", "expressao": "zangado", "tipo": "piada", "plano": "graca_plateia", "entra": -0.1,
+				"vozes": {
+					"pt-PT": {"fala": "Várias!", "audio": "vozes/pt-PT/5_04_graca.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "farto", "tipo": "piada", "plano": "juiz_perto", "entra": -0.05,
+				"vozes": {
+					"pt-PT": {"fala": "Várias é quanto?", "audio": "vozes/pt-PT/5_05_juiz.mp3"}
+				}},
+			{"personagem": "graca", "expressao": "desconfiado", "tipo": "piada", "plano": "graca_plateia", "entra": -0.1,
+				"vozes": {
+					"pt-PT": {"fala": "Mais do que uma e menos do que todas.", "audio": "vozes/pt-PT/5_06_graca.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "farto", "tipo": "piada", "plano": "juiz_perto", "cortes": [{"em": 0.9, "som": {"nome": "risinhos", "volume": -6}}], "depois": 0.5,
+				"vozes": {
+					"pt-PT": {"fala": "Vou escrever várias.", "audio": "vozes/pt-PT/5_07_juiz.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "desconfiado", "tipo": "por_confirmar", "plano": "juiz_perto", "zoom": 0.9,
+				"vozes": {
+					"pt-PT": {"fala": "E a senhora viu a pinha partir a telha?", "audio": "vozes/pt-PT/5_08_juiz.mp3"}
+				}},
+			{"personagem": "graca", "expressao": "desconfiado", "tipo": "piada", "plano": "graca_plateia", "antes": 0.5, "cortes": [{"em": 0.95, "som": {"nome": "uuuh", "volume": -3}}],
+				"vozes": {
+					"pt-PT": {"fala": "Não vi, mas conheço-a. É a do costume.", "audio": "vozes/pt-PT/5_09_graca.mp3"}
+				}},
+			{"personagem": "artur", "expressao": "contente", "tipo": "piada", "plano": "partes", "olha": "graca", "entra": -0.35, "agitacao": 0.9, "ambiente": {"burburinho": 0.4}, "actores": {"artur": {"gesto": "bracos_no_ar"}},
+				"vozes": {
+					"pt-PT": {"fala": "Não viu! Ouviram? Ela não viu! Está tudo a ouvir? Não viu!", "audio": "vozes/pt-PT/5_10_artur.mp3"}
+				}},
+			{"personagem": "graca", "expressao": "berros", "tipo": "piada", "olha": "artur", "entra": -2.3, "gesto": "apontar", "cortes": [{"em": 0.5, "som": "risos", "actores": {"lurdes": {"expressao": "contente"}, "hugo": {"expressao": "espantado"}, "joaquim": {"expressao": "contente"}}}],
+				"vozes": {
+					"pt-PT": {"fala": "Cale-se, homem, que isto é comigo! Vá comer o seu documento!", "audio": "vozes/pt-PT/5_11_graca.mp3"}
+				}},
+			{"personagem": "lurdes", "expressao": "berros", "tipo": "piada", "entra": -1.0, "olha": "graca",
+				"vozes": {
+					"pt-PT": {"fala": "Dá-lhe, Graça!", "audio": "vozes/pt-PT/5_12_lurdes.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "berros", "tipo": "piada", "plano": "juiz_mesa", "zoom": 0.7, "entra": -0.3, "interrompe": true, "actores": {"juiz": {"accao": "martelo"}}, "ambiente": {"burburinho": 0.03}, "agitacao": 0.1, "cortes": [{"em": 0.5, "plano": "juiz_perto", "actores": {"artur": {"gesto": "pose", "expressao": "neutro", "vira": false}}}], "depois": 0.6,
+				"vozes": {
+					"pt-PT": {"fala": "Ordem! Um de cada vez. E eu primeiro!", "audio": "vozes/pt-PT/5_13_juiz.mp3"}
+				}},
+			{"personagem": "ivo", "expressao": "triste", "tipo": "piada", "plano": "plateia_perto", "depois": 0.4,
+				"vozes": {
+					"pt-PT": {"fala": "Coitado do pinheiro.", "audio": "vozes/pt-PT/5_14_ivo.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "neutro", "tipo": "por_confirmar", "plano": "juiz_perto",
+				"vozes": {
+					"pt-PT": {"fala": "Dona Graça, se não viu, como é que sabe que foi a pinha?", "audio": "vozes/pt-PT/5_15_juiz.mp3"}
+				}},
+			{"personagem": "graca", "expressao": "desconfiado", "tipo": "piada", "plano": "graca_plateia", "zoom": 0.92,
+				"vozes": {
+					"pt-PT": {"fala": "Estava a telha no chão, partida, e a pinha ao lado, com um ar muito satisfeito.", "audio": "vozes/pt-PT/5_16_graca.mp3"}
+				}},
+			{"personagem": "lurdes", "expressao": "berros", "tipo": "piada", "entra": -0.2, "olha": "juiz",
+				"vozes": {
+					"pt-PT": {"fala": "Tal e qual!", "audio": "vozes/pt-PT/5_17_lurdes.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "desconfiado", "tipo": "piada", "plano": "juiz_perto", "olha": "lurdes",
+				"vozes": {
+					"pt-PT": {"fala": "A senhora é testemunha?", "audio": "vozes/pt-PT/5_18_juiz.mp3"}
+				}},
+			{"personagem": "lurdes", "expressao": "neutro", "tipo": "piada", "plano": "plateia_perto", "actores": {"lurdes": {"de_pe": true}},
+				"vozes": {
+					"pt-PT": {"fala": "Sou vizinha.", "audio": "vozes/pt-PT/5_19_lurdes.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "farto", "tipo": "piada", "plano": "juiz_perto",
+				"vozes": {
+					"pt-PT": {"fala": "Não foi isso que eu perguntei.", "audio": "vozes/pt-PT/5_20_juiz.mp3"}
+				}},
+			{"personagem": "lurdes", "expressao": "gozao", "tipo": "piada", "plano": "plateia_perto", "cortes": [{"em": 0.95, "som": "risos", "actores": {"lurdes": {"de_pe": false}, "hugo": {"expressao": "contente"}}}], "depois": 0.75,
+				"vozes": {
+					"pt-PT": {"fala": "É muito pior, senhor doutor.", "audio": "vozes/pt-PT/5_21_lurdes.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "neutro", "tipo": "por_confirmar", "plano": "juiz_perto",
+				"vozes": {
+					"pt-PT": {"fala": "E antes de vir para tribunal, a senhora pediu ao seu vizinho que cortasse os ramos?", "audio": "vozes/pt-PT/5_22_juiz.mp3"}
+				}},
+			{"personagem": "graca", "expressao": "zangado", "tipo": "por_confirmar", "plano": "graca_plateia", "gesto": "apontar",
+				"vozes": {
+					"pt-PT": {"fala": "Eu pedi-lhe que me pagasse as telhas, e sabe o que é que ele me disse? Virou-se para mim e...", "audio": "vozes/pt-PT/5_23_graca.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "farto", "tipo": "piada", "entra": -0.7, "interrompe": true,
+				"vozes": {
+					"pt-PT": {"fala": "Os ramos, Dona Graça.", "audio": "vozes/pt-PT/5_24_juiz.mp3"}
+				}},
+			{"personagem": "graca", "expressao": "zangado", "tipo": "piada", "entra": -0.1,
+				"vozes": {
+					"pt-PT": {"fala": "Já lá vou, senhor doutor! Ele virou-se para mim, com aquele bigode, e...", "audio": "vozes/pt-PT/5_25_graca.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "zangado", "tipo": "piada", "plano": "juiz_perto", "entra": -0.6, "interrompe": true, "zoom": 0.85, "depois": 0.5,
+				"vozes": {
+					"pt-PT": {"fala": "Os ramos.", "audio": "vozes/pt-PT/5_26_juiz.mp3"}
+				}},
+			{"personagem": "graca", "expressao": "triste", "tipo": "por_confirmar", "plano": "graca_plateia", "antes": 0.7, "cortes": [{"em": 0.95, "som": {"nome": "espanto", "volume": -3}, "plano": "artur_plateia", "actores": {"artur": {"expressao": "contente", "olha": "camara"}}}], "depois": 0.75,
+				"vozes": {
+					"pt-PT": {"fala": "Os ramos... não calhou.", "audio": "vozes/pt-PT/5_27_graca.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "farto", "tipo": "piada", "plano": "juiz_perto", "cortes": [{"em": 0.6, "plano": "artur_plateia", "actores": {"artur": {"expressao": "espantado"}}}],
+				"vozes": {
+					"pt-PT": {"fala": "Senhor Artur, não se ria, que a seguir é o senhor.", "audio": "vozes/pt-PT/5_28_juiz.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "neutro", "tipo": "por_confirmar", "plano": "juiz_perto",
+				"vozes": {
+					"pt-PT": {"fala": "O pinheiro é seu?", "audio": "vozes/pt-PT/5_29_juiz.mp3"}
+				}},
+			{"personagem": "artur", "expressao": "contente", "tipo": "por_confirmar", "plano": "artur_plateia", "gesto": "erguer_objecto", "cortes": [{"em": 0.3, "transicao": "sonho", "cenario": "quintal", "filtro": "memoria", "som": {"nome": "harpa", "volume": -4}, "plano": "sonho_artur", "actores": {"artur": {"em": {"sonho": [250]}, "usa": null, "expressao": "contente", "olha": "camara", "gesto": "erguer_objecto"}, "pinheiro": {"expressao": "neutro", "olha": "camara"}, "graca": {"em": {"sonho": [-1200]}, "usa": null, "gesto": "pose"}}, "mover": [{"grupo": "Chuva1", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva2", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva3", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva4", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva5", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Raio", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Dinossauro", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Muro", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Casa", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Churrasqueira", "de": [0, 0], "para": [0, 0], "dura": 0}]}, {"em": 0.46, "plano": "sonho", "mover": {"grupo": "Muro", "de": [0, 0], "para": [0, -420], "dura": 0.5, "cai": true}}, {"em": 0.62, "filtro": "preto_e_branco", "mover": {"grupo": "Churrasqueira", "de": [0, 0], "para": [0, 1300], "dura": 0.4}}, {"em": 0.7, "mover": {"grupo": "Casa", "de": [0, 0], "para": [-900, 0], "dura": 0.4}}, {"em": 0.76, "som": "dinossauro", "mover": {"grupo": "Dinossauro", "de": [-900, 0], "para": [-60, 0], "dura": 1.6}, "actores": {"artur": {"usa": "osso", "expressao": "espantado", "olha": "camara"}, "pinheiro": {"expressao": "farto"}}}], "depois": 0.7,
+				"vozes": {
+					"pt-PT": {"fala": "É, sim senhor. E já lá estava quando ela fez a churrasqueira. Já lá estava antes de mim, antes do muro, antes do euro, antes da televisão a cores, antes dos dinossauros...", "audio": "vozes/pt-PT/5_30_artur.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "desconfiado", "tipo": "piada", "plano": "juiz_perto", "transicao": "rasgao", "som": [{"nome": "martelo", "volume": -2}, {"nome": "rasgao", "volume": -2}],
+				"vozes": {
+					"pt-PT": {"fala": "E as pinhas, também são suas?", "audio": "vozes/pt-PT/5_31_juiz.mp3"}
+				}},
+			{"personagem": "artur", "expressao": "gozao", "tipo": "piada", "plano": "artur_plateia", "actores": {"artur": {"gesto": "encolher"}}, "antes": 0.3, "cortes": [{"em": 0.95, "som": {"nome": "risinhos", "volume": -3}}], "depois": 0.5,
+				"vozes": {
+					"pt-PT": {"fala": "Enquanto estão lá em cima, são. Depois, seguem a vida delas.", "audio": "vozes/pt-PT/5_32_artur.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "neutro", "tipo": "por_confirmar", "plano": "juiz_perto",
+				"vozes": {
+					"pt-PT": {"fala": "E costumam cair para o lado da Dona Graça?", "audio": "vozes/pt-PT/5_33_juiz.mp3"}
+				}},
+			{"personagem": "artur", "expressao": "neutro", "tipo": "piada", "plano": "artur_plateia", "actores": {"artur": {"gesto": "pose"}}, "cortes": [{"em": 0.96, "som": "risos", "plano": "plateia_perto", "actores": {"lurdes": {"expressao": "zangado"}, "hugo": {"expressao": "contente"}, "joaquim": {"expressao": "contente"}, "ivo": {"expressao": "contente"}}}], "depois": 0.75,
+				"vozes": {
+					"pt-PT": {"fala": "Costumam cair para baixo, senhor doutor. Nunca as vi cair para outro lado.", "audio": "vozes/pt-PT/5_34_artur.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "zangado", "tipo": "piada", "plano": "juiz_perto",
+				"vozes": {
+					"pt-PT": {"fala": "Senhor Artur!", "audio": "vozes/pt-PT/5_35_juiz.mp3"}
+				}},
+			{"personagem": "artur", "expressao": "mentir", "tipo": "piada", "plano": "artur_plateia", "entra": -0.05,
+				"vozes": {
+					"pt-PT": {"fala": "Nunca as contei!", "audio": "vozes/pt-PT/5_36_artur.mp3"}
+				}},
+			{"personagem": "graca", "expressao": "berros", "tipo": "piada", "plano": "partes", "olha": "artur", "entra": -0.2, "gesto": "apontar", "agitacao": 0.9, "ambiente": {"burburinho": 0.35},
+				"vozes": {
+					"pt-PT": {"fala": "Nunca as contou?! Aquilo é granizo com casca!", "audio": "vozes/pt-PT/5_37_graca.mp3"}
+				}},
+			{"personagem": "artur", "expressao": "zangado", "tipo": "piada", "olha": "graca", "entra": -0.7, "gesto": "apontar_esq",
+				"vozes": {
+					"pt-PT": {"fala": "Granizo é o seu feitio!", "audio": "vozes/pt-PT/5_38_artur.mp3"}
+				}},
+			{"personagem": "graca", "expressao": "berros", "tipo": "piada", "plano": "graca_plateia", "olha": "artur", "entra": -0.4,
+				"vozes": {
+					"pt-PT": {"fala": "E o senhor empoleira-se no muro a cheirar-me as febras!", "audio": "vozes/pt-PT/5_39_graca.mp3"}
+				}},
+			{"personagem": "artur", "expressao": "mentir", "tipo": "piada", "plano": "artur_plateia", "olha": "camara", "entra": -0.1, "actores": {"artur": {"gesto": "esconder"}},
+				"vozes": {
+					"pt-PT": {"fala": "Estava a ver o pinheiro!", "audio": "vozes/pt-PT/5_40_artur.mp3"}
+				}},
+			{"personagem": "graca", "expressao": "desconfiado", "tipo": "piada", "plano": "partes", "olha": "artur", "entra": -0.05, "cortes": [{"em": 0.95, "som": "risos", "actores": {"lurdes": {"expressao": "contente"}, "hugo": {"expressao": "contente"}, "piedade": {"expressao": "contente"}, "rui": {"expressao": "contente"}}}], "depois": 0.7,
+				"vozes": {
+					"pt-PT": {"fala": "Com guardanapo ao pescoço?!", "audio": "vozes/pt-PT/5_41_graca.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "zangado", "tipo": "piada", "plano": "juiz_mesa", "actores": {"juiz": {"accao": "martelo"}, "artur": {"gesto": "pose"}}, "antes": 0.5, "ambiente": {"burburinho": 0.04}, "agitacao": 0.1, "depois": 0.4,
+				"vozes": {
+					"pt-PT": {"fala": "Ordem! O guardanapo não faz parte do processo.", "audio": "vozes/pt-PT/5_42_juiz.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "neutro", "tipo": "por_confirmar", "plano": "juiz_perto",
+				"vozes": {
+					"pt-PT": {"fala": "Senhor Artur, já pensou em pôr uma rede?", "audio": "vozes/pt-PT/5_43_juiz.mp3"}
+				}},
+			{"personagem": "artur", "expressao": "gozao", "tipo": "piada", "plano": "artur_plateia",
+				"vozes": {
+					"pt-PT": {"fala": "Uma rede para as pinhas não descerem ou para a Dona Graça não subir?", "audio": "vozes/pt-PT/5_44_artur.mp3"}
+				}},
+			{"personagem": "graca", "expressao": "berros", "tipo": "piada", "plano": "graca_plateia", "olha": "artur", "entra": -0.15,
+				"vozes": {
+					"pt-PT": {"fala": "Olhe que eu subo!", "audio": "vozes/pt-PT/5_45_graca.mp3"}
+				}},
+			{"personagem": "rui", "expressao": "contente", "tipo": "piada", "plano": "artur_plateia", "entra": -0.25, "olha": "juiz", "actores": {"rui": {"de_pe": true}, "artur": {"olha": "rui"}},
+				"vozes": {
+					"pt-PT": {"fala": "Eu tenho uma rede em segunda mão! Está como nova, só caiu lá um senhor!", "audio": "vozes/pt-PT/5_46_rui.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "espantado", "tipo": "piada", "plano": "juiz_perto", "entra": -0.1,
+				"vozes": {
+					"pt-PT": {"fala": "Quem é este senhor?", "audio": "vozes/pt-PT/5_47_juiz.mp3"}
+				}},
+			{"personagem": "rui", "expressao": "contente", "tipo": "piada", "plano": "artur_plateia", "entra": -0.1, "olha": "juiz",
+				"vozes": {
+					"pt-PT": {"fala": "Rui Automóveis, senhor doutor, ao seu inteiro dispor, temos também uma carrinha que...", "audio": "vozes/pt-PT/5_48_rui.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "zangado", "tipo": "piada", "plano": "juiz_perto", "entra": -0.9, "interrompe": true, "actores": {"rui": {"de_pe": false, "expressao": "triste"}}, "cortes": [{"em": 0.9, "som": "risos"}], "depois": 0.75,
+				"vozes": {
+					"pt-PT": {"fala": "Sente-se!", "audio": "vozes/pt-PT/5_49_juiz.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "farto", "tipo": "piada", "plano": "juiz_mesa", "cortes": [{"em": 0.6, "plano": "juiz_perto"}],
+				"vozes": {
+					"pt-PT": {"fala": "Pronto. Já tenho tudo o que preciso, e muita coisa de que não precisava. Vou pensar.", "audio": "vozes/pt-PT/5_50_juiz.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "desconfiado", "tipo": "piada", "plano": "juiz_mesa", "cortes": [{"em": 0.6, "plano": "artur_plateia", "actores": {"artur": {"expressao": "espantado"}}}], "depois": 0.3,
+				"vozes": {
+					"pt-PT": {"fala": "Ninguém toca na Prova A. Nem a cheira, senhor Artur.", "audio": "vozes/pt-PT/5_51_juiz.mp3"}
+				}},
+			{"momento": "O juiz sai. Toda a gente de pé outra vez. Assim que a porta bate, desata tudo a falar.", "dura": 4.0, "plano": "partes", "levantar": true, "som": "levantar", "actores": {"juiz": {"de_pe": true}}, "cortes": [{"em": 0.25, "plano": "juiz_entra", "som": "passos", "actores": {"juiz": {"anda": [900], "dura": 2.0}}}, {"em": 0.72, "plano": "partes", "som": "porta", "levantar": false, "ambiente": {"burburinho": 0.6}, "agitacao": 1.0, "actores": {"graca": {"olha": "artur", "expressao": "zangado"}, "artur": {"olha": "graca", "expressao": "desconfiado"}}}]}
+		]},
+		{"nome": "juri", "titulo": "O juiz foi pensar. A apresentadora passa pelos jurados", "falas": [
+			{"momento": "Os jurados cochicham.", "dura": 2.5, "plano": "juri", "transicao": {"nome": "adereco", "adereco": "pinha"}, "som": {"nome": "passagem", "volume": -7}, "ambiente": {"burburinho": 0.12, "sussurros": 0.5}, "agitacao": 1.0, "actores": {"apresentadora": {"em": {"juri": [-790, -10, 0]}, "vira": false, "gesto": "micro", "expressao": "neutro"}, "carla": {"cochicha": "nelson"}, "americo": {"cochicha": "sonia"}}},
+			{"personagem": "apresentadora", "expressao": "farto", "tipo": "piada", "plano": "juri_esquerda", "olha": "camara", "ambiente": {"sussurros": 0.25}, "agitacao": 0.6, "oraculo": {"pt-PT": ["Os jurados", "Não foram escolhidos. Apareceram."]},
+				"vozes": {
+					"pt-PT": {"fala": "O juiz foi pensar. Os jurados ficaram cá, que não é bem a mesma coisa.", "audio": "vozes/pt-PT/6_01_apresentadora.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "neutro", "tipo": "piada", "olha": "nelson", "gesto": "micro_baixo",
+				"vozes": {
+					"pt-PT": {"fala": "Nélson, o que é que lhe parece?", "audio": "vozes/pt-PT/6_02_apresentadora.mp3"}
+				}},
+			{"personagem": "nelson", "expressao": "neutro", "tipo": "piada", "olha": "apresentadora", "depois": 0.5,
+				"vozes": {
+					"pt-PT": {"fala": "Isto é da suspensão.", "audio": "vozes/pt-PT/6_03_nelson.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "espantado", "tipo": "piada", "olha": "nelson",
+				"vozes": {
+					"pt-PT": {"fala": "Da suspensão?", "audio": "vozes/pt-PT/6_04_apresentadora.mp3"}
+				}},
+			{"personagem": "nelson", "expressao": "contente", "tipo": "piada", "olha": "apresentadora", "cortes": [{"em": 0.6, "actores": {"carla": {"expressao": "farto", "acena": "nao"}}}, {"em": 0.96, "som": {"nome": "risinhos", "volume": -5}}], "depois": 0.4,
+				"vozes": {
+					"pt-PT": {"fala": "Do ramo. Dois amortecedores naquele ramo e a pinha pousa devagarinho.", "audio": "vozes/pt-PT/6_05_nelson.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "farto", "tipo": "piada", "plano": "juri_segue", "olha": "camara", "som": {"nome": "passos", "volume": -9}, "actores": {"apresentadora": {"anda": [-45], "dura": 3.2, "gesto": "micro"}}, "depois": 0.2,
+				"vozes": {
+					"pt-PT": {"fala": "Fica registado. Vamos ver se aqui ao lado há alguém da área do Direito.", "audio": "vozes/pt-PT/6_06_apresentadora.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "neutro", "tipo": "piada", "plano": "juri_meio", "olha": "carla", "gesto": "micro_baixo", "actores": {"apresentadora": {"vira": true}},
+				"vozes": {
+					"pt-PT": {"fala": "Carla, a senhora o que é que fazia?", "audio": "vozes/pt-PT/6_07_apresentadora.mp3"}
+				}},
+			{"personagem": "carla", "expressao": "neutro", "tipo": "piada", "olha": "apresentadora", "cortes": [{"em": 0.55, "actores": {"apresentadora": {"acena": "sim"}}}],
+				"vozes": {
+					"pt-PT": {"fala": "Uma assembleia. Ponto um, a pinha. Ponto dois, quem paga a pinha. Ponto três, adia-se o ponto dois.", "audio": "vozes/pt-PT/6_08_carla.mp3"}
+				}},
+			{"personagem": "nelson", "expressao": "desconfiado", "tipo": "piada", "plano": "juri_esquerda", "olha": "carla", "entra": -0.2, "actores": {"apresentadora": {"em": {"juri": [-45, -10, 0]}}},
+				"vozes": {
+					"pt-PT": {"fala": "Adia-se porquê?", "audio": "vozes/pt-PT/6_09_nelson.mp3"}
+				}},
+			{"personagem": "carla", "expressao": "farto", "tipo": "piada", "plano": "juri_meio", "olha": "nelson", "entra": -0.05, "cortes": [{"em": 0.95, "som": "risos"}], "depois": 0.9,
+				"vozes": {
+					"pt-PT": {"fala": "Falta de quórum. O pinheiro não veio.", "audio": "vozes/pt-PT/6_10_carla.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "neutro", "tipo": "piada", "plano": "juri_direita", "olha": "americo", "gesto": "micro_baixo", "actores": {"apresentadora": {"em": {"juri": [45, -10, 0]}, "vira": false}},
+				"vozes": {
+					"pt-PT": {"fala": "Senhor Américo, conhece o local?", "audio": "vozes/pt-PT/6_11_apresentadora.mp3"}
+				}},
+			{"personagem": "americo", "expressao": "desconfiado", "tipo": "piada", "olha": "apresentadora", "zoom": 0.92,
+				"vozes": {
+					"pt-PT": {"fala": "Passo lá todos os dias, às dez e às quatro. E digo-lhe uma coisa. Aquele pinheiro olha para as pessoas.", "audio": "vozes/pt-PT/6_12_americo.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "espantado", "tipo": "piada", "olha": "americo", "entra": -0.05,
+				"vozes": {
+					"pt-PT": {"fala": "Olha como?", "audio": "vozes/pt-PT/6_13_apresentadora.mp3"}
+				}},
+			{"personagem": "americo", "expressao": "desconfiado", "tipo": "piada", "olha": "camara", "antes": 0.3, "cortes": [{"em": 0.9, "som": {"nome": "espanto", "volume": -8}}], "depois": 0.7,
+				"vozes": {
+					"pt-PT": {"fala": "De cima.", "audio": "vozes/pt-PT/6_14_americo.mp3"}
+				}},
+			{"personagem": "sonia", "expressao": "gozao", "tipo": "piada", "plano": "juri_segue", "olha": "apresentadora", "entra": -0.3, "som": {"nome": "passos", "volume": -9}, "actores": {"apresentadora": {"anda": [790], "dura": 2.6, "gesto": "micro", "expressao": "espantado"}},
+				"vozes": {
+					"pt-PT": {"fala": "Eu penteio as duas famílias e não digo mais nada!", "audio": "vozes/pt-PT/6_15_sonia.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "neutro", "tipo": "piada", "plano": "juri_ponta", "olha": "sonia", "gesto": "micro_baixo", "actores": {"apresentadora": {"em": {"juri": [790, -10, 0]}, "vira": true}},
+				"vozes": {
+					"pt-PT": {"fala": "Diga só uma coisa.", "audio": "vozes/pt-PT/6_16_apresentadora.mp3"}
+				}},
+			{"personagem": "sonia", "expressao": "gozao", "tipo": "piada", "olha": "camara", "antes": 0.4, "cortes": [{"em": 0.95, "som": {"nome": "espanto", "volume": -2}, "plano": "juri", "actores": {"nelson": {"expressao": "espantado"}, "carla": {"expressao": "espantado"}, "americo": {"expressao": "espantado"}, "sonia": {"expressao": "contente"}}}], "depois": 0.9,
+				"vozes": {
+					"pt-PT": {"fala": "O verde do pinheiro não é natural.", "audio": "vozes/pt-PT/6_17_sonia.mp3"}
+				}},
+			{"personagem": "americo", "expressao": "berros", "tipo": "piada", "plano": "juri", "olha": "sonia", "ambiente": {"sussurros": 0.6, "burburinho": 0.3}, "agitacao": 1.0,
+				"vozes": {
+					"pt-PT": {"fala": "Eu bem dizia! Eu bem dizia que ele tinha qualquer coisa!", "audio": "vozes/pt-PT/6_18_americo.mp3"}
+				}},
+			{"personagem": "nelson", "expressao": "espantado", "tipo": "piada", "olha": "sonia", "entra": -2.0,
+				"vozes": {
+					"pt-PT": {"fala": "Pintado? Mas à pistola ou a rolo?", "audio": "vozes/pt-PT/6_19_nelson.mp3"}
+				}},
+			{"personagem": "carla", "expressao": "berros", "tipo": "piada", "olha": "nelson", "entra": -1.3, "gesto": "bracos_no_ar",
+				"vozes": {
+					"pt-PT": {"fala": "Isso não está na ordem de trabalhos!", "audio": "vozes/pt-PT/6_20_carla.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "farto", "tipo": "piada", "plano": "juri_ponta", "olha": "camara", "entra": -0.5, "interrompe": true, "gesto": "micro", "actores": {"carla": {"gesto": "pose"}}, "depois": 0.2,
+				"vozes": {
+					"pt-PT": {"fala": "Como vêem, há consenso.", "audio": "vozes/pt-PT/6_21_apresentadora.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "neutro", "tipo": "piada", "olha": "camara", "zoom": 0.92, "ambiente": {"sussurros": 0.15, "burburinho": 0.05}, "depois": 0.1,
+				"vozes": {
+					"pt-PT": {"fala": "Vamos em directo para a rua. Tiago, o que é que diz o povo?", "audio": "vozes/pt-PT/6_22_apresentadora.mp3"}
+				}}
+		]},
+		{"nome": "rua", "titulo": "Directo da rua: opiniões de quem passa, e o que se passa lá atrás", "cenario": "rua", "falas": [
+			{"momento": "O Tiago sorri, parado. Ainda não o avisaram de que está no ar.", "dura": 2.4, "plano": "rua_perto", "transicao": "folha", "som": {"nome": "para_a_rua", "volume": -5}, "ambiente": {"sussurros": 0, "burburinho": 0, "rua": 0.5}, "marca": {"pt-PT": "EM DIRECTO"}, "mover": {"grupo": "Roda", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, "actores": {"reporter": {"expressao": "contente", "gesto": "micro", "olha": "camara"}, "alzira": {"em": {"rua": [1500]}}, "fernando": {"em": {"rua": [1500]}}}, "cortes": [{"em": 0.0, "mover": {"grupo": "Carro", "de": [-1100, 0], "para": [1200, 0], "dura": 3.4}}]},
+			{"personagem": "apresentadora", "tipo": "piada", "depois": 0.9,
+				"vozes": {
+					"pt-PT": {"fala": "Tiago? Está a ouvir-nos?", "audio": "vozes/pt-PT/7_01_apresentadora.mp3"}
+				}},
+			{"personagem": "reporter", "expressao": "contente", "tipo": "piada", "plano": "rua", "olha": "camara", "gesto": "auricular", "oraculo": {"pt-PT": ["Tiago", "Na rua, desde as sete da manhã"]}, "cortes": [{"em": 0.3, "actores": {"reporter": {"gesto": "pose"}, "alzira": {"em": {"rua": [900]}, "anda": [-40], "dura": 3.6, "expressao": "neutro"}}}],
+				"vozes": {
+					"pt-PT": {"fala": "Estou, sim! Boa tarde! Aqui na rua não se fala de outra coisa. Ninguém falou, mas eu perguntei.", "audio": "vozes/pt-PT/7_02_reporter.mp3"}
+				}},
+			{"personagem": "reporter", "expressao": "contente", "tipo": "piada", "plano": "rua_perto", "olha": "alzira", "gesto": "micro_dir", "actores": {"alzira": {"em": {"rua": [-40]}, "olha": "reporter"}},
+				"vozes": {
+					"pt-PT": {"fala": "Minha senhora, já ouviu falar do caso das pinhas?", "audio": "vozes/pt-PT/7_03_reporter.mp3"}
+				}},
+			{"personagem": "alzira", "expressao": "neutro", "tipo": "piada", "olha": "reporter", "cortes": [{"em": 0.9, "som": {"nome": "asas", "volume": -8}, "mover": {"grupo": "Pombo", "de": [0, 0], "para": [-60, 60], "dura": 0.5}}],
+				"vozes": {
+					"pt-PT": {"fala": "No meu tempo, as pinhas caíam e a gente dizia obrigada.", "audio": "vozes/pt-PT/7_04_alzira.mp3"}
+				}},
+			{"personagem": "reporter", "expressao": "neutro", "tipo": "piada", "olha": "alzira", "actores": {}, "cortes": [{"em": 0.5, "mover": {"grupo": "Pombo", "de": [-60, 60], "para": [0, 0], "dura": 0.4}}],
+				"vozes": {
+					"pt-PT": {"fala": "E quem é que tem razão?", "audio": "vozes/pt-PT/7_05_reporter.mp3"}
+				}},
+			{"personagem": "alzira", "expressao": "farto", "tipo": "piada", "olha": "camara", "depois": 0.5,
+				"vozes": {
+					"pt-PT": {"fala": "A pinha. Foi a única que ainda não abriu a boca.", "audio": "vozes/pt-PT/7_06_alzira.mp3"}
+				}},
+			{"personagem": "reporter", "expressao": "contente", "tipo": "piada", "plano": "rua_perto", "olha": "fernando", "actores": {"alzira": {"em": {"rua": [1500]}}, "fernando": {"em": {"rua": [-30]}, "expressao": "neutro", "olha": "reporter"}}, "som": {"nome": "campainha", "volume": -6},
+				"vozes": {
+					"pt-PT": {"fala": "E o senhor, o que é que acha?", "audio": "vozes/pt-PT/7_07_reporter.mp3"}
+				}},
+			{"personagem": "fernando", "expressao": "neutro", "tipo": "piada", "olha": "reporter", "cortes": [{"em": 0.2, "plano": "rua", "actores": {"ciclista": {"em": {"rua": [-880]}, "anda": [262], "dura": 2.7, "expressao": "contente", "olha": "reporter", "ao_chegar": {"som": ["poste", {"nome": "asas", "volume": -4}], "mover": {"grupo": "Pombo", "de": [0, 0], "para": [500, 900], "dura": 1.1}, "actores": {"ciclista": {"tomba": -14, "expressao": "espantado", "gesto": "aflito", "olha": "camara", "anda": [262], "dura": 0.35, "ao_chegar": {"mover": {"grupo": "Roda", "de": [0, 0], "para": [900, 0], "dura": 2.6, "rodar": -900}}}}}}}}], "depois": 0.5,
+				"vozes": {
+					"pt-PT": {"fala": "Eu acho que o pinheiro devia pagar renda. Está ali parado, ocupa espaço, não faz nada. Eu tenho um cunhado assim.", "audio": "vozes/pt-PT/7_08_fernando.mp3"}
+				}},
+			{"momento": "O Fernando nem pestanejou. O repórter percebe que se passou alguma coisa.", "dura": 1.3, "plano": "rua_perto", "actores": {"reporter": {"olha": "ciclista", "expressao": "espantado"}}, "cortes": [{"em": 0.5, "actores": {"fernando": {"olha": "ciclista", "expressao": "farto"}}}]},
+			{"personagem": "reporter", "expressao": "espantado", "tipo": "piada", "plano": "rua", "olha": "ciclista", "gesto": "micro",
+				"vozes": {
+					"pt-PT": {"fala": "Está tudo bem aí atrás?", "audio": "vozes/pt-PT/7_09_reporter.mp3"}
+				}},
+			{"personagem": "ciclista", "expressao": "triste", "tipo": "piada", "plano": "poste", "olha": "reporter", "cortes": [],
+				"vozes": {
+					"pt-PT": {"fala": "Este poste não estava aqui ontem!", "audio": "vozes/pt-PT/7_10_ciclista.mp3"}
+				}},
+			{"personagem": "fernando", "expressao": "farto", "tipo": "piada", "plano": "rua_perto", "olha": "camara", "entra": -0.05, "depois": 0.4,
+				"vozes": {
+					"pt-PT": {"fala": "Estava, sim senhor. O poste já lá estava quando ele veio de bicicleta.", "audio": "vozes/pt-PT/7_11_fernando.mp3"}
+				}},
+			{"personagem": "reporter", "expressao": "neutro", "tipo": "piada", "olha": "ciclista",
+				"vozes": {
+					"pt-PT": {"fala": "Então e agora, quem é que paga?", "audio": "vozes/pt-PT/7_12_reporter.mp3"}
+				}},
+			{"personagem": "ciclista", "expressao": "berros", "tipo": "piada", "plano": "poste", "olha": "camara", "entra": -0.05, "cortes": [{"em": 0.6, "actores": {"ciclista": {"tomba": -22}}}], "depois": 0.5,
+				"vozes": {
+					"pt-PT": {"fala": "A culpa é da pinha!", "audio": "vozes/pt-PT/7_13_ciclista.mp3"}
+				}},
+			{"personagem": "reporter", "expressao": "neutro", "tipo": "piada", "plano": "rua_perto", "olha": "fernando", "gesto": "micro_dir",
+				"vozes": {
+					"pt-PT": {"fala": "E o senhor, mora ao pé do pinheiro?", "audio": "vozes/pt-PT/7_14_reporter.mp3"}
+				}},
+			{"personagem": "fernando", "expressao": "neutro", "tipo": "piada", "olha": "reporter", "actores": {"pinheiro": {"em": {"rua": [1000]}, "anda": [360], "dura": 3.4, "olha": "camara"}}, "depois": 0.2,
+				"vozes": {
+					"pt-PT": {"fala": "Eu moro em Setúbal. Vim só ver uma máquina de lavar.", "audio": "vozes/pt-PT/7_15_fernando.mp3"}
+				}},
+			{"personagem": "reporter", "expressao": "contente", "tipo": "piada", "plano": "rua", "olha": "camara", "gesto": "micro", "actores": {"pinheiro": {"em": {"rua": [360]}, "anda": [168], "dura": 1.8}}, "depois": 0.2,
+				"vozes": {
+					"pt-PT": {"fala": "Pronto. Daqui é tudo, sem nada de anormal a assinalar.", "audio": "vozes/pt-PT/7_16_reporter.mp3"}
+				}},
+			{"momento": "O pinheiro pára atrás deles, olha para a câmara e segue caminho.", "dura": 3.0, "plano": "rua", "actores": {"pinheiro": {"expressao": "desconfiado", "olha": "camara"}, "reporter": {"expressao": "contente"}}, "cortes": [{"em": 0.35, "actores": {"fernando": {"olha": "pinheiro", "expressao": "espantado"}, "pinheiro": {"anda": [-1000], "dura": 3.4}}, "som": {"nome": "passos", "volume": -8}}]}
+		]},
+		{"nome": "volta", "titulo": "Vinheta: a fachada outra vez. O pinheiro vai a caminho do tribunal", "cenario": "rua", "falas": [
+			{"momento": "O mesmo plano de há bocado, com um pinheiro a atravessar a rua.", "dura": 3.2, "plano": "fachada", "transicao": "folha", "som": {"nome": "volta_a_sala", "volume": -4}, "marca": null, "ambiente": {"rua": 0.35}, "mover": {"grupo": "CarroDaFachada", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, "actores": {"pinheiro": {"em": {"fachada": [620, 30]}, "anda": [40], "dura": 2.9, "expressao": "neutro", "olha": "camara"}}}
+		]},
+		{"nome": "espera", "titulo": "De volta à sala, antes de o juiz entrar", "falas": [
+			{"momento": "Os jurados continuam a discutir o pinheiro.", "dura": 0.9, "plano": "juri", "transicao": "folha", "ambiente": {"rua": 0, "sussurros": 0.3, "burburinho": 0.08}, "agitacao": 1.0, "actores": {"apresentadora": {"olha": "camara", "expressao": "farto"}, "nelson": {"cochicha": "carla"}}},
+			{"personagem": "apresentadora", "expressao": "farto", "tipo": "piada", "plano": "juri_ponta", "olha": "camara", "gesto": "micro", "ambiente": {"sussurros": 0.15}, "cortes": [{"em": 0.95, "som": {"nome": "risinhos", "volume": -5}}], "depois": 0.3,
+				"vozes": {
+					"pt-PT": {"fala": "Obrigada, Tiago. Não esclareceu nada, mas foi muito bonito.", "audio": "vozes/pt-PT/9_01_apresentadora.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "neutro", "tipo": "piada", "olha": "camara", "zoom": 0.88,
+				"vozes": {
+					"pt-PT": {"fala": "E aí em casa, quem é que tem razão? Escreva nos comentários. Com educação, se conseguir.", "audio": "vozes/pt-PT/9_02_apresentadora.mp3"}
+				}},
+			{"personagem": "apresentadora", "expressao": "espantado", "tipo": "piada", "plano": "juri", "olha": "camara", "som": "porta", "ambiente": {"sussurros": 0, "burburinho": 0.03}, "cortes": [{"em": 0.5, "levantar": true, "som": "levantar", "agitacao": 0}], "depois": 0.3,
+				"vozes": {
+					"pt-PT": {"fala": "Atenção, o juiz já pensou. Foi rápido.", "audio": "vozes/pt-PT/9_03_apresentadora.mp3"}
+				}}
+		]},
+		{"nome": "sentenca", "titulo": "O juiz volta, expõe o caso do princípio ao fim e dá a sentença", "falas": [
+			{"momento": "O juiz volta a entrar.", "dura": 3.4, "plano": "juiz_entra", "som": [{"nome": "juiz_entra", "volume": -7}, {"nome": "passos", "volume": -8}], "actores": {"juiz": {"em": {"mesa": [640, 130]}, "de_pe": true, "anda": [38], "dura": 2.9, "expressao": "farto"}, "apresentadora": {"em": {"plateia": null, "juri": null}, "gesto": "pose", "expressao": "neutro", "vira": false}, "graca": {"expressao": "neutro"}, "artur": {"expressao": "neutro"}, "lurdes": {"expressao": "neutro"}, "hugo": {"expressao": "neutro"}, "piedade": {"expressao": "triste"}, "joaquim": {"expressao": "neutro"}, "rui": {"expressao": "neutro"}, "ivo": {"expressao": "triste"}, "nelson": {"expressao": "neutro"}, "carla": {"expressao": "neutro"}, "americo": {"expressao": "desconfiado"}, "sonia": {"expressao": "neutro"}}},
+			{"personagem": "juiz", "expressao": "farto", "tipo": "piada", "plano": "juiz_mesa", "actores": {"juiz": {"de_pe": false}}, "cortes": [{"em": 0.15, "levantar": false, "som": "levantar"}], "depois": 0.3,
+				"vozes": {
+					"pt-PT": {"fala": "Sentem-se. Vou expor o caso do princípio ao fim, e agradecia que ninguém o melhorasse.", "audio": "vozes/pt-PT/10_01_juiz.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "neutro", "tipo": "por_confirmar", "plano": "juiz_perto", "cortes": [{"em": 0.5, "plano": "graca_plateia", "actores": {"graca": {"acena": "sim"}}}],
+				"vozes": {
+					"pt-PT": {"fala": "A Dona Graça tem uma churrasqueira com telhas. As telhas apareceram partidas, e ela diz que foram as pinhas do pinheiro do vizinho.", "audio": "vozes/pt-PT/10_02_juiz.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "neutro", "tipo": "por_confirmar", "plano": "juiz_perto",
+				"vozes": {
+					"pt-PT": {"fala": "Pede que o senhor Artur lhe pague duzentos e cinquenta euros. E que ponha uma rede, corte os ramos ou corte o pinheiro.", "audio": "vozes/pt-PT/10_03_juiz.mp3"}
+				}},
+			{"personagem": "graca", "expressao": "contente", "tipo": "piada", "plano": "graca_plateia", "entra": -0.3,
+				"vozes": {
+					"pt-PT": {"fala": "Pode ser por essa ordem!", "audio": "vozes/pt-PT/10_04_graca.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "farto", "tipo": "por_confirmar", "plano": "juiz_perto", "cortes": [{"em": 0.6, "plano": "artur_plateia", "actores": {"artur": {"acena": "sim", "expressao": "neutro"}}}],
+				"vozes": {
+					"pt-PT": {"fala": "O senhor Artur defende-se. Diz que o pinheiro já lá estava e que a churrasqueira foi feita depois, mesmo por baixo.", "audio": "vozes/pt-PT/10_05_juiz.mp3"}
+				}},
+			{"personagem": "artur", "expressao": "contente", "tipo": "piada", "plano": "artur_plateia", "entra": -0.25, "gesto": "erguer_objecto",
+				"vozes": {
+					"pt-PT": {"fala": "E é verdade!", "audio": "vozes/pt-PT/10_06_artur.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "farto", "tipo": "piada", "plano": "juiz_perto", "entra": -0.05, "actores": {"artur": {"gesto": "pose"}}, "depois": 0.4,
+				"vozes": {
+					"pt-PT": {"fala": "Eu ainda não disse que não era.", "audio": "vozes/pt-PT/10_07_juiz.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "desconfiado", "tipo": "por_confirmar", "plano": "juiz_perto", "cortes": [{"em": 0.75, "plano": "graca_plateia", "actores": {"graca": {"expressao": "desconfiado"}}}, {"em": 0.97, "som": {"nome": "risinhos", "volume": -6}}], "depois": 0.5,
+				"vozes": {
+					"pt-PT": {"fala": "Aqui, ninguém disse ter visto a pinha a bater na telha. Houve quem lhe visse um ar satisfeito.", "audio": "vozes/pt-PT/10_08_juiz.mp3"}
+				}},
+			{"momento": "O pinheiro está sentado na plateia. O Ivo repara. Mais ninguém.", "dura": 1.5, "plano": "plateia_perto", "actores": {"pinheiro": {"em": {"plateia": [8, 300]}, "expressao": "neutro", "olha": "camara"}, "ivo": {"expressao": "espantado", "olha": "pinheiro"}}},
+			{"personagem": "ivo", "expressao": "triste", "tipo": "piada", "plano": "plateia_perto", "olha": "pinheiro", "cortes": [{"em": 0.8, "actores": {"pinheiro": {"acena": "sim"}}}], "depois": 0.4,
+				"vozes": {
+					"pt-PT": {"fala": "Está à vontade. Eu chego-me para lá.", "audio": "vozes/pt-PT/10_09_ivo.mp3"}
+				}},
+			{"personagem": "juiz", "expressao": "neutro", "tipo": "piada", "plano": "juiz_perto", "zoom": 0.78, "cortes": [{"em": 0.98, "ambiente": {"burburinho": 0}}], "depois": 0.3,
+				"vozes": {
+					"pt-PT": {"fala": "Ouvidas as partes, os vizinhos, um senhor que vende carros e um pinheiro, este tribunal decide.", "audio": "vozes/pt-PT/10_10_juiz.mp3"}
+				}},
+			{"momento": "Caras à espera.", "dura": 6.2, "plano": "graca_plateia", "som": {"nome": "suspense", "volume": -5}, "actores": {"graca": {"expressao": "espantado"}, "artur": {"expressao": "espantado"}}, "cortes": [{"em": 0.2, "plano": "artur_plateia"}, {"em": 0.4, "plano": "juri", "actores": {"nelson": {"expressao": "espantado"}, "carla": {"expressao": "neutro"}, "americo": {"expressao": "desconfiado"}, "sonia": {"expressao": "espantado"}}}, {"em": 0.6, "plano": "juiz_perto", "actores": {"juiz": {"expressao": "farto", "olha": "camara"}}}, {"em": 0.76, "som": "tosse"}, {"em": 0.84, "som": "grilos"}]},
+			{"momento": "FALTA A SENTENÇA. Trocar este momento pelas falas do juiz quando houver o texto do tribunal, e escrever a reacção das partes.", "dura": 4.0, "plano": "juiz_mesa", "som": "cartao", "cartao": {"pt-PT": ["SENTENÇA", "Aqui entra a decisão verdadeira. Falta o texto do tribunal."]}}
+		]}
+	]
+}

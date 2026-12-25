@@ -32,15 +32,19 @@ var _extras: Node3D
 var _boca_actual := ""
 
 
+static func _pasta() -> String:
+	return (Cara as Script).resource_path.get_base_dir()
+
+
 static func expressoes() -> Dictionary:
 	if _expressoes.is_empty():
-		_expressoes = Recorte.ler_json("res://motor/caras/expressoes.json")
+		_expressoes = Recorte.ler_json(_pasta().path_join("expressoes.json"))
 	return _expressoes
 
 
 static func bocas() -> Dictionary:
 	if _bocas.is_empty():
-		_bocas = Recorte.ler_json("res://motor/caras/bocas.json")
+		_bocas = Recorte.ler_json(_pasta().path_join("bocas.json"))
 	return _bocas
 
 
