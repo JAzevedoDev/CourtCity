@@ -103,7 +103,7 @@ A voz continua e a imagem muda para o que se conta:
 
 ```json
 "cortes": [
-	{"em": 0.1, "transicao": "sonho", "cenario": "quintal", "filtro": "memoria", "plano": "sonho", "som": "harpa"},
+	{"em": 0.1, "transicao": "sonho", "cenario": "quintal", "filtro": "memoria", "plano": "sonho"},
 	{"em": 0.8, "transicao": "sonho", "cenario": "tribunal", "filtro": "", "plano": "graca_plateia"}
 ]
 ```

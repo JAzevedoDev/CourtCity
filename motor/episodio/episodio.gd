@@ -11,7 +11,7 @@ extends Node
 const CENARIO := preload("../cenario/cenario.tscn")
 const ZANGADAS := ["zangado", "berros"]
 ## Quem fala zangado ouve-se mais alto do que os outros, em decibéis.
-const GRITO := 2.5
+const GRITO := 0.5
 ## Quanto dura a voz de quem é interrompido depois de o outro começar.
 const ATROPELO := 0.22
 
@@ -342,9 +342,12 @@ func _esperar(s: float) -> void:
 func _preparar_som() -> void:
 	if AudioServer.get_bus_index("Vozes") >= 0:
 		return
-	AudioServer.add_bus()
-	var i := AudioServer.bus_count - 1
-	AudioServer.set_bus_name(i, "Vozes")
+	var volumes: Dictionary = Serie.dado("volumes", {})
+	for canal: String in ["Vozes", SomDeSala.CANAL]:
+		AudioServer.add_bus()
+		var i := AudioServer.bus_count - 1
+		AudioServer.set_bus_name(i, canal)
+		AudioServer.set_bus_volume_db(i, float(volumes.get(canal.to_lower(), 0.0)))
 	var limite := AudioEffectHardLimiter.new()
 	limite.ceiling_db = -1.0
 	AudioServer.add_bus_effect(0, limite)

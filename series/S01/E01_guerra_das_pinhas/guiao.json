@@ -5,7 +5,7 @@
 	"creditos": {"pt-PT": ["Caso real. Disparates nossos.", "Vozes de ensaio: Piper, voz tugão (CC0)"]},
 	"partes": [
 		{"nome": "caso", "titulo": "A apresentadora explica o caso, nos quintais", "cenario": "quintal", "falas": [
-			{"momento": "O pinheiro e a churrasqueira, em silêncio.", "dura": 1.6, "plano": "quintal", "ambiente": {"quintal": 0.6}, "mover": {"grupo": "PinhaQueCai", "de": [0, 565], "para": [0, 565], "dura": 0}, "actores": {"apresentadora": {"expressao": "neutro", "olha": "camara"}}},
+			{"momento": "O pinheiro e a churrasqueira, em silêncio.", "dura": 1.6, "plano": "quintal", "mover": {"grupo": "PinhaQueCai", "de": [0, 565], "para": [0, 565], "dura": 0}, "actores": {"apresentadora": {"expressao": "neutro", "olha": "camara"}}},
 			{"personagem": "apresentadora", "expressao": "neutro", "tipo": "por_confirmar", "plano": "quintal", "gesto": "micro", "oraculo": {"pt-PT": ["A guerra das pinhas", "Um pinheiro, uma churrasqueira, dois vizinhos"]},
 				"vozes": {
 					"pt-PT": {"fala": "Boa tarde. Deste lado do muro, uma churrasqueira. Do outro, um pinheiro.", "audio": "vozes/pt-PT/1_01_apresentadora.mp3"}
@@ -25,11 +25,11 @@
 				}}
 		]},
 		{"nome": "chegada", "titulo": "Vinheta: a fachada do tribunal", "cenario": "rua", "falas": [
-			{"momento": "Plano fixo do tribunal. Passa um carro.", "dura": 2.7, "plano": "fachada", "transicao": {"nome": "adereco", "adereco": "pinha"}, "som": {"nome": "passagem", "volume": -4}, "ambiente": {"quintal": 0, "rua": 0.35}, "mover": {"grupo": "CarroDaFachada", "de": [-1150, 0], "para": [1150, 0], "dura": 3.0}}
+			{"momento": "Plano fixo do tribunal. Passa um carro.", "dura": 2.7, "plano": "fachada", "transicao": {"nome": "adereco", "adereco": "pinha"}, "som": {"nome": "passagem", "volume": -4}, "mover": {"grupo": "CarroDaFachada", "de": [-1150, 0], "para": [1150, 0], "dura": 3.0}}
 		]},
 		{"nome": "entrevistas", "titulo": "A apresentadora fala com a queixosa, atravessa a sala e fala com o vizinho", "falas": [
-			{"momento": "A sala antes de o juiz chegar. Toda a gente conversa. A apresentadora vai ter com a Graça.", "dura": 3.0, "plano": "partes", "transicao": "folha", "ambiente": {"rua": 0, "burburinho": 0.34}, "agitacao": 0.85, "som": {"nome": "passos", "volume": -8}, "actores": {"apresentadora": {"em": {"plateia": [40, 0, 0.25]}, "anda": [-195], "dura": 2.2, "gesto": "micro", "expressao": "neutro", "vira": true}, "graca": {"expressao": "zangado", "olha": "artur"}, "artur": {"expressao": "desconfiado", "olha": "graca"}}, "cortes": [{"em": 0.8, "actores": {"graca": {"olha": "apresentadora"}}}]},
-			{"personagem": "apresentadora", "expressao": "neutro", "tipo": "piada", "plano": "entrevista_graca", "olha": "graca", "gesto": "micro_baixo", "ambiente": {"burburinho": 0.16}, "agitacao": 0.5, "oraculo": {"pt-PT": ["Dona Graça", "A queixosa. Tem resposta para tudo."]},
+			{"momento": "A sala antes de o juiz chegar. Toda a gente conversa. A apresentadora vai ter com a Graça.", "dura": 3.0, "plano": "partes", "transicao": "folha", "agitacao": 0.85, "som": {"nome": "passos", "volume": -8}, "actores": {"apresentadora": {"em": {"plateia": [40, 0, 0.25]}, "anda": [-195], "dura": 2.2, "gesto": "micro", "expressao": "neutro", "vira": true}, "graca": {"expressao": "zangado", "olha": "artur"}, "artur": {"expressao": "desconfiado", "olha": "graca"}}, "cortes": [{"em": 0.8, "actores": {"graca": {"olha": "apresentadora"}}}]},
+			{"personagem": "apresentadora", "expressao": "neutro", "tipo": "piada", "plano": "entrevista_graca", "olha": "graca", "gesto": "micro_baixo", "agitacao": 0.5, "oraculo": {"pt-PT": ["Dona Graça", "A queixosa. Tem resposta para tudo."]},
 				"vozes": {
 					"pt-PT": {"fala": "Dona Graça, está nervosa?", "audio": "vozes/pt-PT/3_01_apresentadora.mp3"}
 				}},
@@ -41,7 +41,7 @@
 				"vozes": {
 					"pt-PT": {"fala": "Então conte lá. O que é que se passa?", "audio": "vozes/pt-PT/3_03_apresentadora.mp3"}
 				}},
-			{"personagem": "graca", "expressao": "zangado", "tipo": "por_confirmar", "olha": "apresentadora", "cortes": [{"em": 0.1, "transicao": "sonho", "cenario": "quintal", "filtro": "memoria", "som": {"nome": "harpa", "volume": -4}, "plano": "sonho_graca", "actores": {"graca": {"usa": "aureola", "expressao": "contente", "olha": "camara", "gesto": "pose"}, "artur": {"em": {"sonho": [2000]}}, "pinheiro": {"expressao": "desconfiado", "olha": "graca"}}, "mover": [{"grupo": "Chuva1", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva2", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva3", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva4", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva5", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Raio", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Dinossauro", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Muro", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Casa", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Churrasqueira", "de": [0, 0], "para": [0, 0], "dura": 0}]}, {"em": 0.42, "plano": "sonho", "som": {"nome": "bomba", "volume": -5}, "actores": {"pinheiro": {"expressao": "zangado"}}, "mover": {"grupo": "Chuva1", "de": [1100, 300], "para": [0, 0], "dura": 1.0, "cai": true, "rodar": -700}}, {"em": 0.5, "actores": {"graca": {"usa": "capacete", "expressao": "espantado", "olha": "pinheiro"}}, "som": {"nome": "bomba", "volume": -8}, "mover": {"grupo": "Chuva3", "de": [640, 620], "para": [0, 0], "dura": 0.9, "cai": true, "rodar": -600}}, {"em": 0.57, "mover": {"grupo": "Chuva2", "de": [880, 300], "para": [0, 0], "dura": 0.8, "cai": true, "rodar": -500}, "som": "pinha"}, {"em": 0.63, "plano": "sonho_graca", "mover": {"grupo": "Chuva4", "de": [900, 700], "para": [0, 0], "dura": 0.8, "cai": true, "rodar": -800}}, {"em": 0.7, "actores": {"graca": {"expressao": "berros", "gesto": "bracos_no_ar"}, "pinheiro": {"expressao": "gozao"}}, "mover": {"grupo": "Chuva5", "de": [500, 600], "para": [0, 0], "dura": 0.7, "cai": true, "rodar": 500}, "som": {"nome": "bomba", "volume": -10}}, {"em": 0.86, "transicao": "sonho", "cenario": "tribunal", "filtro": "", "plano": "entrevista_graca"}],
+			{"personagem": "graca", "expressao": "zangado", "tipo": "por_confirmar", "olha": "apresentadora", "cortes": [{"em": 0.1, "transicao": "sonho", "cenario": "quintal", "filtro": "memoria", "plano": "sonho_graca", "actores": {"graca": {"usa": "aureola", "expressao": "contente", "olha": "camara", "gesto": "pose"}, "artur": {"em": {"sonho": [2000]}}, "pinheiro": {"expressao": "desconfiado", "olha": "graca"}}, "mover": [{"grupo": "Chuva1", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva2", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva3", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva4", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva5", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Raio", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Dinossauro", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Muro", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Casa", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Churrasqueira", "de": [0, 0], "para": [0, 0], "dura": 0}]}, {"em": 0.42, "plano": "sonho", "som": {"nome": "bomba", "volume": -5}, "actores": {"pinheiro": {"expressao": "zangado"}}, "mover": {"grupo": "Chuva1", "de": [1100, 300], "para": [0, 0], "dura": 1.0, "cai": true, "rodar": -700}}, {"em": 0.5, "actores": {"graca": {"usa": "capacete", "expressao": "espantado", "olha": "pinheiro"}}, "som": {"nome": "bomba", "volume": -8}, "mover": {"grupo": "Chuva3", "de": [640, 620], "para": [0, 0], "dura": 0.9, "cai": true, "rodar": -600}}, {"em": 0.57, "mover": {"grupo": "Chuva2", "de": [880, 300], "para": [0, 0], "dura": 0.8, "cai": true, "rodar": -500}, "som": "pinha"}, {"em": 0.63, "plano": "sonho_graca", "mover": {"grupo": "Chuva4", "de": [900, 700], "para": [0, 0], "dura": 0.8, "cai": true, "rodar": -800}}, {"em": 0.7, "actores": {"graca": {"expressao": "berros", "gesto": "bracos_no_ar"}, "pinheiro": {"expressao": "gozao"}}, "mover": {"grupo": "Chuva5", "de": [500, 600], "para": [0, 0], "dura": 0.7, "cai": true, "rodar": 500}, "som": {"nome": "bomba", "volume": -10}}, {"em": 0.86, "transicao": "sonho", "cenario": "tribunal", "filtro": "", "plano": "entrevista_graca"}],
 				"vozes": {
 					"pt-PT": {"fala": "Passa-se que eu estava muito sossegada na minha churrasqueira, com telhinha e tudo, e aquele pinheiro bombardeia-me a casa de manhã à noite! Eu nem levanto a voz a ninguém!", "audio": "vozes/pt-PT/3_04_graca.mp3"}
 				}},
@@ -73,7 +73,7 @@
 				"vozes": {
 					"pt-PT": {"fala": "Não estou a falar consigo!", "audio": "vozes/pt-PT/3_11_graca.mp3"}
 				}},
-			{"personagem": "apresentadora", "expressao": "farto", "tipo": "piada", "plano": "entrevista_graca", "olha": "camara", "gesto": "micro", "ambiente": {"burburinho": 0.22}, "actores": {"graca": {"expressao": "zangado"}},
+			{"personagem": "apresentadora", "expressao": "farto", "tipo": "piada", "plano": "entrevista_graca", "olha": "camara", "gesto": "micro", "actores": {"graca": {"expressao": "zangado"}},
 				"vozes": {
 					"pt-PT": {"fala": "Telhas, uma rede, menos ramos ou menos pinheiro. Isto não é uma queixa, é uma lista de compras.", "audio": "vozes/pt-PT/3_12_apresentadora.mp3"}
 				}},
@@ -89,7 +89,7 @@
 				"vozes": {
 					"pt-PT": {"fala": "Está, infelizmente.", "audio": "vozes/pt-PT/3_15_apresentadora.mp3"}
 				}},
-			{"personagem": "apresentadora", "expressao": "neutro", "tipo": "piada", "plano": "entrevista_artur", "olha": "artur", "gesto": "micro_dir", "ambiente": {"burburinho": 0.16}, "agitacao": 0.5, "oraculo": {"pt-PT": ["Senhor Artur", "O dono do pinheiro. Enterra-se sozinho."]},
+			{"personagem": "apresentadora", "expressao": "neutro", "tipo": "piada", "plano": "entrevista_artur", "olha": "artur", "gesto": "micro_dir", "agitacao": 0.5, "oraculo": {"pt-PT": ["Senhor Artur", "O dono do pinheiro. Enterra-se sozinho."]},
 				"vozes": {
 					"pt-PT": {"fala": "Senhor Artur, ouviu o que disse a sua vizinha?", "audio": "vozes/pt-PT/3_16_apresentadora.mp3"}
 				}},
@@ -101,11 +101,11 @@
 				"vozes": {
 					"pt-PT": {"fala": "E então as telhas?", "audio": "vozes/pt-PT/3_18_apresentadora.mp3"}
 				}},
-			{"personagem": "artur", "expressao": "neutro", "tipo": "por_confirmar", "olha": "apresentadora", "cortes": [{"em": 0.16, "transicao": "sonho", "cenario": "quintal", "filtro": "memoria", "som": {"nome": "harpa", "volume": -4}, "plano": "sonho_artur", "actores": {"artur": {"usa": "aureola", "em": {"sonho": null}, "expressao": "contente", "olha": "pinheiro", "gesto": "pose"}, "pinheiro": {"expressao": "dormir", "olha": "camara"}, "graca": {"em": {"sonho": [-1200]}, "usa": null, "gesto": "pose"}}, "mover": [{"grupo": "Chuva1", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva2", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva3", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva4", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva5", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Raio", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Dinossauro", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Muro", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Casa", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Churrasqueira", "de": [0, 1300], "para": [0, 1300], "dura": 0}]}, {"em": 0.46, "plano": "sonho", "actores": {"graca": {"usa": "capacete", "anda": [-60], "dura": 1.1, "expressao": "zangado", "olha": "artur"}}}, {"em": 0.55, "mover": {"grupo": "Churrasqueira", "de": [380, 1300], "para": [380, 0], "dura": 0.45, "cai": true}}, {"em": 0.63, "som": ["poste", {"nome": "levantar", "volume": -2}], "actores": {"artur": {"expressao": "espantado"}, "pinheiro": {"expressao": "espantado"}, "graca": {"expressao": "contente", "gesto": "apontar"}}}],
+			{"personagem": "artur", "expressao": "neutro", "tipo": "por_confirmar", "olha": "apresentadora", "cortes": [{"em": 0.16, "transicao": "sonho", "cenario": "quintal", "filtro": "memoria", "plano": "sonho_artur", "actores": {"artur": {"usa": "aureola", "em": {"sonho": null}, "expressao": "contente", "olha": "pinheiro", "gesto": "pose"}, "pinheiro": {"expressao": "dormir", "olha": "camara"}, "graca": {"em": {"sonho": [-1200]}, "usa": null, "gesto": "pose"}}, "mover": [{"grupo": "Chuva1", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva2", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva3", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva4", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva5", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Raio", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Dinossauro", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Muro", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Casa", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Churrasqueira", "de": [0, 1300], "para": [0, 1300], "dura": 0}]}, {"em": 0.46, "plano": "sonho", "actores": {"graca": {"usa": "capacete", "anda": [-60], "dura": 1.1, "expressao": "zangado", "olha": "artur"}}}, {"em": 0.55, "mover": {"grupo": "Churrasqueira", "de": [380, 1300], "para": [380, 0], "dura": 0.45, "cai": true}}, {"em": 0.63, "som": ["poste", {"nome": "levantar", "volume": -2}], "actores": {"artur": {"expressao": "espantado"}, "pinheiro": {"expressao": "espantado"}, "graca": {"expressao": "contente", "gesto": "apontar"}}}],
 				"vozes": {
 					"pt-PT": {"fala": "Das telhas não sei. O pinheiro está ali quieto desde sempre, a dormir. Ela é que foi fazer a churrasqueira mesmo por baixo, e agora queixa-se da natureza e do vento e...", "audio": "vozes/pt-PT/3_19_artur.mp3"}
 				}},
-			{"personagem": "graca", "expressao": "berros", "tipo": "piada", "plano": "graca_plateia", "transicao": "rasgao", "olha": "artur", "entra": -1.2, "interrompe": true, "gesto": "apontar", "som": {"nome": "rasgao", "volume": -2}, "cortes": [{"em": 0.95, "som": "risos"}],
+			{"personagem": "graca", "expressao": "berros", "tipo": "piada", "plano": "graca_plateia", "transicao": "rasgao", "olha": "artur", "entra": -1.2, "interrompe": true, "gesto": "apontar", "cortes": [{"em": 0.95, "som": "risos"}],
 				"vozes": {
 					"pt-PT": {"fala": "Por baixo, não! Ao lado! O pinheiro é que se chega!", "audio": "vozes/pt-PT/3_20_graca.mp3"}
 				}},
@@ -129,13 +129,13 @@
 				"vozes": {
 					"pt-PT": {"fala": "É um documento com manteiga!", "audio": "vozes/pt-PT/3_25_artur.mp3"}
 				}},
-			{"personagem": "apresentadora", "expressao": "espantado", "tipo": "piada", "plano": "partes", "olha": "camara", "som": {"nome": "porta", "volume": -3}, "actores": {"artur": {"gesto": "esconder"}}, "cortes": [{"em": 0.75, "levantar": true, "som": "levantar", "agitacao": 0, "ambiente": {"burburinho": 0.05}}],
+			{"personagem": "apresentadora", "expressao": "espantado", "tipo": "piada", "plano": "partes", "olha": "camara", "som": {"nome": "porta", "volume": -3}, "actores": {"artur": {"gesto": "esconder"}}, "cortes": [{"em": 0.75, "levantar": true, "som": "levantar", "agitacao": 0}],
 				"vozes": {
 					"pt-PT": {"fala": "Atenção, vem aí o senhor doutor juiz. Toda a gente de pé!", "audio": "vozes/pt-PT/3_26_apresentadora.mp3"}
 				}}
 		]},
 		{"nome": "abertura", "titulo": "O juiz entra e abre a audiência", "falas": [
-			{"momento": "O juiz entra sem pressa nenhuma.", "dura": 3.9, "plano": "juiz_entra", "som": [{"nome": "juiz_entra", "volume": -5}, {"nome": "passos", "volume": -8}], "ambiente": {"burburinho": 0}, "actores": {"juiz": {"em": {"mesa": [900, 130]}, "de_pe": true, "anda": [38], "dura": 3.7, "expressao": "farto", "olha": "camara"}, "apresentadora": {"em": {"plateia": null}, "gesto": "pose", "expressao": "neutro", "vira": false}}, "cortes": [{"em": 0.42, "plano": "partes", "actores": {"graca": {"expressao": "neutro"}, "artur": {"expressao": "neutro"}, "lurdes": {"expressao": "neutro"}, "hugo": {"expressao": "neutro"}, "piedade": {"expressao": "neutro"}, "joaquim": {"expressao": "neutro"}, "ivo": {"expressao": "neutro"}, "rui": {"expressao": "contente"}}}, {"em": 0.7, "plano": "juiz_entra"}]},
+			{"momento": "O juiz entra sem pressa nenhuma.", "dura": 3.9, "plano": "juiz_entra", "som": [{"nome": "juiz_entra", "volume": -5}, {"nome": "passos", "volume": -8}], "actores": {"juiz": {"em": {"mesa": [900, 130]}, "de_pe": true, "anda": [38], "dura": 3.7, "expressao": "farto", "olha": "camara"}, "apresentadora": {"em": {"plateia": null}, "gesto": "pose", "expressao": "neutro", "vira": false}}, "cortes": [{"em": 0.42, "plano": "partes", "actores": {"graca": {"expressao": "neutro"}, "artur": {"expressao": "neutro"}, "lurdes": {"expressao": "neutro"}, "hugo": {"expressao": "neutro"}, "piedade": {"expressao": "neutro"}, "joaquim": {"expressao": "neutro"}, "ivo": {"expressao": "neutro"}, "rui": {"expressao": "contente"}}}, {"em": 0.7, "plano": "juiz_entra"}]},
 			{"personagem": "joaquim", "expressao": "farto", "tipo": "piada", "plano": "plateia_perto", "entra": -0.1, "actores": {"lurdes": {"expressao": "zangado"}}, "cortes": [{"em": 0.9, "som": {"nome": "risinhos", "volume": -6}}],
 				"vozes": {
 					"pt-PT": {"fala": "Eu já estou de pé desde as nove.", "audio": "vozes/pt-PT/4_01_joaquim.mp3"}
@@ -155,15 +155,15 @@
 				}}
 		]},
 		{"nome": "audiencia", "titulo": "O juiz faz perguntas às duas partes, por cima das respostas se for preciso", "falas": [
-			{"personagem": "juiz", "expressao": "neutro", "tipo": "piada", "plano": "juiz_perto", "ambiente": {"burburinho": 0.05}, "agitacao": 0.15,
+			{"personagem": "juiz", "expressao": "neutro", "tipo": "piada", "plano": "juiz_perto", "agitacao": 0.15,
 				"vozes": {
 					"pt-PT": {"fala": "Dona Graça, comecemos pelo princípio. Como é que deu pelas telhas partidas?", "audio": "vozes/pt-PT/5_01_juiz.mp3"}
 				}},
-			{"personagem": "graca", "expressao": "espantado", "tipo": "piada", "plano": "graca_plateia", "cortes": [{"em": 0.14, "transicao": "sonho", "cenario": "quintal", "filtro": "memoria", "som": {"nome": "harpa", "volume": -4}, "plano": "sonho_graca", "actores": {"graca": {"em": {"sonho": [-150]}, "usa": "aureola", "expressao": "contente", "olha": "camara", "gesto": "pose"}, "artur": {"em": {"sonho": [2000]}}, "pinheiro": {"expressao": "neutro", "olha": "camara"}}, "mover": [{"grupo": "Chuva1", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva2", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva3", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva4", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva5", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Raio", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Dinossauro", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Muro", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Casa", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Churrasqueira", "de": [0, 0], "para": [0, 0], "dura": 0}]}, {"em": 0.42, "plano": "sonho", "mover": {"grupo": "Raio", "de": [0, 0], "para": [0, 0], "dura": 0}, "actores": {"graca": {"expressao": "espantado", "gesto": "bracos_no_ar"}}}, {"em": 0.62, "plano": "sonho_graca", "actores": {"pinheiro": {"olha": "graca", "expressao": "mentir"}}}, {"em": 0.8, "plano": "sonho", "som": {"nome": "harpa", "volume": -7}}],
+			{"personagem": "graca", "expressao": "espantado", "tipo": "piada", "plano": "graca_plateia", "cortes": [{"em": 0.14, "transicao": "sonho", "cenario": "quintal", "filtro": "memoria", "plano": "sonho_graca", "actores": {"graca": {"em": {"sonho": [-150]}, "usa": "aureola", "expressao": "contente", "olha": "camara", "gesto": "pose"}, "artur": {"em": {"sonho": [2000]}}, "pinheiro": {"expressao": "neutro", "olha": "camara"}}, "mover": [{"grupo": "Chuva1", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva2", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva3", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva4", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva5", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Raio", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Dinossauro", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Muro", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Casa", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Churrasqueira", "de": [0, 0], "para": [0, 0], "dura": 0}]}, {"em": 0.42, "plano": "sonho", "mover": {"grupo": "Raio", "de": [0, 0], "para": [0, 0], "dura": 0}, "actores": {"graca": {"expressao": "espantado", "gesto": "bracos_no_ar"}}}, {"em": 0.62, "plano": "sonho_graca", "actores": {"pinheiro": {"olha": "graca", "expressao": "mentir"}}}, {"em": 0.8, "plano": "sonho"}],
 				"vozes": {
 					"pt-PT": {"fala": "Foi num dia de febras, senhor doutor. Eu ia acender o lume, olho para cima e vejo o céu. E pensei cá para mim, isto ontem tinha telhado. E ouvi uns anjos a cantar, e vai daí...", "audio": "vozes/pt-PT/5_02_graca.mp3"}
 				}},
-			{"personagem": "juiz", "expressao": "zangado", "tipo": "piada", "plano": "juiz_perto", "transicao": "rasgao", "som": [{"nome": "martelo", "volume": -2}, {"nome": "rasgao", "volume": -2}], "entra": -0.6, "interrompe": true,
+			{"personagem": "juiz", "expressao": "zangado", "tipo": "piada", "plano": "juiz_perto", "transicao": "rasgao", "som": {"nome": "martelo", "volume": -2}, "entra": -0.6, "interrompe": true,
 				"vozes": {
 					"pt-PT": {"fala": "Quantas telhas?", "audio": "vozes/pt-PT/5_03_juiz.mp3"}
 				}},
@@ -191,7 +191,7 @@
 				"vozes": {
 					"pt-PT": {"fala": "Não vi, mas conheço-a. É a do costume.", "audio": "vozes/pt-PT/5_09_graca.mp3"}
 				}},
-			{"personagem": "artur", "expressao": "contente", "tipo": "piada", "plano": "partes", "olha": "graca", "entra": -0.35, "agitacao": 0.9, "ambiente": {"burburinho": 0.4}, "actores": {"artur": {"gesto": "bracos_no_ar"}},
+			{"personagem": "artur", "expressao": "contente", "tipo": "piada", "plano": "partes", "olha": "graca", "entra": -0.35, "agitacao": 0.9, "actores": {"artur": {"gesto": "bracos_no_ar"}},
 				"vozes": {
 					"pt-PT": {"fala": "Não viu! Ouviram? Ela não viu! Está tudo a ouvir? Não viu!", "audio": "vozes/pt-PT/5_10_artur.mp3"}
 				}},
@@ -203,7 +203,7 @@
 				"vozes": {
 					"pt-PT": {"fala": "Dá-lhe, Graça!", "audio": "vozes/pt-PT/5_12_lurdes.mp3"}
 				}},
-			{"personagem": "juiz", "expressao": "berros", "tipo": "piada", "plano": "juiz_mesa", "zoom": 0.7, "entra": -0.3, "interrompe": true, "actores": {"juiz": {"accao": "martelo"}}, "ambiente": {"burburinho": 0.03}, "agitacao": 0.1, "cortes": [{"em": 0.5, "plano": "juiz_perto", "actores": {"artur": {"gesto": "pose", "expressao": "neutro", "vira": false}}}], "depois": 0.6,
+			{"personagem": "juiz", "expressao": "berros", "tipo": "piada", "plano": "juiz_mesa", "zoom": 0.7, "entra": -0.3, "interrompe": true, "actores": {"juiz": {"accao": "martelo"}}, "agitacao": 0.1, "cortes": [{"em": 0.5, "plano": "juiz_perto", "actores": {"artur": {"gesto": "pose", "expressao": "neutro", "vira": false}}}], "depois": 0.6,
 				"vozes": {
 					"pt-PT": {"fala": "Ordem! Um de cada vez. E eu primeiro!", "audio": "vozes/pt-PT/5_13_juiz.mp3"}
 				}},
@@ -271,11 +271,11 @@
 				"vozes": {
 					"pt-PT": {"fala": "O pinheiro é seu?", "audio": "vozes/pt-PT/5_29_juiz.mp3"}
 				}},
-			{"personagem": "artur", "expressao": "contente", "tipo": "por_confirmar", "plano": "artur_plateia", "gesto": "erguer_objecto", "cortes": [{"em": 0.3, "transicao": "sonho", "cenario": "quintal", "filtro": "memoria", "som": {"nome": "harpa", "volume": -4}, "plano": "sonho_artur", "actores": {"artur": {"em": {"sonho": [250]}, "usa": null, "expressao": "contente", "olha": "camara", "gesto": "erguer_objecto"}, "pinheiro": {"expressao": "neutro", "olha": "camara"}, "graca": {"em": {"sonho": [-1200]}, "usa": null, "gesto": "pose"}}, "mover": [{"grupo": "Chuva1", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva2", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva3", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva4", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva5", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Raio", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Dinossauro", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Muro", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Casa", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Churrasqueira", "de": [0, 0], "para": [0, 0], "dura": 0}]}, {"em": 0.46, "plano": "sonho", "mover": {"grupo": "Muro", "de": [0, 0], "para": [0, -420], "dura": 0.5, "cai": true}}, {"em": 0.62, "filtro": "preto_e_branco", "mover": {"grupo": "Churrasqueira", "de": [0, 0], "para": [0, 1300], "dura": 0.4}}, {"em": 0.7, "mover": {"grupo": "Casa", "de": [0, 0], "para": [-900, 0], "dura": 0.4}}, {"em": 0.76, "som": "dinossauro", "mover": {"grupo": "Dinossauro", "de": [-900, 0], "para": [-60, 0], "dura": 1.6}, "actores": {"artur": {"usa": "osso", "expressao": "espantado", "olha": "camara"}, "pinheiro": {"expressao": "farto"}}}], "depois": 0.7,
+			{"personagem": "artur", "expressao": "contente", "tipo": "por_confirmar", "plano": "artur_plateia", "gesto": "erguer_objecto", "cortes": [{"em": 0.3, "transicao": "sonho", "cenario": "quintal", "filtro": "memoria", "plano": "sonho_artur", "actores": {"artur": {"em": {"sonho": [250]}, "usa": null, "expressao": "contente", "olha": "camara", "gesto": "erguer_objecto"}, "pinheiro": {"expressao": "neutro", "olha": "camara"}, "graca": {"em": {"sonho": [-1200]}, "usa": null, "gesto": "pose"}}, "mover": [{"grupo": "Chuva1", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva2", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva3", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva4", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Chuva5", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Raio", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Dinossauro", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, {"grupo": "Muro", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Casa", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Churrasqueira", "de": [0, 0], "para": [0, 0], "dura": 0}]}, {"em": 0.46, "plano": "sonho", "mover": {"grupo": "Muro", "de": [0, 0], "para": [0, -420], "dura": 0.5, "cai": true}}, {"em": 0.62, "filtro": "preto_e_branco", "mover": {"grupo": "Churrasqueira", "de": [0, 0], "para": [0, 1300], "dura": 0.4}}, {"em": 0.7, "mover": {"grupo": "Casa", "de": [0, 0], "para": [-900, 0], "dura": 0.4}}, {"em": 0.76, "som": "dinossauro", "mover": {"grupo": "Dinossauro", "de": [-900, 0], "para": [-60, 0], "dura": 1.6}, "actores": {"artur": {"usa": "osso", "expressao": "espantado", "olha": "camara"}, "pinheiro": {"expressao": "farto"}}}], "depois": 0.7,
 				"vozes": {
 					"pt-PT": {"fala": "É, sim senhor. E já lá estava quando ela fez a churrasqueira. Já lá estava antes de mim, antes do muro, antes do euro, antes da televisão a cores, antes dos dinossauros...", "audio": "vozes/pt-PT/5_30_artur.mp3"}
 				}},
-			{"personagem": "juiz", "expressao": "desconfiado", "tipo": "piada", "plano": "juiz_perto", "transicao": "rasgao", "som": [{"nome": "martelo", "volume": -2}, {"nome": "rasgao", "volume": -2}],
+			{"personagem": "juiz", "expressao": "desconfiado", "tipo": "piada", "plano": "juiz_perto", "transicao": "rasgao", "som": {"nome": "martelo", "volume": -2},
 				"vozes": {
 					"pt-PT": {"fala": "E as pinhas, também são suas?", "audio": "vozes/pt-PT/5_31_juiz.mp3"}
 				}},
@@ -299,7 +299,7 @@
 				"vozes": {
 					"pt-PT": {"fala": "Nunca as contei!", "audio": "vozes/pt-PT/5_36_artur.mp3"}
 				}},
-			{"personagem": "graca", "expressao": "berros", "tipo": "piada", "plano": "partes", "olha": "artur", "entra": -0.2, "gesto": "apontar", "agitacao": 0.9, "ambiente": {"burburinho": 0.35},
+			{"personagem": "graca", "expressao": "berros", "tipo": "piada", "plano": "partes", "olha": "artur", "entra": -0.2, "gesto": "apontar", "agitacao": 0.9,
 				"vozes": {
 					"pt-PT": {"fala": "Nunca as contou?! Aquilo é granizo com casca!", "audio": "vozes/pt-PT/5_37_graca.mp3"}
 				}},
@@ -319,7 +319,7 @@
 				"vozes": {
 					"pt-PT": {"fala": "Com guardanapo ao pescoço?!", "audio": "vozes/pt-PT/5_41_graca.mp3"}
 				}},
-			{"personagem": "juiz", "expressao": "zangado", "tipo": "piada", "plano": "juiz_mesa", "actores": {"juiz": {"accao": "martelo"}, "artur": {"gesto": "pose"}}, "antes": 0.5, "ambiente": {"burburinho": 0.04}, "agitacao": 0.1, "depois": 0.4,
+			{"personagem": "juiz", "expressao": "zangado", "tipo": "piada", "plano": "juiz_mesa", "actores": {"juiz": {"accao": "martelo"}, "artur": {"gesto": "pose"}}, "antes": 0.5, "agitacao": 0.1, "depois": 0.4,
 				"vozes": {
 					"pt-PT": {"fala": "Ordem! O guardanapo não faz parte do processo.", "audio": "vozes/pt-PT/5_42_juiz.mp3"}
 				}},
@@ -359,11 +359,11 @@
 				"vozes": {
 					"pt-PT": {"fala": "Ninguém toca na Prova A. Nem a cheira, senhor Artur.", "audio": "vozes/pt-PT/5_51_juiz.mp3"}
 				}},
-			{"momento": "O juiz sai. Toda a gente de pé outra vez. Assim que a porta bate, desata tudo a falar.", "dura": 4.0, "plano": "partes", "levantar": true, "som": "levantar", "actores": {"juiz": {"de_pe": true}}, "cortes": [{"em": 0.25, "plano": "juiz_entra", "som": "passos", "actores": {"juiz": {"anda": [900], "dura": 2.0}}}, {"em": 0.72, "plano": "partes", "som": "porta", "levantar": false, "ambiente": {"burburinho": 0.6}, "agitacao": 1.0, "actores": {"graca": {"olha": "artur", "expressao": "zangado"}, "artur": {"olha": "graca", "expressao": "desconfiado"}}}]}
+			{"momento": "O juiz sai. Toda a gente de pé outra vez. Assim que a porta bate, desata tudo a falar.", "dura": 4.0, "plano": "partes", "levantar": true, "som": "levantar", "actores": {"juiz": {"de_pe": true}}, "cortes": [{"em": 0.25, "plano": "juiz_entra", "som": "passos", "actores": {"juiz": {"anda": [900], "dura": 2.0}}}, {"em": 0.72, "plano": "partes", "som": "porta", "levantar": false, "agitacao": 1.0, "actores": {"graca": {"olha": "artur", "expressao": "zangado"}, "artur": {"olha": "graca", "expressao": "desconfiado"}}}]}
 		]},
 		{"nome": "juri", "titulo": "O juiz foi pensar. A apresentadora passa pelos jurados", "falas": [
-			{"momento": "Os jurados cochicham.", "dura": 2.5, "plano": "juri", "transicao": {"nome": "adereco", "adereco": "pinha"}, "som": {"nome": "passagem", "volume": -7}, "ambiente": {"burburinho": 0.12, "sussurros": 0.5}, "agitacao": 1.0, "actores": {"apresentadora": {"em": {"juri": [-790, -10, 0]}, "vira": false, "gesto": "micro", "expressao": "neutro"}, "carla": {"cochicha": "nelson"}, "americo": {"cochicha": "sonia"}}},
-			{"personagem": "apresentadora", "expressao": "farto", "tipo": "piada", "plano": "juri_esquerda", "olha": "camara", "ambiente": {"sussurros": 0.25}, "agitacao": 0.6, "oraculo": {"pt-PT": ["Os jurados", "Não foram escolhidos. Apareceram."]},
+			{"momento": "Os jurados cochicham.", "dura": 2.5, "plano": "juri", "transicao": {"nome": "adereco", "adereco": "pinha"}, "som": {"nome": "passagem", "volume": -7}, "agitacao": 1.0, "actores": {"apresentadora": {"em": {"juri": [-790, -10, 0]}, "vira": false, "gesto": "micro", "expressao": "neutro"}, "carla": {"cochicha": "nelson"}, "americo": {"cochicha": "sonia"}}},
+			{"personagem": "apresentadora", "expressao": "farto", "tipo": "piada", "plano": "juri_esquerda", "olha": "camara", "agitacao": 0.6, "oraculo": {"pt-PT": ["Os jurados", "Não foram escolhidos. Apareceram."]},
 				"vozes": {
 					"pt-PT": {"fala": "O juiz foi pensar. Os jurados ficaram cá, que não é bem a mesma coisa.", "audio": "vozes/pt-PT/6_01_apresentadora.mp3"}
 				}},
@@ -431,7 +431,7 @@
 				"vozes": {
 					"pt-PT": {"fala": "O verde do pinheiro não é natural.", "audio": "vozes/pt-PT/6_17_sonia.mp3"}
 				}},
-			{"personagem": "americo", "expressao": "berros", "tipo": "piada", "plano": "juri", "olha": "sonia", "ambiente": {"sussurros": 0.6, "burburinho": 0.3}, "agitacao": 1.0,
+			{"personagem": "americo", "expressao": "berros", "tipo": "piada", "plano": "juri", "olha": "sonia", "agitacao": 1.0,
 				"vozes": {
 					"pt-PT": {"fala": "Eu bem dizia! Eu bem dizia que ele tinha qualquer coisa!", "audio": "vozes/pt-PT/6_18_americo.mp3"}
 				}},
@@ -447,13 +447,13 @@
 				"vozes": {
 					"pt-PT": {"fala": "Como vêem, há consenso.", "audio": "vozes/pt-PT/6_21_apresentadora.mp3"}
 				}},
-			{"personagem": "apresentadora", "expressao": "neutro", "tipo": "piada", "olha": "camara", "zoom": 0.92, "ambiente": {"sussurros": 0.15, "burburinho": 0.05}, "depois": 0.1,
+			{"personagem": "apresentadora", "expressao": "neutro", "tipo": "piada", "olha": "camara", "zoom": 0.92, "depois": 0.1,
 				"vozes": {
 					"pt-PT": {"fala": "Vamos em directo para a rua. Tiago, o que é que diz o povo?", "audio": "vozes/pt-PT/6_22_apresentadora.mp3"}
 				}}
 		]},
 		{"nome": "rua", "titulo": "Directo da rua: opiniões de quem passa, e o que se passa lá atrás", "cenario": "rua", "falas": [
-			{"momento": "O Tiago sorri, parado. Ainda não o avisaram de que está no ar.", "dura": 2.4, "plano": "rua_perto", "transicao": "folha", "som": {"nome": "para_a_rua", "volume": -5}, "ambiente": {"sussurros": 0, "burburinho": 0, "rua": 0.5}, "marca": {"pt-PT": "EM DIRECTO"}, "mover": {"grupo": "Roda", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, "actores": {"reporter": {"expressao": "contente", "gesto": "micro", "olha": "camara"}, "alzira": {"em": {"rua": [1500]}}, "fernando": {"em": {"rua": [1500]}}}, "cortes": [{"em": 0.0, "mover": {"grupo": "Carro", "de": [-1100, 0], "para": [1200, 0], "dura": 3.4}}]},
+			{"momento": "O Tiago sorri, parado. Ainda não o avisaram de que está no ar.", "dura": 2.4, "plano": "rua_perto", "transicao": "folha", "som": {"nome": "para_a_rua", "volume": -5}, "marca": {"pt-PT": "EM DIRECTO"}, "mover": {"grupo": "Roda", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, "actores": {"reporter": {"expressao": "contente", "gesto": "micro", "olha": "camara"}, "alzira": {"em": {"rua": [1500]}}, "fernando": {"em": {"rua": [1500]}}}, "cortes": [{"em": 0.0, "mover": {"grupo": "Carro", "de": [-1100, 0], "para": [1200, 0], "dura": 3.4}}]},
 			{"personagem": "apresentadora", "tipo": "piada", "depois": 0.9,
 				"vozes": {
 					"pt-PT": {"fala": "Tiago? Está a ouvir-nos?", "audio": "vozes/pt-PT/7_01_apresentadora.mp3"}
@@ -491,7 +491,7 @@
 				"vozes": {
 					"pt-PT": {"fala": "Está tudo bem aí atrás?", "audio": "vozes/pt-PT/7_09_reporter.mp3"}
 				}},
-			{"personagem": "ciclista", "expressao": "triste", "tipo": "piada", "plano": "poste", "olha": "reporter", "cortes": [],
+			{"personagem": "ciclista", "expressao": "triste", "tipo": "piada", "plano": "poste", "olha": "reporter",
 				"vozes": {
 					"pt-PT": {"fala": "Este poste não estava aqui ontem!", "audio": "vozes/pt-PT/7_10_ciclista.mp3"}
 				}},
@@ -507,7 +507,7 @@
 				"vozes": {
 					"pt-PT": {"fala": "A culpa é da pinha!", "audio": "vozes/pt-PT/7_13_ciclista.mp3"}
 				}},
-			{"personagem": "reporter", "expressao": "neutro", "tipo": "piada", "plano": "rua_perto", "olha": "fernando", "gesto": "micro_dir", "efeitos": {"chuva": 0.45}, "ambiente": {"chuva": 0.3},
+			{"personagem": "reporter", "expressao": "neutro", "tipo": "piada", "plano": "rua_perto", "olha": "fernando", "gesto": "micro_dir", "efeitos": {"chuva": 0.45},
 				"vozes": {
 					"pt-PT": {"fala": "E o senhor, mora ao pé do pinheiro?", "audio": "vozes/pt-PT/7_14_reporter.mp3"}
 				}},
@@ -515,18 +515,18 @@
 				"vozes": {
 					"pt-PT": {"fala": "Eu moro em Setúbal. Vim só ver uma máquina de lavar.", "audio": "vozes/pt-PT/7_15_fernando.mp3"}
 				}},
-			{"personagem": "reporter", "expressao": "contente", "tipo": "piada", "plano": "rua", "efeitos": {"chuva": 1.0}, "ambiente": {"chuva": 0.6}, "olha": "camara", "gesto": "micro", "actores": {"pinheiro": {"em": {"rua": [360]}, "anda": [168], "dura": 1.8}}, "depois": 0.2,
+			{"personagem": "reporter", "expressao": "contente", "tipo": "piada", "plano": "rua", "efeitos": {"chuva": 1.0}, "olha": "camara", "gesto": "micro", "actores": {"pinheiro": {"em": {"rua": [360]}, "anda": [168], "dura": 1.8}}, "depois": 0.2,
 				"vozes": {
 					"pt-PT": {"fala": "Pronto. Daqui é tudo, sem nada de anormal a assinalar.", "audio": "vozes/pt-PT/7_16_reporter.mp3"}
 				}},
 			{"momento": "O pinheiro pára atrás deles, olha para a câmara e segue caminho.", "dura": 3.0, "plano": "rua", "actores": {"pinheiro": {"expressao": "desconfiado", "olha": "camara"}, "reporter": {"expressao": "contente"}}, "cortes": [{"em": 0.35, "actores": {"fernando": {"olha": "pinheiro", "expressao": "espantado"}, "pinheiro": {"anda": [-1000], "dura": 3.4}}, "som": {"nome": "passos", "volume": -8}}]}
 		]},
 		{"nome": "volta", "titulo": "Vinheta: a fachada outra vez. O pinheiro vai a caminho do tribunal", "cenario": "rua", "falas": [
-			{"momento": "O mesmo plano de há bocado, com um pinheiro a atravessar a rua.", "dura": 3.2, "plano": "fachada", "transicao": "folha", "som": {"nome": "volta_a_sala", "volume": -4}, "marca": null, "ambiente": {"rua": 0.35}, "mover": {"grupo": "CarroDaFachada", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, "actores": {"pinheiro": {"em": {"fachada": [620, 30]}, "anda": [40], "dura": 2.9, "expressao": "neutro", "olha": "camara"}}}
+			{"momento": "O mesmo plano de há bocado, com um pinheiro a atravessar a rua.", "dura": 3.2, "plano": "fachada", "transicao": "folha", "som": {"nome": "volta_a_sala", "volume": -4}, "marca": null, "mover": {"grupo": "CarroDaFachada", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, "actores": {"pinheiro": {"em": {"fachada": [620, 30]}, "anda": [40], "dura": 2.9, "expressao": "neutro", "olha": "camara"}}}
 		]},
 		{"nome": "espera", "titulo": "De volta à sala, antes de o juiz entrar", "falas": [
-			{"momento": "Os jurados continuam a discutir o pinheiro.", "dura": 0.9, "plano": "juri", "transicao": "folha", "ambiente": {"rua": 0, "chuva": 0.05, "sussurros": 0.3, "burburinho": 0.08}, "agitacao": 1.0, "actores": {"apresentadora": {"olha": "camara", "expressao": "farto"}, "nelson": {"cochicha": "carla"}}},
-			{"personagem": "apresentadora", "expressao": "farto", "tipo": "piada", "plano": "juri_ponta", "olha": "camara", "gesto": "micro", "ambiente": {"sussurros": 0.15}, "cortes": [{"em": 0.95, "som": {"nome": "risinhos", "volume": -5}}], "depois": 0.3,
+			{"momento": "Os jurados continuam a discutir o pinheiro.", "dura": 0.9, "plano": "juri", "transicao": "folha", "agitacao": 1.0, "actores": {"apresentadora": {"olha": "camara", "expressao": "farto"}, "nelson": {"cochicha": "carla"}}},
+			{"personagem": "apresentadora", "expressao": "farto", "tipo": "piada", "plano": "juri_ponta", "olha": "camara", "gesto": "micro", "cortes": [{"em": 0.95, "som": {"nome": "risinhos", "volume": -5}}], "depois": 0.3,
 				"vozes": {
 					"pt-PT": {"fala": "Obrigada, Tiago. Não esclareceu nada, mas foi muito bonito.", "audio": "vozes/pt-PT/9_01_apresentadora.mp3"}
 				}},
@@ -534,7 +534,7 @@
 				"vozes": {
 					"pt-PT": {"fala": "E aí em casa, quem é que tem razão? Escreva nos comentários. Com educação, se conseguir.", "audio": "vozes/pt-PT/9_02_apresentadora.mp3"}
 				}},
-			{"personagem": "apresentadora", "expressao": "espantado", "tipo": "piada", "plano": "juri", "olha": "camara", "som": "porta", "ambiente": {"sussurros": 0, "burburinho": 0.03}, "cortes": [{"em": 0.5, "levantar": true, "som": "levantar", "agitacao": 0}], "depois": 0.3,
+			{"personagem": "apresentadora", "expressao": "espantado", "tipo": "piada", "plano": "juri", "olha": "camara", "som": "porta", "cortes": [{"em": 0.5, "levantar": true, "som": "levantar", "agitacao": 0}], "depois": 0.3,
 				"vozes": {
 					"pt-PT": {"fala": "Atenção, o juiz já pensou. Foi rápido.", "audio": "vozes/pt-PT/9_03_apresentadora.mp3"}
 				}}
@@ -578,7 +578,7 @@
 				"vozes": {
 					"pt-PT": {"fala": "Está à vontade. Eu chego-me para lá.", "audio": "vozes/pt-PT/10_09_ivo.mp3"}
 				}},
-			{"personagem": "juiz", "expressao": "neutro", "tipo": "piada", "plano": "juiz_perto", "zoom": 0.78, "cortes": [{"em": 0.98, "ambiente": {"burburinho": 0}}], "depois": 0.3,
+			{"personagem": "juiz", "expressao": "neutro", "tipo": "piada", "plano": "juiz_perto", "zoom": 0.78, "depois": 0.3,
 				"vozes": {
 					"pt-PT": {"fala": "Ouvidas as partes, os vizinhos, um senhor que vende carros e um pinheiro, este tribunal decide.", "audio": "vozes/pt-PT/10_10_juiz.mp3"}
 				}},

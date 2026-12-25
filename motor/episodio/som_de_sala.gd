@@ -4,6 +4,7 @@ extends Node
 ## Os ficheiros são os .ogg da pasta "sons" do serie.json.
 
 const MUDO := -60.0
+const CANAL := "Sons"
 
 var _fundos := {}
 
@@ -15,6 +16,7 @@ func tocar(nome: String, volume_db := 0.0) -> void:
 	var p := AudioStreamPlayer.new()
 	p.stream = som
 	p.volume_db = volume_db
+	p.bus = CANAL
 	add_child(p)
 	p.finished.connect(p.queue_free)
 	p.play()
@@ -33,6 +35,7 @@ func ambiente(niveis: Dictionary, segundos := 0.8) -> void:
 			p = AudioStreamPlayer.new()
 			p.stream = som
 			p.volume_db = MUDO
+			p.bus = CANAL
 			add_child(p)
 			p.play()
 			_fundos[nome] = p
