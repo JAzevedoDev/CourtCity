@@ -35,9 +35,23 @@ func aprovar(guiao: Dictionary, lingua: String, pasta: String) -> bool:
 		for i in falas.size():
 			_aqui = "%s, %d" % [parte.get("nome", "?"), i + 1]
 			_ver(falas[i], cenario, pasta)
+	_ver_extras(guiao)
 	for e in _erros:
 		push_error(e)
 	return _erros.is_empty()
+
+
+func _ver_extras(guiao: Dictionary) -> void:
+	_aqui = "shorts e miniatura"
+	var onde: Array = guiao.get("shorts", []).duplicate()
+	if guiao.get("miniatura", {}).has("fala"):
+		onde.append({"de": guiao.miniatura.fala, "ate": guiao.miniatura.fala})
+	for s: Dictionary in onde:
+		for ponta: String in ["de", "ate"]:
+			var fala := str(s.get(ponta, ""))
+			var parte: Array = guiao.partes.filter(func(p: Dictionary) -> bool: return p.nome == fala.get_slice(":", 0))
+			if parte.is_empty() or int(fala.get_slice(":", 1)) < 1 or int(fala.get_slice(":", 1)) > parte[0].falas.size():
+				_erro("não há a fala \"%s\"" % fala)
 
 
 func erros() -> PackedStringArray:

@@ -153,6 +153,8 @@ func cortar(pedido: Variant, leva := 0.0) -> void:
 ## Faz um plano para as pessoas pedidas, onde quer que estejam, e devolve o nome dele.
 func enquadrar(d: Dictionary) -> String:
 	var no_lado := str(d.get("lado", lado if d.quem is String else lado_para(d.quem)))
+	if not d.get("medido", false):
+		d = _caber(d, no_lado)
 	var largo := _plano_largo(no_lado)
 	if d.quem is String and d.quem == "todos":
 		return largo
@@ -195,6 +197,25 @@ func enquadrar(d: Dictionary) -> String:
 	if d.get("seguir", false):
 		camara.planos[nome].merge({"seguir": ids[0], "limites": [meio.x - folga.x, meio.x + folga.x]})
 	return nome
+
+
+## Num ecrã ao alto, quem não cabe com os outros fica de fora: mostra-se só o primeiro.
+func _caber(d: Dictionary, no_lado: String) -> Dictionary:
+	var ecra := get_viewport().get_visible_rect().size
+	if ecra.x >= ecra.y:
+		return d
+	d = d.duplicate()
+	d["medido"] = true
+	if d.quem is String and d.quem == "todos":
+		if not d.has("principal"):
+			return d
+		d.quem = [d.principal]
+		d["como"] = "meio"
+	var ids: Array = d.quem if d.quem is Array else [d.quem]
+	var xs := ids.filter(func(id: String) -> bool: return tem_marca(id, no_lado)).map(func(id: String) -> float: return onde_esta(id, no_lado).x)
+	if xs.size() > 1 and (xs.max() - xs.min() + 300.0) * ecra.y / ecra.x > _ha_cenario(no_lado).size.y:
+		d.quem = [ids[0]]
+	return d
 
 
 ## Quem tapa a cara desta pessoa. Num plano só dela, sai da frente.

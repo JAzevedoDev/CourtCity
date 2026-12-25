@@ -3,6 +3,11 @@
 	"estado": "rascunho: falta a sentença, e confirmar com ela as falas por_confirmar",
 	"titulo": {"pt-PT": "A guerra das pinhas"},
 	"creditos": {"pt-PT": ["Caso real. Disparates nossos.", "Vozes de ensaio: Piper, voz tugão (CC0)"]},
+	"miniatura": {"fala": "audiencia:37", "em": 1.0, "plano": {"quem": ["graca"], "como": "perto"}, "texto": {"pt-PT": "Granizo com casca!"}},
+	"shorts": [
+		{"nome": "granizo", "de": "audiencia:35", "ate": "audiencia:42"},
+		{"nome": "suspensao", "de": "juri:3", "ate": "juri:11"}
+	],
 	"partes": [
 		{"nome": "caso", "titulo": "A apresentadora explica o caso, nos quintais", "cenario": "quintal", "falas": [
 			{"momento": "O pinheiro e a churrasqueira, em silêncio.", "dura": 1.6, "plano": "quintal", "mover": {"grupo": "PinhaQueCai", "de": [0, 565], "para": [0, 565], "dura": 0}, "actores": {"apresentadora": {"expressao": "neutro", "olha": "camara"}}},

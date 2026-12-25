@@ -44,7 +44,7 @@ func escolher(f: Dictionary, c: Cenario, nova_parte: bool) -> Dictionary:
 		plano = {"quem": [quem], "como": "meio", "lado": lado, "seguir": true}
 	elif nova_parte or (_desde_geral >= GERAL_CADA and not zangado and not curta):
 		_desde_geral = 0
-		plano = {"quem": "todos", "lado": lado}
+		plano = {"quem": "todos", "lado": lado, "principal": quem}
 	elif outro != "" and (curta or (quem == _antes_dele and _acaso.randf() < 0.35)):
 		plano = {"quem": [quem, outro], "como": "perto", "lado": lado}
 	else:

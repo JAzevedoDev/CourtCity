@@ -17,12 +17,34 @@ No fim do comando, depois de `--`, pode vir:
 | `acabamento=noir` | Outro estilo de imagem. `acabamento=` tira-o |
 | `sem_generico` | Salta o genérico e o fecho |
 
+| `sem_legendas` | Não escreve as legendas na imagem |
+| `srt=saida.srt` | Escreve também as legendas num ficheiro, para o YouTube |
+| `foto=saida.png` | Em vez de passar o episódio, tira a miniatura e fecha |
+
 O vídeo sai com o tamanho da janela do projecto (Project Settings > Display > Window).
 
 Antes de começar, o guião é todo verificado. Se um nome estiver trocado, o episódio não
 arranca e o erro diz onde: `Guião (rua, 7): o cenário rua não tem o plano "poste"`.
 O número é a posição na lista `falas` dessa parte. Um áudio que falta é só um aviso: a fala
 passa sem som.
+
+## Gravar tudo
+
+Abre `motor/gravar/gravar.tscn` e carrega em F6. Escolhe-se o episódio, as línguas e o
+tamanho, e um botão grava cada língua deitada e ao alto, com as legendas em `.srt` e a
+miniatura. Fica tudo em `gravacoes/<episódio>/`, que não vai para o Git.
+
+- Uma língua a que faltem falas aparece, mas não se pode escolher.
+- Ao alto, os planos são sempre escolhidos pelo motor, porque os escritos são para um ecrã
+  deitado. As legendas vão na imagem e o genérico não passa. Sem `shorts` no guião, vai o episódio inteiro.
+- Com o `ffmpeg` instalado, os vídeos saem em MP4. Sem ele, ficam em AVI, que é muito maior.
+- Enquanto grava, existe um `override.cfg` na raiz, com o tamanho do vídeo. Sai sozinho no fim.
+
+Sem janela, para deixar a gravar:
+
+    godot --path . motor/gravar/gravar.tscn -- ja altura=1080
+
+`pasta=res://…` escolhe outro episódio e `so=short,miniatura` grava só isso.
 
 ## `guiao.json`
 
@@ -32,6 +54,8 @@ passa sem som.
 | `cenario` | O cenário por omissão |
 | `partes` | `{"nome", "titulo", "cenario", "falas"}`, por ordem |
 | `acabamento` | Só para este episódio, em vez do que está no `serie.json` |
+| `shorts` | Os bocados que dão Shorts: `{"nome", "de": "audiencia:35", "ate": "audiencia:42"}` |
+| `miniatura` | `{"fala": "audiencia:37", "em": 1.0, "plano", "texto": {"pt-PT": …}}`. `em` são os segundos depois de a fala começar |
 | `elenco`, `aderecos`, `cenarios` | Conteúdo escrito dentro do guião ([como](../LEIAME.md)) |
 
 `falas` mistura falas, que têm `personagem`, e momentos sem voz, que têm `momento` (uma nota
