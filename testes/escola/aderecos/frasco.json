@@ -1,0 +1,9 @@
+{
+	"cores": {"vidro": "#d8ecec", "liquido": "#7ccf4a"},
+	"tras": [
+		{"pontos": [[0, 118], [14, 118], [14, 74], [52, 10], [44, -4], [0, -4]], "espelho": true, "cor": "vidro", "z": -9},
+		{"pontos": [[0, 44], [30, 44], [46, 10], [40, 2], [0, 2]], "espelho": true, "cor": "liquido", "contorno": 0, "sombra": null, "z": -6},
+		{"elipse": [-10, 58, 7, 7], "cor": "liquido", "contorno": 0, "sombra": null, "z": -3},
+		{"elipse": [8, 82, 5, 5], "cor": "liquido", "contorno": 0, "sombra": null, "z": 0}
+	]
+}

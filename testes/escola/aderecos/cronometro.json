@@ -1,0 +1,9 @@
+{
+	"cores": {"metal": "#c9d0d4", "mostrador": "#f8f5ea", "ponteiro": "#d8402f"},
+	"tras": [
+		{"ret": [0, 80, 16, 18], "cor": "metal", "z": -9},
+		{"elipse": [0, 36, 36, 36], "cor": "metal", "z": -6},
+		{"elipse": [0, 36, 26, 26], "cor": "mostrador", "contorno": 0, "sombra": null, "z": -3},
+		{"linha": [[0, 36], [10, 52]], "largura": 5, "cor": "ponteiro", "contorno": 0, "sombra": null, "z": 0}
+	]
+}

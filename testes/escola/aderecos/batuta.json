@@ -1,0 +1,7 @@
+{
+	"cores": {"pau": "#f2ecdc", "cabo": "#7a3f24"},
+	"tras": [
+		{"linha": [[0, 0], [-30, 128]], "largura": 8, "cor": "pau", "z": -3},
+		{"linha": [[4, -16], [-2, 10]], "largura": 17, "cor": "cabo", "z": 0}
+	]
+}

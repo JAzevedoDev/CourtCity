@@ -49,5 +49,5 @@
 		"boca_medida": [0.85, 0.9],
 		"nariz": [12, 11]
 	},
-	"bracos": {"ombro": [74, 230], "comprimento": [72, 62], "largura": 36, "mao": {"raio": 21, "cor": "pele"}, "cor": "bata"}
+	"bracos": {"ombro": [90, 230], "soltos": true, "mao": {"raio": 23, "cor": "pele"}, "cor": "pele"}
 }

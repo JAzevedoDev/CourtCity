@@ -1,0 +1,39 @@
+{
+	"nome": "Dona Concha",
+	"papel": "hoje há sopa, amanhã também",
+	"pele": "#d99f78",
+	"expressao": "contente",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {"tinta": "#0f0c12", "touca": "#eef4f2", "roupa": "#f0f0ea", "avental": "#e58a3a", "cabelo": "#4a2c22", "sapato": "#f0f0ea"},
+	"pernas": [{"elipse": [-38, 18, 34, 16], "cor": "sapato", "vezes": [[0, 0], [76, 0]]}],
+	"corpo": [
+		{"elipse": [0, 136, 124, 110], "cor": "roupa"},
+		{"pontos": [[0, 196], [62, 190], [92, 74], [60, 42], [0, 36]], "espelho": true, "cor": "avental"}
+	],
+	"cabeca": {
+		"y": 306,
+		"tras": [{"elipse": [0, 22, 128, 108], "cor": "cabelo"}],
+		"pecas": [{"elipse": [0, -4, 116, 104], "cor": "pele"}],
+		"frente_z": 12,
+		"frente": [
+			{"pontos": [[0, 140], [96, 122], [142, 64], [128, 28], [80, 56], [0, 66]], "espelho": true, "curva": true, "cor": "touca"},
+			{"linha": [[-80, 62.4], [-88.0, 100.0]], "largura": 4, "cor": "#b9c9c6", "contorno": 0, "sombra": null},
+			{"linha": [[-40, 67.2], [-44.0, 110.0]], "largura": 4, "cor": "#b9c9c6", "contorno": 0, "sombra": null},
+			{"linha": [[0, 72.0], [0.0, 120.0]], "largura": 4, "cor": "#b9c9c6", "contorno": 0, "sombra": null},
+			{"linha": [[40, 67.2], [44.0, 110.0]], "largura": 4, "cor": "#b9c9c6", "contorno": 0, "sombra": null},
+			{"linha": [[80, 62.4], [88.0, 100.0]], "largura": 4, "cor": "#b9c9c6", "contorno": 0, "sombra": null}
+		]
+	},
+	"cara": {
+		"olhos": [[-33, -4, 29, 34], [33, -4, 29, 34]],
+		"pupila": 1.1,
+		"sobrancelha": "cabelo",
+		"sobrancelha_y": 36,
+		"grossura": 9,
+		"boca_y": -68,
+		"boca_medida": [0.9, 0.85],
+		"nariz": [16, 14]
+	},
+	"bracos": {"ombro": [134, 260], "soltos": true, "mao": {"raio": 26, "cor": "pele"}, "cor": "pele", "segura_dir": "concha"},
+	"pose": {"dir": [26, -40]}
+}

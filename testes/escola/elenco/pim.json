@@ -1,0 +1,34 @@
+{
+	"nome": "Pim",
+	"papel": "a gémea que começou",
+	"pele": "#c68a5f",
+	"expressao": "gozao",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {"tinta": "#0f0c12", "cabelo": "#2b1b19", "roupa": "#e0503f", "gola": "#f5efe2", "sapato": "#2b2028"},
+	"pernas": [{"elipse": [-28, 16, 27, 14], "cor": "sapato", "vezes": [[0, 0], [56, 0]]}],
+	"corpo": [
+		{"pontos": [[0, 142], [34, 136], [72, 44], [62, 34], [0, 34]], "espelho": true, "cor": "roupa"},
+		{"pontos": [[0, 146], [34, 140], [24, 118], [0, 126]], "espelho": true, "cor": "gola"}
+	],
+	"cabeca": {
+		"y": 244,
+		"tras": [
+			{"linha": [[-108, 30], [-150, -30], [-156, -104]], "largura": 36, "cor": "cabelo", "mole": {"pivo": [-108, 30], "forca": 1}},
+			{"linha": [[108, 30], [150, -30], [156, -104]], "largura": 36, "cor": "cabelo", "mole": {"pivo": [108, 30], "forca": 1}},
+			{"elipse": [-154, -116, 20, 18], "cor": "roupa", "mole": {"pivo": [-108, 30], "forca": 1}},
+			{"elipse": [154, -116, 20, 18], "cor": "roupa", "mole": {"pivo": [108, 30], "forca": 1}}
+		],
+		"pecas": [{"elipse": [0, 0, 118, 116], "cor": "pele"}],
+		"frente_z": 12,
+		"frente": [{"pontos": [[0, 136], [70, 122], [118, 64], [122, 10], [86, 46], [4, 88], [0, 92]], "espelho": true, "cor": "cabelo"}]
+	},
+	"cara": {
+		"olhos": [[-19.0, -6, 35.0, 46.0], [47.0, -6, 26.0, 36.0]],
+		"pupila": 1.2,
+		"nariz": false,
+		"boca_x": 18,
+		"boca_y": -76,
+		"boca_medida": [0.8, 0.85]
+	},
+	"bracos": {"ombro": [102, 216], "soltos": true, "mao": {"raio": 21, "cor": "pele"}, "cor": "pele"}
+}

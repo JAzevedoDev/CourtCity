@@ -1,0 +1,25 @@
+{
+	"nome": "Névoa",
+	"papel": "escreve poemas sobre a cantina",
+	"pele": "#e9dce6",
+	"expressao": "farto",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {"tinta": "#0f0c12", "cabelo": "#2a2233", "roupa": "#3a2f4a", "risca": "#8a5bb0", "sapato": "#1b1720"},
+	"pernas": [{"elipse": [-28, 18, 30, 16], "cor": "sapato", "vezes": [[0, 0], [56, 0]]}],
+	"corpo": [
+		{"pontos": [[0, 142], [34, 136], [68, 40], [58, 30], [0, 30]], "espelho": true, "cor": "roupa"},
+		{"pontos": [[0, 64], [56, 64], [62, 46], [0, 46]], "espelho": true, "cor": "risca", "contorno": 0, "sombra": null}
+	],
+	"cabeca": {
+		"y": 246,
+		"tras": [{"pontos": [[0, 140], [100, 120], [140, 40], [146, -90], [128, -138], [96, -116], [0, -100]], "espelho": true, "cor": "cabelo"}],
+		"pecas": [{"elipse": [0, 0, 116, 118], "cor": "pele"}],
+		"frente_z": 12,
+		"frente": [
+			{"pontos": [[-124, -20], [-120, 70], [-60, 134], [20, 142], [92, 112], [124, 50], [126, -10], [96, 46], [40, 72], [2, 30], [-22, -52], [-70, -84], [-98, -60]], "cor": "cabelo"}
+		]
+	},
+	"cara": {"olhos": [[-35, -8, 31, 40], [35, -8, 31, 40]], "pupila": 1.05, "nariz": false, "boca_x": 22, "boca_y": -80, "boca_medida": [0.7, 0.8]},
+	"bracos": {"ombro": [106, 222], "soltos": true, "mao": {"raio": 21, "cor": "pele"}, "cor": "pele", "segura_esq": "caderno"},
+	"pose": {"esq": [24, -104]}
+}

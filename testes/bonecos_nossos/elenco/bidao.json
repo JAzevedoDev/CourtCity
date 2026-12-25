@@ -41,6 +41,6 @@
 		"frente": []
 	},
 	"cara": {"olhos": [[-46, 16, 42, 42], [50, 16, 30, 30]], "pupila": 1.05, "nariz": false, "boca_y": -52, "boca_medida": [1.1, 0.75]},
-	"bracos": {"ombro": [92, 222], "comprimento": [80, 66], "largura": 16, "mao": {"raio": 24, "cor": "sapato"}, "cor": "metal"},
+	"bracos": {"ombro": [108, 222], "soltos": true, "mao": {"raio": 26, "cor": "sapato"}, "cor": "pele"},
 	"andar": {"salto": 3, "ginga": 10, "inclina": 0, "bracos": 16}
 }

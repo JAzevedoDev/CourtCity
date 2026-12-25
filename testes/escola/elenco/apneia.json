@@ -1,0 +1,45 @@
+{
+	"nome": "Professor Apneia",
+	"papel": "corre sentado",
+	"pele": "#c98f68",
+	"expressao": "berros",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {
+		"tinta": "#0f0c12",
+		"fato": "#2c62a8",
+		"risca": "#f4f0e4",
+		"fita": "#d8402f",
+		"cabelo": "#2a1d1a",
+		"sapato": "#f4f0e4",
+		"apito": "#c9d0d4"
+	},
+	"pernas": [{"elipse": [-38, 18, 36, 16], "cor": "sapato", "vezes": [[0, 0], [76, 0]]}],
+	"corpo": [
+		{"pontos": [[0, 246], [92, 240], [64, 46], [54, 36], [0, 36]], "espelho": true, "cor": "fato"},
+		{"linha": [[0, 240], [0, 42]], "largura": 6, "cor": "risca", "contorno": 0, "sombra": null},
+		{"linha": [[-30, 240], [0, 186], [30, 240]], "largura": 5, "cor": "cabelo", "contorno": 0, "sombra": null},
+		{"elipse": [0, 178, 14, 14], "cor": "apito"}
+	],
+	"cabeca": {
+		"y": 336,
+		"tras": [{"elipse": [-104, -6, 18, 25], "cor": "pele"}, {"elipse": [104, -6, 18, 25], "cor": "pele"}],
+		"pecas": [{"pontos": [[0, 106], [78, 98], [96, 40], [100, -54], [70, -106], [0, -116]], "espelho": true, "cor": "pele"}],
+		"frente_z": 12,
+		"frente": [
+			{"pontos": [[0, 138], [84, 130], [100, 60], [0, 62]], "espelho": true, "cor": "cabelo"},
+			{"ret": [0, 62, 208, 26], "canto": 6, "cor": "fita"}
+		]
+	},
+	"cara": {
+		"olhos": [[-32, 6, 28, 30], [32, 6, 28, 30]],
+		"pupila": 0.9,
+		"sobrancelha": "cabelo",
+		"sobrancelha_y": 36,
+		"grossura": 15,
+		"boca_y": -66,
+		"boca_medida": [0.95, 0.85],
+		"nariz": [16, 14]
+	},
+	"bracos": {"ombro": [122, 274], "soltos": true, "mao": {"raio": 28, "cor": "pele"}, "cor": "pele", "segura_esq": "cronometro"},
+	"pose": {"esq": [30, -60]}
+}

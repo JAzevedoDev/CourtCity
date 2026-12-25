@@ -20,7 +20,7 @@
 		"frente": []
 	},
 	"cara": {"olhos": [[-34, 6, 20, 20], [34, 6, 20, 20]], "branco": false, "pupila": 1.35, "nariz": false, "boca_y": -42, "boca_medida": [0.75, 0.8]},
-	"bracos": {"ombro": [36, 122], "comprimento": [48, 42], "largura": 14, "mao": {"raio": 18, "cor": "pele"}, "cor": "tinta"},
+	"bracos": {"ombro": [52, 122], "soltos": true, "mao": {"raio": 20, "cor": "pele"}, "cor": "pele"},
 	"pose": {"esq": [34, -68], "dir": [34, -68]},
 	"andar": {"passada": 1.2, "pe": 26, "salto": 16, "ginga": 9}
 }

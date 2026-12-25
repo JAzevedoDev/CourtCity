@@ -34,5 +34,5 @@
 		"nariz": [13, 13],
 		"nariz_x": 3
 	},
-	"bracos": {"ombro": [66, 232], "comprimento": [70, 62], "largura": 34, "mao": {"raio": 21, "cor": "pele"}, "cor": "roupa"}
+	"bracos": {"ombro": [82, 232], "soltos": true, "mao": {"raio": 23, "cor": "pele"}, "cor": "pele"}
 }

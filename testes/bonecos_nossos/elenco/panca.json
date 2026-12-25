@@ -34,6 +34,6 @@
 		"boca_medida": [0.7, 0.75],
 		"nariz": [19, 17]
 	},
-	"bracos": {"ombro": [128, 244], "comprimento": [74, 62], "largura": 42, "mao": {"raio": 22, "cor": "pele"}, "cor": "fato"},
+	"bracos": {"ombro": [144, 244], "soltos": true, "mao": {"raio": 24, "cor": "pele"}, "cor": "pele"},
 	"andar": {"passada": 0.8, "salto": 6, "ginga": 10, "inclina": -2, "bracos": 18}
 }

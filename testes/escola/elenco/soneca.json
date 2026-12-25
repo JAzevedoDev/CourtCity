@@ -1,0 +1,25 @@
+{
+	"nome": "Soneca",
+	"papel": "ainda não acordou desde Setembro",
+	"pele": "#e6b48c",
+	"expressao": "dormir",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {"tinta": "#0f0c12", "capuz": "#6f86a8", "corda": "#efe9dc", "sapato": "#efe9dc", "cabelo": "#4a3426"},
+	"pernas": [{"elipse": [-32, 16, 27, 14], "cor": "sapato", "vezes": [[0, 0], [64, 0]]}],
+	"corpo": [
+		{"pontos": [[0, 146], [48, 140], [66, 44], [56, 34], [0, 34]], "espelho": true, "cor": "capuz"},
+		{"pontos": [[0, 86], [36, 82], [46, 48], [0, 46]], "espelho": true, "cor": "capuz"},
+		{"linha": [[-16, 136], [-18, 96]], "largura": 6, "cor": "corda", "contorno": 0, "sombra": null},
+		{"linha": [[16, 136], [20, 102]], "largura": 6, "cor": "corda", "contorno": 0, "sombra": null}
+	],
+	"cabeca": {
+		"y": 240,
+		"tras": [{"elipse": [0, 6, 144, 138], "cor": "capuz"}],
+		"pecas": [{"elipse": [0, -8, 108, 106], "cor": "pele"}],
+		"frente_z": 8,
+		"frente": [{"pontos": [[-60, 92], [-20, 52], [-6, 74], [20, 44], [34, 76], [66, 84], [0, 112]], "cor": "cabelo"}]
+	},
+	"cara": {"olhos": [[-37, -6, 33, 37], [37, -6, 33, 37]], "pupila": 1.1, "nariz": false, "boca_y": -70, "boca_medida": [0.9, 0.9]},
+	"bracos": {"ombro": [104, 212], "soltos": true, "mao": {"raio": 23, "cor": "pele"}, "cor": "pele", "segura_dir": "almofada"},
+	"pose": {"dir": [4, -112]}
+}

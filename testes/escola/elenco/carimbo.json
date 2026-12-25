@@ -1,0 +1,33 @@
+{
+	"nome": "Director Carimbo",
+	"papel": "assina primeiro, lê nunca",
+	"pele": "#f1b999",
+	"expressao": "farto",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {"tinta": "#0f0c12", "fato": "#4a3f55", "camisa": "#f0ece0", "gravata": "#3f8a6a", "cabelo": "#7a6a5c", "sapato": "#201b24"},
+	"pernas": [{"elipse": [-36, 17, 34, 15], "cor": "sapato", "vezes": [[0, 0], [72, 0]]}],
+	"corpo": [
+		{"elipse": [0, 146, 132, 116], "cor": "fato"},
+		{"pontos": [[0, 258], [44, 252], [44, 150], [0, 48]], "espelho": true, "cor": "camisa"},
+		{"pontos": [[-14, 250], [14, 250], [8, 230], [20, 140], [0, 112], [-20, 140], [-8, 230]], "cor": "gravata"}
+	],
+	"cabeca": {
+		"y": 330,
+		"tras": [{"elipse": [-100, 8, 34, 34], "cor": "cabelo"}, {"elipse": [100, 8, 34, 34], "cor": "cabelo"}],
+		"pecas": [{"pontos": [[0, 112], [70, 96], [92, 30], [112, -50], [70, -100], [0, -108]], "espelho": true, "curva": true, "cor": "pele"}],
+		"frente_z": 12,
+		"frente": [{"pontos": [[-88, 44], [-78, 86], [-30, 120], [30, 118], [80, 82], [88, 56], [40, 84], [-30, 88]], "cor": "cabelo"}]
+	},
+	"cara": {
+		"olhos": [[-31, 10, 27, 27], [31, 10, 27, 27]],
+		"pupila": 0.9,
+		"sobrancelha": "cabelo",
+		"sobrancelha_y": 36,
+		"grossura": 13,
+		"boca_y": -66,
+		"boca_medida": [0.8, 0.85],
+		"nariz": [22, 17]
+	},
+	"bracos": {"ombro": [142, 264], "soltos": true, "mao": {"raio": 24, "cor": "pele"}, "cor": "pele", "segura_dir": "carimbo"},
+	"pose": {"dir": [24, -88]}
+}

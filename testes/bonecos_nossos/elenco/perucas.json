@@ -46,15 +46,7 @@
 		"boca_medida": [0.85, 0.9],
 		"nariz": [17, 22]
 	},
-	"bracos": {
-		"ombro": [78, 234],
-		"comprimento": [76, 66],
-		"largura": 46,
-		"mao": {"raio": 22, "cor": "pele"},
-		"cor": "toga",
-		"segura_dir": "martelo",
-		"angulo_dir": -8
-	},
+	"bracos": {"ombro": [94, 234], "soltos": true, "mao": {"raio": 24, "cor": "pele"}, "cor": "pele", "segura_dir": "martelo", "angulo_dir": -8},
 	"pose": {"dir": [74, 10]},
 	"andar": {"passada": 0.8, "pe": 12, "salto": 4, "ginga": 5, "bracos": 14}
 }

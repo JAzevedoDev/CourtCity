@@ -50,7 +50,7 @@
 		"boca_medida": [0.7, 0.7],
 		"nariz": [21, 20]
 	},
-	"bracos": {"ombro": [76, 220], "comprimento": [72, 60], "largura": 34, "mao": {"raio": 21, "cor": "pele"}, "cor": "camisa", "segura_dir": "bengala"},
+	"bracos": {"ombro": [92, 220], "soltos": true, "mao": {"raio": 23, "cor": "pele"}, "cor": "pele", "segura_dir": "bengala"},
 	"pose": {"dir": [62, -74]},
 	"andar": {"passada": 0.6, "pe": 8, "salto": 3, "ginga": 6, "inclina": 12, "bracos": 12}
 }

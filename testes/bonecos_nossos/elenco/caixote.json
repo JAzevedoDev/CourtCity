@@ -26,6 +26,6 @@
 		"boca_y": -58,
 		"nariz": [20, 17]
 	},
-	"bracos": {"ombro": [124, 262], "comprimento": [84, 74], "largura": 46, "mao": {"raio": 29, "cor": "pele"}, "cor": "roupa"},
+	"bracos": {"ombro": [140, 262], "soltos": true, "mao": {"raio": 31, "cor": "pele"}, "cor": "pele"},
 	"andar": {"salto": 5, "ginga": 7, "bracos": 20}
 }

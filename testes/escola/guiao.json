@@ -1,0 +1,56 @@
+{
+	"titulo": {"pt-PT": "Escola"},
+	"cenario": "corredor",
+	"cenarios": {
+		"corredor": {
+			"nome": "Corredor da escola",
+			"cores": {"parede": "#ead9a8", "azulejo": "#7fb0b5", "remate": "#4f7f86"},
+			"chao": "#b59a78",
+			"planos": {
+				"geral": {"centro": [0, 292], "altura": 690, "sem": ["calhau", "pingo", "soneca", "pim", "pam", "rita", "nevoa", "regua", "proveta", "apneia", "carimbo", "chiu", "esfregona", "concha", "fifia"]},
+				"g1": {"centro": [0, 292], "altura": 690, "sem": ["calhau", "pingo", "soneca", "pim", "pam", "rita", "nevoa", "regua", "proveta", "apneia", "carimbo", "chiu", "esfregona", "concha", "fifia"]},
+				"g2": {"centro": [0, 292], "altura": 690, "sem": ["tome", "kika", "xico", "pim", "pam", "rita", "nevoa", "regua", "proveta", "apneia", "carimbo", "chiu", "esfregona", "concha", "fifia"]},
+				"g3": {"centro": [0, 292], "altura": 690, "sem": ["tome", "kika", "xico", "calhau", "pingo", "soneca", "nevoa", "regua", "proveta", "apneia", "carimbo", "chiu", "esfregona", "concha", "fifia"]},
+				"g4": {"centro": [0, 292], "altura": 690, "sem": ["tome", "kika", "xico", "calhau", "pingo", "soneca", "pim", "pam", "rita", "apneia", "carimbo", "chiu", "esfregona", "concha", "fifia"]},
+				"g5": {"centro": [0, 292], "altura": 690, "sem": ["tome", "kika", "xico", "calhau", "pingo", "soneca", "pim", "pam", "rita", "nevoa", "regua", "proveta", "esfregona", "concha", "fifia"]},
+				"g6": {"centro": [0, 292], "altura": 690, "sem": ["tome", "kika", "xico", "calhau", "pingo", "soneca", "pim", "pam", "rita", "nevoa", "regua", "proveta", "apneia", "carimbo", "chiu"]}
+			},
+			"grupos": [
+				{"nome": "Fundo", "z": -2.5, "pecas": [{"ret": [0, 700, 6000, 1900], "tremor": 0, "cor": "parede"}, {"ret": [0, 60, 6000, 440], "tremor": 0, "cor": "azulejo"}, {"ret": [0, 286, 6000, 16], "tremor": 0, "cor": "remate"}]}
+			],
+			"actores": [
+				{"id": "tome", "marcas": {"geral": {"em": [-396, 0], "z": 0, "escala": 0.95}}},
+				{"id": "kika", "marcas": {"geral": {"em": [0, 0], "z": 0, "escala": 0.95}}},
+				{"id": "xico", "marcas": {"geral": {"em": [396, 0], "z": 0, "escala": 0.95}}},
+				{"id": "calhau", "marcas": {"geral": {"em": [-396, 0], "z": 0, "escala": 0.95}}},
+				{"id": "pingo", "marcas": {"geral": {"em": [0, 0], "z": 0, "escala": 0.95}}},
+				{"id": "soneca", "marcas": {"geral": {"em": [396, 0], "z": 0, "escala": 0.95}}},
+				{"id": "pim", "marcas": {"geral": {"em": [-396, 0], "z": 0, "escala": 0.95}}},
+				{"id": "pam", "marcas": {"geral": {"em": [0, 0], "z": 0, "escala": 0.95}}},
+				{"id": "rita", "marcas": {"geral": {"em": [396, 0], "z": 0, "escala": 0.95}}},
+				{"id": "nevoa", "marcas": {"geral": {"em": [-396, 0], "z": 0, "escala": 0.95}}},
+				{"id": "regua", "marcas": {"geral": {"em": [0, 0], "z": 0, "escala": 0.95}}},
+				{"id": "proveta", "marcas": {"geral": {"em": [396, 0], "z": 0, "escala": 0.95}}},
+				{"id": "apneia", "marcas": {"geral": {"em": [-396, 0], "z": 0, "escala": 0.95}}},
+				{"id": "carimbo", "marcas": {"geral": {"em": [0, 0], "z": 0, "escala": 0.95}}},
+				{"id": "chiu", "marcas": {"geral": {"em": [396, 0], "z": 0, "escala": 0.95}}},
+				{"id": "esfregona", "marcas": {"geral": {"em": [-396, 0], "z": 0, "escala": 0.95}}},
+				{"id": "concha", "marcas": {"geral": {"em": [0, 0], "z": 0, "escala": 0.95}}},
+				{"id": "fifia", "marcas": {"geral": {"em": [396, 0], "z": 0, "escala": 0.95}}}
+			]
+		}
+	},
+	"partes": [
+		{
+			"nome": "fotos",
+			"falas": [
+				{"momento": "Tomé, Kika e Xico", "dura": 3.0, "plano": "g1"},
+				{"momento": "Calhau, Pingo e Soneca", "dura": 3.0, "plano": "g2"},
+				{"momento": "Pim, Pam e Rita", "dura": 3.0, "plano": "g3"},
+				{"momento": "Névoa, Régua e Proveta", "dura": 3.0, "plano": "g4"},
+				{"momento": "Apneia, Carimbo e Chiu", "dura": 3.0, "plano": "g5"},
+				{"momento": "Esfregona, Concha e Fífia", "dura": 3.0, "plano": "g6"}
+			]
+		}
+	]
+}

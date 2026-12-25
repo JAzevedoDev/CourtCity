@@ -46,7 +46,7 @@
 		"actores": {
 			"anacleto": "- em -396, 0, 0.0",
 			"bidao": "- em 0, 0, 0.0",
-			"apito": "- em 396, 0, 0.0"
+			"pilula": "- em 396, 0, 0.0"
 		}
 	},
 	"fotos:6": {
@@ -54,9 +54,17 @@
 		"cenario": "Cenario",
 		"plano": "g6",
 		"actores": {
-			"pilula": "- em -396, 0, 0.0",
-			"refogado": "- em 0, 0, 0.0",
+			"palpite": "- em -396, 0, 0.0",
+			"apito": "- em 0, 0, 0.0",
 			"gazua": "- em 396, 0, 0.0"
+		}
+	},
+	"fotos:7": {
+		"tempo": 21.3,
+		"cenario": "Cenario",
+		"plano": "g7",
+		"actores": {
+			"refogado": "- em 0, 0, 0.0"
 		}
 	}
 }

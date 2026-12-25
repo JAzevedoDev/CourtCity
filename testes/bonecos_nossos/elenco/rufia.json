@@ -44,6 +44,6 @@
 		"boca_y": -74,
 		"boca_medida": [0.85, 0.9]
 	},
-	"bracos": {"ombro": [78, 236], "comprimento": [74, 64], "largura": 40, "mao": {"raio": 23, "cor": "pele"}, "cor": "camisola"},
+	"bracos": {"ombro": [94, 236], "soltos": true, "mao": {"raio": 25, "cor": "pele"}, "cor": "pele"},
 	"andar": {"ginga": 9, "inclina": -4, "bracos": 44}
 }

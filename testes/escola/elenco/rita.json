@@ -1,0 +1,42 @@
+{
+	"nome": "Rita Golo",
+	"papel": "joga à bola na sala",
+	"pele": "#8f5a3c",
+	"expressao": "contente",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {
+		"tinta": "#0f0c12",
+		"cabelo": "#241614",
+		"fita": "#f2f0e8",
+		"camisola": "#2f9e56",
+		"num": "#f7f3e6",
+		"calcao": "#f2f0e8",
+		"sapato": "#f08a2c"
+	},
+	"pernas": [{"elipse": [-32, 17, 30, 15], "cor": "sapato", "vezes": [[0, 0], [64, 0]]}],
+	"corpo": [
+		{"pontos": [[0, 146], [44, 140], [56, 70], [46, 60], [0, 60]], "espelho": true, "cor": "camisola"},
+		{"pontos": [[0, 74], [56, 72], [60, 38], [0, 36]], "espelho": true, "cor": "calcao"},
+		{"texto": "7", "em": [0, 102], "tamanho": 44, "cor": "num"}
+	],
+	"cabeca": {
+		"y": 248,
+		"tras": [{"elipse": [0, 126, 70, 58], "cor": "cabelo", "mole": {"pivo": [0, 100], "forca": 0.6}}, {"elipse": [0, 16, 126, 118], "cor": "cabelo"}],
+		"pecas": [{"elipse": [0, 0, 118, 118], "cor": "pele"}],
+		"frente_z": 12,
+		"frente": [
+			{"pontos": [[0, 132], [84, 106], [120, 46], [78, 72], [0, 84]], "espelho": true, "curva": true, "cor": "cabelo"},
+			{"pontos": [[-116, 48], [-60, 88], [0, 98], [60, 88], [116, 48], [112, 26], [60, 62], [0, 72], [-60, 62], [-112, 26]], "cor": "fita"}
+		]
+	},
+	"cara": {
+		"olhos": [[-12.0, -14, 35.0, 46.0], [54.0, -14, 26.0, 36.0]],
+		"pupila": 1.2,
+		"nariz": false,
+		"boca_x": 20,
+		"boca_y": -82,
+		"boca_medida": [0.85, 0.85]
+	},
+	"bracos": {"ombro": [108, 226], "soltos": true, "mao": {"raio": 23, "cor": "pele"}, "cor": "pele", "segura_dir": "bola"},
+	"pose": {"dir": [34, -108]}
+}

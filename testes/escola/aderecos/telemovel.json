@@ -1,0 +1,7 @@
+{
+	"cores": {"caixa": "#e2568f", "lente": "#2a2430"},
+	"tras": [
+		{"ret": [0, 26, 54, 96], "canto": 10, "cor": "caixa", "z": -3},
+		{"elipse": [-12, 58, 7, 7], "cor": "lente", "contorno": 0, "sombra": null, "z": 0}
+	]
+}
