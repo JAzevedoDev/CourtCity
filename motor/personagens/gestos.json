@@ -1,11 +1,61 @@
 {
-	"_ajuda": "Posição da mão a partir do ombro: [para fora, para cima], em pontos. O cotovelo dobra sozinho.",
+	"_ajuda": "Posição da mão a partir do ombro: [para fora, para cima], em pontos. O cotovelo dobra sozinho. {\"na\": \"cabeca\"} mede a partir do meio da cabeça. Com \"passos\" é uma sequência; no fim volta à pose, a não ser que tenha \"fica\".",
 	"repouso":        {"esq": [24, -138], "dir": [24, -138]},
 	"mao_na_anca":    {"esq": [10, -112]},
+	"maos_na_anca":   {"esq": [8, -112], "dir": [8, -112]},
 	"apontar":        {"dir": [122, 38]},
 	"apontar_esq":    {"esq": [122, 38]},
 	"encolher":       {"esq": [98, -30], "dir": [98, -30]},
 	"bracos_no_ar":   {"esq": [70, 110], "dir": [70, 110]},
 	"erguer_objecto": {"esq": [88, 4], "dir": [62, 24]},
-	"esconder":       {"esq": [-30, -100]}
+	"esconder":       {"esq": [-30, -100]},
+	"cruzar_bracos":  {"esq": [-76, -62], "dir": [-70, -78]},
+	"tapar_ouvidos":  {"esq": {"na": "cabeca", "em": [104, 0]}, "dir": {"na": "cabeca", "em": [104, 0]}, "frente": true},
+	"pensar":         {"dir": {"na": "cabeca", "em": [26, -92]}, "frente": true},
+	"mao_no_peito":   {"esq": {"na": "peito", "em": [-4, 0]}},
+	"apontar_raiva": {"repete": 3, "fica": true, "passos": [
+		{"dir": [74, 50], "dura": 0.12},
+		{"dir": [132, 34], "dura": 0.16, "mola": 0.03}
+	]},
+	"bater_na_mesa": {"repete": 2, "passos": [
+		{"dir": [58, 78], "dura": 0.22, "mola": 0.05},
+		{"dir": [66, -74], "dura": 0.1, "mola": -0.08, "abana": 0.03},
+		{"dir": [66, -62], "dura": 0.14}
+	]},
+	"cocar_cabeca": {"repete": 4, "passos": [
+		{"esq": {"na": "cabeca", "em": [92, 34]}, "dura": 0.12, "frente": true},
+		{"esq": {"na": "cabeca", "em": [80, 58]}, "dura": 0.12, "frente": true}
+	]},
+	"mao_na_cara": {"passos": [
+		{"dir": [80, 60], "dura": 0.17, "frente": true},
+		{"dir": {"na": "cabeca", "em": [6, 22]}, "dura": 1.6, "frente": true, "mola": -0.05}
+	]},
+	"limpar_testa": {"passos": [
+		{"dir": {"na": "cabeca", "em": [-46, 66]}, "dura": 0.3, "frente": true},
+		{"dir": {"na": "cabeca", "em": [84, 58]}, "dura": 0.4, "frente": true},
+		{"dir": [118, -8], "dura": 0.25}
+	]},
+	"bater_palmas": {"repete": 6, "passos": [
+		{"esq": [-20, -34], "dir": [-20, -34], "dura": 0.09},
+		{"esq": [-66, -34], "dir": [-66, -34], "dura": 0.09, "mola": 0.012}
+	]},
+	"esfregar_maos": {"repete": 5, "passos": [
+		{"esq": [-62, -52], "dir": [-58, -72], "dura": 0.12},
+		{"esq": [-58, -72], "dir": [-62, -52], "dura": 0.12}
+	]},
+	"dizer_adeus": {"repete": 4, "passos": [
+		{"dir": [104, 88], "dura": 0.17},
+		{"dir": [62, 118], "dura": 0.17}
+	]},
+	"negar_com_dedo": {"repete": 4, "passos": [
+		{"dir": [62, 70], "dura": 0.13},
+		{"dir": [98, 66], "dura": 0.13}
+	]},
+	"dar_de_ombros": {"passos": [
+		{"esq": [98, -20], "dir": [98, -20], "dura": 0.9, "mola": 0.05}
+	]},
+	"murro_no_ar": {"repete": 2, "passos": [
+		{"dir": [40, 20], "dura": 0.14, "mola": -0.05},
+		{"dir": [50, 138], "dura": 0.24, "mola": 0.07}
+	]}
 }

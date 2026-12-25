@@ -14,7 +14,7 @@
 		{"pontos": [[20, 344], [40, 338], [34, 290], [2, 244]], "cor": "lapela"}
 	],
 	"cabeca": {"y": 435,
-		"tras": [{"pontos": [[0, 160], [70, 152], [118, 90], [128, 10], [112, -82], [60, -90], [0, -80]], "espelho": true, "curva": true, "cor": "cabelo_escuro"}],
+		"tras": [{"mole": {"pivo": [0, 130], "forca": 0.5}, "pontos": [[0, 160], [70, 152], [118, 90], [128, 10], [112, -82], [60, -90], [0, -80]], "espelho": true, "curva": true, "cor": "cabelo_escuro"}],
 		"pecas": [{"pontos": [[0, 110], [70, 100], [96, 40], [92, -20], [60, -78], [0, -98]], "espelho": true, "curva": true, "cor": "pele"}],
 		"frente": [{"pontos": [[0, 166], [70, 152], [106, 96], [104, 40], [84, 66], [40, 82], [-20, 82], [-70, 70], [-96, 30], [-112, 26], [-114, 92], [-72, 150]], "curva": true, "cor": "cabelo"}]},
 	"cara": {"olhos_y": 5, "sobrancelha": "cabelo_escuro", "sobrancelha_y": 50, "boca_y": -64, "nariz": [14, 14]},
@@ -24,5 +24,6 @@
 		"micro": {"dir": [40, 14]},
 		"micro_baixo": {"dir": [132, -62]},
 		"micro_dir": {"dir": [140, 8]}
-	}
+	},
+	"andar": {"passada": 1.0, "pe": 22, "salto": 9, "ginga": 3, "inclina": 6, "bracos": 30}
 }

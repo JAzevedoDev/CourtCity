@@ -17,8 +17,9 @@
 			{"pontos": [[0, 94], [72, 86], [98, 30], [100, -34], [60, -82], [0, -94]], "espelho": true, "curva": true, "cor": "pele"}],
 		"frente": [
 			{"elipse": [0, 114, 8, 8], "lados": 8, "vezes": [[0, 0], [-64, -8], [64, -8], [-106, -88], [106, -88]], "cor": "pinta", "z": -16},
-			{"pontos": [[-34, -88], [34, -88], [16, -112], [42, -154], [0, -132], [-40, -154], [-16, -112]], "cor": "lenco", "z": -14}]},
+			{"mole": {"pivo": [0, -92], "forca": 1.2}, "pontos": [[-34, -88], [34, -88], [16, -112], [42, -154], [0, -132], [-40, -154], [-16, -112]], "cor": "lenco", "z": -14}]},
 	"cara": {"olhos_y": 22, "sobrancelha": "sobrancelha", "sobrancelha_y": 48, "boca_y": -46},
 	"bracos": {"ombro": [84, 256], "comprimento": [86, 66], "largura": 50, "cor": "vestido", "segura_dir": "colher", "angulo_dir": -6},
-	"pose": {"esq": [20, -104], "dir": [92, 40]}
+	"pose": {"esq": [20, -104], "dir": [92, 40]},
+	"andar": {"passada": 0.9, "pe": 14, "salto": 6, "ginga": 10, "inclina": 6, "bracos": 20}
 }

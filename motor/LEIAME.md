@@ -44,6 +44,7 @@ Os caminhos são relativos à pasta do `serie.json`. É opcional.
 | `cenarios` | Pasta com `<nome>/<nome>.json` e, se for preciso luz própria, `<nome>/<nome>.tscn` |
 | `volumes` | Em decibéis, para toda a série: `{"vozes": 0, "sons": -7}`. `sons` são os efeitos, os fundos e a música das passagens |
 | `acabamento` | O estilo de toda a imagem: um nome de `motor/efeitos/estilos/`, ou `{"nome": "cinema", "forca": 0.8}` |
+| `reaccoes` | `false` para ninguém reagir sozinho |
 | `generico`, `fecho` | Cenas antes e depois do episódio: `{"cena": "…tscn", "comecar_em": 5.9}` |
 
 ## Cenário
@@ -76,7 +77,34 @@ Cada boneco tem `pernas`, `corpo`, `cabeca`, `cara` e `bracos`, feitos de peças
 | `pose` | Onde está cada mão ao entrar em cena |
 | `gestos` | Gestos só dele, que se juntam aos de `motor/personagens/gestos.json` |
 | `accoes` | Sequências: `[{"gesto": "…", "som": "…", "abana": 0.05, "dura": 0.1}]` |
-| `segura_esq`, `segura_dir` | Adereços nas mãos |
+| `segura_esq`, `segura_dir` | Adereços nas mãos. Com `"pendura": 1` no adereço, abana como uma mala |
+| `andar` | O andar dele: `passada`, `pe` (altura do pé), `salto`, `ginga`, `inclina`, `bracos`, `rodar`. O que faltar é o normal, em `personagens/pernas.gd` |
+| `reage` | De 0 a 1: quanto liga ao que os outros dizem. O juiz tem 0.4 |
+| `reaccoes` | As reacções dele em cada caso, em vez das de `personagens/reaccoes.json` |
+
+Para andar com joelhos, cada peça de `pernas` tem duas `vezes`, uma por perna.
+
+Uma peça da cabeça ou do corpo com `"mole": {"pivo": [x, y], "forca": 1}` fica solta: abana atrás
+do movimento à volta desse ponto. Serve para cabelos, laços e pompons.
+
+### Gestos
+
+Um gesto é a posição de cada mão a partir do ombro, `[para fora, para cima]`. Para chegar à cara,
+que em cada boneco está num sítio, mede-se a partir do meio dela: `{"na": "cabeca", "em": [26, -92]}`
+(ou `"na": "peito"`), e `"frente": true` põe os braços à frente da cabeça. Com `passos` é uma
+sequência: cada um tem `dura` e pode ter `mola` (estica ou encolhe o corpo), `som` e `abana`.
+
+`apontar_raiva`, `bater_na_mesa`, `cruzar_bracos`, `cocar_cabeca`, `mao_na_cara`, `limpar_testa`,
+`pensar`, `bater_palmas`, `esfregar_maos`, `dizer_adeus`, `negar_com_dedo`, `dar_de_ombros`,
+`murro_no_ar`, `tapar_ouvidos`, `mao_no_peito`, `maos_na_anca`, `mao_na_anca`, `apontar`,
+`apontar_esq`, `encolher`, `bracos_no_ar`, `erguer_objecto`, `esconder`, `repouso`.
+Vêem-se todos a mexer com `-- pasta=res://ferramentas/gestos`, e os andares com `ferramentas/andar`.
+
+### O que fazem sozinhos
+
+Piscam os olhos, respiram, mexem a mão livre enquanto falam, assustam-se com um grito, bufam numa
+fala comprida e desconfiam de quem mente. Quem tiver ordens do guião nessa fala só faz o que ele diz.
+Desliga-se numa fala com `"reaccoes": false`, ou em toda a série no `serie.json`.
 
 Expressões: `neutro`, `zangado`, `berros`, `desconfiado`, `farto`, `espantado`, `triste`,
 `contente`, `gozao`, `mentir`, `nojo`, `dormir`.

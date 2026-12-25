@@ -1,0 +1,31 @@
+{
+	"_ajuda": "O que fazem sozinhos os que estão a ouvir. Cada caso é uma lista de reacções possíveis; sai uma, à sorte. \"quantos\" é a parte dos presentes que reage. Um boneco pode ter as suas em \"reaccoes\", no JSON dele.",
+	"grito":     {"quantos": 0.9, "acorda": true, "podem": [
+		{"expressao": "espantado", "dura": 0.6, "mola": 0.09},
+		{"expressao": "espantado", "dura": 0.9, "mola": 0.07},
+		{"expressao": "desconfiado", "dura": 1.0, "mola": 0.05}
+	]},
+	"graca":     {"quantos": 0.4, "podem": [
+		{"expressao": "farto", "dura": 1.4, "mola": -0.05},
+		{"expressao": "contente", "dura": 1.3, "mola": 0.03}
+	]},
+	"triste":    {"quantos": 0.3, "podem": [
+		{"expressao": "triste", "dura": 1.5, "mola": -0.03},
+		{"expressao": "farto", "dura": 1.2}
+	]},
+	"mentira":   {"quantos": 0.5, "podem": [
+		{"expressao": "desconfiado", "dura": 1.6, "mola": 0.02}
+	]},
+	"longa":     {"quantos": 0.35, "podem": [
+		{"expressao": "farto", "dura": 1.5, "mola": -0.06},
+		{"expressao": "desconfiado", "dura": 1.2},
+		{"acena": "sim"},
+		{"acena": "nao"},
+		{"olha": "camara", "expressao": "farto", "dura": 1.2, "mola": -0.04},
+		{"olha": "vizinho", "dura": 1.2}
+	]},
+	"interrompido": {"quantos": 1.0, "podem": [
+		{"expressao": "espantado", "dura": 0.7, "mola": 0.05},
+		{"expressao": "zangado", "dura": 0.9, "mola": 0.04}
+	]}
+}

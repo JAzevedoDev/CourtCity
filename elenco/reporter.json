@@ -26,5 +26,6 @@
 		"micro": {"dir": [40, 4]},
 		"micro_dir": {"dir": [138, -34]},
 		"auricular": {"esq": [44, 104]}
-	}
+	},
+	"andar": {"passada": 1.05, "pe": 30, "salto": 18, "ginga": 2, "inclina": 5, "bracos": 42}
 }

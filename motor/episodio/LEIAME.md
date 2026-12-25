@@ -52,6 +52,7 @@ para quem lê) e `dura`, em segundos.
 | `vozes` | Texto e áudio em cada língua |
 | `expressao`, `gesto`, `olha` | De quem fala. Sem `olha`, olha em frente |
 | `tipo` | `facto` (obriga a ter `fonte`), `piada` ou `por_confirmar` |
+| `reaccoes` | `false`: nesta fala os ouvintes não reagem sozinhos |
 | `voz_off` | A voz ouve-se, mas o boneco não mexe a boca |
 | `volume` | Em decibéis, por cima do nível comum. As vozes são todas igualadas sozinhas |
 

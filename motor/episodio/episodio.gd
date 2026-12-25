@@ -34,6 +34,7 @@ var _vozes := {}
 var _quem_fala := {}
 var _ultimo := ""
 var _acabamento := Acabamento.new()
+var _reaccoes := Reaccoes.new()
 
 @onready var _som: SomDeSala = $Som
 @onready var _ecra: EcraDoEpisodio = $Ecra
@@ -60,6 +61,7 @@ func _ready() -> void:
 	if lingua == "":
 		lingua = str(Serie.dado("lingua", "pt-PT"))
 	_ecra.legendas = legendas
+	_reaccoes.ligadas = Serie.dado("reaccoes", true)
 	_preparar_som()
 	var guiao := Recorte.ler_json(pasta.path_join("guiao.json"))
 	Serie.embutir(guiao)
@@ -177,6 +179,7 @@ func _passar(f: Dictionary, avanco: float) -> void:
 func _dizer(f: Dictionary) -> float:
 	var id: String = f.personagem
 	if f.get("interrompe", false) and _ultimo != id:
+		_reaccoes.interrompido(cenario.actores.get(_ultimo))
 		_calar(_ultimo, ATROPELO)
 	_calar(id)
 	# Quem não está neste cenário só se ouve, como a voz do estúdio num directo.
@@ -208,6 +211,10 @@ func _dizer(f: Dictionary) -> float:
 	_quem_fala[id] = quem
 	_ultimo = id
 	_acabar(id, leitor, voz.duracao)
+	var ocupados: Array = f.get("actores", {}).keys()
+	for c: Dictionary in f.get("cortes", []):
+		ocupados.append_array(c.get("actores", {}).keys())
+	_reaccoes.a_fala(cenario, quem, f, voz.duracao, ocupados)
 	return voz.duracao
 
 

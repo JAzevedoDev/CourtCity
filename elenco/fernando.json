@@ -18,5 +18,6 @@
 			{"pontos": [[-112, 72], [-120, 110], [-70, 152], [30, 164], [118, 126], [126, 84], [60, 80], [0, 76], [-60, 78]], "curva": true, "cor": "boina"}]},
 	"cara": {"olhos_y": 16, "sobrancelha": "bigode", "sobrancelha_y": 44, "boca_y": -58, "nariz": [19, 15]},
 	"bracos": {"ombro": [92, 280], "comprimento": [88, 66], "largura": 52, "cor": "camisola", "segura_dir": "saco_pao"},
-	"pose": {"esq": [16, -114], "dir": [24, -96]}
+	"pose": {"esq": [16, -114], "dir": [24, -96]},
+	"andar": {"passada": 0.75, "pe": 6, "salto": 3, "ginga": 6, "inclina": -4, "bracos": 12}
 }

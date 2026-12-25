@@ -13,10 +13,11 @@
 		{"ret": [0, 208, 78, 44], "cor": "bolso"}
 	],
 	"cabeca": {"y": 434,
-		"tras": [{"pontos": [[0, 156], [72, 148], [114, 88], [122, 0], [124, -100], [70, -112], [0, -100]], "espelho": true, "curva": true, "cor": "cabelo"}],
+		"tras": [{"mole": {"pivo": [0, 130], "forca": 0.55}, "pontos": [[0, 156], [72, 148], [114, 88], [122, 0], [124, -100], [70, -112], [0, -100]], "espelho": true, "curva": true, "cor": "cabelo"}],
 		"pecas": [{"pontos": [[0, 108], [70, 98], [92, 40], [86, -26], [48, -86], [0, -104]], "espelho": true, "curva": true, "cor": "pele"}],
 		"frente": [{"pontos": [[0, 154], [68, 144], [106, 88], [106, 44], [60, 60], [0, 62]], "espelho": true, "curva": true, "cor": "cabelo_claro"}]},
 	"cara": {"olhos_y": 2, "sobrancelha": "cabelo", "sobrancelha_y": 48, "boca_y": -62},
 	"bracos": {"ombro": [58, 316], "comprimento": [86, 64], "largura": 40, "cor": "camisola", "segura_dir": "tesoura", "angulo_dir": -8},
-	"pose": {"esq": [24, -114], "dir": [86, 6]}
+	"pose": {"esq": [24, -114], "dir": [86, 6]},
+	"andar": {"passada": 1.1, "pe": 18, "salto": 8, "ginga": 9, "inclina": -3, "bracos": 34}
 }

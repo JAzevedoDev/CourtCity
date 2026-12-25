@@ -1,0 +1,647 @@
+{
+	"titulo": {
+		"pt-PT": "Gestos"
+	},
+	"cenario": "passeio",
+	"cenarios": {
+		"passeio": {
+			"nome": "Passeio",
+			"cores": {
+				"ceu": "#b9d2d6",
+				"relva": "#7f9a60",
+				"casa": "#d9a08c"
+			},
+			"chao": "#b8a88c",
+			"planos": {
+				"geral": {
+					"centro": [
+						0,
+						300
+					],
+					"altura": 800
+				}
+			},
+			"grupos": [
+				{
+					"nome": "Fundo",
+					"z": -4.0,
+					"pecas": [
+						{
+							"ret": [
+								0,
+								600,
+								3600,
+								1400
+							],
+							"tremor": 0,
+							"cor": "ceu"
+						},
+						{
+							"pontos": [
+								[
+									-1700,
+									0
+								],
+								[
+									-1700,
+									230
+								],
+								[
+									-700,
+									300
+								],
+								[
+									200,
+									220
+								],
+								[
+									1000,
+									310
+								],
+								[
+									1700,
+									240
+								],
+								[
+									1700,
+									0
+								]
+							],
+							"cor": "relva"
+						}
+					]
+				}
+			],
+			"actores": [
+				{
+					"id": "graca",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "juiz",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "artur",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "sonia",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "rui",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "lurdes",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "hugo",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "apresentadora",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "alzira",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "reporter",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "joaquim",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "piedade",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "nelson",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "fernando",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				},
+				{
+					"id": "americo",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.3
+						}
+					}
+				}
+			]
+		}
+	},
+	"partes": [
+		{
+			"nome": "gestos",
+			"titulo": "Os gestos novos",
+			"falas": [
+				{
+					"momento": "Apontar com raiva, bater na mesa, coçar a cabeça",
+					"dura": 0.7,
+					"plano": "geral",
+					"actores": {
+						"graca": {
+							"em": {
+								"geral": [
+									-430
+								]
+							},
+							"gesto": "pose"
+						},
+						"juiz": {
+							"em": {
+								"geral": [
+									0
+								]
+							},
+							"gesto": "pose"
+						},
+						"artur": {
+							"em": {
+								"geral": [
+									430
+								]
+							},
+							"gesto": "pose"
+						}
+					},
+					"oraculo": {
+						"pt-PT": [
+							"Gestos novos",
+							"Apontar com raiva, bater na mesa, coçar a cabeça"
+						]
+					}
+				},
+				{
+					"momento": "gesto",
+					"dura": 3,
+					"actores": {
+						"graca": {
+							"gesto": "apontar_raiva",
+							"expressao": "zangado"
+						},
+						"juiz": {
+							"gesto": "bater_na_mesa",
+							"expressao": "berros"
+						},
+						"artur": {
+							"gesto": "cocar_cabeca",
+							"expressao": "desconfiado"
+						}
+					}
+				},
+				{
+					"momento": "saem",
+					"dura": 0.05,
+					"actores": {
+						"graca": {
+							"em": {
+								"geral": null
+							}
+						},
+						"juiz": {
+							"em": {
+								"geral": null
+							}
+						},
+						"artur": {
+							"em": {
+								"geral": null
+							}
+						}
+					}
+				},
+				{
+					"momento": "Cruzar os braços, limpar a testa, mão na cara",
+					"dura": 0.7,
+					"plano": "geral",
+					"actores": {
+						"sonia": {
+							"em": {
+								"geral": [
+									-430
+								]
+							},
+							"gesto": "pose"
+						},
+						"rui": {
+							"em": {
+								"geral": [
+									0
+								]
+							},
+							"gesto": "pose"
+						},
+						"lurdes": {
+							"em": {
+								"geral": [
+									430
+								]
+							},
+							"gesto": "pose"
+						}
+					},
+					"oraculo": {
+						"pt-PT": [
+							"Gestos novos",
+							"Cruzar os braços, limpar a testa, mão na cara"
+						]
+					}
+				},
+				{
+					"momento": "gesto",
+					"dura": 2.6,
+					"actores": {
+						"sonia": {
+							"gesto": "cruzar_bracos",
+							"expressao": "desconfiado"
+						},
+						"rui": {
+							"gesto": "limpar_testa",
+							"expressao": "mentir"
+						},
+						"lurdes": {
+							"gesto": "mao_na_cara",
+							"expressao": "farto"
+						}
+					}
+				},
+				{
+					"momento": "saem",
+					"dura": 0.05,
+					"actores": {
+						"sonia": {
+							"em": {
+								"geral": null
+							}
+						},
+						"rui": {
+							"em": {
+								"geral": null
+							}
+						},
+						"lurdes": {
+							"em": {
+								"geral": null
+							}
+						}
+					}
+				},
+				{
+					"momento": "Pensar, dizer adeus, bater palmas",
+					"dura": 0.7,
+					"plano": "geral",
+					"actores": {
+						"hugo": {
+							"em": {
+								"geral": [
+									-430
+								]
+							},
+							"gesto": "pose"
+						},
+						"apresentadora": {
+							"em": {
+								"geral": [
+									0
+								]
+							},
+							"gesto": "pose"
+						},
+						"alzira": {
+							"em": {
+								"geral": [
+									430
+								]
+							},
+							"gesto": "pose"
+						}
+					},
+					"oraculo": {
+						"pt-PT": [
+							"Gestos novos",
+							"Bater palmas, dizer adeus, pensar"
+						]
+					}
+				},
+				{
+					"momento": "gesto",
+					"dura": 2.6,
+					"actores": {
+						"hugo": {
+							"gesto": "bater_palmas",
+							"expressao": "neutro"
+						},
+						"apresentadora": {
+							"gesto": "dizer_adeus",
+							"expressao": "contente"
+						},
+						"alzira": {
+							"gesto": "pensar",
+							"expressao": "contente"
+						}
+					}
+				},
+				{
+					"momento": "saem",
+					"dura": 0.05,
+					"actores": {
+						"hugo": {
+							"em": {
+								"geral": null
+							}
+						},
+						"apresentadora": {
+							"em": {
+								"geral": null
+							}
+						},
+						"alzira": {
+							"em": {
+								"geral": null
+							}
+						}
+					}
+				},
+				{
+					"momento": "Negar com o dedo, murro no ar, tapar os ouvidos",
+					"dura": 0.7,
+					"plano": "geral",
+					"actores": {
+						"reporter": {
+							"em": {
+								"geral": [
+									-430
+								]
+							},
+							"gesto": "pose"
+						},
+						"joaquim": {
+							"em": {
+								"geral": [
+									0
+								]
+							},
+							"gesto": "pose"
+						},
+						"piedade": {
+							"em": {
+								"geral": [
+									430
+								]
+							},
+							"gesto": "pose"
+						}
+					},
+					"oraculo": {
+						"pt-PT": [
+							"Gestos novos",
+							"Negar com o dedo, murro no ar, tapar os ouvidos"
+						]
+					}
+				},
+				{
+					"momento": "gesto",
+					"dura": 2.6,
+					"actores": {
+						"reporter": {
+							"gesto": "negar_com_dedo",
+							"expressao": "gozao"
+						},
+						"joaquim": {
+							"gesto": "murro_no_ar",
+							"expressao": "berros"
+						},
+						"piedade": {
+							"gesto": "tapar_ouvidos",
+							"expressao": "farto"
+						}
+					}
+				},
+				{
+					"momento": "saem",
+					"dura": 0.05,
+					"actores": {
+						"reporter": {
+							"em": {
+								"geral": null
+							}
+						},
+						"joaquim": {
+							"em": {
+								"geral": null
+							}
+						},
+						"piedade": {
+							"em": {
+								"geral": null
+							}
+						}
+					}
+				},
+				{
+					"momento": "Encolher os ombros, esfregar as mãos, braços no ar",
+					"dura": 0.7,
+					"plano": "geral",
+					"actores": {
+						"nelson": {
+							"em": {
+								"geral": [
+									-430
+								]
+							},
+							"gesto": "pose"
+						},
+						"fernando": {
+							"em": {
+								"geral": [
+									0
+								]
+							},
+							"gesto": "pose"
+						},
+						"americo": {
+							"em": {
+								"geral": [
+									430
+								]
+							},
+							"gesto": "pose"
+						}
+					},
+					"oraculo": {
+						"pt-PT": [
+							"Gestos novos",
+							"Encolher os ombros, esfregar as mãos, braços no ar"
+						]
+					}
+				},
+				{
+					"momento": "gesto",
+					"dura": 2.6,
+					"actores": {
+						"nelson": {
+							"gesto": "dar_de_ombros",
+							"expressao": "farto"
+						},
+						"fernando": {
+							"gesto": "esfregar_maos",
+							"expressao": "gozao"
+						},
+						"americo": {
+							"gesto": "bracos_no_ar",
+							"expressao": "espantado"
+						}
+					}
+				},
+				{
+					"momento": "saem",
+					"dura": 0.05,
+					"actores": {
+						"nelson": {
+							"em": {
+								"geral": null
+							}
+						},
+						"fernando": {
+							"em": {
+								"geral": null
+							}
+						},
+						"americo": {
+							"em": {
+								"geral": null
+							}
+						}
+					}
+				}
+			]
+		}
+	]
+}

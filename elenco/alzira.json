@@ -20,5 +20,6 @@
 			{"elipse": [0, 112, 58, 40], "lados": 11, "cor": "cabelo"}]},
 	"cara": {"olhos_y": 14, "sobrancelha": "cabelo", "sobrancelha_y": 46, "boca_y": -52, "nariz": [15, 13]},
 	"bracos": {"ombro": [80, 270], "comprimento": [84, 64], "largura": 48, "cor": "casaco", "segura_esq": "mala"},
-	"pose": {"esq": [30, -84], "dir": [16, -112]}
+	"pose": {"esq": [30, -84], "dir": [16, -112]},
+	"andar": {"passada": 0.8, "pe": 12, "salto": 4, "ginga": 9, "inclina": 7, "bracos": 16}
 }

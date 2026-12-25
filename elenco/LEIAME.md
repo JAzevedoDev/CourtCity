@@ -29,5 +29,7 @@ e as sobrancelhas. O que for posto em `cabeca.frente` tapa a cara: chapéus, fra
 sozinho. `segura_esq` e `segura_dir` são nomes de ficheiros de `aderecos/`.
 `esq` e `dir` são os lados da imagem, não os do boneco.
 
+`andar` dá-lhe um andar próprio, e `"mole"` numa peça deixa-a a abanar.
+
 `gestos` junta gestos só deste boneco, e `accoes` são sequências com sons, como o martelo do
 juiz. Os campos todos estão em [motor/LEIAME.md](../motor/LEIAME.md).
