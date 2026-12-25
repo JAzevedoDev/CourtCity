@@ -39,7 +39,7 @@ var _acabamento := Acabamento.new()
 
 
 func _ready() -> void:
-	_acabamento.forca = NAN
+	var estilo: Variant = null
 	for arg in OS.get_cmdline_user_args():
 		if arg.begins_with("pasta="):
 			pasta = arg.trim_prefix("pasta=")
@@ -48,14 +48,12 @@ func _ready() -> void:
 		elif arg.begins_with("partes="):
 			partes = arg.trim_prefix("partes=")
 		elif arg.begins_with("acabamento="):
-			_acabamento.forca = float(arg.trim_prefix("acabamento="))
+			estilo = arg.trim_prefix("acabamento=")
 		elif arg == "sem_generico":
 			com_generico = false
 	if pasta == "":
 		pasta = Serie.caminho(str(Serie.dado("episodio", "")))
 	Serie.usar(pasta)
-	if is_nan(_acabamento.forca):
-		_acabamento.forca = float(Serie.dado("acabamento", 0.0))
 	add_child(_acabamento)
 	if lingua == "":
 		lingua = str(Serie.dado("lingua", "pt-PT"))
@@ -63,6 +61,7 @@ func _ready() -> void:
 	_preparar_som()
 	var guiao := Recorte.ler_json(pasta.path_join("guiao.json"))
 	Serie.embutir(guiao)
+	_acabamento.usar(estilo if estilo != null else guiao.get("acabamento", Serie.dado("acabamento", "")))
 	if guiao.is_empty() or not Verificador.new().aprovar(guiao, lingua, pasta):
 		if OS.has_feature("movie"):
 			get_tree().quit(1)
@@ -136,7 +135,6 @@ func _abrir_cenario(nome: String) -> void:
 	cenario = _cenarios[nome]
 	add_child(cenario)
 	cenario.camara.make_current()
-	_acabamento.iluminar(cenario)
 
 
 # --- Uma fala ou um momento sem falas ---------------------------------------

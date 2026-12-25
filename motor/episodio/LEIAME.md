@@ -14,7 +14,7 @@ No fim do comando, depois de `--`, pode vir:
 | `lingua=en` | Muda falas, áudios, legendas e letreiros |
 | `pasta=res://series/…` | Outro episódio |
 | `partes=juri,rua` | Só estas partes, para ensaiar depressa |
-| `acabamento=1` | Liga o acabamento de imagem, de 0 a 1 |
+| `acabamento=noir` | Outro estilo de imagem. `acabamento=` tira-o |
 | `sem_generico` | Salta o genérico e o fecho |
 
 O vídeo sai com o tamanho da janela do projecto (Project Settings > Display > Window).
@@ -31,6 +31,7 @@ passa sem som.
 | `titulo`, `creditos` | Um texto por língua |
 | `cenario` | O cenário por omissão |
 | `partes` | `{"nome", "titulo", "cenario", "falas"}`, por ordem |
+| `acabamento` | Só para este episódio, em vez do que está no `serie.json` |
 | `elenco`, `aderecos`, `cenarios` | Conteúdo escrito dentro do guião ([como](../LEIAME.md)) |
 
 `falas` mistura falas, que têm `personagem`, e momentos sem voz, que têm `momento` (uma nota

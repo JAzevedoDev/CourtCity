@@ -42,7 +42,7 @@ Os caminhos são relativos à pasta do `serie.json`. É opcional.
 | `lingua`, `episodio` | O que passa quando não se escolhe nada |
 | `elenco`, `aderecos`, `sons` | Pastas com um ficheiro por boneco, objecto ou som (`.ogg`) |
 | `cenarios` | Pasta com `<nome>/<nome>.json` e, se for preciso luz própria, `<nome>/<nome>.tscn` |
-| `acabamento` | Contraste, brilho e contraluz em toda a imagem, de 0 a 1. Sem ele, fica desligado |
+| `acabamento` | O estilo de toda a imagem: um nome de `motor/efeitos/estilos/`, ou `{"nome": "cinema", "forca": 0.8}` |
 | `generico`, `fecho` | Cenas antes e depois do episódio: `{"cena": "…tscn", "comecar_em": 5.9}` |
 
 ## Cenário
