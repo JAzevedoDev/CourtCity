@@ -10,6 +10,8 @@ extends Node
 
 const CENARIO := preload("../cenario/cenario.tscn")
 const ZANGADAS := ["zangado", "berros"]
+## Quem fala zangado ouve-se mais alto do que os outros, em decibéis.
+const GRITO := 2.5
 ## Quanto dura a voz de quem é interrompido depois de o outro começar.
 const ATROPELO := 0.22
 
@@ -195,7 +197,7 @@ func _dizer(f: Dictionary) -> float:
 	if dito.has("audio") and ResourceLoader.exists(caminho):
 		leitor.stream = load(caminho)
 		voz = VozDoBoneco.de_audio(leitor.stream, dito.fala)
-		leitor.volume_db = float(f.get("volume", 0.0))
+		leitor.volume_db = voz.ganho_db + float(f.get("volume", GRITO if f.get("expressao", "") in ZANGADAS else 0.0))
 		leitor.play(voz.inicio)
 	else:
 		voz = VozDoBoneco.de_texto(dito.fala)
@@ -343,7 +345,6 @@ func _preparar_som() -> void:
 	AudioServer.add_bus()
 	var i := AudioServer.bus_count - 1
 	AudioServer.set_bus_name(i, "Vozes")
-	AudioServer.set_bus_volume_db(i, 6.0)
 	var limite := AudioEffectHardLimiter.new()
 	limite.ceiling_db = -1.0
 	AudioServer.add_bus_effect(0, limite)

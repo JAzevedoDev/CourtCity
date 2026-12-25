@@ -53,7 +53,7 @@ para quem lê) e `dura`, em segundos.
 | `expressao`, `gesto`, `olha` | De quem fala. Sem `olha`, olha em frente |
 | `tipo` | `facto` (obriga a ter `fonte`), `piada` ou `por_confirmar` |
 | `voz_off` | A voz ouve-se, mas o boneco não mexe a boca |
-| `volume` | Em decibéis |
+| `volume` | Em decibéis, por cima do nível comum. As vozes são todas igualadas sozinhas |
 
 ### Ritmo
 
