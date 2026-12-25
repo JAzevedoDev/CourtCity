@@ -20,9 +20,10 @@
 		"frente_z": 9,
 		"frente": [
 			{"pontos": [[0, -14], [30, -20], [58, -36], [80, -58], [40, -52], [0, -48]], "espelho": true, "cor": "bigode"},
-			{"elipse": [0, 200, 12, 11], "lados": 8, "cor": "boina"},
+			{"mole": {"pivo": [0, 150], "forca": 1}, "elipse": [0, 200, 12, 11], "lados": 8, "cor": "boina"},
 			{"pontos": [[-128, 98], [-142, 122], [-120, 160], [-50, 192], [40, 192], [112, 162], [138, 126], [130, 98]], "cor": "boina"}]},
 	"cara": {"olhos_y": 35, "sobrancelha": "bigode", "sobrancelha_y": 52, "boca_y": -68, "nariz": [15, 13]},
 	"bracos": {"ombro": [78, 352], "comprimento": [96, 72], "largura": 44, "cor": "camisa", "segura_esq": "papo_seco"},
-	"pose": {"esq": [94, 0], "dir": [16, -138]}
+	"pose": {"esq": [94, 0], "dir": [16, -138]},
+	"andar": {"passada": 1.0, "pe": 14, "salto": 5, "ginga": 5, "inclina": -9, "bracos": 18}
 }

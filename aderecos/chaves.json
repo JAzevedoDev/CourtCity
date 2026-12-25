@@ -1,4 +1,5 @@
 {
+	"pendura": 1.4,
 	"cores": {"latao": "#c79a3f"},
 	"frente": [
 		{"anel": [8, -40, 22, 22, 7], "cor": "latao"},

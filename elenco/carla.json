@@ -19,5 +19,6 @@
 		"frente": [{"pontos": [[-20, 154], [50, 150], [102, 96], [106, 10], [86, 50], [30, 88], [-20, 98], [-70, 70], [-92, 10], [-110, 20], [-104, 100], [-72, 142]], "curva": true, "cor": "cabelo_claro"}]},
 	"cara": {"olhos_y": 4, "sobrancelha": "cabelo", "sobrancelha_y": 48, "boca_y": -62},
 	"bracos": {"ombro": [58, 318], "comprimento": [86, 66], "largura": 42, "cor": "casaco", "segura_esq": "prancheta", "angulo_esq": 6},
-	"pose": {"esq": [36, -74], "dir": [24, -116]}
+	"pose": {"esq": [36, -74], "dir": [24, -116]},
+	"andar": {"passada": 0.85, "pe": 14, "salto": 5, "ginga": 1.5, "inclina": 8, "bracos": 14}
 }

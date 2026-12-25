@@ -87,6 +87,9 @@ func _escrever() -> void:
 func oraculo(nome: String, descricao: String, segundos := 3.5) -> void:
 	$Area/Oraculo/Nome.text = nome
 	$Area/Oraculo/Descricao.text = descricao
+	var largo := maxf(520.0, 74.0 + maxf(_largura($Area/Oraculo/Nome), _largura($Area/Oraculo/Descricao)))
+	$Area/Oraculo/Fundo.size.x = largo
+	_oraculo.size.x = largo
 	if _entrada:
 		_entrada.kill()
 	_oraculo.show()
@@ -119,6 +122,13 @@ func tirar_cartao() -> void:
 func marca(texto: String) -> void:
 	$Area/Marca/Texto.text = texto
 	$Area/Marca.visible = texto != ""
+	$Area/Marca.size.x = maxf(200.0, 48.0 + _largura($Area/Marca/Texto))
+
+
+## Um texto comprido alarga a tira, em vez de sair dela.
+static func _largura(l: Label) -> float:
+	var tipo := l.label_settings
+	return (tipo.font if tipo.font else l.get_theme_default_font()).get_string_size(l.text, HORIZONTAL_ALIGNMENT_LEFT, -1, tipo.font_size).x
 
 
 func creditos(linhas: Array) -> void:

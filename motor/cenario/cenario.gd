@@ -170,8 +170,6 @@ func _assentar(id: String) -> void:
 	# Quem tem "senta" na lista de actores está sentado na marca e sobe ao levantar-se.
 	if _senta.has(id):
 		em.y += LEVANTAR * escala * float(_de_pe[id])
-	if p.a_andar and _passo % 4 < 2:
-		em.y += 6.0
 	p.position = _no_ecra(em * Recorte.ESCALA, z)
 	p.scale = Vector3(-1 if p.virado else 1, 1, 1) * escala * _compensar(z)
 
@@ -264,7 +262,10 @@ func _animar() -> void:
 		q.tempo += PASSO_TEMPO
 		var t := minf(q.tempo / q.dura, 1.0)
 		var lugares: Dictionary = _lugares.get_or_add(id, {})
+		var antes: Vector3 = lugares.get(q.lado, q.de)
 		lugares[q.lado] = q.de.lerp(q.ate, t)
+		var p: Personagem = actores[id]
+		p.andado += (lugares[q.lado].x - antes.x) / float(_marcas[id][q.lado].get("escala", 1)) * (-1.0 if p.virado else 1.0)
 		if t >= 1.0:
 			_passeios.erase(id)
 			actores[id].a_andar = false

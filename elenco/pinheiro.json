@@ -13,7 +13,8 @@
 	"cabeca": {"y": 390,
 		"pecas": [
 			{"pontos": [[0, 210], [84, 90], [160, -70], [70, -46], [0, -74]], "espelho": true, "cor": "verde"},
-			{"pontos": [[0, 290], [56, 190], [104, 110], [40, 126], [0, 112]], "espelho": true, "cor": "verde_escuro"}]},
+			{"mole": {"pivo": [0, 100], "forca": 0.6}, "pontos": [[0, 290], [56, 190], [104, 110], [40, 126], [0, 112]], "espelho": true, "cor": "verde_escuro"}]},
 	"cara": {"olhos_y": 34, "boca_y": -24, "nariz": [11, 11]},
-	"bracos": {}
+	"bracos": {},
+	"andar": {"passada": 0.75, "pe": 34, "salto": 20, "ginga": 7, "inclina": 4, "rodar": 12}
 }

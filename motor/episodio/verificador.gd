@@ -4,7 +4,7 @@ extends RefCounted
 ## linha. Um nome trocado aparece logo aqui, e não a meio de uma gravação.
 
 const CAMPOS := ["personagem", "momento", "vozes", "expressao", "tipo", "fonte", "plano", "cenario", "zoom",
-	"gesto", "olha", "antes", "depois", "entra", "interrompe", "voz_off", "volume", "dura", "em", "actores",
+	"reaccoes", "gesto", "olha", "antes", "depois", "entra", "interrompe", "voz_off", "volume", "dura", "em", "actores",
 	"cortes", "levantar", "agitacao", "mover", "ambiente", "som", "oraculo", "marca", "cartao", "transicao",
 	"filtro", "efeitos", "_cenario"]
 const DO_ACTOR := ["expressao", "gesto", "accao", "acena", "olha", "cochicha", "anda", "dura", "ao_chegar",

@@ -23,5 +23,6 @@
 			{"gota": [-150, 60, 11], "vezes": [[0, 0], [22, -110], [-6, -200]], "cor": "agua", "z": 6}]},
 	"cara": {"olhos_y": 4, "sobrancelha": "sobrancelha", "sobrancelha_y": 44, "boca_y": -60},
 	"bracos": {"ombro": [62, 300], "comprimento": [84, 64], "largura": 44, "cor": "roupao", "segura_dir": "guarda_chuva"},
-	"pose": {"esq": [20, -108], "dir": [82, -30]}
+	"pose": {"esq": [20, -108], "dir": [82, -30]},
+	"andar": {"passada": 0.7, "pe": 16, "salto": 5, "ginga": 4, "inclina": 10, "bracos": 10}
 }

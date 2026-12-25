@@ -1,0 +1,558 @@
+{
+	"titulo": {
+		"pt-PT": "Andar"
+	},
+	"cenario": "passeio",
+	"cenarios": {
+		"passeio": {
+			"nome": "Passeio",
+			"cores": {
+				"ceu": "#b9d2d6",
+				"relva": "#7f9a60",
+				"casa": "#d9a08c"
+			},
+			"chao": "#b8a88c",
+			"planos": {
+				"geral": {
+					"centro": [
+						0,
+						330
+					],
+					"altura": 820
+				},
+				"pes": {
+					"centro": [
+						0,
+						120
+					],
+					"altura": 330
+				}
+			},
+			"grupos": [
+				{
+					"nome": "Fundo",
+					"z": -4.0,
+					"pecas": [
+						{
+							"ret": [
+								0,
+								600,
+								3600,
+								1400
+							],
+							"tremor": 0,
+							"cor": "ceu"
+						},
+						{
+							"pontos": [
+								[
+									-1700,
+									0
+								],
+								[
+									-1700,
+									230
+								],
+								[
+									-700,
+									300
+								],
+								[
+									200,
+									220
+								],
+								[
+									1000,
+									310
+								],
+								[
+									1700,
+									240
+								],
+								[
+									1700,
+									0
+								]
+							],
+							"cor": "relva"
+						}
+					]
+				}
+			],
+			"actores": [
+				{
+					"id": "apresentadora",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.0
+						}
+					}
+				},
+				{
+					"id": "graca",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.5
+						}
+					}
+				},
+				{
+					"id": "artur",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -1.0
+						}
+					}
+				},
+				{
+					"id": "reporter",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.0
+						}
+					}
+				},
+				{
+					"id": "pinheiro",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.5
+						}
+					}
+				},
+				{
+					"id": "alzira",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -1.0
+						}
+					}
+				},
+				{
+					"id": "rui",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.0
+						}
+					}
+				},
+				{
+					"id": "piedade",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.5
+						}
+					}
+				},
+				{
+					"id": "nelson",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -1.0
+						}
+					}
+				},
+				{
+					"id": "sonia",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.0
+						}
+					}
+				},
+				{
+					"id": "americo",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.5
+						}
+					}
+				},
+				{
+					"id": "hugo",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -1.0
+						}
+					}
+				},
+				{
+					"id": "juiz",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.0
+						}
+					}
+				},
+				{
+					"id": "lurdes",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -0.5
+						}
+					}
+				},
+				{
+					"id": "joaquim",
+					"marcas": {
+						"geral": {
+							"em": [
+								-1500,
+								0
+							],
+							"z": -1.0
+						}
+					}
+				}
+			]
+		}
+	},
+	"partes": [
+		{
+			"nome": "passeio",
+			"titulo": "Toda a gente a andar",
+			"falas": [
+				{
+					"momento": "apresentadora, graca, artur",
+					"dura": 5.4,
+					"plano": "geral",
+					"actores": {
+						"apresentadora": {
+							"em": {
+								"geral": [
+									-800
+								]
+							},
+							"anda": [
+								820.0
+							],
+							"dura": 5.4
+						},
+						"graca": {
+							"em": {
+								"geral": [
+									-1070
+								]
+							},
+							"anda": [
+								550.0
+							],
+							"dura": 5.4
+						},
+						"artur": {
+							"em": {
+								"geral": [
+									-1340
+								]
+							},
+							"anda": [
+								280.0
+							],
+							"dura": 5.4
+						}
+					}
+				},
+				{
+					"momento": "saem",
+					"dura": 0.05,
+					"actores": {
+						"apresentadora": {
+							"em": {
+								"geral": null
+							}
+						},
+						"graca": {
+							"em": {
+								"geral": null
+							}
+						},
+						"artur": {
+							"em": {
+								"geral": null
+							}
+						}
+					}
+				},
+				{
+					"momento": "reporter, pinheiro, alzira",
+					"dura": 5.4,
+					"plano": "geral",
+					"actores": {
+						"reporter": {
+							"em": {
+								"geral": [
+									800
+								]
+							},
+							"anda": [
+								-820.0
+							],
+							"dura": 5.4
+						},
+						"pinheiro": {
+							"em": {
+								"geral": [
+									1070
+								]
+							},
+							"anda": [
+								-550.0
+							],
+							"dura": 5.4
+						},
+						"alzira": {
+							"em": {
+								"geral": [
+									1340
+								]
+							},
+							"anda": [
+								98.0
+							],
+							"dura": 5.4
+						}
+					}
+				},
+				{
+					"momento": "saem",
+					"dura": 0.05,
+					"actores": {
+						"reporter": {
+							"em": {
+								"geral": null
+							}
+						},
+						"pinheiro": {
+							"em": {
+								"geral": null
+							}
+						},
+						"alzira": {
+							"em": {
+								"geral": null
+							}
+						}
+					}
+				},
+				{
+					"momento": "rui, piedade, nelson",
+					"dura": 5.4,
+					"plano": "geral",
+					"actores": {
+						"rui": {
+							"em": {
+								"geral": [
+									-800
+								]
+							},
+							"anda": [
+								820.0
+							],
+							"dura": 5.4
+						},
+						"piedade": {
+							"em": {
+								"geral": [
+									-1070
+								]
+							},
+							"anda": [
+								-151.9999999999999
+							],
+							"dura": 5.4
+						},
+						"nelson": {
+							"em": {
+								"geral": [
+									-1340
+								]
+							},
+							"anda": [
+								280.0
+							],
+							"dura": 5.4
+						}
+					}
+				},
+				{
+					"momento": "saem",
+					"dura": 0.05,
+					"actores": {
+						"rui": {
+							"em": {
+								"geral": null
+							}
+						},
+						"piedade": {
+							"em": {
+								"geral": null
+							}
+						},
+						"nelson": {
+							"em": {
+								"geral": null
+							}
+						}
+					}
+				},
+				{
+					"momento": "sonia, americo, hugo",
+					"dura": 5.4,
+					"plano": "geral",
+					"actores": {
+						"sonia": {
+							"em": {
+								"geral": [
+									800
+								]
+							},
+							"anda": [
+								-820.0
+							],
+							"dura": 5.4
+						},
+						"americo": {
+							"em": {
+								"geral": [
+									1070
+								]
+							},
+							"anda": [
+								44.0
+							],
+							"dura": 5.4
+						},
+						"hugo": {
+							"em": {
+								"geral": [
+									1340
+								]
+							},
+							"anda": [
+								-280.0
+							],
+							"dura": 5.4
+						}
+					}
+				},
+				{
+					"momento": "saem",
+					"dura": 0.05,
+					"actores": {
+						"sonia": {
+							"em": {
+								"geral": null
+							}
+						},
+						"americo": {
+							"em": {
+								"geral": null
+							}
+						},
+						"hugo": {
+							"em": {
+								"geral": null
+							}
+						}
+					}
+				},
+				{
+					"momento": "juiz, lurdes, joaquim",
+					"dura": 5.4,
+					"plano": "geral",
+					"actores": {
+						"juiz": {
+							"em": {
+								"geral": [
+									-800
+								]
+							},
+							"anda": [
+								604.0
+							],
+							"dura": 5.4
+						},
+						"lurdes": {
+							"em": {
+								"geral": [
+									-1070
+								]
+							},
+							"anda": [
+								550.0
+							],
+							"dura": 5.4
+						},
+						"joaquim": {
+							"em": {
+								"geral": [
+									-1340
+								]
+							},
+							"anda": [
+								280.0
+							],
+							"dura": 5.4
+						}
+					}
+				}
+			]
+		}
+	]
+}

@@ -80,6 +80,11 @@ static func peca(d: Dictionary, pai: Node3D, paleta: Dictionary, z: float) -> vo
 	if d.has("efeito"):
 		_efeito(d, pai, cor, z)
 		return
+	if d.has("mole"):
+		pai = _solta(d.mole, pai)
+		d = d.duplicate()
+		var p := v2(d.mole.pivo)
+		d["vezes"] = d.get("vezes", [[0, 0]]).map(func(v: Array) -> Array: return [v[0] - p.x, v[1] - p.y])
 	var polis := poligonos(d)
 	for desvio: Array in d.get("vezes", [[0, 0]]):
 		var no := folha(polis, cor, float(d.get("espessura", ESPESSURA)))
@@ -113,6 +118,20 @@ static func _texto(d: Dictionary, pai: Node3D, cor: Color, z: float) -> void:
 	pintar(no, cor)
 	no.position = Vector3(d.em[0], d.em[1], z) * ESCALA
 	pai.add_child(no)
+
+
+## Uma ponta solta, que abana à volta de um ponto: "mole": {"pivo": [x, y], "forca": 1}.
+## As peças da mesma lista com o mesmo pivô ficam juntas.
+static func _solta(m: Dictionary, pai: Node3D) -> Node3D:
+	var nome := "Mole_%d_%d" % [int(m.pivo[0]), int(m.pivo[1])]
+	var no: Node3D = pai.get_node_or_null(nome)
+	if no == null:
+		no = Node3D.new()
+		no.name = nome
+		no.position = Vector3(m.pivo[0], m.pivo[1], 0) * ESCALA
+		no.set_meta("mole", m.get("forca", 1.0))
+		pai.add_child(no)
+	return no
 
 
 static func _efeito(d: Dictionary, pai: Node3D, cor: Color, z: float) -> void:

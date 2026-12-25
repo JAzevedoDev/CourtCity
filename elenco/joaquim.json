@@ -22,5 +22,6 @@
 			{"pontos": [[0, 88], [90, 88], [160, 78], [158, 62], [80, 60], [0, 62]], "espelho": true, "cor": "chapeu"}]},
 	"cara": {"olhos_y": 20, "sobrancelha": "sobrancelha", "sobrancelha_y": 40, "boca_y": -52, "nariz": [17, 14]},
 	"bracos": {"ombro": [96, 278], "comprimento": [86, 66], "largura": 52, "cor": "manga", "segura_dir": "sachola"},
-	"pose": {"esq": [14, -112], "dir": [70, -40]}
+	"pose": {"esq": [14, -112], "dir": [70, -40]},
+	"andar": {"passada": 0.95, "pe": 16, "salto": 7, "ginga": 9, "inclina": -5, "bracos": 28}
 }
