@@ -1,4 +1,5 @@
 {
+	"na_mao": 0.36,
 	"cores": {"pinha": "#6b4327", "escama": "#b98a4e"},
 	"frente": [
 		{"elipse": [0, 0, 74, 98], "lados": 18, "cor": "pinha"},

@@ -30,6 +30,8 @@ const ATROPELO := 0.22
 @export var partes := ""
 ## Começa nesta fala, com tudo como estaria se se tivesse visto até ali: "audiencia:12".
 @export var fala := ""
+## Ignora os planos do guião e deixa o motor escolhê-los todos.
+@export var planos_auto := false
 ## Acaba nesta fala, sem o fecho.
 @export var ate := ""
 
@@ -38,6 +40,7 @@ var cenario: Cenario
 var _cenarios := {}
 ## O que acontece quando cada actor acabar de andar.
 var _ao_chegar := {}
+var _de_lado := {}
 var _vozes := {}
 ## O boneco que está a mexer a boca com cada voz. Pode ter ficado noutro cenário.
 var _quem_fala := {}
@@ -50,6 +53,7 @@ static var _recomecar_em := ""
 static var _recomecou := false
 var _acabamento := Acabamento.new()
 var _reaccoes := Reaccoes.new()
+var _realizador := Realizador.new()
 
 @onready var _som: SomDeSala = $Som
 @onready var _ecra: EcraDoEpisodio = $Ecra
@@ -67,6 +71,8 @@ func _ready() -> void:
 			partes = arg.trim_prefix("partes=")
 		elif arg.begins_with("acabamento="):
 			estilo = arg.trim_prefix("acabamento=")
+		elif arg == "planos=auto":
+			planos_auto = true
 		elif arg.begins_with("fala="):
 			fala = arg.trim_prefix("fala=")
 		elif arg.begins_with("ate="):
@@ -134,6 +140,10 @@ func _passar_guiao(guiao: Dictionary) -> void:
 			for i: int in parte.falas.size():
 				var f: Dictionary = parte.falas[i]
 				f["_cenario"] = parte.get("cenario", guiao.cenario)
+				f["_auto"] = parte.get("planos", guiao.get("planos", Serie.dado("planos", ""))) == "auto"
+				f["_nova"] = i == 0
+				if parte.has("lado") and not f.has("lado"):
+					f["lado"] = parte.lado
 				f["_onde"] = "%s:%d" % [parte.nome, i + 1]
 				fila.append(f)
 	var nomes := PackedStringArray(fila.map(func(f: Dictionary) -> String: return f._onde))
@@ -144,6 +154,9 @@ func _passar_guiao(guiao: Dictionary) -> void:
 		push_error("Não há a fala %s" % fala)
 	for i in primeira:
 		_saltar(fila[i])
+	if planos_auto:
+		for i in range(primeira, fila.size()):
+			_sem_planos(fila[i])
 	for i in range(primeira, fila.size()):
 		if _ensaio:
 			_ensaio.vai_em(i)
@@ -170,6 +183,7 @@ func _abrir_cenario(nome: String) -> void:
 		return
 	if cenario:
 		remove_child(cenario)
+	var novo := false
 	if not _cenarios.has(nome):
 		# Um cenário só precisa do JSON. Se tiver cena própria, com luz ou código seus, usa-se essa.
 		var cena := Serie.ficheiro("cenarios", nome).get_basename() + ".tscn"
@@ -182,9 +196,28 @@ func _abrir_cenario(nome: String) -> void:
 		c.pediu_som.connect(func(som: String) -> void: _som.tocar(som))
 		c.chegou.connect(_chegou)
 		_cenarios[nome] = c
+		novo = true
 	cenario = _cenarios[nome]
 	add_child(cenario)
+	if novo:
+		cenario.objectos.chegou.connect(func(d: Dictionary) -> void: _encenar(d))
 	cenario.camara.make_current()
+
+
+## Tira os planos escritos, menos os que vêm com uma mudança de cenário.
+static func _sem_planos(f: Dictionary) -> void:
+	f["_auto"] = true
+	if not f.has("cenario"):
+		if f.get("plano") is String:
+			f["_plano_era"] = f.plano
+		f.erase("plano")
+	f.erase("zoom")
+	var fora := false
+	for c: Dictionary in f.get("cortes", []):
+		fora = c.cenario != f._cenario if c.has("cenario") else fora
+		var alguem_anda: bool = c.get("actores", {}).values().any(func(a: Dictionary) -> bool: return a.has("anda"))
+		if not fora and not c.has("cenario") and not alguem_anda:
+			c.erase("plano")
 
 
 func _ensaiar() -> void:
@@ -208,7 +241,7 @@ func _saltar(f: Dictionary) -> void:
 
 func _por_ja(d: Dictionary, onde := "") -> void:
 	var fica := d.duplicate()
-	for campo: String in ["transicao", "som", "oraculo", "cartao"]:
+	for campo: String in ["transicao", "som", "oraculo", "cartao", "leva"]:
 		fica.erase(campo)
 	if fica.has("mover"):
 		fica.mover = (d.mover if d.mover is Array else [d.mover]).map(func(m: Dictionary) -> Dictionary: return m.merged({"dura": 0.01}, true))
@@ -218,8 +251,13 @@ func _por_ja(d: Dictionary, onde := "") -> void:
 		fica.actores[id] = _sem_tempo(actores[id])
 	_encenar(fica, onde)
 	for id: String in actores:
+		cenario.objectos.ja(cenario.actores[id], actores[id], cenario.actores)
+		if actores[id].has("vista"):
+			cenario.actores[id].por_vista(actores[id].vista, true)
+		if actores[id].get("atira") is Dictionary:
+			_por_ja(actores[id].atira.get("ao_chegar", {}))
 		if actores[id].has("anda"):
-			cenario.por_em(id, cenario.lado, actores[id].anda)
+			cenario.por_em(id, cenario.lado if cenario.tem_marca(id, cenario.lado) else cenario.lado_para([id]), actores[id].anda)
 			_por_ja(actores[id].get("ao_chegar", {}))
 
 
@@ -227,7 +265,7 @@ func _por_ja(d: Dictionary, onde := "") -> void:
 static func _sem_tempo(d: Dictionary) -> Dictionary:
 	var fica := {}
 	for campo: String in d:
-		if d[campo] != null and not campo in ["anda", "ao_chegar", "accao", "acena", "cochicha"]:
+		if d[campo] != null and not campo in ["anda", "ao_chegar", "accao", "acena", "cochicha", "de_lado", "vista", "da", "atira", "larga", "agarra"]:
 			fica[campo] = d[campo]
 	return fica
 
@@ -236,6 +274,16 @@ static func _sem_tempo(d: Dictionary) -> Dictionary:
 
 func _passar(f: Dictionary, avanco: float) -> void:
 	_ecra.tirar_cartao()
+	var escolhe: bool = f._auto and not f.has("plano")
+	if escolhe:
+		_abrir_cenario(f.get("cenario", f._cenario))
+		if f.has("_plano_era") and cenario.camara.planos.has(f._plano_era):
+			f["lado"] = cenario.lado_do_plano(f._plano_era)
+		var plano := _realizador.escolher(f, cenario, f._nova)
+		if not plano.is_empty():
+			f["plano"] = plano
+			if not f.has("leva"):
+				f["leva"] = plano.get("leva", 0.0)
 	await _encenar(f, f._cenario)
 	await _esperar(f.get("antes", 0.0))
 	var dura := float(f.get("dura", 0.0))
@@ -246,7 +294,7 @@ func _passar(f: Dictionary, avanco: float) -> void:
 
 	var passou := 0.0
 	var no_fim: Array = []
-	for c: Dictionary in f.get("cortes", []):
+	for c: Dictionary in f.get("cortes", []) if f.has("cortes") or not escolhe else _realizador.a_meio(f, cenario, dura):
 		if c.em is String:
 			no_fim.append(c)
 			continue
@@ -296,7 +344,7 @@ func _dizer(f: Dictionary) -> float:
 	else:
 		voz = VozDoBoneco.de_texto(dito.fala)
 	if quem:
-		quem.falar_bocas(voz.bocas, quem.expressao in ZANGADAS)
+		quem.falar_bocas(voz.bocas, quem.expressao in ZANGADAS, voz.aberturas)
 	_ecra.legenda(id, dito.fala, voz.duracao)
 	_vozes[id] = leitor
 	_quem_fala[id] = quem
@@ -352,7 +400,7 @@ func _encenar(d: Dictionary, onde := "") -> void:
 			for lado: String in actores[id].em:
 				cenario.por_em(id, lado, actores[id].em[lado])
 	if d.has("plano"):
-		cenario.cortar(d.plano)
+		cenario.cortar(d.plano, float(d.get("leva", 0.0)))
 	for id: String in actores:
 		_dirigir(cenario.actores[id], actores[id])
 	if d.has("levantar"):
@@ -403,16 +451,40 @@ func _dirigir(p: Personagem, d: Dictionary) -> void:
 		p.acenar(d.acena)
 	if d.has("olha"):
 		p.olhar_para(cenario.actores.get(d.olha))
+	if d.has("vista"):
+		p.por_vista(d.vista)
+	if d.has("segura"):
+		for lado: String in d.segura:
+			var coisa: Variant = d.segura[lado]
+			if coisa is Dictionary:
+				p.segurar(lado, coisa.nome, float(coisa.get("tamanho", 0.0)))
+			else:
+				p.segurar(lado, coisa if coisa else "")
+	if d.has("da"):
+		var pedido: Dictionary = d.da if d.da is Dictionary else {"a": d.da}
+		cenario.objectos.dar(p, cenario.actores[pedido.a], pedido.get("coisa", ""))
+	if d.has("atira"):
+		var pedido: Dictionary = d.atira if d.atira is Dictionary else {"a": d.atira}
+		cenario.objectos.atirar(p, pedido, cenario.actores.get(pedido.get("a", "")), cenario.ponto(pedido.get("em", [0, 0])))
+	if d.has("larga"):
+		cenario.objectos.deixar_cair(p, d.larga if d.larga is String else "")
+	if d.has("agarra"):
+		cenario.objectos.agarrar(p, d.agarra)
 	if d.has("cochicha"):
 		p.cochichar(cenario.actores[d.cochicha])
 	if d.has("anda"):
 		_ao_chegar[p.id] = d.get("ao_chegar", {})
+		if d.get("de_lado", false):
+			p.por_vista("direita" if float(d.anda[0]) > cenario.onde_esta(p.id).x else "esquerda")
+			_de_lado[p.id] = true
 		cenario.andar(p.id, d.anda, float(d.get("dura", 2.0)))
 	if d.has("de_pe"):
 		cenario.levantar(d.de_pe, [p.id])
 
 
 func _chegou(id: String) -> void:
+	if _de_lado.erase(id):
+		cenario.actores[id].por_vista("frente")
 	var d: Dictionary = _ao_chegar.get(id, {})
 	_ao_chegar.erase(id)
 	_encenar(d)

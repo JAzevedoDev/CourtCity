@@ -77,6 +77,10 @@ func _testar(pasta: String, aceitar: bool) -> void:
 	else:
 		_dizer(nome + ": como antes", _comparar(Recorte.ler_json(ficheiro), visto))
 
+	# Com os planos todos escolhidos pelo motor também não pode haver erros.
+	await _correr(pasta, "", true)
+	_dizer(nome + ": realizado pelo motor", _ouvinte.erros)
+
 	# Começar a meio tem de dar o mesmo que ver tudo até ali.
 	var falas := visto.keys()
 	for parte: float in [0.35, 0.7]:
@@ -96,13 +100,14 @@ func _testar(pasta: String, aceitar: bool) -> void:
 
 
 ## Corre um guião e devolve como ficou tudo no fim de cada fala.
-func _correr(pasta: String, de := "") -> Dictionary:
+func _correr(pasta: String, de := "", planos_auto := false) -> Dictionary:
 	_ouvinte.erros.clear()
 	var visto := {}
 	var e: Episodio = load(EPISODIO).instantiate()
 	e.pasta = pasta
 	e.com_generico = false
 	e.fala = de
+	e.planos_auto = planos_auto
 	e.ate = de
 	_quadros = 0
 	e.passou.connect(func(onde: String) -> void: visto[onde] = _retrato(e.cenario))
@@ -124,6 +129,11 @@ func _retrato(c: Cenario) -> Dictionary:
 		if p.visible:
 			var em := c.onde_esta(id)
 			var cara := p.expressao if p.expressao != "" else "-"
+			for lado: String in ["esq", "dir"]:
+				if p.na_mao(lado).nome != str(p.dados.get("bracos", {}).get("segura_" + lado, "")):
+					cara += ", na mão %s %s" % [lado, p.na_mao(lado).nome if p.na_mao(lado).nome != "" else "nada"]
+			if p.vista != "frente":
+				cara += ", " + p.vista
 			# A meio de um passeio o sítio depende do instante exacto.
 			actores[id] = cara + " a andar" if p.a_andar else "%s em %d, %d, %.1f" % [cara, roundi(em.x), roundi(em.y), em.z]
 	return {"tempo": snappedf(_quadros / 24.0, 0.1), "cenario": str(c.name), "plano": c.camara.plano, "actores": actores}

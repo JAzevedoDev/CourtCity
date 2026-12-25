@@ -38,6 +38,7 @@ var actores := {}
 ## De 0 a 1: com que frequência os figurantes cochicham uns com os outros.
 var agitacao := 0.0
 var camara: CamaraCena
+var objectos: Objectos
 var _marcas := {}
 ## Sítio actual de cada actor em cada lado, quando não é a marca.
 var _lugares := {}
@@ -122,17 +123,24 @@ func montar() -> void:
 		_de_pe_alvo[a.id] = _de_pe[a.id]
 		p.pediu_som.connect(func(nome: String) -> void: pediu_som.emit(nome))
 		p.pediu_abanao.connect(func(forca: float) -> void: camara.abanar(forca))
+	objectos = Objectos.new()
+	_novo(objectos, "Objectos")
 	camara = CamaraCena.new()
-	camara.planos = d.planos
+	camara.planos = d.planos.duplicate()
 	_novo(camara, "Camara")
 	cortar(plano)
 	camara.current = not Engine.is_editor_hint()
 
 
-## Corte seco para um plano, trocando de lado se for preciso.
-func cortar(plano: String) -> void:
+## Muda de plano: um nome, ou {"quem": ["graca"], "como": "perto"} para enquadrar pessoas.
+## Com "leva" (segundos), a câmara vai de um ao outro sem cortar, se forem do mesmo lado.
+func cortar(pedido: Variant, leva := 0.0) -> void:
+	var plano := enquadrar(pedido) if pedido is Dictionary else str(pedido)
 	if not camara.planos.has(plano):
 		push_error("Plano desconhecido: %s" % plano)
+		return
+	if leva > 0.0 and camara.planos[plano].get("lado", _lado_geral) == lado:
+		camara.levar(plano, leva)
 		return
 	camara.cortar(plano)
 	if not Engine.is_editor_hint():
@@ -140,6 +148,116 @@ func cortar(plano: String) -> void:
 	else:
 		_por_lado()
 	_seguir(true)
+
+
+## Faz um plano para as pessoas pedidas, onde quer que estejam, e devolve o nome dele.
+func enquadrar(d: Dictionary) -> String:
+	var no_lado := str(d.get("lado", lado if d.quem is String else lado_para(d.quem)))
+	var largo := _plano_largo(no_lado)
+	if d.quem is String and d.quem == "todos":
+		return largo
+	var ids: Array = d.quem if d.quem is Array else [d.quem]
+	ids = ids.filter(func(id: String) -> bool: return tem_marca(id, no_lado))
+	if ids.is_empty():
+		return largo
+	var ecra := get_viewport().get_visible_rect().size
+	var forma := ecra.x / maxf(ecra.y, 1.0)
+	var tamanho: Array = Realizador.TAMANHOS.get(d.get("como", "perto"), Realizador.TAMANHOS.perto)
+	var de := Vector2(INF, INF)
+	var ate := -de
+	var fundo := 0.0
+	for id: String in ids:
+		var em := onde_esta(id, no_lado)
+		var escala := float(_marcas[id][no_lado].get("escala", 1)) * _compensar(em.z)
+		var cabeca := Vector2(em.x, em.y + float(actores[id].dados.cabeca.y) * float(_marcas[id][no_lado].get("escala", 1)))
+		if _senta.has(id):
+			cabeca.y += LEVANTAR * float(_de_pe[id])
+		cabeca = _centro_em_pontos() + (cabeca - _centro_em_pontos()) * _compensar(em.z)
+		de = de.min(cabeca - Vector2(150, 0) * escala)
+		ate = ate.max(cabeca + Vector2(150, 0) * escala)
+		fundo += em.z / ids.size()
+	# Uma coisa mais ao fundo precisa de a câmara se chegar.
+	var altura: float = maxf(tamanho[0], maxf((ate.x - de.x) / forma, (ate.y - de.y) + tamanho[0] * 0.8))
+	var centro := Vector2((de.x + ate.x) * 0.5, (de.y + ate.y) * 0.5 + tamanho[1] * altura / tamanho[0])
+	altura += fundo * 2.0 * tan(deg_to_rad(CamaraCena.ANGULO * 0.5)) / Recorte.ESCALA
+	# Nunca se mostra mais do que os planos escritos mostram: para lá disso não há cenário.
+	var l: Dictionary = camara.planos[largo]
+	var ha := _ha_cenario(no_lado)
+	altura = minf(altura, ha.size.y)
+	var folga := Vector2(maxf(ha.size.x - altura * forma, 0.0), ha.size.y - altura) * 0.5
+	var meio := ha.get_center()
+	centro = centro.clamp(meio - folga, meio + folga)
+	var sem: Array = l.get("sem", []).duplicate()
+	if d.get("limpo", false):
+		sem.append_array(_a_frente_de(ids[0], no_lado))
+	var nome := "%s, %s" % [" e ".join(PackedStringArray(ids)), d.get("como", "perto")]
+	camara.planos[nome] = {"lado": no_lado, "centro": [centro.x, centro.y], "altura": altura, "desfoque": altura < 700.0, "sem": sem, "feito": true}
+	if d.get("seguir", false):
+		camara.planos[nome].merge({"seguir": ids[0], "limites": [meio.x - folga.x, meio.x + folga.x]})
+	return nome
+
+
+## Quem tapa a cara desta pessoa. Num plano só dela, sai da frente.
+func _a_frente_de(id: String, no_lado: String) -> Array:
+	var em := onde_esta(id, no_lado)
+	return actores.keys().filter(func(o: String) -> bool:
+		if o == id or not tem_marca(o, no_lado):
+			return false
+		var onde := onde_esta(o, no_lado)
+		return onde.z > em.z + 0.2 and absf(onde.x - em.x) < 190.0)
+
+
+func lado_do_plano(plano: String) -> String:
+	return camara.planos[plano].get("lado", _lado_geral)
+
+
+## O lado em que se vêem estas pessoas. Fica no que está, se servir.
+func lado_para(ids: Array) -> String:
+	var lados := [lado]
+	for p: Dictionary in camara.planos.values():
+		if not p.get("lado", _lado_geral) in lados:
+			lados.append(p.get("lado", _lado_geral))
+	var melhor := lado
+	var quantos := -1
+	for l: String in lados:
+		var n := 0
+		for i in ids.size():
+			if actores.has(ids[i]) and tem_marca(ids[i], l):
+				n += 10 if i == 0 else 1
+		if n > quantos:
+			quantos = n
+			melhor = l
+	return melhor
+
+
+func tem_marca(id: String, no_lado: String) -> bool:
+	return _marcas.has(id) and _marcas[id].has(no_lado)
+
+
+func _plano_largo(no_lado: String) -> String:
+	var melhor := ""
+	for nome: String in camara.planos:
+		var p: Dictionary = camara.planos[nome]
+		if p.get("lado", _lado_geral) == no_lado and not p.has("seguir") and not p.has("feito") and (melhor == "" or float(p.altura) > float(camara.planos[melhor].altura)):
+			melhor = nome
+	return melhor if melhor != "" else "geral"
+
+
+## Tudo o que algum plano escrito deste lado chega a mostrar.
+func _ha_cenario(no_lado: String) -> Rect2:
+	var r := Rect2()
+	for p: Dictionary in camara.planos.values():
+		if p.get("lado", _lado_geral) != no_lado or p.has("feito"):
+			continue
+		var tamanho := Vector2(float(p.altura) * 16.0 / 9.0, float(p.altura))
+		for x: float in p.get("limites", [p.centro[0]]):
+			var q := Rect2(Vector2(x, p.centro[1]) - tamanho * 0.5, tamanho)
+			r = r.merge(q) if r.has_area() else q
+	return r
+
+
+func _centro_em_pontos() -> Vector2:
+	return _centro / Recorte.ESCALA
 
 
 func _por_lado() -> void:
@@ -177,17 +295,25 @@ func _assentar(id: String) -> void:
 # --- Movimento --------------------------------------------------------------
 
 ## Sítio actual no lado que está à vista: x e y em pontos, z em metros.
-func onde_esta(id: String) -> Vector3:
-	var m: Dictionary = _marcas[id][lado]
-	return _lugares.get(id, {}).get(lado, Vector3(m.em[0], m.em[1], float(m.get("z", 0))))
+func onde_esta(id: String, no_lado := lado) -> Vector3:
+	var m: Dictionary = _marcas[id][no_lado]
+	return _lugares.get(id, {}).get(no_lado, Vector3(m.em[0], m.em[1], float(m.get("z", 0))))
 
 
 ## Leva um actor a pé até x (e y, z, se vierem). O ritmo é constante, como quem anda.
 func andar(id: String, para: Array, segundos: float) -> void:
+	if not tem_marca(id, lado):
+		push_error("%s não pode andar: não está no lado \"%s\"" % [id, lado])
+		return
 	var de := onde_esta(id)
 	var ate := Vector3(para[0], para[1] if para.size() > 1 else de.y, para[2] if para.size() > 2 else de.z)
 	_passeios[id] = {"lado": lado, "de": de, "ate": ate, "dura": maxf(segundos, 0.01), "tempo": 0.0}
 	actores[id].a_andar = true
+
+
+## Um ponto do cenário, dado em pontos, no espaço 3D.
+func ponto(em: Array, z := 0.0) -> Vector3:
+	return to_global(_no_ecra(Recorte.v2(em) * Recorte.ESCALA, z))
 
 
 func virar(id: String, sim: bool) -> void:
@@ -321,7 +447,7 @@ func _seguir(ja: bool, delta := 0.0) -> void:
 	if _passeios.has(quem):
 		# Deixa espaço à frente de quem anda.
 		x += signf(_passeios[quem].ate.x - _passeios[quem].de.x) * 55.0
-	camara.seguir_x(x, ja, delta)
+	camara.seguir(x, onde_esta(quem).y - float(_marcas[quem][lado].em[1]), ja, delta)
 
 
 ## Quanto aumentar uma coisa à profundidade z para se ver como se estivesse em z = 0.
