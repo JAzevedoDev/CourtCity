@@ -6,7 +6,12 @@ extends Node
 ##   godot --path . --write-movie saida.avi --fixed-fps 24 motor/episodio/episodio.tscn
 ## Outra língua ou episódio: acrescentar  -- lingua=en pasta=res://series/...
 ## Só uma parte: -- partes=entrevistas,juri
+## A partir de uma fala, e até outra: -- fala=audiencia:12 ate=audiencia:20
 ## Ver motor/episodio/LEIAME.md para os campos do guião.
+
+## Acabou uma fala ou um momento, por exemplo "audiencia:12".
+signal passou(onde: String)
+signal acabou
 
 const CENARIO := preload("../cenario/cenario.tscn")
 const ZANGADAS := ["zangado", "berros"]
@@ -23,6 +28,10 @@ const ATROPELO := 0.22
 @export var com_generico := true
 ## Nomes de partes do guião, separados por vírgulas. Vazio: todas.
 @export var partes := ""
+## Começa nesta fala, com tudo como estaria se se tivesse visto até ali: "audiencia:12".
+@export var fala := ""
+## Acaba nesta fala, sem o fecho.
+@export var ate := ""
 
 var cenario: Cenario
 
@@ -32,7 +41,13 @@ var _ao_chegar := {}
 var _vozes := {}
 ## O boneco que está a mexer a boca com cada voz. Pode ter ficado noutro cenário.
 var _quem_fala := {}
+## Se o guião passou na verificação.
+var aprovado := false
 var _ultimo := ""
+var _ensaio: Ensaio
+## Onde recomeçar depois de o guião mudar. Sobrevive à troca de cena.
+static var _recomecar_em := ""
+static var _recomecou := false
 var _acabamento := Acabamento.new()
 var _reaccoes := Reaccoes.new()
 
@@ -52,8 +67,14 @@ func _ready() -> void:
 			partes = arg.trim_prefix("partes=")
 		elif arg.begins_with("acabamento="):
 			estilo = arg.trim_prefix("acabamento=")
+		elif arg.begins_with("fala="):
+			fala = arg.trim_prefix("fala=")
+		elif arg.begins_with("ate="):
+			ate = arg.trim_prefix("ate=")
 		elif arg == "sem_generico":
 			com_generico = false
+	if _recomecou:
+		fala = _recomecar_em
 	if pasta == "":
 		pasta = Serie.caminho(str(Serie.dado("episodio", "")))
 	Serie.usar(pasta)
@@ -66,16 +87,25 @@ func _ready() -> void:
 	var guiao := Recorte.ler_json(pasta.path_join("guiao.json"))
 	Serie.embutir(guiao)
 	_acabamento.usar(estilo if estilo != null else guiao.get("acabamento", Serie.dado("acabamento", "")))
-	if guiao.is_empty() or not Verificador.new().aprovar(guiao, lingua, pasta):
+	var verificador := Verificador.new()
+	if not OS.has_feature("movie") and get_tree().current_scene == self:
+		_ensaiar()
+	if guiao.is_empty() or not verificador.aprovar(guiao, lingua, pasta):
+		if _ensaio:
+			_ensaio.erros(verificador.erros() if not guiao.is_empty() else PackedStringArray(["O JSON não se consegue ler: falta ou sobra uma vírgula, aspas ou chavetas."]))
+			if fala != "":
+				_ensaio.falas = [fala]
 		if OS.has_feature("movie"):
 			get_tree().quit(1)
 		return
-	if com_generico:
+	aprovado = true
+	if com_generico and fala == "":
 		await _generico("generico")
 	await _passar_guiao(guiao)
-	if com_generico:
+	if com_generico and ate == "":
 		_ecra.creditos(_na_lingua(guiao.get("creditos", {}), []))
 		await _generico("fecho")
+	acabou.emit()
 	if OS.has_feature("movie"):
 		# Liberta os sons antes de fechar.
 		_som.free()
@@ -101,13 +131,29 @@ func _passar_guiao(guiao: Dictionary) -> void:
 	var fila: Array = []
 	for parte: Dictionary in guiao.partes:
 		if partes == "" or parte.nome in partes.split(","):
-			for f: Dictionary in parte.falas:
+			for i: int in parte.falas.size():
+				var f: Dictionary = parte.falas[i]
 				f["_cenario"] = parte.get("cenario", guiao.cenario)
+				f["_onde"] = "%s:%d" % [parte.nome, i + 1]
 				fila.append(f)
-	for i in fila.size():
+	var nomes := PackedStringArray(fila.map(func(f: Dictionary) -> String: return f._onde))
+	if _ensaio:
+		_ensaio.falas = nomes
+	var primeira := maxi(nomes.find(fala), 0)
+	if fala != "" and not fala in nomes:
+		push_error("Não há a fala %s" % fala)
+	for i in primeira:
+		_saltar(fila[i])
+	for i in range(primeira, fila.size()):
+		if _ensaio:
+			_ensaio.vai_em(i)
 		# Uma fala com "entra" negativo começa antes de a anterior acabar.
 		var seguinte: Dictionary = fila[i + 1] if i + 1 < fila.size() else {}
-		await _passar(fila[i], minf(float(seguinte.get("entra", 0.0)), 0.0))
+		var ultima: bool = fila[i]._onde == ate
+		await _passar(fila[i], 0.0 if ultima else minf(float(seguinte.get("entra", 0.0)), 0.0))
+		passou.emit(fila[i]._onde)
+		if ultima:
+			break
 	_som.calar_tudo()
 	_ecra.tirar_cartao()
 	_ecra.tirar_oraculo()
@@ -139,6 +185,51 @@ func _abrir_cenario(nome: String) -> void:
 	cenario = _cenarios[nome]
 	add_child(cenario)
 	cenario.camara.make_current()
+
+
+func _ensaiar() -> void:
+	_ensaio = Ensaio.new()
+	add_child(_ensaio)
+	_ensaio.vigiar([pasta, Serie.pasta("elenco"), Serie.pasta("aderecos"), Serie.pasta("cenarios")])
+	_ensaio.recomecar.connect(func(onde: String) -> void:
+		_recomecou = true
+		_recomecar_em = onde
+		get_tree().reload_current_scene())
+
+
+## Deixa tudo como a fala deixaria, sem a passar: quem mudou de sítio, de cara ou de cenário.
+func _saltar(f: Dictionary) -> void:
+	_por_ja(f, f._cenario)
+	if f.has("personagem") and not f.get("voz_off", false) and cenario.actores.has(f.personagem):
+		_dirigir(cenario.actores[f.personagem], _sem_tempo({"expressao": f.get("expressao"), "gesto": f.get("gesto")}))
+	for c: Dictionary in f.get("cortes", []):
+		_por_ja(c)
+
+
+func _por_ja(d: Dictionary, onde := "") -> void:
+	var fica := d.duplicate()
+	for campo: String in ["transicao", "som", "oraculo", "cartao"]:
+		fica.erase(campo)
+	if fica.has("mover"):
+		fica.mover = (d.mover if d.mover is Array else [d.mover]).map(func(m: Dictionary) -> Dictionary: return m.merged({"dura": 0.01}, true))
+	var actores: Dictionary = d.get("actores", {})
+	fica["actores"] = {}
+	for id: String in actores:
+		fica.actores[id] = _sem_tempo(actores[id])
+	_encenar(fica, onde)
+	for id: String in actores:
+		if actores[id].has("anda"):
+			cenario.por_em(id, cenario.lado, actores[id].anda)
+			_por_ja(actores[id].get("ao_chegar", {}))
+
+
+## Só o que fica: tira as acções que passam.
+static func _sem_tempo(d: Dictionary) -> Dictionary:
+	var fica := {}
+	for campo: String in d:
+		if d[campo] != null and not campo in ["anda", "ao_chegar", "accao", "acena", "cochicha"]:
+			fica[campo] = d[campo]
+	return fica
 
 
 # --- Uma fala ou um momento sem falas ---------------------------------------

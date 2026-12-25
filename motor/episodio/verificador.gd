@@ -6,7 +6,7 @@ extends RefCounted
 const CAMPOS := ["personagem", "momento", "vozes", "expressao", "tipo", "fonte", "plano", "cenario", "zoom",
 	"reaccoes", "gesto", "olha", "antes", "depois", "entra", "interrompe", "voz_off", "volume", "dura", "em", "actores",
 	"cortes", "levantar", "agitacao", "mover", "ambiente", "som", "oraculo", "marca", "cartao", "transicao",
-	"filtro", "efeitos", "_cenario"]
+	"filtro", "efeitos"]
 const DO_ACTOR := ["expressao", "gesto", "accao", "acena", "olha", "cochicha", "anda", "dura", "ao_chegar",
 	"em", "vira", "de_pe", "tomba", "usa"]
 
@@ -37,6 +37,10 @@ func aprovar(guiao: Dictionary, lingua: String, pasta: String) -> bool:
 	for e in _erros:
 		push_error(e)
 	return _erros.is_empty()
+
+
+func erros() -> PackedStringArray:
+	return _erros
 
 
 func _ver(d: Dictionary, cenario: String, pasta := "") -> void:
