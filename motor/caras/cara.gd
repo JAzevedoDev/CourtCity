@@ -11,6 +11,7 @@ const BOCA_DE_LADO := 50.0
 const CURSO_PUPILA := Vector2(17, 13)
 const TINTA := Color("#241d33")
 const BRANCO := Color("#f7f4ea")
+const SANGUE := Color("#d3262b")
 
 static var _expressoes: Dictionary
 static var _bocas: Dictionary
@@ -88,6 +89,8 @@ func montar(cfg: Dictionary, pele: Color, paleta: Dictionary) -> void:
 				var aro := Recorte.folha([Recorte.elipse(Vector2.ZERO, raio + Vector2.ONE * 9.0, lados)], TINTA)
 				aro.position = _em(0, 0, -0.3)
 				branco.add_child(aro)
+			if _cfg.get("veias", false):
+				_por_veias(branco, raio)
 		_brancos.append(branco)
 		var grande: float = 10.5 * float(_cfg.get("pupila", 1.0)) * maxf(1.0, o.medida.x)
 		var pupila := Recorte.folha([Recorte.elipse(Vector2.ZERO, Vector2(grande, grande), 8 if traco.is_empty() else 20)], TINTA, 1.6)
@@ -284,6 +287,25 @@ func _ler_olhos() -> void:
 		var o: Array = lista[i]
 		_olhos.append({"em": Vector2(o[0], o[1]), "medida": Vector2(o[2], o[3]) / RAIO,
 			"lado": 0.0 if lista.size() == 1 else (-1.0 if i % 2 == 0 else 1.0)})
+
+
+## Olhos raiados de sangue: veias que vêm da borda para o meio, cada uma com um ramo.
+func _por_veias(branco: Node3D, raio: Vector2) -> void:
+	var acaso := RandomNumberGenerator.new()
+	acaso.seed = 7 + _brancos.size()
+	var quantas := 9
+	for i in quantas:
+		var ang := TAU * (i + acaso.randf_range(-0.25, 0.25)) / quantas
+		var ate := acaso.randf_range(0.42, 0.62)
+		var veia := PackedVector2Array()
+		for k in 5:
+			var desvio := 0.0 if k == 0 else acaso.randf_range(-0.16, 0.16)
+			veia.append(Vector2.from_angle(ang + desvio) * lerpf(0.98, ate, k / 4.0) * raio)
+		var ramo := PackedVector2Array([veia[2], Vector2.from_angle(ang + (0.34 if i % 2 else -0.34)) * lerpf(0.98, ate, 0.8) * raio])
+		for traco: Array in [[veia, 3.0], [ramo, 2.0]]:
+			var no := Recorte.folha(Recorte.linha(traco[0], traco[1]), SANGUE, 0.6)
+			no.position = _em(0, 0, 2.2)
+			branco.add_child(no)
 
 
 func _de_olhos_fechados(r: Dictionary, i: int) -> bool:

@@ -18,5 +18,13 @@
 			"palpite": "- em -10, 0, 0.0",
 			"gertrudes": "- em 375, 0, 0.0"
 		}
+	},
+	"fotos:3": {
+		"tempo": 6.0,
+		"cenario": "Cenario",
+		"plano": "olhos",
+		"actores": {
+			"juiz_olheiras": "- em 0, 0, 0.0"
+		}
 	}
 }
