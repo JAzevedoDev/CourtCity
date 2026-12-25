@@ -14,6 +14,7 @@ No fim do comando, depois de `--`, pode vir:
 | `lingua=en` | Muda falas, áudios, legendas e letreiros |
 | `pasta=res://series/…` | Outro episódio |
 | `partes=juri,rua` | Só estas partes, para ensaiar depressa |
+| `acabamento=1` | Liga o acabamento de imagem, de 0 a 1 |
 | `sem_generico` | Salta o genérico e o fecho |
 
 O vídeo sai com o tamanho da janela do projecto (Project Settings > Display > Window).
@@ -70,6 +71,7 @@ para quem lê) e `dura`, em segundos.
 | `cenario` | Muda de cenário. A fala seguinte volta sozinha ao da parte |
 | `transicao` | `sonho`, `rasgao`, `folha`, `mistura` ou `{"nome": "adereco", "adereco": "pinha"}`. Aceita `dura`, e `cor` na folha |
 | `filtro` | `memoria` ou `preto_e_branco`. A fala seguinte tira-o |
+| `efeitos` | O tempo que faz: `{"chuva": 0.8}`, de 0 a 1. Fica até mudar |
 | `actores` | O que fazem os outros (abaixo) |
 | `som` | Um nome, `{"nome": "risos", "volume": -4}` ou uma lista |
 | `ambiente` | Fundos em contínuo, de 0 a 1: `{"burburinho": 0.4}`. Ficam até mudarem |

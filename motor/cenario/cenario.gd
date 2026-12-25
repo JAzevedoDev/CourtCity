@@ -48,6 +48,7 @@ var _de_pe_alvo := {}
 var _de_pe_espera := {}
 ## Quem se senta. O valor diz se é figurante (levanta-se com os outros e cochicha).
 var _senta := {}
+var _chuva: Chuva
 var _movimentos: Array[Dictionary] = []
 var _relogio := 0.0
 var _passo := 0
@@ -232,6 +233,18 @@ func mover(m: Dictionary) -> void:
 	_movimentos.append({"no": no, "de": Recorte.v2(m.get("de", [0, 0])), "ate": Recorte.v2(m.para),
 		"dura": maxf(float(m.get("dura", 1.0)), 0.01), "cai": m.get("cai", false), "rodar": deg_to_rad(float(m.get("rodar", 0))),
 		"tempo": 0.0})
+
+
+## Tempo que faz: por agora, só "chuva", de 0 a 1.
+func efeito(nome: String, forca: float, segundos := 1.5) -> void:
+	if nome != "chuva":
+		push_error("Efeito desconhecido: %s" % nome)
+		return
+	if _chuva == null:
+		_chuva = Chuva.new()
+		add_child(_chuva)
+		_chuva.preparar(get_node_or_null("Luz"))
+	create_tween().tween_property(_chuva, "forca", forca, segundos)
 
 
 func _process(delta: float) -> void:

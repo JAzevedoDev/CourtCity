@@ -52,7 +52,9 @@
 			{"pontos": [[-98, 98], [-62, 144], [-8, 144], [-8, 98]], "cor": "janela"},
 			{"pontos": [[8, 98], [8, 144], [60, 144], [98, 98]], "cor": "janela", "z": 3},
 			{"elipse": [-112, 18, 34, 34], "lados": 14, "vezes": [[0, 0], [226, 0]], "cor": "pneu"},
-			{"elipse": [-112, 18, 15, 15], "lados": 10, "vezes": [[0, 0], [226, 0]], "cor": "raio"}
+			{"elipse": [-112, 18, 15, 15], "lados": 10, "vezes": [[0, 0], [226, 0]], "cor": "raio"},
+			{"ret": [-202, 26, 30, 12], "cor": "poste", "z": -2},
+			{"efeito": "fumo", "em": [-216, 24], "tamanho": [190, 260], "cor": "#d9d5cf", "z": -1}
 		]},
 		{"nome": "Passeio", "lado": "todos", "z": -1.9, "pecas": [
 			{"ret": [0, 14, 3000, 34], "tremor": 0, "cor": "passeio_escuro"}
@@ -81,7 +83,9 @@
 			{"pontos": [[-98, 98], [-62, 144], [-8, 144], [-8, 98]], "cor": "janela"},
 			{"pontos": [[8, 98], [8, 144], [60, 144], [98, 98]], "cor": "janela", "z": 3},
 			{"elipse": [-112, 18, 34, 34], "lados": 14, "vezes": [[0, 0], [226, 0]], "cor": "pneu"},
-			{"elipse": [-112, 18, 15, 15], "lados": 10, "vezes": [[0, 0], [226, 0]], "cor": "raio"}
+			{"elipse": [-112, 18, 15, 15], "lados": 10, "vezes": [[0, 0], [226, 0]], "cor": "raio"},
+			{"ret": [-202, 26, 30, 12], "cor": "poste", "z": -2},
+			{"efeito": "fumo", "em": [-216, 24], "tamanho": [190, 260], "cor": "#d9d5cf", "z": -1}
 		]},
 		{"nome": "Poste", "z": -1.1, "pecas": [
 			{"ret": [430, 400, 26, 820], "cor": "poste"},

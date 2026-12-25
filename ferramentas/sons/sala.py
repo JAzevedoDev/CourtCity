@@ -262,6 +262,16 @@ def main():
     m.sala(0.5, 1.0)
     m.gravar("cartao", 0.5, 0.4)
 
+    m = Mesa(dura + 1)  # chuva: um chiado largo e pingos soltos
+    for lado in (-0.8, 0.8):
+        x = acaso.normal(0, 1, n)
+        x = abafar(x, 5200) - abafar(x, 700)
+        m.por(x / np.abs(x).max(), 0, 0.5, lado)
+    for t0 in acaso.uniform(0, dura, 420):
+        t = tempo(0.03)
+        m.por(np.sin(2 * np.pi * acaso.uniform(900, 2600) * t) * np.exp(-t * 160), t0, acaso.uniform(0.03, 0.16), acaso.uniform(-0.9, 0.9))
+    continuo(m, "chuva", dura, 0.22)
+
 
 if __name__ == "__main__":
     main()

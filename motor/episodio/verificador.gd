@@ -6,7 +6,7 @@ extends RefCounted
 const CAMPOS := ["personagem", "momento", "vozes", "expressao", "tipo", "fonte", "plano", "cenario", "zoom",
 	"gesto", "olha", "antes", "depois", "entra", "interrompe", "voz_off", "volume", "dura", "em", "actores",
 	"cortes", "levantar", "agitacao", "mover", "ambiente", "som", "oraculo", "marca", "cartao", "transicao",
-	"filtro", "_cenario"]
+	"filtro", "efeitos", "_cenario"]
 const DO_ACTOR := ["expressao", "gesto", "accao", "acena", "olha", "cochicha", "anda", "dura", "ao_chegar",
 	"em", "vira", "de_pe", "tomba", "usa"]
 
@@ -66,6 +66,9 @@ func _ver(d: Dictionary, cenario: String, pasta := "") -> void:
 			sons.append(s.nome if s is Dictionary else s)
 	for s: String in sons:
 		_ver_som(s)
+	for nome: String in d.get("efeitos", {}):
+		if nome != "chuva":
+			_erro("efeito desconhecido \"%s\"" % nome)
 	if d.has("transicao"):
 		var nome := str(d.transicao.nome if d.transicao is Dictionary else d.transicao)
 		if not nome in Transicoes.nomes():

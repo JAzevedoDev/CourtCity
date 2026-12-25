@@ -42,6 +42,7 @@ Os caminhos são relativos à pasta do `serie.json`. É opcional.
 | `lingua`, `episodio` | O que passa quando não se escolhe nada |
 | `elenco`, `aderecos`, `sons` | Pastas com um ficheiro por boneco, objecto ou som (`.ogg`) |
 | `cenarios` | Pasta com `<nome>/<nome>.json` e, se for preciso luz própria, `<nome>/<nome>.tscn` |
+| `acabamento` | Contraste, brilho e contraluz em toda a imagem, de 0 a 1. Sem ele, fica desligado |
 | `generico`, `fecho` | Cenas antes e depois do episódio: `{"cena": "…tscn", "comecar_em": 5.9}` |
 
 ## Cenário
@@ -61,6 +62,9 @@ Medidas em pontos: 100 são 1 metro, `x = 0` é o centro e `y = 0` é o chão.
 | `cores`, `chao`, `textos` | Paleta, cor do chão e letreiros em cada língua |
 
 As formas das peças são as dos bonecos.
+
+Numa lista de peças também pode haver fumo, que sobe sempre a direito e fica para trás quando a
+peça anda: `{"efeito": "fumo", "em": [x, y], "tamanho": [150, 280]}`. `forca` e `cor` são opcionais.
 
 ## Boneco
 

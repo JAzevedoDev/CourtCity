@@ -73,9 +73,12 @@ static func montar(pecas: Array, pai: Node3D, paleta: Dictionary, z_base := 0.0)
 
 
 static func peca(d: Dictionary, pai: Node3D, paleta: Dictionary, z: float) -> void:
-	var cor := ler_cor(d.get("cor", "#ff00ff"), paleta)
+	var cor := ler_cor(d.get("cor", "#eeebe4" if d.has("efeito") else "#ff00ff"), paleta)
 	if d.has("texto"):
 		_texto(d, pai, cor, z)
+		return
+	if d.has("efeito"):
+		_efeito(d, pai, cor, z)
 		return
 	var polis := poligonos(d)
 	for desvio: Array in d.get("vezes", [[0, 0]]):
@@ -108,6 +111,16 @@ static func _texto(d: Dictionary, pai: Node3D, cor: Color, z: float) -> void:
 	no.mesh = m
 	no.material_override = material()
 	pintar(no, cor)
+	no.position = Vector3(d.em[0], d.em[1], z) * ESCALA
+	pai.add_child(no)
+
+
+static func _efeito(d: Dictionary, pai: Node3D, cor: Color, z: float) -> void:
+	if d.efeito != "fumo":
+		push_error("Efeito desconhecido numa peça: %s" % d.efeito)
+		return
+	var no := Fumo.new()
+	no.preparar(d, cor)
 	no.position = Vector3(d.em[0], d.em[1], z) * ESCALA
 	pai.add_child(no)
 

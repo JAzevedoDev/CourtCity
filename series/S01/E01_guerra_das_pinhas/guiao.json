@@ -507,7 +507,7 @@
 				"vozes": {
 					"pt-PT": {"fala": "A culpa é da pinha!", "audio": "vozes/pt-PT/7_13_ciclista.mp3"}
 				}},
-			{"personagem": "reporter", "expressao": "neutro", "tipo": "piada", "plano": "rua_perto", "olha": "fernando", "gesto": "micro_dir",
+			{"personagem": "reporter", "expressao": "neutro", "tipo": "piada", "plano": "rua_perto", "olha": "fernando", "gesto": "micro_dir", "efeitos": {"chuva": 0.45}, "ambiente": {"chuva": 0.3},
 				"vozes": {
 					"pt-PT": {"fala": "E o senhor, mora ao pé do pinheiro?", "audio": "vozes/pt-PT/7_14_reporter.mp3"}
 				}},
@@ -515,7 +515,7 @@
 				"vozes": {
 					"pt-PT": {"fala": "Eu moro em Setúbal. Vim só ver uma máquina de lavar.", "audio": "vozes/pt-PT/7_15_fernando.mp3"}
 				}},
-			{"personagem": "reporter", "expressao": "contente", "tipo": "piada", "plano": "rua", "olha": "camara", "gesto": "micro", "actores": {"pinheiro": {"em": {"rua": [360]}, "anda": [168], "dura": 1.8}}, "depois": 0.2,
+			{"personagem": "reporter", "expressao": "contente", "tipo": "piada", "plano": "rua", "efeitos": {"chuva": 1.0}, "ambiente": {"chuva": 0.6}, "olha": "camara", "gesto": "micro", "actores": {"pinheiro": {"em": {"rua": [360]}, "anda": [168], "dura": 1.8}}, "depois": 0.2,
 				"vozes": {
 					"pt-PT": {"fala": "Pronto. Daqui é tudo, sem nada de anormal a assinalar.", "audio": "vozes/pt-PT/7_16_reporter.mp3"}
 				}},
@@ -525,7 +525,7 @@
 			{"momento": "O mesmo plano de há bocado, com um pinheiro a atravessar a rua.", "dura": 3.2, "plano": "fachada", "transicao": "folha", "som": {"nome": "volta_a_sala", "volume": -4}, "marca": null, "ambiente": {"rua": 0.35}, "mover": {"grupo": "CarroDaFachada", "de": [-3000, 0], "para": [-3000, 0], "dura": 0}, "actores": {"pinheiro": {"em": {"fachada": [620, 30]}, "anda": [40], "dura": 2.9, "expressao": "neutro", "olha": "camara"}}}
 		]},
 		{"nome": "espera", "titulo": "De volta à sala, antes de o juiz entrar", "falas": [
-			{"momento": "Os jurados continuam a discutir o pinheiro.", "dura": 0.9, "plano": "juri", "transicao": "folha", "ambiente": {"rua": 0, "sussurros": 0.3, "burburinho": 0.08}, "agitacao": 1.0, "actores": {"apresentadora": {"olha": "camara", "expressao": "farto"}, "nelson": {"cochicha": "carla"}}},
+			{"momento": "Os jurados continuam a discutir o pinheiro.", "dura": 0.9, "plano": "juri", "transicao": "folha", "ambiente": {"rua": 0, "chuva": 0.05, "sussurros": 0.3, "burburinho": 0.08}, "agitacao": 1.0, "actores": {"apresentadora": {"olha": "camara", "expressao": "farto"}, "nelson": {"cochicha": "carla"}}},
 			{"personagem": "apresentadora", "expressao": "farto", "tipo": "piada", "plano": "juri_ponta", "olha": "camara", "gesto": "micro", "ambiente": {"sussurros": 0.15}, "cortes": [{"em": 0.95, "som": {"nome": "risinhos", "volume": -5}}], "depois": 0.3,
 				"vozes": {
 					"pt-PT": {"fala": "Obrigada, Tiago. Não esclareceu nada, mas foi muito bonito.", "audio": "vozes/pt-PT/9_01_apresentadora.mp3"}

@@ -97,7 +97,7 @@ func _crescer(t: float) -> void:
 
 func _desenhar() -> void:
 	for d: Dictionary in _pecas:
-		if d.has("texto"):
+		if d.has("texto") or d.has("efeito"):
 			continue
 		for desvio: Array in d.get("vezes", [[0, 0]]):
 			for p in Recorte.poligonos(d):

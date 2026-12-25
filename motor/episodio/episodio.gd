@@ -31,6 +31,7 @@ var _vozes := {}
 ## O boneco que está a mexer a boca com cada voz. Pode ter ficado noutro cenário.
 var _quem_fala := {}
 var _ultimo := ""
+var _acabamento := Acabamento.new()
 
 @onready var _som: SomDeSala = $Som
 @onready var _ecra: EcraDoEpisodio = $Ecra
@@ -38,6 +39,7 @@ var _ultimo := ""
 
 
 func _ready() -> void:
+	_acabamento.forca = NAN
 	for arg in OS.get_cmdline_user_args():
 		if arg.begins_with("pasta="):
 			pasta = arg.trim_prefix("pasta=")
@@ -45,11 +47,16 @@ func _ready() -> void:
 			lingua = arg.trim_prefix("lingua=")
 		elif arg.begins_with("partes="):
 			partes = arg.trim_prefix("partes=")
+		elif arg.begins_with("acabamento="):
+			_acabamento.forca = float(arg.trim_prefix("acabamento="))
 		elif arg == "sem_generico":
 			com_generico = false
 	if pasta == "":
 		pasta = Serie.caminho(str(Serie.dado("episodio", "")))
 	Serie.usar(pasta)
+	if is_nan(_acabamento.forca):
+		_acabamento.forca = float(Serie.dado("acabamento", 0.0))
+	add_child(_acabamento)
 	if lingua == "":
 		lingua = str(Serie.dado("lingua", "pt-PT"))
 	_ecra.legendas = legendas
@@ -129,6 +136,7 @@ func _abrir_cenario(nome: String) -> void:
 	cenario = _cenarios[nome]
 	add_child(cenario)
 	cenario.camara.make_current()
+	_acabamento.iluminar(cenario)
 
 
 # --- Uma fala ou um momento sem falas ---------------------------------------
@@ -256,6 +264,9 @@ func _encenar(d: Dictionary, onde := "") -> void:
 	if d.has("mover"):
 		for m: Dictionary in (d.mover if d.mover is Array else [d.mover]):
 			cenario.mover(m)
+	if d.has("efeitos"):
+		for nome: String in d.efeitos:
+			cenario.efeito(nome, float(d.efeitos[nome]))
 	if d.has("ambiente"):
 		_som.ambiente(d.ambiente)
 	if d.has("som"):
