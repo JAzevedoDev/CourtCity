@@ -1,3 +1,4 @@
+class_name Gravar
 extends Control
 ## Grava tudo o que é preciso para publicar, com um botão: cada língua, deitado e ao alto,
 ## legendas e miniatura. Abre-se com F6. Sem janela, para deixar a gravar:
@@ -40,7 +41,7 @@ func _ready() -> void:
 	_tirar_medidas()
 	_desenhar()
 	_ffmpeg = "ffmpeg" if OS.execute("ffmpeg", ["-version"]) == 0 else ""
-	for p in _guioes("res://"):
+	for p in guioes("res://"):
 		_pasta.add_item(p)
 	var escolhida := Serie.caminho(str(Serie.dado("episodio", "")))
 	for arg in OS.get_cmdline_user_args():
@@ -271,11 +272,11 @@ static func _escrever(caminho: String, texto: String) -> void:
 	FileAccess.open(caminho, FileAccess.WRITE).store_string(texto)
 
 
-static func _guioes(pasta: String) -> PackedStringArray:
+static func guioes(pasta: String) -> PackedStringArray:
 	var saida := PackedStringArray()
 	if FileAccess.file_exists(pasta.path_join("guiao.json")):
 		saida.append(pasta)
 	for d in DirAccess.get_directories_at(pasta):
 		if not d.begins_with("."):
-			saida.append_array(_guioes(pasta.path_join(d)))
+			saida.append_array(guioes(pasta.path_join(d)))
 	return saida

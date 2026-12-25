@@ -83,7 +83,7 @@ func abanar(forca := 0.06) -> void:
 	for v: Vector2 in [Vector2(0.3, -1), Vector2(-0.4, 0.7), Vector2(0.2, -0.35), Vector2.ZERO]:
 		_pancada = v * forca
 		_tremer()
-		await get_tree().create_timer(1.0 / 12.0).timeout
+		await get_tree().create_timer(1.0 / 12.0, false).timeout
 
 
 func _process(delta: float) -> void:

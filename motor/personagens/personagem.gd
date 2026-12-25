@@ -442,7 +442,7 @@ func accao(nome: String) -> void:
 		if p.has("abana"):
 			pediu_abanao.emit(float(p.abana))
 		if p.has("dura"):
-			await get_tree().create_timer(p.dura).timeout
+			await get_tree().create_timer(p.dura, false).timeout
 
 
 ## Põe um adereço na cabeça, por cima do que lá estiver. "" tira-o.

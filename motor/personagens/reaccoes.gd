@@ -58,7 +58,7 @@ func _reagir(p: Personagem, caso: String, cenario: Cenario, em: float) -> void:
 		return
 	var r: Dictionary = podem[_acaso.randi() % podem.size()]
 	var antes := p.expressao
-	await p.get_tree().create_timer(em).timeout
+	await p.get_tree().create_timer(em, false).timeout
 	# Entretanto pode ter mudado de cenário, começado a falar ou recebido uma ordem.
 	if not is_instance_valid(p) or not p.is_inside_tree() or p.esta_a_falar() or p.expressao != antes:
 		return
