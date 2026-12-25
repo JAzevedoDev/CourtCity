@@ -7,3 +7,7 @@
 /tmp/
 Thumbs.db
 .DS_Store
+
+# Posto por motor/gravar enquanto grava
+/override.cfg
+/override.cfg.guardado
