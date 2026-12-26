@@ -1,0 +1,39 @@
+{
+	"nome": "Senhor Rabugento",
+	"papel": "no tempo dele é que era",
+	"pele": "#f0b48c",
+	"expressao": "desconfiado",
+	"traco": {"contorno": 17, "cor_contorno": "#060507", "sombra": [-0.3, 0.12], "tremor": 0, "lados": 56},
+	"cores": {"preto": "#060507", "tinta": "#060507", "corpo": "#8a6a45"},
+	"pernas": [
+		{"pontos": [[-62, 2], [-60, 16], [-46, 25], [-24, 20], [-4, 8], [-6, 0], [-58, 0]], "curva": true, "cor": "preto", "contorno": 0, "sombra": null, "vezes": [[0, 0], [68, 0]]}
+	],
+	"corpo": [{"pontos": [[0, 128], [37, 124], [34, 76], [31, 62], [26, 52], [19, 44], [10, 39], [0, 37]], "espelho": true, "cor": "corpo"}],
+	"cabeca": {
+		"y": 226,
+		"tras": [{"elipse": [104, -6, 36, 44], "cor": "#ece8de"}, {"elipse": [-104, 4, 24, 34], "cor": "#ece8de"}],
+		"pecas": [{"elipse": [0, 0, 108, 106], "cor": "pele"}],
+		"frente_z": 12,
+		"frente": [{"pontos": [[-38, -54], [-10, -52], [28, -78], [-2, -80], [-38, -72], [-74, -80], [-100, -76], [-66, -52]], "curva": true, "cor": "#ece8de", "contorno": 11}, {"linha": [[46, 72], [78, 58]], "largura": 7, "cor": "preto", "contorno": 0, "sombra": null}, {"linha": [[56, 50], [88, 36]], "largura": 7, "cor": "preto", "contorno": 0, "sombra": null}]
+	},
+	"cara": {
+		"olhos": [[-68, -10, 22, 30], [-2, -10, 30, 38]],
+		"aro": 13,
+		"pupila": 0.95,
+		"nariz": false,
+		"boca_x": -38,
+		"boca_y": -92,
+		"boca_medida": [0.62, 0.7],
+		"sobrancelha": "#ece8de",
+		"sobrancelha_y": 46,
+		"grossura": 17
+	},
+	"bracos": {
+		"ombro": [92, 150],
+		"soltos": true,
+		"cor": "corpo",
+		"mao": {"pecas": [{"pontos": [[-34, 4], [-26, 28], [-6, 36], [8, 26], [22, 32], [34, 14], [30, -14], [10, -34], [-12, -34], [-30, -18]], "curva": true, "cor": "preto", "contorno": 0, "sombra": null}]},
+		"segura_dir": "bengala"
+	},
+	"pose": {"dir": [78, -66], "esq": [46, -84]}
+}

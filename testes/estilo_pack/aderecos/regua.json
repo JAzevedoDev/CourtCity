@@ -1,0 +1,12 @@
+{
+	"cores": {},
+	"tras": [
+		{"ret": [4, 76, 34, 170], "cor": "#f2c23c", "z": -24, "contorno": 13},
+		{"ret": [12, 30, 10, 5], "cor": "#060507", "z": -20, "contorno": 0, "sombra": null},
+		{"ret": [12, 52, 16, 5], "cor": "#060507", "z": -19, "contorno": 0, "sombra": null},
+		{"ret": [12, 74, 10, 5], "cor": "#060507", "z": -18, "contorno": 0, "sombra": null},
+		{"ret": [12, 96, 16, 5], "cor": "#060507", "z": -17, "contorno": 0, "sombra": null},
+		{"ret": [12, 118, 10, 5], "cor": "#060507", "z": -16, "contorno": 0, "sombra": null},
+		{"ret": [12, 140, 16, 5], "cor": "#060507", "z": -15, "contorno": 0, "sombra": null}
+	]
+}

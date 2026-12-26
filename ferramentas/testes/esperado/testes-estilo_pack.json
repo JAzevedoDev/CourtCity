@@ -2,10 +2,70 @@
 	"fotos:1": {
 		"tempo": 2.0,
 		"cenario": "Cenario",
-		"plano": "geral",
+		"plano": "g1",
 		"actores": {
 			"juiz": "- em -235, 0, 0.0",
 			"detective": "- em 195, 0, 0.0"
+		}
+	},
+	"fotos:2": {
+		"tempo": 4.0,
+		"cenario": "Cenario",
+		"plano": "g2",
+		"actores": {
+			"policia": "- em -365, 0, 0.0",
+			"ladrao": "- em 0, 0, 0.0",
+			"velho": "- em 365, 0, 0.0"
+		}
+	},
+	"fotos:3": {
+		"tempo": 6.0,
+		"cenario": "Cenario",
+		"plano": "g3",
+		"actores": {
+			"velha": "- em -365, 0, 0.0",
+			"medica": "- em 0, 0, 0.0",
+			"cozinheiro": "- em 365, 0, 0.0"
+		}
+	},
+	"fotos:4": {
+		"tempo": 8.0,
+		"cenario": "Cenario",
+		"plano": "g4",
+		"actores": {
+			"professora": "- em -365, 0, 0.0",
+			"ruivo": "- em 0, 0, 0.0",
+			"kika": "- em 365, 0, 0.0"
+		}
+	},
+	"fotos:5": {
+		"tempo": 10.0,
+		"cenario": "Cenario",
+		"plano": "g5",
+		"actores": {
+			"rei": "- em -365, 0, 0.0",
+			"pirata": "- em 0, 0, 0.0",
+			"mumia": "- em 365, 0, 0.0"
+		}
+	},
+	"fotos:6": {
+		"tempo": 12.0,
+		"cenario": "Cenario",
+		"plano": "g6",
+		"actores": {
+			"robo": "- em -365, 0, 0.0",
+			"extraterrestre": "- em 0, 0, 0.0",
+			"ciclope": "- em 365, 0, 0.0"
+		}
+	},
+	"fotos:7": {
+		"tempo": 14.0,
+		"cenario": "Cenario",
+		"plano": "g7",
+		"actores": {
+			"peludo": "- em -365, 0, 0.0",
+			"diabo": "- em 0, 0, 0.0",
+			"cacto": "- em 365, 0, 0.0"
 		}
 	}
 }

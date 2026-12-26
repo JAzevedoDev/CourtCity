@@ -6,10 +6,81 @@
 			"nome": "Fotos",
 			"cores": {"parede": "#a9c3a0"},
 			"chao": "#9f9a86",
-			"planos": {"geral": {"centro": [0, 218], "altura": 530}},
+			"planos": {
+				"geral": {"centro": [0, 218], "altura": 530},
+				"g1": {
+					"centro": [0, 218],
+					"altura": 530,
+					"sem": ["policia", "ladrao", "velho", "velha", "medica", "cozinheiro", "professora", "ruivo", "kika", "rei", "pirata", "mumia", "robo", "extraterrestre", "ciclope", "peludo", "diabo", "cacto"]
+				},
+				"g2": {
+					"centro": [0, 225],
+					"altura": 690,
+					"sem": ["juiz", "detective", "velha", "medica", "cozinheiro", "professora", "ruivo", "kika", "rei", "pirata", "mumia", "robo", "extraterrestre", "ciclope", "peludo", "diabo", "cacto"]
+				},
+				"g3": {
+					"centro": [0, 225],
+					"altura": 690,
+					"sem": ["juiz", "detective", "policia", "ladrao", "velho", "professora", "ruivo", "kika", "rei", "pirata", "mumia", "robo", "extraterrestre", "ciclope", "peludo", "diabo", "cacto"]
+				},
+				"g4": {
+					"centro": [0, 225],
+					"altura": 690,
+					"sem": ["juiz", "detective", "policia", "ladrao", "velho", "velha", "medica", "cozinheiro", "rei", "pirata", "mumia", "robo", "extraterrestre", "ciclope", "peludo", "diabo", "cacto"]
+				},
+				"g5": {
+					"centro": [0, 225],
+					"altura": 690,
+					"sem": ["juiz", "detective", "policia", "ladrao", "velho", "velha", "medica", "cozinheiro", "professora", "ruivo", "kika", "robo", "extraterrestre", "ciclope", "peludo", "diabo", "cacto"]
+				},
+				"g6": {
+					"centro": [0, 225],
+					"altura": 690,
+					"sem": ["juiz", "detective", "policia", "ladrao", "velho", "velha", "medica", "cozinheiro", "professora", "ruivo", "kika", "rei", "pirata", "mumia", "peludo", "diabo", "cacto"]
+				},
+				"g7": {
+					"centro": [0, 225],
+					"altura": 690,
+					"sem": ["juiz", "detective", "policia", "ladrao", "velho", "velha", "medica", "cozinheiro", "professora", "ruivo", "kika", "rei", "pirata", "mumia", "robo", "extraterrestre", "ciclope"]
+				}
+			},
 			"grupos": [{"nome": "Fundo", "z": -3.5, "pecas": [{"ret": [0, 700, 6000, 1900], "tremor": 0, "cor": "parede"}]}],
-			"actores": [{"id": "juiz", "marcas": {"geral": {"em": [-235, 0], "z": 0}}}, {"id": "detective", "marcas": {"geral": {"em": [195, 0], "z": 0}}}]
+			"actores": [
+				{"id": "juiz", "marcas": {"geral": {"em": [-235, 0], "z": 0}}},
+				{"id": "detective", "marcas": {"geral": {"em": [195, 0], "z": 0}}},
+				{"id": "policia", "marcas": {"geral": {"em": [-365, 0], "z": 0}}},
+				{"id": "ladrao", "marcas": {"geral": {"em": [0, 0], "z": 0}}},
+				{"id": "velho", "marcas": {"geral": {"em": [365, 0], "z": 0}}},
+				{"id": "velha", "marcas": {"geral": {"em": [-365, 0], "z": 0}}},
+				{"id": "medica", "marcas": {"geral": {"em": [0, 0], "z": 0}}},
+				{"id": "cozinheiro", "marcas": {"geral": {"em": [365, 0], "z": 0}}},
+				{"id": "professora", "marcas": {"geral": {"em": [-365, 0], "z": 0}}},
+				{"id": "ruivo", "marcas": {"geral": {"em": [0, 0], "z": 0}}},
+				{"id": "kika", "marcas": {"geral": {"em": [365, 0], "z": 0}}},
+				{"id": "rei", "marcas": {"geral": {"em": [-365, 0], "z": 0}}},
+				{"id": "pirata", "marcas": {"geral": {"em": [0, 0], "z": 0}}},
+				{"id": "mumia", "marcas": {"geral": {"em": [365, 0], "z": 0}}},
+				{"id": "robo", "marcas": {"geral": {"em": [-365, 0], "z": 0}}},
+				{"id": "extraterrestre", "marcas": {"geral": {"em": [0, 0], "z": 0}}},
+				{"id": "ciclope", "marcas": {"geral": {"em": [365, 0], "z": 0}}},
+				{"id": "peludo", "marcas": {"geral": {"em": [-365, 0], "z": 0}}},
+				{"id": "diabo", "marcas": {"geral": {"em": [0, 0], "z": 0}}},
+				{"id": "cacto", "marcas": {"geral": {"em": [365, 0], "z": 0}}}
+			]
 		}
 	},
-	"partes": [{"nome": "fotos", "falas": [{"momento": "Juiz e detective", "dura": 2.0, "plano": "geral"}]}]
+	"partes": [
+		{
+			"nome": "fotos",
+			"falas": [
+				{"momento": "juiz, detective", "dura": 2.0, "plano": "g1"},
+				{"momento": "policia, ladrao, velho", "dura": 2.0, "plano": "g2"},
+				{"momento": "velha, medica, cozinheiro", "dura": 2.0, "plano": "g3"},
+				{"momento": "professora, ruivo, kika", "dura": 2.0, "plano": "g4"},
+				{"momento": "rei, pirata, mumia", "dura": 2.0, "plano": "g5"},
+				{"momento": "robo, extraterrestre, ciclope", "dura": 2.0, "plano": "g6"},
+				{"momento": "peludo, diabo, cacto", "dura": 2.0, "plano": "g7"}
+			]
+		}
+	]
 }

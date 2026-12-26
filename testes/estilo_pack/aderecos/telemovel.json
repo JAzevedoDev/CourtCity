@@ -1,0 +1,7 @@
+{
+	"cores": {},
+	"tras": [
+		{"ret": [4, 56, 62, 104], "canto": 10, "cor": "#58c4e0", "z": -24, "contorno": 14},
+		{"elipse": [-12, 92, 6, 6], "cor": "#060507", "z": -18, "contorno": 0, "sombra": null}
+	]
+}
