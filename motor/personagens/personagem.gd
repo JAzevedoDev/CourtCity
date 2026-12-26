@@ -796,7 +796,13 @@ func _montar_bracos(paleta: Dictionary) -> void:
 		var mao := Node3D.new()
 		mao.position = Vector3(comp[1], 0, 0) * Recorte.ESCALA
 		cotovelo.add_child(mao)
-		Recorte.peca({"elipse": [0, 0, raio, raio], "lados": 11 if m.is_empty() else 24, "cor": m.get("cor", "pele")}, mao, paleta, 7)
+		if m.has("pecas"):
+			var forma := Node3D.new()
+			forma.scale.x = s
+			mao.add_child(forma)
+			Recorte.montar(m.pecas, forma, paleta, 7)
+		else:
+			Recorte.peca({"elipse": [0, 0, raio, raio], "lados": 11 if m.is_empty() else 24, "cor": m.get("cor", "pele")}, mao, paleta, 7)
 		var objecto := Node3D.new()
 		mao.add_child(objecto)
 		if b.get("dedo", "") == lado:

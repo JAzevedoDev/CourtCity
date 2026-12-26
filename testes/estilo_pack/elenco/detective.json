@@ -1,0 +1,36 @@
+{
+	"nome": "Detective",
+	"papel": "acerta sempre à terceira",
+	"pele": "#eeb07c",
+	"expressao": "desconfiado",
+	"traco": {"contorno": 17, "cor_contorno": "#060507", "sombra": [-0.3, 0.12], "tremor": 0, "lados": 56},
+	"cores": {"preto": "#060507", "tinta": "#060507", "corpo": "#d9a441"},
+	"pernas": [
+		{"pontos": [[-62, 2], [-60, 16], [-46, 25], [-24, 20], [-4, 8], [-6, 0], [-58, 0]], "curva": true, "cor": "preto", "contorno": 0, "sombra": null, "vezes": [[0, 0], [68, 0]]}
+	],
+	"corpo": [{"pontos": [[0, 128], [37, 124], [34, 76], [31, 62], [26, 52], [19, 44], [10, 39], [0, 37]], "espelho": true, "cor": "corpo"}],
+	"cabeca": {
+		"y": 226,
+		"tras": [],
+		"pecas": [{"elipse": [0, 0, 108, 106], "cor": "pele"}],
+		"frente_z": 12,
+		"frente": [{"pontos": [[-74, 60], [-84, 120], [-66, 160], [-30, 166], [-4, 146], [30, 168], [66, 156], [82, 112], [84, 58]], "curva": true, "cor": "#9a5a2c"}, {"pontos": [[-82, 66], [-84, 90], [0, 98], [86, 88], [86, 62], [0, 72]], "cor": "preto", "contorno": 0, "sombra": null}, {"pontos": [[-158, 40], [-150, 62], [-80, 74], [0, 80], [86, 70], [150, 56], [154, 34], [84, 40], [0, 46], [-84, 42]], "curva": true, "cor": "#9a5a2c"}]
+	},
+	"cara": {
+		"olhos": [[-68, -10, 22, 30], [-2, -10, 30, 38]],
+		"aro": 13,
+		"pupila": 0.95,
+		"nariz": false,
+		"boca_x": -38,
+		"boca_y": -78,
+		"boca_medida": [0.62, 0.7]
+	},
+	"bracos": {
+		"ombro": [92, 150],
+		"soltos": true,
+		"cor": "corpo",
+		"mao": {"pecas": [{"pontos": [[-34, 4], [-26, 28], [-6, 36], [8, 26], [22, 32], [34, 14], [30, -14], [10, -34], [-12, -34], [-30, -18]], "curva": true, "cor": "preto", "contorno": 0, "sombra": null}]},
+		"segura_dir": "lupa"
+	},
+	"pose": {"dir": [78, -66], "esq": [46, -84]}
+}

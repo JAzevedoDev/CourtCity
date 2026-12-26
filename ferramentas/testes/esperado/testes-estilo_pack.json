@@ -1,0 +1,11 @@
+{
+	"fotos:1": {
+		"tempo": 2.0,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"juiz": "- em -235, 0, 0.0",
+			"detective": "- em 195, 0, 0.0"
+		}
+	}
+}

@@ -1,0 +1,9 @@
+{
+	"cores": {},
+	"tras": [
+		{"linha": [[0, -14], [8, 52]], "largura": 17, "cor": "#a65a2e", "z": -24, "sombra": null},
+		{"elipse": [16, 102, 46, 46], "cor": "#f0b429", "z": -18, "sombra": null},
+		{"elipse": [16, 102, 33, 33], "cor": "#d9f1f5", "z": -14, "contorno": 0, "sombra": null},
+		{"linha": [[-2, 112], [10, 124]], "largura": 8, "cor": "#ffffff", "z": -11, "contorno": 0, "sombra": null}
+	]
+}

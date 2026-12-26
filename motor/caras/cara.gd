@@ -86,7 +86,8 @@ func montar(cfg: Dictionary, pele: Color, paleta: Dictionary) -> void:
 			branco.position = _em(o.em.x, o.em.y)
 			olhos.add_child(branco)
 			if traco.get("contorno", 0) > 0:
-				var aro := Recorte.folha([Recorte.elipse(Vector2.ZERO, raio + Vector2.ONE * 9.0, lados)], TINTA)
+				var aro := Recorte.folha([Recorte.elipse(Vector2.ZERO, raio + Vector2.ONE * float(_cfg.get("aro", 9)), lados)],
+					Recorte.ler_cor(traco.get("cor_contorno", TINTA.to_html(false)), _paleta))
 				aro.position = _em(0, 0, -0.3)
 				branco.add_child(aro)
 			if _cfg.get("veias", false):

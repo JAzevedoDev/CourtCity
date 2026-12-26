@@ -1,0 +1,15 @@
+{
+	"titulo": {"pt-PT": "No estilo do pack"},
+	"cenario": "fundo",
+	"cenarios": {
+		"fundo": {
+			"nome": "Fotos",
+			"cores": {"parede": "#a9c3a0"},
+			"chao": "#9f9a86",
+			"planos": {"geral": {"centro": [0, 218], "altura": 530}},
+			"grupos": [{"nome": "Fundo", "z": -3.5, "pecas": [{"ret": [0, 700, 6000, 1900], "tremor": 0, "cor": "parede"}]}],
+			"actores": [{"id": "juiz", "marcas": {"geral": {"em": [-235, 0], "z": 0}}}, {"id": "detective", "marcas": {"geral": {"em": [195, 0], "z": 0}}}]
+		}
+	},
+	"partes": [{"nome": "fotos", "falas": [{"momento": "Juiz e detective", "dura": 2.0, "plano": "geral"}]}]
+}
