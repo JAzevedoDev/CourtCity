@@ -5,14 +5,16 @@ Lenda popular chinesa, contada em muitas versões. Não é um facto histórico.
 - Resumo das versões e da origem: https://en.wikipedia.org/wiki/Lady_Meng_Jiang
 - Uma versão completa: https://pages.ucsd.edu/~dkjordan/chin/chtales/story029.html
 
-O que vem das versões conhecidas: o marido levado para a obra, o casaco de Inverno, o choro que derruba a
-Muralha, os ossos, o imperador que quer casar, o funeral como condição e a morte nas ondas.
+O que vem das versões conhecidas: os poucos dias de casados, o marido levado com roupa de Verão, a roupa quente
+que ela lhe vai levar, a viagem pelas montanhas, o velho que lhe diz onde ele está enterrado, o choro que derruba a
+Muralha, os ossos, o imperador que vem zangado e a quer para esposa, o funeral com ele de luto como condição, e a
+morte no mar.
 
-O que muda de versão para versão, e aqui foi escolhido: os três dias de casados, os três dias de choro, os
-quilómetros de muro caído e haver uma só condição (em várias versões são três). Muitas contam também que ela
-reconheceu os ossos do marido com o próprio sangue; aqui reconhece-o pela fita azul do cabelo, que é invenção nossa.
+O que aqui foi escolhido ou inventado: todas as falas; haver só o funeral como condição (em várias versões são três
+pedidos); e a fita azul. Na maior parte das versões, ela reconhece os ossos do marido com o próprio sangue.
 
 A história nasceu de uma viúva sem nome, de textos mais antigos do que a muralha do primeiro imperador. A coroa
 de contas é a imagem habitual do imperador, mas a dinastia dele tinha-a abolido.
 
-Música e efeitos sintetizados de raiz, sem gravações de terceiros. Vozes de ensaio: Piper "tugão", CC0.
+Música e efeitos sintetizados de raiz, sem gravações de terceiros. Vozes de ensaio: em inglês,
+Kokoro-82M (Apache 2.0); em português, Piper "tugão" (CC0).

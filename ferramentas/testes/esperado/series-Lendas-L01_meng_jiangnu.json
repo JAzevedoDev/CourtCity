@@ -1,12 +1,31 @@
 {
 	"titulo:1": {
-		"tempo": 7.0,
+		"tempo": 5.6,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"titulo:2": {
+		"tempo": 12.2,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {}
 	},
 	"obra:1": {
-		"tempo": 12.8,
+		"tempo": 25.0,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"imperador": "neutro em 430, 0, 0.0",
+			"oficial": "- em 640, 0, -0.5",
+			"soldado": "- em 1200, 0, 0.2",
+			"novo": "farto em -250, 0, -0.6",
+			"velho": "farto em -560, 0, 0.0",
+			"marido": "- em 1300, 0, 0.0"
+		}
+	},
+	"obra:2": {
+		"tempo": 29.7,
 		"cenario": "Cenario",
 		"plano": "imperador",
 		"actores": {
@@ -14,85 +33,137 @@
 			"oficial": "- em 640, 0, -0.5",
 			"soldado": "- em 1200, 0, 0.2",
 			"novo": "farto em -250, 0, -0.6",
-			"velho": "farto a andar",
+			"velho": "farto em -560, 0, 0.0",
 			"marido": "- em 1300, 0, 0.0"
 		}
 	},
-	"obra:2": {
-		"tempo": 16.2,
+	"obra:3": {
+		"tempo": 40.0,
 		"cenario": "Cenario",
 		"plano": "trabalho",
 		"actores": {
 			"imperador": "zangado em 2000, 0, 0.0",
 			"oficial": "- em 2100, 0, -0.5",
-			"soldado": "zangado a andar",
+			"soldado": "zangado em -650, 0, 0.2",
 			"novo": "farto em -250, 0, -0.6",
-			"velho": "farto a andar",
+			"velho": "farto em -440, 0, 0.0",
 			"marido": "- em 1300, 0, 0.0"
 		}
 	},
 	"aldeia:1": {
-		"tempo": 21.4,
+		"tempo": 51.6,
+		"cenario": "Cenario",
+		"plano": "porta",
+		"actores": {
+			"meng": "contente, na mão dir nada em 330, 0, 0.0",
+			"marido": "contente em 110, 0, 0.0",
+			"soldado": "- em 1200, 0, 0.1",
+			"oficial": "- em 1300, 0, 0.0"
+		}
+	},
+	"aldeia:2": {
+		"tempo": 60.1,
 		"cenario": "Cenario",
 		"plano": "porta",
 		"actores": {
 			"meng": "contente, na mão dir nada em -1500, 0, 0.0",
-			"marido": "contente em -1500, 0, 0.0",
+			"marido": "contente em -1700, 0, 0.0",
 			"soldado": "zangado em 430, 0, 0.1",
 			"oficial": "neutro em 650, 0, 0.0"
 		}
 	},
-	"aldeia:2": {
-		"tempo": 23.9,
+	"aldeia:3": {
+		"tempo": 64.0,
+		"cenario": "Cenario",
+		"plano": "porta",
+		"actores": {
+			"meng": "espantado, na mão dir nada em 330, 0, -0.6",
+			"marido": "espantado em 130, 0, -0.3",
+			"soldado": "zangado em -90, 0, 0.1",
+			"oficial": "neutro em -330, 0, 0.0"
+		}
+	},
+	"aldeia:4": {
+		"tempo": 67.5,
+		"cenario": "Cenario",
+		"plano": "meng, perto",
+		"actores": {
+			"meng": "triste, na mão dir nada em 330, 0, -0.6",
+			"marido": "espantado em 130, 0, -0.3",
+			"soldado": "zangado em -90, 0, 0.1",
+			"oficial": "neutro em -330, 0, 0.0"
+		}
+	},
+	"aldeia:5": {
+		"tempo": 71.8,
+		"cenario": "Cenario",
+		"plano": "marido e meng, meio",
+		"actores": {
+			"meng": "triste, na mão dir nada em 330, 0, -0.6",
+			"marido": "triste em 130, 0, -0.3",
+			"soldado": "zangado em -90, 0, 0.1",
+			"oficial": "neutro em -330, 0, 0.0"
+		}
+	},
+	"aldeia:6": {
+		"tempo": 77.4,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {
-			"meng": "espantado, na mão dir nada em 300, 0, -0.6",
-			"marido": "triste a andar",
-			"soldado": "zangado a andar",
+			"meng": "triste, na mão dir nada em 300, 0, -0.6",
+			"marido": "triste em -760, 0, 0.0",
+			"soldado": "zangado em -520, 0, 0.3",
 			"oficial": "neutro a andar"
 		}
 	},
-	"aldeia:3": {
-		"tempo": 27.1,
+	"aldeia:7": {
+		"tempo": 80.5,
 		"cenario": "Cenario",
 		"plano": "meng, perto",
 		"actores": {
 			"meng": "triste, na mão dir nada em 250, 0, -0.3",
-			"marido": "triste em -1500, 0, 0.0",
-			"soldado": "zangado em -1500, 0, 0.1",
-			"oficial": "neutro em -1500, 0, 0.0"
+			"marido": "triste em -2500, 0, 0.0",
+			"soldado": "zangado em -2900, 0, 0.1",
+			"oficial": "neutro em -2700, 0, 0.0"
 		}
 	},
-	"aldeia:4": {
-		"tempo": 31.5,
+	"aldeia:8": {
+		"tempo": 87.0,
 		"cenario": "Cenario",
 		"plano": "arvore",
 		"actores": {
 			"meng": "triste, na mão dir nada em -210, 0, 0.0",
-			"marido": "triste em -1500, 0, 0.0",
-			"soldado": "zangado em -1500, 0, 0.1",
-			"oficial": "neutro em -1500, 0, 0.0"
+			"marido": "triste em -2500, 0, 0.0",
+			"soldado": "zangado em -2900, 0, 0.1",
+			"oficial": "neutro em -2700, 0, 0.0"
 		}
 	},
 	"caminho:1": {
-		"tempo": 38.6,
+		"tempo": 96.8,
 		"cenario": "Cenario",
-		"plano": "longe",
+		"plano": "costura",
 		"actores": {
-			"meng": "neutro a andar"
+			"meng": "neutro em 60, 0, 0.0"
 		}
 	},
 	"caminho:2": {
-		"tempo": 43.6,
+		"tempo": 100.0,
+		"cenario": "Cenario",
+		"plano": "meng, perto",
+		"actores": {
+			"meng": "neutro em 60, 0, 0.0"
+		}
+	},
+	"caminho:3": {
+		"tempo": 109.4,
 		"cenario": "Cenario",
 		"plano": "caminho",
 		"actores": {
 			"meng": "neutro a andar"
 		}
 	},
-	"caminho:3": {
-		"tempo": 48.2,
+	"caminho:4": {
+		"tempo": 114.0,
 		"cenario": "Cenario",
 		"plano": "caminho",
 		"actores": {
@@ -100,7 +171,20 @@
 		}
 	},
 	"noticia:1": {
-		"tempo": 53.5,
+		"tempo": 122.3,
+		"cenario": "Cenario",
+		"plano": "alto",
+		"actores": {
+			"meng": "neutro em -190, 0, 0.0",
+			"velho": "neutro em 140, 0, 0.0",
+			"novo": "neutro em 370, 0, -0.3",
+			"imperador": "- em 1300, 0, 0.0",
+			"oficial": "- em 1500, 0, -0.4",
+			"soldado": "- em 1600, 0, -0.5"
+		}
+	},
+	"noticia:2": {
+		"tempo": 126.6,
 		"cenario": "Cenario",
 		"plano": "perto",
 		"actores": {
@@ -112,21 +196,8 @@
 			"soldado": "- em 1600, 0, -0.5"
 		}
 	},
-	"noticia:2": {
-		"tempo": 57.0,
-		"cenario": "Cenario",
-		"plano": "velho, perto",
-		"actores": {
-			"meng": "contente em -190, 0, 0.0",
-			"velho": "triste em 140, 0, 0.0",
-			"novo": "farto em 370, 0, -0.3",
-			"imperador": "- em 1300, 0, 0.0",
-			"oficial": "- em 1500, 0, -0.4",
-			"soldado": "- em 1600, 0, -0.5"
-		}
-	},
 	"noticia:3": {
-		"tempo": 60.6,
+		"tempo": 134.4,
 		"cenario": "Cenario",
 		"plano": "velho, perto",
 		"actores": {
@@ -139,7 +210,46 @@
 		}
 	},
 	"noticia:4": {
-		"tempo": 64.3,
+		"tempo": 141.6,
+		"cenario": "Cenario",
+		"plano": "meng, perto",
+		"actores": {
+			"meng": "espantado em -190, 0, 0.0",
+			"velho": "triste em 140, 0, 0.0",
+			"novo": "farto em 370, 0, -0.3",
+			"imperador": "- em 1300, 0, 0.0",
+			"oficial": "- em 1500, 0, -0.4",
+			"soldado": "- em 1600, 0, -0.5"
+		}
+	},
+	"noticia:5": {
+		"tempo": 143.6,
+		"cenario": "Cenario",
+		"plano": "meng, perto",
+		"actores": {
+			"meng": "triste em -190, 0, 0.0",
+			"velho": "triste em 140, 0, 0.0",
+			"novo": "farto em 370, 0, -0.3",
+			"imperador": "- em 1300, 0, 0.0",
+			"oficial": "- em 1500, 0, -0.4",
+			"soldado": "- em 1600, 0, -0.5"
+		}
+	},
+	"noticia:6": {
+		"tempo": 149.9,
+		"cenario": "Cenario",
+		"plano": "velho, perto",
+		"actores": {
+			"meng": "triste em -190, 0, 0.0",
+			"velho": "triste em 140, 0, 0.0",
+			"novo": "farto em 370, 0, -0.3",
+			"imperador": "- em 1300, 0, 0.0",
+			"oficial": "- em 1500, 0, -0.4",
+			"soldado": "- em 1600, 0, -0.5"
+		}
+	},
+	"noticia:7": {
+		"tempo": 153.1,
 		"cenario": "Cenario",
 		"plano": "meng, rosto",
 		"actores": {
@@ -152,7 +262,7 @@
 		}
 	},
 	"choro:1": {
-		"tempo": 68.5,
+		"tempo": 162.4,
 		"cenario": "Cenario",
 		"plano": "meng, meio",
 		"actores": {
@@ -160,7 +270,7 @@
 		}
 	},
 	"choro:2": {
-		"tempo": 70.1,
+		"tempo": 164.0,
 		"cenario": "Cenario",
 		"plano": "meng, meio",
 		"actores": {
@@ -173,7 +283,7 @@
 		}
 	},
 	"choro:3": {
-		"tempo": 71.7,
+		"tempo": 165.6,
 		"cenario": "Cenario",
 		"plano": "meng, meio",
 		"actores": {
@@ -181,7 +291,7 @@
 		}
 	},
 	"choro:4": {
-		"tempo": 76.6,
+		"tempo": 178.9,
 		"cenario": "Cenario",
 		"plano": "alto",
 		"actores": {
@@ -194,7 +304,7 @@
 		}
 	},
 	"choro:5": {
-		"tempo": 81.3,
+		"tempo": 183.1,
 		"cenario": "Cenario",
 		"plano": "alto",
 		"actores": {
@@ -207,11 +317,11 @@
 		}
 	},
 	"choro:6": {
-		"tempo": 83.8,
+		"tempo": 193.4,
 		"cenario": "Cenario",
 		"plano": "ossos",
 		"actores": {
-			"meng": "triste em -210, 0, -0.2",
+			"meng": "triste em -270, 0, -0.2",
 			"velho": "triste em 1800, 0, 0.0",
 			"novo": "farto em 1900, 0, -0.3",
 			"imperador": "- em 1300, 0, 0.0",
@@ -220,11 +330,24 @@
 		}
 	},
 	"choro:7": {
-		"tempo": 88.1,
+		"tempo": 195.8,
+		"cenario": "Cenario",
+		"plano": "meng, perto",
+		"actores": {
+			"meng": "triste em -270, 0, -0.2",
+			"velho": "triste em 1800, 0, 0.0",
+			"novo": "farto em 1900, 0, -0.3",
+			"imperador": "- em 1300, 0, 0.0",
+			"oficial": "- em 1500, 0, -0.4",
+			"soldado": "- em 1600, 0, -0.5"
+		}
+	},
+	"choro:8": {
+		"tempo": 205.1,
 		"cenario": "Cenario",
 		"plano": "perto",
 		"actores": {
-			"meng": "triste, na mão dir nada em -210, 0, -0.2",
+			"meng": "triste, na mão dir nada em -270, 0, -0.2",
 			"velho": "triste em 1800, 0, 0.0",
 			"novo": "farto em 1900, 0, -0.3",
 			"imperador": "- em 1300, 0, 0.0",
@@ -233,35 +356,48 @@
 		}
 	},
 	"imperador:1": {
-		"tempo": 94.6,
+		"tempo": 214.8,
 		"cenario": "Cenario",
-		"plano": "meng e imperador, meio",
+		"plano": "alto",
 		"actores": {
 			"meng": "triste, na mão dir nada em -300, 0, 0.0",
 			"velho": "triste em 1800, 0, 0.0",
 			"novo": "farto em 1900, 0, -0.3",
-			"imperador": "contente em 190, 0, 0.0",
+			"imperador": "zangado em 190, 0, 0.0",
 			"oficial": "neutro em 440, 0, -0.4",
 			"soldado": "zangado em 640, 0, -0.5"
 		}
 	},
 	"imperador:2": {
-		"tempo": 96.8,
+		"tempo": 217.2,
 		"cenario": "Cenario",
-		"plano": "meng, perto",
+		"plano": "imperador, perto",
 		"actores": {
-			"meng": "neutro, na mão dir nada em -300, 0, 0.0",
+			"meng": "triste, na mão dir nada em -300, 0, 0.0",
 			"velho": "triste em 1800, 0, 0.0",
 			"novo": "farto em 1900, 0, -0.3",
-			"imperador": "contente em 190, 0, 0.0",
+			"imperador": "zangado em 190, 0, 0.0",
 			"oficial": "neutro em 440, 0, -0.4",
 			"soldado": "zangado em 640, 0, -0.5"
 		}
 	},
 	"imperador:3": {
-		"tempo": 99.0,
+		"tempo": 221.7,
 		"cenario": "Cenario",
 		"plano": "meng, perto",
+		"actores": {
+			"meng": "triste, na mão dir nada em -300, 0, 0.0",
+			"velho": "triste em 1800, 0, 0.0",
+			"novo": "farto em 1900, 0, -0.3",
+			"imperador": "zangado em 190, 0, 0.0",
+			"oficial": "neutro em 440, 0, -0.4",
+			"soldado": "zangado em 640, 0, -0.5"
+		}
+	},
+	"imperador:4": {
+		"tempo": 233.8,
+		"cenario": "Cenario",
+		"plano": "imperador, perto",
 		"actores": {
 			"meng": "neutro, na mão dir nada em -300, 0, 0.0",
 			"velho": "triste em 1800, 0, 0.0",
@@ -271,8 +407,73 @@
 			"soldado": "zangado em 640, 0, -0.5"
 		}
 	},
-	"imperador:4": {
-		"tempo": 101.2,
+	"imperador:5": {
+		"tempo": 238.4,
+		"cenario": "Cenario",
+		"plano": "meng e imperador, meio",
+		"actores": {
+			"meng": "espantado, na mão dir nada em -300, 0, 0.0",
+			"velho": "triste em 1800, 0, 0.0",
+			"novo": "farto em 1900, 0, -0.3",
+			"imperador": "contente em 190, 0, 0.0",
+			"oficial": "neutro em 440, 0, -0.4",
+			"soldado": "zangado em 640, 0, -0.5"
+		}
+	},
+	"imperador:6": {
+		"tempo": 244.1,
+		"cenario": "Cenario",
+		"plano": "meng, rosto",
+		"actores": {
+			"meng": "neutro, na mão dir nada em -300, 0, 0.0",
+			"velho": "triste em 1800, 0, 0.0",
+			"novo": "farto em 1900, 0, -0.3",
+			"imperador": "contente em 190, 0, 0.0",
+			"oficial": "neutro em 440, 0, -0.4",
+			"soldado": "zangado em 640, 0, -0.5"
+		}
+	},
+	"imperador:7": {
+		"tempo": 251.8,
+		"cenario": "Cenario",
+		"plano": "imperador, perto",
+		"actores": {
+			"meng": "neutro, na mão dir nada em -300, 0, 0.0",
+			"velho": "triste em 1800, 0, 0.0",
+			"novo": "farto em 1900, 0, -0.3",
+			"imperador": "espantado em 190, 0, 0.0",
+			"oficial": "neutro em 440, 0, -0.4",
+			"soldado": "zangado em 640, 0, -0.5"
+		}
+	},
+	"imperador:8": {
+		"tempo": 254.9,
+		"cenario": "Cenario",
+		"plano": "imperador, perto",
+		"actores": {
+			"meng": "neutro, na mão dir nada em -300, 0, 0.0",
+			"velho": "triste em 1800, 0, 0.0",
+			"novo": "farto em 1900, 0, -0.3",
+			"imperador": "zangado em 190, 0, 0.0",
+			"oficial": "neutro em 440, 0, -0.4",
+			"soldado": "zangado em 640, 0, -0.5"
+		}
+	},
+	"imperador:9": {
+		"tempo": 257.0,
+		"cenario": "Cenario",
+		"plano": "meng, rosto",
+		"actores": {
+			"meng": "neutro, na mão dir nada em -300, 0, 0.0",
+			"velho": "triste em 1800, 0, 0.0",
+			"novo": "farto em 1900, 0, -0.3",
+			"imperador": "zangado em 190, 0, 0.0",
+			"oficial": "neutro em 440, 0, -0.4",
+			"soldado": "zangado em 640, 0, -0.5"
+		}
+	},
+	"imperador:10": {
+		"tempo": 261.9,
 		"cenario": "Cenario",
 		"plano": "imperador, perto",
 		"actores": {
@@ -285,29 +486,62 @@
 		}
 	},
 	"mar:1": {
-		"tempo": 105.4,
+		"tempo": 271.9,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {
-			"meng_luto": "triste a andar",
-			"imperador_luto": "farto a andar",
-			"soldado": "farto, na mão dir nada a andar",
-			"novo": "farto, na mão dir nada a andar"
+			"meng_luto": "triste em 180, 172, 0.0",
+			"imperador_luto": "farto em -670, 172, 0.1",
+			"soldado": "farto, na mão dir nada em -450, 172, 0.0",
+			"novo": "farto, na mão dir nada em -30, 172, 0.0"
 		}
 	},
 	"mar:2": {
-		"tempo": 109.0,
+		"tempo": 274.5,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {
-			"meng_luto": "triste a andar",
-			"imperador_luto": "farto a andar",
-			"soldado": "farto, na mão dir nada a andar",
-			"novo": "farto, na mão dir nada a andar"
+			"meng_luto": "triste em 180, 172, 0.0",
+			"imperador_luto": "farto em -670, 172, 0.1",
+			"soldado": "farto, na mão dir nada em -450, 172, 0.0",
+			"novo": "farto, na mão dir nada em -30, 172, 0.0"
 		}
 	},
 	"mar:3": {
-		"tempo": 114.2,
+		"tempo": 285.7,
+		"cenario": "Cenario",
+		"plano": "meng_luto, perto",
+		"actores": {
+			"meng_luto": "neutro em 200, 172, 0.0",
+			"imperador_luto": "neutro em -60, 172, 0.1",
+			"soldado": "farto, na mão dir nada em -2500, 172, 0.0",
+			"novo": "farto, na mão dir nada em -2500, 172, 0.0"
+		}
+	},
+	"mar:4": {
+		"tempo": 288.7,
+		"cenario": "Cenario",
+		"plano": "imperador_luto, perto",
+		"actores": {
+			"meng_luto": "neutro em 200, 172, 0.0",
+			"imperador_luto": "contente em -60, 172, 0.1",
+			"soldado": "farto, na mão dir nada em -2500, 172, 0.0",
+			"novo": "farto, na mão dir nada em -2500, 172, 0.0"
+		}
+	},
+	"mar:5": {
+		"tempo": 294.1,
+		"cenario": "Cenario",
+		"plano": "meng_luto, perto",
+		"actores": {
+			"meng_luto": "neutro em 200, 172, 0.0",
+			"imperador_luto": "contente em -60, 172, 0.1",
+			"soldado": "farto, na mão dir nada em -2500, 172, 0.0",
+			"novo": "farto, na mão dir nada em -2500, 172, 0.0"
+		}
+	},
+	"mar:6": {
+		"tempo": 299.8,
 		"cenario": "Cenario",
 		"plano": "imperador_luto, perto",
 		"actores": {
@@ -317,8 +551,8 @@
 			"novo": "farto, na mão dir nada em -2500, 172, 0.0"
 		}
 	},
-	"mar:4": {
-		"tempo": 119.7,
+	"mar:7": {
+		"tempo": 304.8,
 		"cenario": "Cenario",
 		"plano": "agua",
 		"actores": {
@@ -329,7 +563,13 @@
 		}
 	},
 	"fim:1": {
-		"tempo": 128.3,
+		"tempo": 316.5,
+		"cenario": "Cenario",
+		"plano": "mar",
+		"actores": {}
+	},
+	"fim:2": {
+		"tempo": 323.6,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {}
