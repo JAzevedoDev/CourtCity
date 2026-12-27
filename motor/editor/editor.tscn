@@ -1,7 +1,8 @@
-[gd_scene load_steps=3 format=3]
+[gd_scene load_steps=4 format=3]
 
 [ext_resource type="Script" path="res://motor/editor/editor.gd" id="1"]
 [ext_resource type="Script" path="res://motor/editor/linha_do_tempo.gd" id="2"]
+[ext_resource type="Script" path="res://motor/editor/palco.gd" id="3"]
 
 [node name="Editor" type="Control"]
 layout_mode = 3
@@ -77,6 +78,20 @@ focus_mode = 0
 text = "Ao alto"
 tooltip_text = "Ver como fica num Short"
 
+[node name="S2" type="VSeparator" parent="V/Cima"]
+
+[node name="Frente" type="Button" parent="V/Cima"]
+unique_name_in_owner = true
+focus_mode = 0
+text = "Para a frente"
+tooltip_text = "Põe o boneco escolhido na imagem à frente dos outros"
+
+[node name="Tras" type="Button" parent="V/Cima"]
+unique_name_in_owner = true
+focus_mode = 0
+text = "Para trás"
+tooltip_text = "Põe o boneco escolhido na imagem atrás dos outros"
+
 [node name="Aviso" type="Label" parent="V"]
 unique_name_in_owner = true
 visible = false
@@ -109,6 +124,10 @@ handle_input_locally = false
 positional_shadow_atlas_size = 4096
 size = Vector2i(1152, 648)
 render_target_update_mode = 4
+
+[node name="Palco" type="Control" parent="V/Divide/Meio/Moldura"]
+unique_name_in_owner = true
+script = ExtResource("3")
 
 [node name="Lado" type="VSplitContainer" parent="V/Divide/Meio"]
 custom_minimum_size = Vector2(360, 0)
@@ -188,12 +207,14 @@ tooltip_text = "Ctrl+D"
 [node name="Subir" type="Button" parent="V/Divide/Baixo/Barra"]
 unique_name_in_owner = true
 focus_mode = 0
-text = "Para trás"
+text = "Mais cedo"
+tooltip_text = "Troca a fala com a anterior"
 
 [node name="Descer" type="Button" parent="V/Divide/Baixo/Barra"]
 unique_name_in_owner = true
 focus_mode = 0
-text = "Para a frente"
+text = "Mais tarde"
+tooltip_text = "Troca a fala com a seguinte"
 
 [node name="Apagar" type="Button" parent="V/Divide/Baixo/Barra"]
 unique_name_in_owner = true

@@ -46,6 +46,12 @@ var foto := ""
 var guiao_dado := {}
 ## No fim, deixa a última imagem no ecrã.
 var ficar := false
+## Mostra só como fica o ecrã quando a fala "ate" começa, sem a passar nem fazer barulho. É do editor.
+var parado := false
+## Com "parado": até que corte da fala se vai. -1 é o princípio dela.
+var parado_no_corte := -1
+## A fala ou o momento que se está a ver. O que já aconteceu nela tem "_visto" (ver _anotar).
+var em_cena := {}
 
 var cenario: Cenario
 
@@ -206,6 +212,7 @@ func _passar_fila(fila: Array) -> void:
 	for i in range(primeira, fila.size()):
 		if _ensaio:
 			_ensaio.vai_em(i)
+		em_cena = fila[i]
 		comecou.emit(fila[i]._onde)
 		# Uma fala com "entra" negativo começa antes de a anterior acabar.
 		var seguinte: Dictionary = fila[i + 1] if i + 1 < fila.size() else {}
@@ -252,7 +259,9 @@ func _abrir_cenario(nome: String) -> void:
 		c.lingua = lingua
 		if "ensaio" in c:
 			c.ensaio = false
-		c.pediu_som.connect(func(som: String) -> void: _som.tocar(som))
+		c.pediu_som.connect(func(som: String) -> void:
+			if not parado:
+				_som.tocar(som))
 		c.chegou.connect(_chegou)
 		_cenarios[nome] = c
 		novo = true
@@ -367,6 +376,9 @@ func _passar(f: Dictionary, avanco: float) -> void:
 			f["plano"] = plano
 			if not f.has("leva"):
 				f["leva"] = plano.get("leva", 0.0)
+	if parado:
+		_parar(f)
+		return
 	await _encenar(f, f._cenario)
 	await _esperar(f.get("antes", 0.0))
 	var dura := float(f.get("dura", 0.0))
@@ -397,6 +409,18 @@ func _passar(f: Dictionary, avanco: float) -> void:
 	await _esperar(f.get("depois", 0.15 if f.has("personagem") else 0.0))
 
 
+## O ecrã como fica quando a fala começa, ou num corte dela.
+func _parar(f: Dictionary) -> void:
+	for d: Dictionary in [f] + f.get("cortes", []).slice(0, parado_no_corte + 1):
+		for campo: String in ["transicao", "leva"]:
+			d.erase(campo)
+		_encenar(d, f._cenario if d == f else "")
+	if f.has("personagem"):
+		if not f.get("voz_off", false):
+			_virar_se(cenario.actores.get(f.personagem), f)
+		_ecra.legenda(f.personagem, VozDoBoneco.sem_etiquetas(f.vozes[lingua].fala), 3600.0)
+
+
 ## Começa a fala e diz quanto dura. Não espera por ela, para as falas se poderem sobrepor.
 func _dizer(f: Dictionary) -> float:
 	var id: String = f.personagem
@@ -406,12 +430,7 @@ func _dizer(f: Dictionary) -> float:
 	_calar(id)
 	# Quem não está neste cenário só se ouve, como a voz do estúdio num directo.
 	var quem: Personagem = null if f.get("voz_off", false) else cenario.actores.get(id)
-	if quem:
-		if f.has("expressao"):
-			quem.mostrar(f.expressao)
-		if f.has("gesto"):
-			quem.gesto(f.gesto)
-		_olhares(quem, str(f.get("olha", "camara")))
+	_virar_se(quem, f)
 
 	var dito: Dictionary = f.vozes[lingua]
 	var texto := VozDoBoneco.sem_etiquetas(dito.fala)
@@ -439,6 +458,17 @@ func _dizer(f: Dictionary) -> float:
 		ocupados.append_array(c.get("actores", {}).keys())
 	_reaccoes.a_fala(cenario, quem, f, voz.duracao, ocupados)
 	return voz.duracao
+
+
+## Quem vai falar põe a sua cara e o seu gesto, e os outros olham para ele.
+func _virar_se(quem: Personagem, f: Dictionary) -> void:
+	if quem == null:
+		return
+	if f.has("expressao"):
+		quem.mostrar(f.expressao)
+	if f.has("gesto"):
+		quem.gesto(f.gesto)
+	_olhares(quem, str(f.get("olha", "camara")))
 
 
 func _acabar(id: String, leitor: AudioStreamPlayer, dura: float) -> void:
@@ -487,6 +517,7 @@ func _encenar(d: Dictionary, onde := "") -> void:
 				cenario.por_em(id, lado, actores[id].em[lado])
 	if d.has("plano"):
 		cenario.cortar(d.plano, float(d.get("leva", 0.0)))
+	_anotar(d)
 	for id: String in actores:
 		_dirigir(cenario.actores[id], actores[id])
 	if d.has("levantar"):
@@ -499,9 +530,9 @@ func _encenar(d: Dictionary, onde := "") -> void:
 	if d.has("efeitos"):
 		for nome: String in d.efeitos:
 			cenario.efeito(nome, float(d.efeitos[nome]))
-	if d.has("ambiente"):
+	if d.has("ambiente") and not parado:
 		_som.ambiente(d.ambiente)
-	if d.has("som"):
+	if d.has("som") and not parado:
 		for s: Variant in (d.som if d.som is Array else [d.som]):
 			if s is Dictionary:
 				_som.tocar(s.nome, float(s.get("volume", 0.0)))
@@ -515,6 +546,15 @@ func _encenar(d: Dictionary, onde := "") -> void:
 	if d.has("cartao"):
 		var o: Array = _na_lingua(d.cartao, ["", ""])
 		_ecra.cartao(o[0], o[1])
+
+
+## Para o editor saber onde e de que lado isto aconteceu, e de onde parte quem vai andar.
+func _anotar(d: Dictionary) -> void:
+	var sitios := {}
+	for id: String in cenario.actores:
+		if cenario.tem_marca(id, cenario.lado):
+			sitios[id] = cenario.onde_esta(id)
+	d["_visto"] = {"cenario": cenario, "lado": cenario.lado, "sitios": sitios}
 
 
 func _dirigir(p: Personagem, d: Dictionary) -> void:

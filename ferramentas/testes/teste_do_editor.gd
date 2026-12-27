@@ -18,6 +18,7 @@ func correr(pai: Node, pasta: String, tempos: Dictionary) -> Array[String]:
 		e._medir_uma()
 	_tempos(e, tempos)
 	_operacoes(e)
+	await _bonecos(e)
 	_guardar(e, pasta)
 	await pai.get_tree().process_frame
 	e.free()
@@ -120,6 +121,65 @@ func _operacoes(e: EditorDoGuiao) -> void:
 	while not e._antes.is_empty():
 		e.desfazer()
 	_igual("desfazer os arrastos", e.texto == original, true)
+
+
+## Mexer num boneco só pode mudar o sítio dele, e tem de o deixar onde se largou. Cada mudança volta
+## a montar a cena, por isso experimenta-se só o princípio e duas falas em que alguém ande.
+func _bonecos(e: EditorDoGuiao) -> void:
+	var original := e.texto
+	var onde: Array = [[0, 0]]
+	for p: int in e.guiao.partes.size():
+		var falas: Array = e.guiao.partes[p].falas
+		for i: int in falas.size():
+			if onde.size() < 3 and onde[-1][0] != p and falas[i].get("actores", {}).values().any(func(a: Dictionary) -> bool: return a.has("anda")):
+				onde.append([p, i])
+	for o: Array in onde:
+		e.escolher_e_ver(o[0], o[1])
+		var c := e._palco._cenario()
+		var vistos: Array = c.actores.keys().filter(func(x: String) -> bool: return c.actores[x].visible)
+		vistos.sort_custom(func(a: String, b: String) -> bool: return c.actores[a].a_andar and not c.actores[b].a_andar)
+		for id: String in vistos.slice(0, 2):
+			_boneco(e, id, "%s, %s" % [e._nome(o[0], o[1]), id])
+			# O que se apagou só sai da memória no quadro seguinte.
+			await e.get_tree().process_frame
+	_igual("desfazer os bonecos", e.texto == original, true)
+
+
+func _boneco(e: EditorDoGuiao, id: String, onde: String) -> void:
+	var palco := e._palco
+	var era := e.texto
+	var c := palco._cenario()
+	var alvo := palco.alvo(id)
+	if alvo.is_empty():
+		problemas.append(onde + ": não se consegue mudar de sítio")
+		return
+	var ida := c.do_ecra(c.para_o_ecra(alvo.sitio), alvo.sitio.z)
+	if ida.distance_to(Vector2(alvo.sitio.x, alvo.sitio.y)) > 1.0:
+		problemas.append("%s: do cenário para o ecrã e de volta dá %s em vez de %s" % [onde, ida, alvo.sitio])
+	palco.escolhido = id
+	var novo := Vector3(roundf(alvo.sitio.x) + 37.0, alvo.sitio.y, alvo.sitio.z)
+	palco.levar(alvo, novo)
+	_no_sitio(e, id, onde + ": arrastar", alvo.que, novo)
+	for para: int in [1, -1]:
+		var antes: float = palco.alvo(id).sitio.z
+		e._mudar_fundo(para)
+		var z: float = palco.alvo(id).sitio.z
+		if (z - antes) * para <= 0.0:
+			problemas.append("%s: %s não mudou a profundidade (%.2f, %.2f)" % [onde, "para a frente" if para > 0 else "para trás", antes, z])
+	for i in 3:
+		e.desfazer()
+	_igual(onde + ": desfazer", e.texto == era, true)
+	e.mostrar()
+
+
+func _no_sitio(e: EditorDoGuiao, id: String, onde: String, que: String, devia: Vector3) -> void:
+	if e._aviso.visible:
+		problemas.append("%s: %s" % [onde, e._aviso.text])
+		return
+	var alvo := e._palco.alvo(id)
+	_igual(onde + ": o mesmo campo", alvo.que, que)
+	if alvo.sitio.distance_to(devia) > 1.0:
+		problemas.append("%s: ficou em %s e devia ficar em %s" % [onde, alvo.sitio, devia])
 
 
 ## Guarda-se numa cópia. O áudio não vai atrás, por isso só com guiões que tragam tudo dentro.

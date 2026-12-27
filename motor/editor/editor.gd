@@ -35,6 +35,7 @@ var _a_ver_disco := 0.0
 
 @onready var _ecra: SubViewport = %Ecra
 @onready var _moldura: AspectRatioContainer = %Moldura
+@onready var _palco: Palco = %Palco
 @onready var _linha: LinhaDoTempo = %Linha
 @onready var _campos: VBoxContainer = %Campos
 @onready var _partes: OptionButton = %Partes
@@ -74,7 +75,7 @@ func _ready() -> void:
 
 func _ligar() -> void:
 	_pasta.item_selected.connect(func(i: int) -> void: _sem_perder(func() -> void: abrir(_pasta.get_item_text(i))))
-	_partes.item_selected.connect(func(i: int) -> void: escolher(i, 0))
+	_partes.item_selected.connect(func(i: int) -> void: escolher_e_ver(i, 0))
 	_lingua.item_selected.connect(func(i: int) -> void:
 		_despachar()
 		lingua = _lingua.get_item_text(i)
@@ -106,9 +107,14 @@ func _ligar() -> void:
 	%Sair.custom_action.connect(func(_a: String) -> void:
 		%Sair.hide()
 		_ao_responder.call())
-	_linha.escolheu.connect(func(f: int, c: int) -> void: escolher(parte, f, c))
+	_linha.escolheu.connect(func(f: int, c: int) -> void: escolher_e_ver(parte, f, c))
 	_linha.abriu.connect(func(_f: int) -> void: tocar())
 	_linha.mexeu.connect(_mexeu_na_linha)
+	_palco.pegou.connect(_pegou_no_palco)
+	_palco.escolheu.connect(_mostrar_estado)
+	_palco.mexeu.connect(_mexeu_no_palco)
+	%Frente.pressed.connect(_mudar_fundo.bind(1))
+	%Tras.pressed.connect(_mudar_fundo.bind(-1))
 
 
 # --- Abrir e guardar ----------------------------------------------------------
@@ -183,7 +189,8 @@ func _notification(que: int) -> void:
 # --- Mudar o guião --------------------------------------------------------------
 
 ## Todas as mudanças passam por aqui. Se o guião novo tiver erros, diz quais e não toca.
-func mudar(novo: String, refaz_campos := true) -> void:
+## Com "parado" vê-se logo como ficou, sem passar a fala.
+func mudar(novo: String, refaz_campos := true, parado := false) -> void:
 	if novo == texto:
 		return
 	_antes.append([texto, parte, fala, corte])
@@ -191,7 +198,10 @@ func mudar(novo: String, refaz_campos := true) -> void:
 	texto = novo
 	_ler()
 	_refazer(refaz_campos)
-	tocar(true)
+	if parado:
+		mostrar()
+	else:
+		tocar(true)
 
 
 func desfazer() -> void:
@@ -367,6 +377,36 @@ func _mexeu_na_linha(qual: int, k: int, que: String, valor: float) -> void:
 			mudar(t)
 
 
+# --- Bonecos na imagem ------------------------------------------------------------
+
+## O que se arrasta é o que se está a ver: a correr, pode já não ser a fala escolhida.
+func _pegou_no_palco() -> void:
+	_despachar()
+	if not is_instance_valid(_episodio) or not _episodio.em_cena.has("_onde"):
+		return
+	var onde: String = _episodio.em_cena._onde
+	if _a_tocar != "":
+		get_tree().paused = true
+	if onde != _nome(parte, fala):
+		var nomes: Array = guiao.partes.map(func(p: Dictionary) -> String: return p.nome)
+		escolher(nomes.find(onde.get_slice(":", 0)), int(onde.get_slice(":", 1)) - 1)
+	_palco.corte = corte
+	_mostrar_estado()
+
+
+## mudancas: [[caminho dentro da fala, valor]]
+func _mexeu_no_palco(mudancas: Array) -> void:
+	var t := texto
+	for m: Array in mudancas:
+		t = TextoJson.por(t, ["partes", parte, "falas", fala] + m[0], m[1])
+	mudar(t, true, true)
+
+
+func _mudar_fundo(para: int) -> void:
+	_pegou_no_palco()
+	_palco.mudar_fundo(para)
+
+
 # --- Ver ------------------------------------------------------------------------
 
 func tocar_ou_parar() -> void:
@@ -381,16 +421,41 @@ func tocar_ou_parar() -> void:
 
 ## Recomeça na fala escolhida. Com só_esta, fica parado no fim dela.
 func tocar(so_esta := false) -> void:
+	if not _preparar():
+		return
+	_episodio.ate = _episodio.fala if so_esta else ""
+	# Adiado, porque pode levar a recomeçar, e isso apaga o episódio que deu o sinal.
+	_episodio.comecou.connect(_comecou.bind(_vez), CONNECT_DEFERRED)
+	_episodio.acabou.connect(func() -> void:
+		_a_tocar = ""
+		_mostrar_estado())
+	_por_no_ecra()
+
+
+## Mostra o princípio da fala escolhida, ou o corte, sem a passar.
+func mostrar() -> void:
+	if not _preparar():
+		return
+	_episodio.ate = _episodio.fala
+	_episodio.parado = true
+	_episodio.parado_no_corte = corte
+	_por_no_ecra()
+
+
+## Um episódio novo que começa na fala escolhida. Falso se não houver nada para ver.
+func _preparar() -> bool:
 	get_tree().paused = false
 	if is_instance_valid(_episodio):
 		_episodio.free()
+	_palco.episodio = null
 	_a_tocar = ""
+	_vez += 1
 	if falas().is_empty():
-		return
+		return false
 	var v := Verificador.new()
 	if not v.aprovar(guiao, lingua, pasta):
 		_avisar("\n".join(v.erros()))
-		return
+		return false
 	_avisar("")
 	_episodio = EPISODIO.instantiate()
 	_episodio.pasta = pasta
@@ -399,14 +464,13 @@ func tocar(so_esta := false) -> void:
 	_episodio.com_generico = false
 	_episodio.ficar = true
 	_episodio.fala = _nome(parte, fala)
-	_episodio.ate = _episodio.fala if so_esta else ""
-	# Adiado, porque pode levar a recomeçar, e isso apaga o episódio que deu o sinal.
-	_vez += 1
-	_episodio.comecou.connect(_comecou.bind(_vez), CONNECT_DEFERRED)
-	_episodio.acabou.connect(func() -> void:
-		_a_tocar = ""
-		_mostrar_estado())
+	return true
+
+
+func _por_no_ecra() -> void:
 	_ecra.add_child(_episodio)
+	_palco.episodio = _episodio
+	_palco.corte = corte
 	_mostrar_estado()
 
 
@@ -458,8 +522,8 @@ func _unhandled_key_input(e: InputEvent) -> void:
 	else:
 		match tecla.keycode:
 			KEY_SPACE: tocar_ou_parar()
-			KEY_RIGHT: escolher(parte, mini(fala + 1, falas().size() - 1))
-			KEY_LEFT: escolher(parte, maxi(fala - 1, 0))
+			KEY_RIGHT: escolher_e_ver(parte, mini(fala + 1, falas().size() - 1))
+			KEY_LEFT: escolher_e_ver(parte, maxi(fala - 1, 0))
 			KEY_R: tocar(true)
 			KEY_DELETE: apagar()
 			KEY_ESCAPE when Menu.aberto:
@@ -480,6 +544,12 @@ func escolher(p: int, f: int, c := -1) -> void:
 	fala = clampi(f, 0, maxi(falas().size() - 1, 0))
 	corte = c
 	_refazer()
+
+
+## Escolhe e põe na imagem, para se poder mexer nos bonecos dali.
+func escolher_e_ver(p: int, f: int, c := -1) -> void:
+	escolher(p, f, c)
+	mostrar()
 
 
 func _refazer(com_campos := true) -> void:
@@ -798,6 +868,8 @@ func _avisar(t: String) -> void:
 
 func _mostrar_estado() -> void:
 	%Guardar.disabled = texto == _gravado
+	%Frente.disabled = _palco.escolhido == ""
+	%Tras.disabled = _palco.escolhido == ""
 	%Desfazer.disabled = _antes.is_empty()
 	%Refazer.disabled = _depois.is_empty()
 	%Tocar.text = "Parar" if _a_tocar != "" and not get_tree().paused else "Continuar" if get_tree().paused else "Ver daqui"

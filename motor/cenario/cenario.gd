@@ -413,8 +413,7 @@ func _assentar(id: String) -> void:
 
 ## Sítio actual no lado que está à vista: x e y em pontos, z em metros.
 func onde_esta(id: String, no_lado := lado) -> Vector3:
-	var m: Dictionary = _marcas[id][no_lado]
-	return _lugares.get(id, {}).get(no_lado, Vector3(m.em[0], m.em[1], float(m.get("z", 0))))
+	return _lugares.get(id, {}).get(no_lado, marca(id, no_lado))
 
 
 ## Leva um actor a pé até x (e y, z, se vierem). O ritmo é constante, como quem anda.
@@ -423,7 +422,7 @@ func andar(id: String, para: Array, segundos: float) -> void:
 		push_error("%s não pode andar: não está no lado \"%s\"" % [id, lado])
 		return
 	var de := onde_esta(id)
-	var ate := Vector3(para[0], para[1] if para.size() > 1 else de.y, para[2] if para.size() > 2 else de.z)
+	var ate := sitio(para, de)
 	_passeios[id] = {"lado": lado, "de": de, "ate": ate, "dura": maxf(segundos, 0.01), "tempo": 0.0}
 	actores[id].a_andar = true
 
@@ -446,10 +445,33 @@ func por_em(id: String, no_lado: String, em: Variant) -> void:
 		if _lugares.has(id):
 			_lugares[id].erase(no_lado)
 	else:
-		var m: Dictionary = _marcas[id][no_lado]
 		var lugares: Dictionary = _lugares.get_or_add(id, {})
-		lugares[no_lado] = Vector3(em[0], em[1] if em.size() > 1 else m.em[1], em[2] if em.size() > 2 else float(m.get("z", 0)))
+		lugares[no_lado] = sitio(em, marca(id, no_lado))
 	_assentar(id)
+
+
+## O sítio de um actor antes de alguém o mudar.
+func marca(id: String, no_lado: String) -> Vector3:
+	var m: Dictionary = _marcas[id][no_lado]
+	return Vector3(m.em[0], m.em[1], float(m.get("z", 0)))
+
+
+## [x], [x, y] ou [x, y, z]. O que faltar é como em "base".
+static func sitio(em: Array, base: Vector3) -> Vector3:
+	return Vector3(em[0], em[1] if em.size() > 1 else base.y, em[2] if em.size() > 2 else base.z)
+
+
+## Onde se vê no ecrã um sítio do cenário.
+func para_o_ecra(onde: Vector3) -> Vector2:
+	return camara.unproject_position(ponto([onde.x, onde.y], onde.z))
+
+
+## O contrário: que ponto do cenário, à profundidade z, está neste ponto do ecrã.
+func do_ecra(no_ecra: Vector2, z: float) -> Vector2:
+	var onde: Variant = Plane(Vector3.BACK, z).intersects_ray(to_local(camara.project_ray_origin(no_ecra)), camara.project_ray_normal(no_ecra))
+	if onde == null:
+		return _centro_em_pontos()
+	return (_centro + (Vector2(onde.x, onde.y) - _centro) / _compensar(z)) / Recorte.ESCALA
 
 
 ## Levanta ou senta. Sem nomes, são todos os figurantes, cada um com o seu atraso.
