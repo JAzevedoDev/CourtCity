@@ -5,7 +5,7 @@ extends RefCounted
 ## ecrã de gravar, que se ouve como vai ficar no vídeo.
 
 const FICHEIRO := "user://audicao.json"
-const NORMAL := {"musica": 50.0, "musica_ligada": true}
+const NORMAL := {"musica": 100.0, "musica_ligada": true}
 ## Canal dos fundos que são música: a lista "musicas" do serie.json. Passa pelo canal Fundos.
 const CANAL := "Musica"
 

@@ -4,8 +4,8 @@ extends RefCounted
 ## na pasta do episódio, e vale a ver e a gravar. Soma-se ao "volumes" do serie.json.
 
 const FICHEIRO := "volumes.json"
-## 100 é o volume com que o episódio foi feito.
-const NORMAL := {"total": 100.0, "vozes": 100.0, "fundos": 100.0, "sons": 100.0}
+## 100 é o volume com que o episódio foi feito. A música de fundo fica muito abaixo das vozes.
+const NORMAL := {"total": 100.0, "vozes": 100.0, "fundos": 20.0, "sons": 100.0}
 const CANAIS := ["Vozes", "Sons", "Fundos"]
 
 
@@ -14,7 +14,7 @@ static func ler(pasta: String) -> Dictionary:
 	var lidos := Recorte.ler_json(f) if FileAccess.file_exists(f) else {}
 	var niveis := NORMAL.duplicate()
 	for nome: String in NORMAL:
-		niveis[nome] = clampf(float(lidos.get(nome, 100.0)), 0.0, 200.0)
+		niveis[nome] = clampf(float(lidos.get(nome, NORMAL[nome])), 0.0, 200.0)
 	return niveis
 
 

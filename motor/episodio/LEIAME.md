@@ -35,7 +35,8 @@ tamanho, e um botão grava cada língua deitada e ao alto, com as legendas em `.
 miniatura. Fica tudo em `gravacoes/<episódio>/`, que não vai para o Git.
 
 - Os volumes (total, vozes, música e fundos, efeitos) acertam-se antes de gravar, a ouvir um excerto.
-  100 % é o volume com que o episódio foi feito. Ficam em `volumes.json`, na pasta do episódio, e valem
+  100 % é o volume com que o episódio foi feito. Sem se mexer, a música e os fundos ficam a 20 % e o
+  resto a 100 %, e «Repor» volta a isso. Ficam em `volumes.json`, na pasta do episódio, e valem
   também a ver.
 - Uma língua a que faltem falas aparece, mas não se pode escolher.
 - Ao alto, cada plano escrito diz quem entra, e o motor enquadra essas pessoas inteiras. Se não

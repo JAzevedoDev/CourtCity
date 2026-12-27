@@ -382,7 +382,8 @@ func _desenhar_volumes() -> Control:
 		s.value_changed.connect(_mexeu_no_volume)
 		_volumes[nome] = s
 	var normal := Button.new()
-	normal.text = "Repor a 100 %"
+	normal.text = "Repor"
+	normal.tooltip_text = "Volta ao normal: música a %d %%, e o resto a 100 %%" % Mistura.NORMAL.fundos
 	normal.pressed.connect(func() -> void:
 		_por_niveis(Mistura.NORMAL)
 		_mexeu_no_volume(0.0))
