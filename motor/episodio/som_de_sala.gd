@@ -5,6 +5,8 @@ extends Node
 
 const MUDO := -60.0
 const CANAL := "Sons"
+## Os fundos em contínuo e a música têm canal próprio, para se lhes acertar o volume à parte.
+const CANAL_FUNDOS := "Fundos"
 
 var _fundos := {}
 
@@ -35,7 +37,7 @@ func ambiente(niveis: Dictionary, segundos := 0.8) -> void:
 			p = AudioStreamPlayer.new()
 			p.stream = som
 			p.volume_db = MUDO
-			p.bus = CANAL
+			p.bus = CANAL_FUNDOS
 			add_child(p)
 			p.play()
 			_fundos[nome] = p

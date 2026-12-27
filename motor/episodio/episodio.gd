@@ -419,6 +419,7 @@ func _dizer(f: Dictionary) -> float:
 		_olhares(quem, str(f.get("olha", "camara")))
 
 	var dito: Dictionary = f.vozes[lingua]
+	var texto := VozDoBoneco.sem_etiquetas(dito.fala)
 	var caminho := pasta.path_join(str(dito.get("audio", "")))
 	var voz: VozDoBoneco
 	var leitor := AudioStreamPlayer.new()
@@ -426,14 +427,14 @@ func _dizer(f: Dictionary) -> float:
 	add_child(leitor)
 	if dito.has("audio") and ResourceLoader.exists(caminho):
 		leitor.stream = load(caminho)
-		voz = VozDoBoneco.de_audio(leitor.stream, dito.fala)
+		voz = VozDoBoneco.de_audio(leitor.stream, texto)
 		leitor.volume_db = voz.ganho_db + float(f.get("volume", GRITO if f.get("expressao", "") in ZANGADAS else 0.0))
 		leitor.play(voz.inicio)
 	else:
-		voz = VozDoBoneco.de_texto(dito.fala)
+		voz = VozDoBoneco.de_texto(texto)
 	if quem:
 		quem.falar_bocas(voz.bocas, quem.expressao in ZANGADAS, voz.aberturas)
-	_ecra.legenda(id, dito.fala, voz.duracao)
+	_ecra.legenda(id, texto, voz.duracao)
 	_vozes[id] = leitor
 	_quem_fala[id] = quem
 	_ultimo = id
@@ -596,16 +597,13 @@ func _esperar(s: float) -> void:
 		await get_tree().create_timer(s, false).timeout
 
 
-## As vozes sobem um pouco e um limitador evita que distorçam.
+## As vozes, os sons e os fundos têm cada um o seu canal, e um limitador evita que distorçam.
 func _preparar_som() -> void:
-	if AudioServer.get_bus_index("Vozes") >= 0:
-		return
-	var volumes: Dictionary = Serie.dado("volumes", {})
-	for canal: String in ["Vozes", SomDeSala.CANAL]:
-		AudioServer.add_bus()
-		var i := AudioServer.bus_count - 1
-		AudioServer.set_bus_name(i, canal)
-		AudioServer.set_bus_volume_db(i, float(volumes.get(canal.to_lower(), 0.0)))
-	var limite := AudioEffectHardLimiter.new()
-	limite.ceiling_db = -1.0
-	AudioServer.add_bus_effect(0, limite)
+	if AudioServer.get_bus_index("Vozes") < 0:
+		for canal: String in Mistura.CANAIS:
+			AudioServer.add_bus()
+			AudioServer.set_bus_name(AudioServer.bus_count - 1, canal)
+		var limite := AudioEffectHardLimiter.new()
+		limite.ceiling_db = -1.0
+		AudioServer.add_bus_effect(0, limite)
+	Mistura.usar(Mistura.ler(pasta))

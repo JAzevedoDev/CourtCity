@@ -96,7 +96,7 @@
 					"ambiente": {"muralha_guzheng": 0.2, "muralha_guzheng_erhu": 0},
 					"mover": [{"grupo": "PortaEsq", "de": [0, 0], "para": [-80, 0], "dura": 0.3}, {"grupo": "PortaDir", "de": [0, 0], "para": [80, 0], "dura": 0.3}],
 					"actores": {"meng": {"em": {"geral": [330, 0, -0.6]}, "expressao": "espantado", "gesto": "pose"}, "marido": {"em": {"geral": [130, 0, -0.3]}, "expressao": "espantado"}, "soldado": {"em": {"geral": [-90, 0, 0.1]}}, "oficial": {"em": {"geral": [-330]}}},
-					"vozes": {"en": {"fala": "By order of the Emperor! This man goes to the Wall!", "audio": "vozes/en/03_03_soldado.mp3"}, "pt-PT": {"fala": "Ordem do imperador! Este homem vai para a Muralha!", "audio": "vozes/pt-PT/03_03_soldado.mp3"}}
+					"vozes": {"en": {"fala": "[shouts] By order of the Emperor! This man goes to the Wall!", "audio": "vozes/en/03_03_soldado.mp3"}, "pt-PT": {"fala": "[shouts] Ordem do imperador! Este homem vai para a Muralha!", "audio": "vozes/pt-PT/03_03_soldado.mp3"}}
 				},
 				{
 					"personagem": "meng",
@@ -105,7 +105,7 @@
 					"gesto": "chamar",
 					"olha": "soldado",
 					"depois": 0.2,
-					"vozes": {"en": {"fala": "No! Please! We were married three days ago!", "audio": "vozes/en/03_04_meng.mp3"}, "pt-PT": {"fala": "Não! Por favor! Casámos há três dias!", "audio": "vozes/pt-PT/03_04_meng.mp3"}}
+					"vozes": {"en": {"fala": "[crying] No! Please! We were married three days ago!", "audio": "vozes/en/03_04_meng.mp3"}, "pt-PT": {"fala": "[crying] Não! Por favor! Casámos há três dias!", "audio": "vozes/pt-PT/03_04_meng.mp3"}}
 				},
 				{
 					"personagem": "marido",
@@ -241,7 +241,7 @@
 					"depois": 0.4,
 					"ambiente": {"muralha_guzheng": 0.12, "muralha_guzheng_erhu": 0},
 					"cortes": [{"em": 0.36, "plano": {"quem": ["meng"], "como": "perto", "limpo": true}, "actores": {"meng": {"expressao": "espantado"}}}],
-					"vozes": {"en": {"fala": "Child, you have come too late. The cold took him, and the hunger. He worked until he fell.", "audio": "vozes/en/05_04_velho.mp3"}, "pt-PT": {"fala": "Filha, chegaste tarde. Levou-o o frio, e a fome. Trabalhou até cair.", "audio": "vozes/pt-PT/05_04_velho.mp3"}}
+					"vozes": {"en": {"fala": "[sighs] Child, you have come too late. The cold took him, and the hunger. He worked until he fell.", "audio": "vozes/en/05_04_velho.mp3"}, "pt-PT": {"fala": "[sighs] Filha, chegaste tarde. Levou-o o frio, e a fome. Trabalhou até cair.", "audio": "vozes/pt-PT/05_04_velho.mp3"}}
 				},
 				{
 					"personagem": "meng",
@@ -335,7 +335,7 @@
 					"olha": "camara",
 					"depois": 0.7,
 					"ambiente": {"muralha_guzheng": 0.2, "muralha_guzheng_erhu": 0},
-					"vozes": {"en": {"fala": "I have found you, my love.", "audio": "vozes/en/06_04_meng.mp3"}, "pt-PT": {"fala": "Encontrei-te, meu amor.", "audio": "vozes/pt-PT/06_04_meng.mp3"}}
+					"vozes": {"en": {"fala": "[whispers] I have found you, my love.", "audio": "vozes/en/06_04_meng.mp3"}, "pt-PT": {"fala": "[whispers] Encontrei-te, meu amor.", "audio": "vozes/pt-PT/06_04_meng.mp3"}}
 				},
 				{
 					"personagem": "narrador",

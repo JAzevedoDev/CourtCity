@@ -1,7 +1,7 @@
 class_name Gravar
 extends Control
 ## Grava tudo o que é preciso para publicar, com um botão: cada língua, deitado e ao alto,
-## legendas e miniatura. Abre-se com F6. Sem janela, para deixar a gravar:
+## legendas e miniatura. Os volumes acertam-se aqui, a ouvir um excerto. Abre-se com F6. Sem janela, para deixar a gravar:
 ##   godot --path . motor/gravar/gravar.tscn -- ja [pasta=res://…] [altura=720]
 ##
 ## "so=short,miniatura" grava só o que começar por esses nomes.
@@ -13,6 +13,7 @@ const MEDIDAS := "res://override.cfg"
 const MARCA := "; posto por motor/gravar enquanto grava"
 const GUARDADO := "res://override.cfg.guardado"
 const ALTURAS := [720, 1080, 1440]
+const VOLUMES := {"total": "Total", "vozes": "Vozes", "fundos": "Música e fundos", "sons": "Efeitos"}
 
 var _pasta: OptionButton
 var _altura: OptionButton
@@ -21,6 +22,12 @@ var _deitado: CheckBox
 var _shorts: CheckBox
 var _miniatura: CheckBox
 var _queimar: CheckBox
+## Nome em VOLUMES -> controlo deslizante.
+var _volumes := {}
+var _de_onde: OptionButton
+var _ouvir: Button
+var _ecra: SubViewport
+var _excerto: Episodio
 var _botao: Button
 ## Volta ao menu. A gravar não se pode, que se perdia o vídeo.
 var _menu: Button
@@ -90,6 +97,12 @@ func _mudou() -> void:
 		c.button_pressed = faltam == 0
 		c.set_meta("lingua", l)
 		_linguas.add_child(c)
+	_calar()
+	_por_niveis(Mistura.ler(_pasta.get_item_text(_pasta.selected)))
+	_de_onde.clear()
+	for parte: Dictionary in guiao.get("partes", []):
+		_de_onde.add_item(str(parte.get("titulo", parte.nome)))
+		_de_onde.set_item_metadata(_de_onde.item_count - 1, parte.nome + ":1")
 	var n: int = guiao.get("shorts", []).size()
 	_shorts.text = "Ao alto, para Shorts (%s)" % ("%d bocados" % n if n > 0 else "o episódio inteiro")
 
@@ -101,6 +114,7 @@ func _gravar() -> void:
 		_fila.clear()
 		_acabar("Parado.")
 		return
+	_calar()
 	var pasta := _pasta.get_item_text(_pasta.selected)
 	var guiao := _guiao()
 	var altura := int(_altura.get_item_text(_altura.selected))
@@ -199,6 +213,54 @@ func _process(_delta: float) -> void:
 	_acabou_uma(ok)
 
 
+# --- Volumes ----------------------------------------------------------------
+
+func _niveis() -> Dictionary:
+	var n := {}
+	for nome: String in _volumes:
+		n[nome] = _volumes[nome].value
+	return n
+
+
+func _por_niveis(niveis: Dictionary) -> void:
+	for nome: String in _volumes:
+		_volumes[nome].set_value_no_signal(niveis[nome])
+		_volumes[nome].get_meta("diz").text = "%d %%" % niveis[nome]
+
+
+## Ouve-se logo a diferença, e fica guardado na pasta do episódio.
+func _mexeu_no_volume(_valor: float) -> void:
+	var niveis := _niveis()
+	_por_niveis(niveis)
+	Mistura.usar(niveis)
+	Mistura.guardar(_pasta.get_item_text(_pasta.selected), niveis)
+
+
+func _ouvir_ou_calar() -> void:
+	if is_instance_valid(_excerto):
+		_calar()
+		return
+	OS.low_processor_usage_mode = false
+	_excerto = load((get_script() as Script).resource_path.get_base_dir().get_base_dir().path_join("episodio/episodio.tscn")).instantiate()
+	_excerto.pasta = _pasta.get_item_text(_pasta.selected)
+	for c: CheckBox in _linguas.get_children():
+		if c.button_pressed:
+			_excerto.lingua = c.get_meta("lingua")
+			break
+	_excerto.fala = _de_onde.get_selected_metadata()
+	_excerto.com_generico = false
+	_excerto.acabou.connect(_calar, CONNECT_DEFERRED)
+	_ecra.add_child(_excerto)
+	_ouvir.text = "Parar o excerto"
+
+
+func _calar() -> void:
+	if is_instance_valid(_excerto):
+		_excerto.free()
+	_ouvir.text = "Ouvir um excerto"
+	OS.low_processor_usage_mode = true
+
+
 ## Quanto tempo levou a gravar e a comprimir, desde que se carregou no botão.
 func _demorou() -> String:
 	var s := (Time.get_ticks_msec() - _comecou) / 1000
@@ -275,6 +337,7 @@ func _desenhar() -> void:
 	_shorts = _caixa("Ao alto, para Shorts")
 	_miniatura = _caixa("Miniatura")
 	_queimar = _caixa("Legendas na imagem do vídeo deitado (o ficheiro .srt sai sempre)")
+	_queimar.button_pressed = false
 	_botao = Button.new()
 	_botao.text = "Gravar tudo"
 	_botao.custom_minimum_size.y = 56
@@ -282,8 +345,63 @@ func _desenhar() -> void:
 	_barra = ProgressBar.new()
 	_diz = Label.new()
 	_diz.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	for no: Control in [_pasta, _linguas, _altura, _deitado, _shorts, _miniatura, _queimar, _botao, _barra, _diz]:
+	for no: Control in [_pasta, _linha([_linguas, _altura]), _linha([_deitado, _shorts, _miniatura]), _queimar, _desenhar_volumes(), _botao, _barra, _diz]:
 		v.add_child(no)
+
+
+func _linha(nos: Array) -> HBoxContainer:
+	var h := HBoxContainer.new()
+	h.add_theme_constant_override("separation", 24)
+	for no: Control in nos:
+		h.add_child(no)
+	return h
+
+
+## Os volumes à esquerda e, à direita, o excerto que se está a ouvir.
+func _desenhar_volumes() -> Control:
+	var lado_a_lado := HBoxContainer.new()
+	lado_a_lado.add_theme_constant_override("separation", 24)
+	var grelha := GridContainer.new()
+	grelha.columns = 3
+	grelha.size_flags_horizontal = SIZE_EXPAND_FILL
+	grelha.add_theme_constant_override("h_separation", 12)
+	for nome: String in VOLUMES:
+		var l := Label.new()
+		l.text = VOLUMES[nome]
+		grelha.add_child(l)
+		var s := HSlider.new()
+		s.max_value = 200
+		s.step = 5
+		s.size_flags_horizontal = SIZE_EXPAND_FILL
+		s.size_flags_vertical = SIZE_SHRINK_CENTER
+		grelha.add_child(s)
+		var diz := Label.new()
+		diz.custom_minimum_size.x = 60
+		grelha.add_child(diz)
+		s.set_meta("diz", diz)
+		s.value_changed.connect(_mexeu_no_volume)
+		_volumes[nome] = s
+	var normal := Button.new()
+	normal.text = "Repor a 100 %"
+	normal.pressed.connect(func() -> void:
+		_por_niveis(Mistura.NORMAL)
+		_mexeu_no_volume(0.0))
+	_de_onde = OptionButton.new()
+	_de_onde.clip_text = true
+	_ouvir = Button.new()
+	_ouvir.pressed.connect(_ouvir_ou_calar)
+	for no: Control in [_ouvir, _de_onde, normal]:
+		no.size_flags_horizontal = SIZE_FILL
+		grelha.add_child(no)
+	lado_a_lado.add_child(grelha)
+	var moldura := SubViewportContainer.new()
+	moldura.stretch = true
+	moldura.custom_minimum_size = Vector2(320, 180)
+	moldura.mouse_filter = MOUSE_FILTER_IGNORE
+	_ecra = SubViewport.new()
+	moldura.add_child(_ecra)
+	lado_a_lado.add_child(moldura)
+	return lado_a_lado
 
 
 func _caixa(texto: String) -> CheckBox:

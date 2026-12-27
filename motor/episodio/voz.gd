@@ -18,6 +18,8 @@ const DEMORA := {"a": [2, 5, 14], "ei": [2, 4, 12], "o": [2, 5, 13], "u": [2, 4,
 ## Entre os sons de um passo, ganha o que mais se nota na boca.
 const NOTA_SE := {"mbp": 6.0, "fv": 3.0, "a": 1.5, "o": 1.5, "u": 1.3, "ei": 1.0, "l": 0.8, "st": 0.7, "fechada": 0.6}
 
+static var _etiqueta: RegEx
+
 var inicio := 0.0
 var duracao := 0.0
 ## Quantos decibéis faltam para a voz ficar ao nível de todas as outras.
@@ -27,7 +29,18 @@ var bocas := PackedStringArray()
 var aberturas := PackedFloat32Array()
 
 
+## Tira as indicações de tom entre parênteses rectos, como "[whispers]". São para o ElevenLabs
+## (modelos v3 e v4) e não se lêem nem se escrevem nas legendas.
+static func sem_etiquetas(texto: String) -> String:
+	if not "[" in texto:
+		return texto
+	if _etiqueta == null:
+		_etiqueta = RegEx.create_from_string("\\s*\\[[^\\]]*\\]\\s*")
+	return _etiqueta.sub(texto, " ", true).strip_edges()
+
+
 static func de_audio(som: AudioStream, texto: String) -> VozDoBoneco:
+	texto = sem_etiquetas(texto)
 	var v := VozDoBoneco.new()
 	var medida := _medir(som)
 	var niveis: PackedFloat32Array = medida[0]
@@ -68,6 +81,7 @@ static func de_audio(som: AudioStream, texto: String) -> VozDoBoneco:
 
 ## Sem áudio, para ensaiar um guião antes de haver vozes.
 static func de_texto(texto: String) -> VozDoBoneco:
+	texto = sem_etiquetas(texto)
 	var v := VozDoBoneco.new()
 	v.bocas = Personagem.bocas_do_texto(texto)
 	v.aberturas.resize(v.bocas.size())

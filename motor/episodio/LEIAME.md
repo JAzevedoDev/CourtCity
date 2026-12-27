@@ -34,6 +34,9 @@ Abre `motor/gravar/gravar.tscn` e carrega em F6. Escolhe-se o episódio, as lín
 tamanho, e um botão grava cada língua deitada e ao alto, com as legendas em `.srt` e a
 miniatura. Fica tudo em `gravacoes/<episódio>/`, que não vai para o Git.
 
+- Os volumes (total, vozes, música e fundos, efeitos) acertam-se antes de gravar, a ouvir um excerto.
+  100 % é o volume com que o episódio foi feito. Ficam em `volumes.json`, na pasta do episódio, e valem
+  também a ver.
 - Uma língua a que faltem falas aparece, mas não se pode escolher.
 - Ao alto, os planos são sempre escolhidos pelo motor, porque os escritos são para um ecrã
   deitado. As legendas vão na imagem e o genérico não passa. Sem `shorts` no guião, vai o episódio inteiro.
@@ -143,6 +146,10 @@ fala, junta os dois nas respostas curtas, abre de vez em quando para a sala toda
 comprida, corta para a cara de quem ouve. Uma fala que tenha `plano` fica com o dela, por isso só se
 corrige o que não estiver bem. `lado`, na parte ou na fala, diz de que lado da sala se vê.
 Para experimentar num episódio que já tem planos: `-- planos=auto`.
+
+**Tom das vozes.** Uma fala pode ter indicações entre parênteses rectos, como `[whispers]`, `[sighs]`,
+`[crying]` ou `[shouts]`. São para o ElevenLabs, nos modelos v3 e v4. As legendas, as bocas e as vozes de
+ensaio não as usam.
 
 ## Ensaiar
 
