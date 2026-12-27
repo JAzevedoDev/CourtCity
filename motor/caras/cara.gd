@@ -166,6 +166,8 @@ func _por_pupilas(r: Dictionary) -> void:
 			_brancos[i].position.x = _olho_x(i) * Recorte.ESCALA
 		_pupilas[i].position = _em(_olho_x(i) + o.x * curso.x, olho.em.y + o.y * curso.y, 3)
 		_pupilas[i].scale = Vector3.ONE * float(r.get("pupila", 1.0))
+		if _amendoados():
+			_cortar_pupila(i, o * curso, float(r.get("pupila", 1.0)))
 
 
 func _por_palpebras(r: Dictionary) -> void:
@@ -300,6 +302,23 @@ func _ler_olhos() -> void:
 		var o: Array = lista[i]
 		_olhos.append({"em": Vector2(o[0], o[1]), "medida": Vector2(o[2], o[3]) / RAIO,
 			"lado": 0.0 if lista.size() == 1 else (-1.0 if i % 2 == 0 else 1.0)})
+
+
+## Um olho amendoado pode ser mais baixo do que a pupila: corta-se o que saía para fora dele.
+func _cortar_pupila(i: int, desvio: Vector2, medida: float) -> void:
+	var olho := _olhos[i]
+	var no: MeshInstance3D = _pupilas[i]
+	no.position = _em(_olho_x(i), olho.em.y, 3)
+	no.scale = Vector3.ONE
+	var chave := "%.1f %.1f %.2f" % [desvio.x, desvio.y, medida]
+	if no.get_meta("corte", "") == chave:
+		return
+	no.set_meta("corte", chave)
+	var grande: float = 10.5 * float(_cfg.get("pupila", 1.0)) * maxf(1.0, olho.medida.x) * medida
+	var polis: Array[PackedVector2Array] = []
+	for p in Geometry2D.intersect_polygons(Recorte.elipse(desvio, Vector2(grande, grande), 24), _forma(olho.medida * RAIO, olho.lado, 32)):
+		polis.append(p)
+	no.mesh = Recorte.malha(polis, 1.6) if not polis.is_empty() else null
 
 
 func _amendoados() -> bool:
