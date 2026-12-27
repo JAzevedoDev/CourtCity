@@ -607,3 +607,4 @@ func _preparar_som() -> void:
 		limite.ceiling_db = -1.0
 		AudioServer.add_bus_effect(0, limite)
 	Mistura.usar(Mistura.ler(pasta))
+	Audicao.usar()

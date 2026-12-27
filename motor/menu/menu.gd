@@ -45,6 +45,7 @@ static func botao_de_voltar() -> Button:
 
 func _ready() -> void:
 	aberto = true
+	Audicao.usar()
 	_arrumar_janela()
 	Serie.usar(Serie.CONTEUDO)
 	_desenhar()
@@ -167,18 +168,22 @@ func _desenhar() -> void:
 	painel.add_child(_coluna)
 
 	_titulo.add_theme_font_override("font", Recorte.TIPO)
-	_titulo.add_theme_font_size_override("font_size", 42)
+	_titulo.add_theme_font_size_override("font_size", 36)
 	_titulo.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_coluna.add_child(_titulo)
 	_por_escolha("Episódio", _episodio)
 	_por_escolha("Começar em", _cena)
-	_coluna.add_child(_linguas)
 	_episodio.item_selected.connect(_escolher)
 	var legendas := CheckBox.new()
 	legendas.text = "Com legendas"
 	legendas.button_pressed = _legendas
 	legendas.toggled.connect(func(sim: bool) -> void: _legendas = sim)
-	_coluna.add_child(legendas)
+	legendas.size_flags_horizontal = SIZE_EXPAND_FILL
+	var linha := HBoxContainer.new()
+	linha.add_child(legendas)
+	linha.add_child(_linguas)
+	_coluna.add_child(linha)
+	_por_som()
 
 	var ver := _botao("Ver o episódio", _ver, Color("#e2453a"), 60)
 	ver.add_theme_font_size_override("font_size", 24)
@@ -188,6 +193,41 @@ func _desenhar() -> void:
 	for d: Dictionary in Serie.dado("menu", []):
 		_botao(d.nome, func() -> void: get_tree().change_scene_to_file("res://".path_join(d.cena)))
 	_botao("Sair", func() -> void: get_tree().quit(), CREME)
+
+
+## O volume a que se ouve aqui. Os do vídeo estão no ecrã de gravar.
+func _por_som() -> void:
+	var nivel := Audicao.ler()
+	var linha := HBoxContainer.new()
+	linha.add_theme_constant_override("separation", 10)
+	var ligado := CheckBox.new()
+	ligado.text = "Som"
+	ligado.tooltip_text = "Liga e desliga o som neste computador"
+	ligado.button_pressed = nivel.ligado
+	linha.add_child(ligado)
+	var barra := HSlider.new()
+	barra.step = 5
+	barra.value = nivel.volume
+	barra.editable = nivel.ligado
+	barra.size_flags_horizontal = SIZE_EXPAND_FILL
+	barra.size_flags_vertical = SIZE_SHRINK_CENTER
+	linha.add_child(barra)
+	var diz := Label.new()
+	diz.custom_minimum_size.x = 54
+	diz.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	diz.text = "%d %%" % nivel.volume
+	linha.add_child(diz)
+	var mudou := func() -> void:
+		barra.editable = ligado.button_pressed
+		diz.text = "%d %%" % barra.value
+		Audicao.guardar({"volume": barra.value, "ligado": ligado.button_pressed})
+	ligado.toggled.connect(func(_sim: bool) -> void: mudou.call())
+	barra.value_changed.connect(func(_valor: float) -> void: mudou.call())
+	_coluna.add_child(linha)
+	var nota := Label.new()
+	nota.text = "Só para ouvir aqui. Não muda o vídeo gravado."
+	nota.add_theme_font_size_override("font_size", 13)
+	_coluna.add_child(nota)
 
 
 func _avisar(texto: String) -> void:
@@ -235,6 +275,9 @@ func _tema() -> Theme:
 	t.set_color("arrow", "OptionButton", PRETO)
 	for estado: String in ["normal", "hover", "pressed"]:
 		t.set_stylebox(estado, "OptionButton", _caixa(Color.WHITE, 3, 9, 7))
+	t.set_stylebox("slider", "HSlider", _caixa(Color(PRETO, 0.35), 0, 4, 4))
+	for estado: String in ["grabber_area", "grabber_area_highlight"]:
+		t.set_stylebox(estado, "HSlider", _caixa(PRETO, 0, 4, 4))
 	var foco := _caixa(Color.TRANSPARENT, 3, 14, 0)
 	foco.border_color = Color("#3f7fd0")
 	foco.set_expand_margin_all(4)
