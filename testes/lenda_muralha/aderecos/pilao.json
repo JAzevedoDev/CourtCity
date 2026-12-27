@@ -1,0 +1,8 @@
+{
+	"cores": {},
+	"tras": [
+		{"linha": [[0, -4], [6, 196]], "largura": 15, "cor": "#a65a2e", "z": -28, "contorno": 11, "sombra": null},
+		{"ret": [2, -26, 66, 54], "canto": 10, "cor": "#a9a49a", "z": -24},
+		{"linha": [[-24, 190], [36, 188]], "largura": 14, "cor": "#a65a2e", "z": -27, "contorno": 11, "sombra": null}
+	]
+}

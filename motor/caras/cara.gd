@@ -82,11 +82,15 @@ func montar(cfg: Dictionary, pele: Color, paleta: Dictionary) -> void:
 		var branco: Node3D = null
 		if _com_branco():
 			var raio: Vector2 = o.medida * RAIO
-			branco = Recorte.folha([Recorte.elipse(Vector2.ZERO, raio, lados)], BRANCO)
+			branco = Recorte.folha([_forma(raio, o.lado, lados)], BRANCO)
 			branco.position = _em(o.em.x, o.em.y)
 			olhos.add_child(branco)
 			if traco.get("contorno", 0) > 0:
-				var aro := Recorte.folha([Recorte.elipse(Vector2.ZERO, raio + Vector2.ONE * float(_cfg.get("aro", 9)), lados)],
+				var grossura := float(_cfg.get("aro", 9))
+				var fora: Array[PackedVector2Array] = [Recorte.elipse(Vector2.ZERO, raio + Vector2.ONE * grossura, lados)]
+				if _amendoados():
+					fora = Recorte.engrossar([_forma(raio, o.lado, lados)], grossura)
+				var aro := Recorte.folha(fora,
 					Recorte.ler_cor(traco.get("cor_contorno", TINTA.to_html(false)), _paleta))
 				aro.position = _em(0, 0, -0.3)
 				branco.add_child(aro)
@@ -191,16 +195,16 @@ func _por_palpebras(r: Dictionary) -> void:
 		no.scale = Vector3(olho.medida.x, olho.medida.y, 1)
 		_palpebras.add_child(no)
 		if fechado:
-			Recorte.peca({"elipse": [0, 0, RAIO + 2, RAIO + 2], "cor": cor.to_html(false)}, no, {}, 0)
+			no.add_child(Recorte.folha([_forma(Vector2.ONE * (RAIO + 2), olho.lado, 16)], cor))
 			Recorte.peca({"linha": [[-27, -4], [-12, -14], [12, -14], [27, -4]],
 				"largura": 6, "cor": TINTA.to_html(false)}, no, {}, 3)
 			continue
 		# Inclinação positiva = zangado: a pálpebra desce para o nariz.
-		_palpebra(no, cima[par], deg_to_rad(inclina[par]) * olho.lado, true, cor)
-		_palpebra(no, baixo[par], 0.0, false, cor)
+		_palpebra(no, cima[par], deg_to_rad(inclina[par]) * olho.lado, true, cor, olho.lado)
+		_palpebra(no, baixo[par], 0.0, false, cor, olho.lado)
 
 
-func _palpebra(pai: Node3D, tapa: float, ang: float, de_cima: bool, cor: Color) -> void:
+func _palpebra(pai: Node3D, tapa: float, ang: float, de_cima: bool, cor: Color, lado: float) -> void:
 	if tapa <= 0.0:
 		return
 	var r := RAIO + 2.0
@@ -211,7 +215,8 @@ func _palpebra(pai: Node3D, tapa: float, ang: float, de_cima: bool, cor: Color) 
 	var corte := PackedVector2Array([meio - dir * 100, meio + dir * 100,
 		meio + dir * 100 + Vector2(0, 100 * s), meio - dir * 100 + Vector2(0, 100 * s)])
 	var polis: Array[PackedVector2Array] = []
-	for p in Geometry2D.intersect_polygons(Recorte.elipse(Vector2.ZERO, Vector2(r, r)), corte):
+	var olho := _forma(Vector2(r, r), lado, 16)
+	for p in Geometry2D.intersect_polygons(olho, corte):
 		polis.append(p)
 	if polis.is_empty():
 		return
@@ -220,7 +225,14 @@ func _palpebra(pai: Node3D, tapa: float, ang: float, de_cima: bool, cor: Color) 
 	pai.add_child(no)
 	if de_cima:
 		var meia := maxf(sqrt(maxf(r * r - altura * altura, 0.0)), 14.0) + 2.0
-		var traco := Recorte.folha(Recorte.linha(PackedVector2Array([meio - dir * meia, meio + dir * meia]), 5.0, false), TINTA)
+		var borda := PackedVector2Array([meio - dir * meia, meio + dir * meia])
+		if _amendoados():
+			# O amendoado não é redondo: o traço vai de um lado ao outro do próprio olho.
+			var dentro := Geometry2D.intersect_polyline_with_polygon(PackedVector2Array([meio - dir * 100, meio + dir * 100]), olho)
+			if dentro.is_empty():
+				return
+			borda = dentro[0]
+		var traco := Recorte.folha(Recorte.linha(borda, 5.0, false), TINTA)
 		traco.position = _em(0, 0, 1.5)
 		pai.add_child(traco)
 
@@ -288,6 +300,28 @@ func _ler_olhos() -> void:
 		var o: Array = lista[i]
 		_olhos.append({"em": Vector2(o[0], o[1]), "medida": Vector2(o[2], o[3]) / RAIO,
 			"lado": 0.0 if lista.size() == 1 else (-1.0 if i % 2 == 0 else 1.0)})
+
+
+func _amendoados() -> bool:
+	return _cfg.get("amendoados", false)
+
+
+## O feitio do olho: elipse ou, com "amendoados": true, em bico dos dois lados, com o canto de fora
+## um pouco mais alto. "lado" é -1 no olho esquerdo e 1 no direito.
+func _forma(raio: Vector2, lado: float, lados: int) -> PackedVector2Array:
+	if not _amendoados():
+		return Recorte.elipse(Vector2.ZERO, raio, lados)
+	var p := PackedVector2Array()
+	var s := -1.0 if lado < 0.0 else 1.0
+	var dentro := Vector2(-1.0, -0.34)
+	var fora := Vector2(1.0, 0.34)
+	for i in 12:
+		p.append(dentro.bezier_interpolate(Vector2(-0.62, 1.0), Vector2(0.42, 1.36), fora, i / 12.0))
+	for i in 12:
+		p.append(fora.bezier_interpolate(Vector2(0.6, -0.98), Vector2(-0.42, -1.3), dentro, i / 12.0))
+	for i in p.size():
+		p[i] *= raio * Vector2(s, 1.0)
+	return p
 
 
 ## Olhos raiados de sangue: veias que vêm da borda para o meio, cada uma com um ramo.

@@ -96,7 +96,7 @@ luz, em partes da largura da peça. Uma peça pode trocar ou tirar qualquer um d
 
 Na `cara`, `olhos` são quantos se quiser, `[[x, y, raio_x, raio_y], …]`; `"branco": false` faz deles
 dois pontos, `pupila` é a medida das pupilas, `boca_medida` a da boca, e `"nariz": false` tira-o.
-`"veias": true` raia-os de sangue. `aro` é a grossura do contorno deles.
+`"amendoados": true` faz os olhos em bico, com o canto de fora mais alto. `"veias": true` raia-os de sangue. `aro` é a grossura do contorno deles.
 Nos `bracos`, `mao` é `{"raio": 25, "cor": "pele"}` ou `{"pecas": […]}` (a mão direita; a outra sai ao espelho), e `"soltos": true` deixa só as mãos, no ar.
 Quem só tiver uma mão leva `"lados": ["dir"]`.
 

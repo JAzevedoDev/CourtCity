@@ -1,0 +1,58 @@
+{
+	"nome": "Velho da Muralha",
+	"papel": "é ele quem lhe diz a verdade",
+	"pele": "#cf976c",
+	"expressao": "triste",
+	"traco": {
+		"contorno": 17,
+		"cor_contorno": "#060507",
+		"sombra": [-0.3, 0.12],
+		"tremor": 0,
+		"lados": 56
+	},
+	"cores": {
+		"preto": "#060507",
+		"tinta": "#060507",
+		"corpo": "#8d8578"
+	},
+	"pernas": [
+		{"pontos": [[-62, 2], [-60, 16], [-46, 25], [-24, 20], [-4, 8], [-6, 0], [-58, 0]], "curva": true, "cor": "preto", "contorno": 0, "sombra": null, "vezes": [[0, 0], [68, 0]]}
+	],
+	"corpo": [
+		{"pontos": [[0, 128], [37, 124], [34, 76], [31, 62], [26, 52], [19, 44], [10, 39], [0, 37]], "espelho": true, "cor": "corpo"},
+		{"pontos": [[-33, 122], [-20, 122], [-2, 98], [-10, 90]], "curva": false, "cor": "#d8cfb8", "contorno": 0, "sombra": null},
+		{"pontos": [[33, 122], [18, 122], [-32, 74], [-30, 62]], "curva": false, "cor": "#d8cfb8", "contorno": 0, "sombra": null},
+		{"pontos": [[-32, 70], [33, 70], [29, 56], [-28, 56]], "curva": false, "cor": "#5d5247", "contorno": 0, "sombra": null}
+	],
+	"cabeca": {
+		"y": 226,
+		"tras": [{"elipse": [20, 132, 30, 28], "cor": "#d9d4ca"}],
+		"pecas": [{"elipse": [0, 0, 108, 106], "cor": "pele"}],
+		"frente_z": 12,
+		"frente": [{"pontos": [[-112, 30], [-98, 84], [-40, 122], [32, 122], [94, 82], [114, 24], [60, 52], [-10, 62], [-70, 52]], "curva": true, "cor": "#6f675c"}, {"pontos": [[-40, -52], [-16, -49], [10, -60], [16, -78], [-2, -69], [-22, -62]], "curva": true, "cor": "#ece8de", "contorno": 0, "sombra": null}, {"pontos": [[-44, -52], [-58, -51], [-70, -60], [-75, -74], [-64, -66], [-54, -62]], "curva": true, "cor": "#ece8de", "contorno": 0, "sombra": null}, {"pontos": [[-54, -98], [-20, -100], [-26, -127.0], [-38, -150], [-49, -127.0]], "curva": true, "cor": "#ece8de", "contorno": 10}]
+	},
+	"cara": {
+		"olhos": [[-71, -12, 24, 20], [13, -12, 36, 26]],
+		"amendoados": true,
+		"aro": 7,
+		"pupila": 1.2,
+		"nariz": false,
+		"boca_x": -36,
+		"boca_y": -84,
+		"boca_medida": [0.58, 0.66],
+		"sobrancelha": "#ece8de",
+		"sobrancelha_y": 40,
+		"grossura": 13
+	},
+	"bracos": {
+		"ombro": [92, 150],
+		"soltos": true,
+		"cor": "corpo",
+		"mao": {"pecas": [{"pontos": [[-34, 4], [-26, 28], [-6, 36], [8, 26], [22, 32], [34, 14], [30, -14], [10, -34], [-12, -34], [-30, -18]], "curva": true, "cor": "preto", "contorno": 0, "sombra": null}]},
+		"segura_dir": "cesto"
+	},
+	"pose": {
+		"dir": [78, -66],
+		"esq": [46, -84]
+	}
+}

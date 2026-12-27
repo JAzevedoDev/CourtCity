@@ -1,0 +1,9 @@
+{
+	"cores": {},
+	"tras": [
+		{"pontos": [[-46, 56], [-20, 92], [16, 98], [48, 58]], "curva": true, "cor": "#9a7350", "z": -28, "contorno": 13},
+		{"pontos": [[-60, 60], [-46, 4], [46, 4], [62, 60]], "cor": "#d6a552", "z": -24},
+		{"linha": [[-52, 40], [54, 40]], "largura": 6, "cor": "#8a5a22", "z": -18, "contorno": 0, "sombra": null},
+		{"linha": [[-48, 22], [50, 22]], "largura": 6, "cor": "#8a5a22", "z": -17, "contorno": 0, "sombra": null}
+	]
+}

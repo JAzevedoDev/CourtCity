@@ -1,0 +1,113 @@
+{
+	"titulo": {
+		"pt-PT": "A lenda de Meng Jiangnü"
+	},
+	"cenario": "fundo",
+	"cenarios": {
+		"fundo": {
+			"nome": "Fotos",
+			"cores": {
+				"parede": "#a9c3a0"
+			},
+			"chao": "#9f9a86",
+			"planos": {
+				"geral": {
+					"centro": [0, 240],
+					"altura": 580
+				},
+				"g1": {
+					"centro": [0, 240],
+					"altura": 580,
+					"sem": ["velho", "novo", "soldado", "oficial", "imperador", "meng_luto", "imperador_luto"]
+				},
+				"g2": {
+					"centro": [0, 240],
+					"altura": 700,
+					"sem": ["marido", "meng", "oficial", "imperador", "meng_luto", "imperador_luto"]
+				},
+				"g3": {
+					"centro": [0, 240],
+					"altura": 580,
+					"sem": ["marido", "meng", "velho", "novo", "soldado", "meng_luto", "imperador_luto"]
+				},
+				"g4": {
+					"centro": [0, 240],
+					"altura": 580,
+					"sem": ["marido", "meng", "velho", "novo", "soldado", "oficial", "imperador"]
+				}
+			},
+			"grupos": [
+				{
+					"nome": "Fundo",
+					"z": -3.5,
+					"pecas": [{"ret": [0, 700, 6000, 1900], "tremor": 0, "cor": "parede"}]
+				}
+			],
+			"actores": [
+				{
+					"id": "marido",
+					"marcas": {"geral": {"em": [-245, 0], "z": 0}}
+				},
+				{
+					"id": "meng",
+					"marcas": {"geral": {"em": [215, 0], "z": 0}}
+				},
+				{
+					"id": "velho",
+					"marcas": {"geral": {"em": [-390, 0], "z": 0}}
+				},
+				{
+					"id": "novo",
+					"marcas": {"geral": {"em": [-20, 0], "z": 0}}
+				},
+				{
+					"id": "soldado",
+					"marcas": {"geral": {"em": [340, 0], "z": 0}}
+				},
+				{
+					"id": "oficial",
+					"marcas": {"geral": {"em": [-245, 0], "z": 0}}
+				},
+				{
+					"id": "imperador",
+					"marcas": {"geral": {"em": [215, 0], "z": 0}}
+				},
+				{
+					"id": "meng_luto",
+					"marcas": {"geral": {"em": [-245, 0], "z": 0}}
+				},
+				{
+					"id": "imperador_luto",
+					"marcas": {"geral": {"em": [215, 0], "z": 0}}
+				}
+			]
+		}
+	},
+	"partes": [
+		{
+			"nome": "fotos",
+			"falas": [
+				{
+					"momento": "marido, meng",
+					"dura": 2.0,
+					"plano": "g1"
+				},
+				{
+					"momento": "velho, novo, soldado",
+					"dura": 2.0,
+					"plano": "g2"
+				},
+				{
+					"momento": "oficial, imperador",
+					"dura": 2.0,
+					"plano": "g3"
+				},
+				{
+					"momento": "meng_luto, imperador_luto",
+					"dura": 2.0,
+					"plano": "g4"
+				}
+			]
+		}
+	]
+}

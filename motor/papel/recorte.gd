@@ -94,7 +94,7 @@ static func peca(d: Dictionary, pai: Node3D, paleta: Dictionary, z: float) -> vo
 	# de costas. A sombra fica um nadinha à frente.
 	var camadas: Array = [[polis, cor, 0.0, espessura]]
 	if float(d.get("contorno", 0)) > 0.0:
-		camadas.append([_engrossar(polis, float(d.contorno)), ler_cor(d.get("cor_contorno", "#0f0c12"), paleta), 0.2, espessura - 0.4])
+		camadas.append([engrossar(polis, float(d.contorno)), ler_cor(d.get("cor_contorno", "#0f0c12"), paleta), 0.2, espessura - 0.4])
 	if d.get("sombra"):
 		camadas.append([_lado_escuro(polis, v2(d.sombra)), cor.darkened(0.3), 0.3, espessura])
 	for desvio: Array in d.get("vezes", [[0, 0]]):
@@ -285,7 +285,7 @@ static func _flor(f: Array) -> PackedVector2Array:
 	return p
 
 
-static func _engrossar(polis: Array[PackedVector2Array], quanto: float) -> Array[PackedVector2Array]:
+static func engrossar(polis: Array[PackedVector2Array], quanto: float) -> Array[PackedVector2Array]:
 	var saida: Array[PackedVector2Array] = []
 	for p in polis:
 		if _area(p) < 0.0:

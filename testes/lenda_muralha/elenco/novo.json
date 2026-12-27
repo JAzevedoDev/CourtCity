@@ -1,0 +1,55 @@
+{
+	"nome": "Trabalhador",
+	"papel": "bate a terra de sol a sol",
+	"pele": "#d39a6c",
+	"expressao": "farto",
+	"traco": {
+		"contorno": 17,
+		"cor_contorno": "#060507",
+		"sombra": [-0.3, 0.12],
+		"tremor": 0,
+		"lados": 56
+	},
+	"cores": {
+		"preto": "#060507",
+		"tinta": "#060507",
+		"corpo": "#b5654a"
+	},
+	"pernas": [
+		{"pontos": [[-62, 2], [-60, 16], [-46, 25], [-24, 20], [-4, 8], [-6, 0], [-58, 0]], "curva": true, "cor": "preto", "contorno": 0, "sombra": null, "vezes": [[0, 0], [68, 0]]}
+	],
+	"corpo": [
+		{"pontos": [[0, 128], [37, 124], [34, 76], [31, 62], [26, 52], [19, 44], [10, 39], [0, 37]], "espelho": true, "cor": "corpo"},
+		{"pontos": [[-33, 122], [-20, 122], [-2, 98], [-10, 90]], "curva": false, "cor": "#e9d9b8", "contorno": 0, "sombra": null},
+		{"pontos": [[33, 122], [18, 122], [-32, 74], [-30, 62]], "curva": false, "cor": "#e9d9b8", "contorno": 0, "sombra": null},
+		{"pontos": [[-32, 70], [33, 70], [29, 56], [-28, 56]], "curva": false, "cor": "#5d3a2c", "contorno": 0, "sombra": null}
+	],
+	"cabeca": {
+		"y": 226,
+		"tras": [{"elipse": [8, 136, 28, 30], "cor": "#2b2430"}],
+		"pecas": [{"elipse": [0, 0, 108, 106], "cor": "pele"}],
+		"frente_z": 12,
+		"frente": [{"pontos": [[-112, 4], [-98, 64], [-46, 112], [24, 118], [88, 82], [114, 14], [100, 20], [66, 54], [10, 72], [-50, 68], [-90, 36]], "curva": true, "cor": "#2b2430"}, {"linha": [[-106, 40], [-50, 70], [12, 76], [70, 58], [106, 24]], "largura": 20, "cor": "#e9d9b8", "contorno": 9, "sombra": null}]
+	},
+	"cara": {
+		"olhos": [[-71, -12, 24, 20], [13, -12, 36, 26]],
+		"amendoados": true,
+		"aro": 7,
+		"pupila": 1.2,
+		"nariz": false,
+		"boca_x": -36,
+		"boca_y": -74,
+		"boca_medida": [0.58, 0.66]
+	},
+	"bracos": {
+		"ombro": [92, 150],
+		"soltos": true,
+		"cor": "corpo",
+		"mao": {"pecas": [{"pontos": [[-34, 4], [-26, 28], [-6, 36], [8, 26], [22, 32], [34, 14], [30, -14], [10, -34], [-12, -34], [-30, -18]], "curva": true, "cor": "preto", "contorno": 0, "sombra": null}]},
+		"segura_dir": "pilao"
+	},
+	"pose": {
+		"dir": [78, -66],
+		"esq": [46, -84]
+	}
+}
