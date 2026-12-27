@@ -1,0 +1,39 @@
+{
+	"fotos:1": {
+		"tempo": 2.0,
+		"cenario": "Cenario",
+		"plano": "g1",
+		"actores": {
+			"marido": "- em -245, 0, 0.0",
+			"meng": "- em 215, 0, 0.0"
+		}
+	},
+	"fotos:2": {
+		"tempo": 4.0,
+		"cenario": "Cenario",
+		"plano": "g2",
+		"actores": {
+			"velho": "- em -390, 0, 0.0",
+			"novo": "- em -20, 0, 0.0",
+			"soldado": "- em 340, 0, 0.0"
+		}
+	},
+	"fotos:3": {
+		"tempo": 6.0,
+		"cenario": "Cenario",
+		"plano": "g3",
+		"actores": {
+			"oficial": "- em -245, 0, 0.0",
+			"imperador": "- em 215, 0, 0.0"
+		}
+	},
+	"fotos:4": {
+		"tempo": 8.0,
+		"cenario": "Cenario",
+		"plano": "g4",
+		"actores": {
+			"meng_luto": "- em -245, 0, 0.0",
+			"imperador_luto": "- em 215, 0, 0.0"
+		}
+	}
+}

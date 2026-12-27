@@ -15,6 +15,7 @@ anterior; `"z"` muda isso.
 | Metade espelhada | `"espelho": true`: desenha só o lado direito, de cima para baixo |
 | Elipse | `"elipse": [x, y, raio_x, raio_y]` |
 | Rectângulo | `"ret": [x, y, largura, altura]`, `"canto": 5` |
+| Muitos rectângulos numa peça só | `"rets": [[x, y, largura, altura], …]`, como os tijolos de um muro |
 | Linha | `"linha": [[x,y],[x,y]], "largura": 8` |
 | Aro, flor, gota | `"anel": [x,y,rx,ry,grossura]`, `"flor": [x,y,raio]`, `"gota": [x,y,raio]` |
 

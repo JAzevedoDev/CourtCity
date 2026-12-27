@@ -98,13 +98,13 @@ para quem lê) e `dura`, em segundos.
 | `cenario` | Muda de cenário. A fala seguinte volta sozinha ao da parte |
 | `transicao` | `sonho`, `rasgao`, `folha`, `mistura` ou `{"nome": "adereco", "adereco": "pinha"}`. Aceita `dura`, e `cor` na folha |
 | `filtro` | `memoria` ou `preto_e_branco`. A fala seguinte tira-o |
-| `efeitos` | O tempo que faz: `{"chuva": 0.8}`, de 0 a 1. Fica até mudar |
+| `efeitos` | O tempo que faz: `{"chuva": 0.8}` ou `{"neve": 0.6}`, de 0 a 1. Fica até mudar |
 | `actores` | O que fazem os outros (abaixo) |
 | `som` | Um nome, `{"nome": "risos", "volume": -4}` ou uma lista |
 | `ambiente` | Fundos em contínuo, de 0 a 1: `{"burburinho": 0.4}`. Ficam até mudarem |
 | `agitacao` | De 0 a 1: quanto cochicham os figurantes |
 | `levantar` | `true` ou `false`: todos os figurantes de pé, ou sentados |
-| `mover` | Desloca um grupo do cenário, ou uma lista deles: `{"grupo", "de", "para", "dura", "cai", "rodar"}` |
+| `mover` | Desloca um grupo do cenário, ou uma lista deles: `{"grupo", "de", "para", "dura", "cai", "rodar", "espera"}` |
 | `oraculo`, `cartao`, `marca` | Nome em rodapé, cartão de ecrã inteiro e etiqueta no canto, por língua |
 
 ### `actores`

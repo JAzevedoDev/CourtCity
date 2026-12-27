@@ -178,6 +178,10 @@ func _por_palpebras(r: Dictionary) -> void:
 	_limpar(_palpebras)
 	var cima := _par(r.get("palpebras", 0))
 	var baixo := _par(r.get("baixo", 0))
+	if _amendoados():
+		# Um olho destes já é baixo: com as pálpebras inteiras, um desconfiado ficava sem olho.
+		cima = cima.map(func(v: float) -> float: return v if v <= 0.2 or v >= 0.97 else 0.2 + (v - 0.2) * 0.5)
+		baixo = baixo.map(func(v: float) -> float: return minf(v, 0.12))
 	var inclina := _par(r.get("inclina", 0))
 	var cor := _pele.darkened(0.12)
 	for i in _olhos.size():

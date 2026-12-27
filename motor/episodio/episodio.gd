@@ -217,6 +217,8 @@ func _passar_guiao(guiao: Dictionary) -> void:
 	_ecra.tirar_cartao()
 	_ecra.tirar_oraculo()
 	_ecra.marca("")
+	# Os últimos fotogramas do vídeo já não têm cenário: ficam pretos, e não cinzentos.
+	RenderingServer.set_default_clear_color(Color.BLACK)
 	for c: Cenario in _cenarios.values():
 		c.free()
 	_cenarios.clear()
@@ -321,7 +323,7 @@ func _por_ja(d: Dictionary, onde := "") -> void:
 	for campo: String in ["transicao", "som", "oraculo", "cartao", "leva"]:
 		fica.erase(campo)
 	if fica.has("mover"):
-		fica.mover = (d.mover if d.mover is Array else [d.mover]).map(func(m: Dictionary) -> Dictionary: return m.merged({"dura": 0.01}, true))
+		fica.mover = (d.mover if d.mover is Array else [d.mover]).map(func(m: Dictionary) -> Dictionary: return m.merged({"dura": 0.01, "espera": 0}, true))
 	var actores: Dictionary = d.get("actores", {})
 	fica["actores"] = {}
 	for id: String in actores:

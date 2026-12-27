@@ -92,7 +92,7 @@ func _ver(d: Dictionary, cenario: String, pasta := "") -> void:
 	for s: String in sons:
 		_ver_som(s)
 	for nome: String in d.get("efeitos", {}):
-		if nome != "chuva":
+		if not nome in ["chuva", "neve"]:
 			_erro("efeito desconhecido \"%s\"" % nome)
 	if d.has("transicao"):
 		var nome := str(d.transicao.nome if d.transicao is Dictionary else d.transicao)

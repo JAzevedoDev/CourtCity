@@ -28,6 +28,8 @@ var _diz: Label
 var _barra: ProgressBar
 var _fila: Array[Dictionary] = []
 var _feitas := 0
+## Quando começou a gravação, em milissegundos.
+var _comecou := 0
 var _processo := -1
 var _saida := ""
 var _falhas := PackedStringArray()
@@ -111,6 +113,7 @@ func _gravar() -> void:
 	_fila.clear()
 	_falhas.clear()
 	_feitas = 0
+	_comecou = Time.get_ticks_msec()
 	for c: CheckBox in _linguas.get_children():
 		if not c.button_pressed:
 			continue
@@ -145,7 +148,7 @@ func _gravar() -> void:
 func _seguinte() -> void:
 	_barra.value = _feitas
 	if _fila.is_empty():
-		_acabar("Pronto: %d ficheiros em %s" % [_feitas - _falhas.size(), _saida] if _falhas.is_empty() else "Falhou: " + ", ".join(_falhas))
+		_acabar("Pronto em %s: %d ficheiros em %s" % [_demorou(), _feitas - _falhas.size(), _saida] if _falhas.is_empty() else "Falhou: " + ", ".join(_falhas))
 		return
 	var t: Dictionary = _fila[0]
 	_diz.text = "%d de %d: %s" % [_feitas + 1, _feitas + _fila.size(), t.nome]
@@ -194,6 +197,12 @@ func _process(_delta: float) -> void:
 	if ok and t.has("avi"):
 		DirAccess.remove_absolute(t.avi)
 	_acabou_uma(ok)
+
+
+## Quanto tempo levou a gravar e a comprimir, desde que se carregou no botão.
+func _demorou() -> String:
+	var s := (Time.get_ticks_msec() - _comecou) / 1000
+	return "%d min %02d s" % [s / 60, s % 60]
 
 
 func _acabou_uma(ok: bool) -> void:

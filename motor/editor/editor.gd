@@ -255,7 +255,7 @@ func juntar(com_voz: bool) -> void:
 	var f := {"momento": "Alguma coisa acontece.", "dura": 1.5}
 	if com_voz:
 		var quem: Array = no_cenario().actores
-		f = {"personagem": str(a_fala().get("personagem", quem[0] if not quem.is_empty() else "")), "expressao": "neutro",
+		f = {"personagem": str(a_fala().get("personagem", (quem + _elenco())[0])), "expressao": "neutro",
 			"vozes": {lingua: {"fala": "Texto da fala."}}}
 	_juntar_texto(TextoJson.escrever(f))
 

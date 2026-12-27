@@ -50,6 +50,7 @@ var _de_pe_espera := {}
 ## Quem se senta. O valor diz se é figurante (levanta-se com os outros e cochicha).
 var _senta := {}
 var _chuva: Chuva
+var _neve: Neve
 var _movimentos: Array[Dictionary] = []
 var _relogio := 0.0
 var _passo := 0
@@ -108,7 +109,12 @@ func montar() -> void:
 			paleta = paleta.merged(ad.get("cores", {}))
 			textos = textos.merged(_textos(ad))
 		Recorte.montar(pecas.map(func(p: Dictionary) -> Dictionary: return _traduzir(p, textos)), no, paleta)
+		if not g.get("sombra", true):
+			for f: GeometryInstance3D in no.find_children("*", "GeometryInstance3D", true, false):
+				f.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	_chao(Recorte.ler_cor(d.chao, paleta))
+	if d.has("luz"):
+		_iluminar(d.luz)
 	for a: Dictionary in d.get("actores", []):
 		var p := Personagem.new()
 		p.id = a.id
@@ -366,6 +372,7 @@ func levantar(sim: bool, ids: Array = []) -> void:
 
 
 ## Move um grupo de peças: {"grupo", "de": [x, y], "para": [x, y], "dura", "cai": true, "rodar": graus}.
+## "espera" são os segundos antes de começar, para várias peças não caírem todas ao mesmo tempo.
 ## As medidas são desvios em relação ao sítio onde o grupo foi desenhado.
 func mover(m: Dictionary) -> void:
 	var no: Node3D = get_node_or_null(NodePath(str(m.grupo)))
@@ -377,11 +384,33 @@ func mover(m: Dictionary) -> void:
 	_movimentos = _movimentos.filter(func(x: Dictionary) -> bool: return x.no != no)
 	_movimentos.append({"no": no, "de": Recorte.v2(m.get("de", [0, 0])), "ate": Recorte.v2(m.para),
 		"dura": maxf(float(m.get("dura", 1.0)), 0.01), "cai": m.get("cai", false), "rodar": deg_to_rad(float(m.get("rodar", 0))),
-		"tempo": 0.0})
+		"tempo": -float(m.get("espera", 0))})
 
 
-## Tempo que faz: por agora, só "chuva", de 0 a 1.
+## A hora do dia: {"cor", "forca", "ambiente", "ambiente_forca"}. O que faltar fica como na cena.
+func _iluminar(d: Dictionary) -> void:
+	var sol: DirectionalLight3D = get_node_or_null("Luz")
+	if sol:
+		sol.light_color = Color.html(str(d.get("cor", sol.light_color.to_html(false))))
+		sol.light_energy = float(d.get("forca", sol.light_energy))
+	var ar: WorldEnvironment = get_node_or_null("Ambiente")
+	if ar:
+		# Cópia, que todos os cenários partilham o mesmo ambiente.
+		ar.environment = ar.environment.duplicate()
+		ar.environment.ambient_light_color = Color.html(str(d.get("ambiente", ar.environment.ambient_light_color.to_html(false))))
+		ar.environment.ambient_light_energy = float(d.get("ambiente_forca", ar.environment.ambient_light_energy))
+
+
+## Tempo que faz: "chuva" e "neve", de 0 a 1.
 func efeito(nome: String, forca: float, segundos := 1.5) -> void:
+	if nome == "neve":
+		if _neve == null:
+			_neve = Neve.new()
+			add_child(_neve)
+			# Quando a cena começa já está a nevar.
+			segundos = 0.01
+		create_tween().tween_property(_neve, "forca", forca, segundos)
+		return
 	if nome != "chuva":
 		push_error("Efeito desconhecido: %s" % nome)
 		return
@@ -428,7 +457,7 @@ func _animar() -> void:
 		_assentar(id)
 	for m: Dictionary in _movimentos.duplicate():
 		m.tempo += PASSO_TEMPO
-		var t := minf(m.tempo / m.dura, 1.0)
+		var t := clampf(m.tempo / m.dura, 0.0, 1.0)
 		var em: Vector2 = m.de.lerp(m.ate, t * t if m.cai else t)
 		m.no.position = m.no.get_meta("casa") + Vector3(em.x, em.y, 0) * Recorte.ESCALA * _compensar(m.no.position.z)
 		m.no.rotation.z = m.rodar * t

@@ -64,9 +64,11 @@ Medidas em pontos: 100 são 1 metro, `x = 0` é o centro e `y = 0` é o chão.
 | … `sem` | Actores que não aparecem neste plano |
 | `grupos` | Peças: `nome`, `z` (metros, negativo é atrás), `lado` (ou `todos`), `pecas` ou `adereco` |
 | … `pivo` | O ponto à volta do qual o grupo roda |
+| … `sombra` | `false` para o grupo não fazer sombra, como um céu, uma nuvem ou um título |
 | `actores` | `{"id": "bola", "marcas": {"geral": {"em": [x, y], "z": 0, "escala": 1}}}`, uma marca por lado |
 | … `senta`, `figurante` | Quem se senta, e se se levanta e cochicha com os outros |
 | `cores`, `chao`, `textos` | Paleta, cor do chão e letreiros em cada língua |
+| `luz` | A hora do dia: `{"cor": "#ffd9a0", "forca": 1.1, "ambiente": "#c0c8ff", "ambiente_forca": 0.4}` |
 
 As formas das peças são as dos bonecos.
 

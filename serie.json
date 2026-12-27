@@ -1,7 +1,7 @@
 {
 	"nome": "CourtCity",
 	"lingua": "pt-PT",
-	"episodio": "series/S01/E02_30_centimetros",
+	"episodio": "series/Lendas/L01_meng_jiangnu",
 	"episodios": "series",
 	"menu": [{"nome": "Ver os personagens", "cena": "ferramentas/elenco/elenco.tscn"}],
 	"elenco": "elenco",

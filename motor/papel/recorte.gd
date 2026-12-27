@@ -169,6 +169,10 @@ static func poligonos(d: Dictionary) -> Array[PackedVector2Array]:
 		saida.append(elipse(Vector2(e[0], e[1]), Vector2(e[2], e[3]), int(d.get("lados", 16))))
 	elif d.has("ret"):
 		saida.append(_retangulo(d.ret, float(d.get("canto", 0))))
+	elif d.has("rets"):
+		# Muitos rectângulos da mesma cor numa peça só, como os tijolos de um muro.
+		for r: Array in d.rets:
+			saida.append(_retangulo(r, 0.0))
 	elif d.has("linha"):
 		saida.append_array(linha(_vetores(d.linha), float(d.get("largura", 8)), d.get("redonda", true)))
 	elif d.has("anel"):
