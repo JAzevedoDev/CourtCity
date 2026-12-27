@@ -45,7 +45,6 @@ static func botao_de_voltar() -> Button:
 
 func _ready() -> void:
 	aberto = true
-	Audicao.usar()
 	_arrumar_janela()
 	Serie.usar(Serie.CONTEUDO)
 	_desenhar()
@@ -195,32 +194,32 @@ func _desenhar() -> void:
 	_botao("Sair", func() -> void: get_tree().quit(), CREME)
 
 
-## O volume a que se ouve aqui. Os do vídeo estão no ecrã de gravar.
+## O volume da música a ver o episódio. Os do vídeo estão no ecrã de gravar.
 func _por_som() -> void:
 	var nivel := Audicao.ler()
 	var linha := HBoxContainer.new()
 	linha.add_theme_constant_override("separation", 10)
 	var ligado := CheckBox.new()
-	ligado.text = "Som"
-	ligado.tooltip_text = "Liga e desliga o som neste computador"
-	ligado.button_pressed = nivel.ligado
+	ligado.text = "Música"
+	ligado.tooltip_text = "Liga e desliga a música quando se vê o episódio neste computador"
+	ligado.button_pressed = nivel.musica_ligada
 	linha.add_child(ligado)
 	var barra := HSlider.new()
 	barra.step = 5
-	barra.value = nivel.volume
-	barra.editable = nivel.ligado
+	barra.value = nivel.musica
+	barra.editable = nivel.musica_ligada
 	barra.size_flags_horizontal = SIZE_EXPAND_FILL
 	barra.size_flags_vertical = SIZE_SHRINK_CENTER
 	linha.add_child(barra)
 	var diz := Label.new()
 	diz.custom_minimum_size.x = 54
 	diz.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
-	diz.text = "%d %%" % nivel.volume
+	diz.text = "%d %%" % nivel.musica
 	linha.add_child(diz)
 	var mudou := func() -> void:
 		barra.editable = ligado.button_pressed
 		diz.text = "%d %%" % barra.value
-		Audicao.guardar({"volume": barra.value, "ligado": ligado.button_pressed})
+		Audicao.guardar({"musica": barra.value, "musica_ligada": ligado.button_pressed})
 	ligado.toggled.connect(func(_sim: bool) -> void: mudou.call())
 	barra.value_changed.connect(func(_valor: float) -> void: mudou.call())
 	_coluna.add_child(linha)

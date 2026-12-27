@@ -600,8 +600,11 @@ func _preparar_som() -> void:
 		for canal: String in Mistura.CANAIS:
 			AudioServer.add_bus()
 			AudioServer.set_bus_name(AudioServer.bus_count - 1, canal)
+		AudioServer.add_bus()
+		AudioServer.set_bus_name(AudioServer.bus_count - 1, Audicao.CANAL)
+		AudioServer.set_bus_send(AudioServer.bus_count - 1, SomDeSala.CANAL_FUNDOS)
 		var limite := AudioEffectHardLimiter.new()
 		limite.ceiling_db = -1.0
 		AudioServer.add_bus_effect(0, limite)
 	Mistura.usar(Mistura.ler(pasta))
-	Audicao.usar()
+	Audicao.usar(get_tree().current_scene == self)

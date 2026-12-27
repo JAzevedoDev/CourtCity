@@ -37,7 +37,7 @@ func ambiente(niveis: Dictionary, segundos := 0.8) -> void:
 			p = AudioStreamPlayer.new()
 			p.stream = som
 			p.volume_db = MUDO
-			p.bus = CANAL_FUNDOS
+			p.bus = Audicao.CANAL if nome in Serie.dado("musicas", []) else CANAL_FUNDOS
 			add_child(p)
 			p.play()
 			_fundos[nome] = p
