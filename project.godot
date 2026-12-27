@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Court City"
-run/main_scene="res://motor/editor/editor.tscn"
+run/main_scene="res://motor/menu/menu.tscn"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
 

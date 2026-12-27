@@ -7,9 +7,9 @@ Godot 4.8, Forward+, GDScript.
 
 ## Ver a funcionar
 
-Abre `motor/menu/menu.tscn` e carrega em **F6**: é o menu inicial, com botões para ver o episódio
+Carrega em **F5**: abre o menu inicial (`motor/menu/menu.tscn`), com botões para ver o episódio
 do princípio ou a partir de uma cena, editá-lo, gravá-lo e ver os personagens. **Esc** volta sempre
-ao menu. Para abrir com F5, botão direito no ficheiro e *Set as Main Scene*.
+ao menu.
 
 O episódio que aparece escolhido é o `episodio` do `serie.json`.
 
