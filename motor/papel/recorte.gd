@@ -134,6 +134,43 @@ static func _texto(d: Dictionary, pai: Node3D, cor: Color, z: float) -> void:
 	pai.add_child(no)
 
 
+## Parte um texto em linhas para caber numa largura e, se nem assim couber, diminui a letra.
+## Começa em "maior" vezes a letra pedida. Devolve {"linhas", "tamanho"}.
+static func caber(texto: String, tipo: Font, tamanho: float, largura: float, linhas_max := 3, maior := 1.0) -> Dictionary:
+	var palavras := texto.split(" ", false)
+	var vezes := maior
+	# As medidas tiram-se sempre com a mesma letra, que os tamanhos pequenos arredondam mal.
+	var medir := func(t: String, v: float) -> float: return tipo.get_string_size(t, HORIZONTAL_ALIGNMENT_LEFT, -1, 64).x * tamanho * v / 64.0
+	# Só se aumenta a letra se isso não custar mais linhas.
+	linhas_max = mini(linhas_max, _em_linhas(palavras, medir.bind(1.0), largura).size()) if maior > 1.0 else linhas_max
+	while true:
+		var com := medir.bind(vezes)
+		var linhas := _em_linhas(palavras, com, largura)
+		var cabe: bool = linhas.size() <= linhas_max and Array(linhas).all(func(l: String) -> bool: return com.call(l) <= largura)
+		if cabe or vezes < 0.2:
+			# Mais estreito, com as mesmas linhas, para não ficar uma palavra sozinha no fim.
+			var estreita := largura
+			while linhas.size() > 1 and estreita > largura * 0.4:
+				estreita *= 0.95
+				var outras := _em_linhas(palavras, com, estreita)
+				if outras.size() > linhas.size() or Array(outras).any(func(l: String) -> bool: return com.call(l) > estreita):
+					break
+				linhas = outras
+			return {"linhas": linhas, "tamanho": tamanho * vezes}
+		vezes *= 0.95
+	return {}
+
+
+static func _em_linhas(palavras: PackedStringArray, medir: Callable, largura: float) -> PackedStringArray:
+	var linhas := PackedStringArray()
+	for p in palavras:
+		if not linhas.is_empty() and medir.call(linhas[-1] + " " + p) <= largura:
+			linhas[-1] += " " + p
+		else:
+			linhas.append(p)
+	return linhas
+
+
 ## Uma ponta solta, que abana à volta de um ponto: "mole": {"pivo": [x, y], "forca": 1}.
 ## As peças da mesma lista com o mesmo pivô ficam juntas.
 static func _solta(m: Dictionary, pai: Node3D) -> Node3D:

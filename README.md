@@ -8,7 +8,8 @@ Godot 4.8, Forward+, GDScript.
 ## Ver a funcionar
 
 Carrega em **F5**: abre o menu inicial (`motor/menu/menu.tscn`), com botões para ver o episódio
-do princípio ou a partir de uma cena, editá-lo, gravá-lo e ver os personagens. **Esc** volta sempre
+do princípio ou a partir de uma cena, editá-lo, gravá-lo e ver os personagens. A barra de som é só
+para ouvir neste computador e não muda o vídeo gravado. **Esc** volta sempre
 ao menu.
 
 A ver o episódio: **→** e **←** passam à fala seguinte ou à anterior, **espaço** pára e continua,

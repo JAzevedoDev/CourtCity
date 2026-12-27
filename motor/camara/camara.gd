@@ -7,7 +7,8 @@ extends Camera3D
 ## "limites" ([x mínimo, x máximo] do centro, para não mostrar o fim do cenário), "sem" (actores
 ## que não entram neste plano), "angulo" (graus, roda à volta do centro; no máximo 15, senão os
 ## bonecos ficam um risco), "desfoque" (true desfoca o que está para trás, se o serie.json tiver "desfoque": true em "camara") e "mao" (quanto treme,
-## como se alguém a segurasse: 1 é muito; sem isto, vale o "camara" do serie.json).
+## como se alguém a segurasse: 1 é muito; sem isto, vale o "camara" do serie.json) e "ao_alto"
+## ({"centro", "altura"} para um ecrã ao alto; sem isto, o cenário enquadra quem o plano mostra).
 
 const ANGULO := 35.0
 
@@ -18,6 +19,10 @@ var _altura := 900.0
 var _angulo := 0.0
 var _desfoque := false
 var _movimento: Tween
+## Num ecrã ao alto é o cenário que diz onde a câmara está, e a aproximação faz-se por cima disso.
+var _acompanha := false
+var _zoom := 1.0
+var _altura_dita := 900.0
 var _pancada := Vector2.ZERO
 var _mao := 0.0
 var _tempo := 0.0
@@ -54,6 +59,8 @@ func _escolher(nome: String) -> bool:
 	if _movimento:
 		_movimento.kill()
 	plano = nome
+	_acompanha = false
+	_zoom = 1.0
 	_desfoque = planos[nome].get("desfoque", false) and Serie.dado("camara", {}).get("desfoque", false)
 	_mao = float(planos[nome].get("mao", Serie.dado("camara", {}).get("mao", 0.0)))
 	return true
@@ -68,6 +75,9 @@ func aproximar(factor := 0.9, segundos := 4.0) -> void:
 	if _movimento:
 		_movimento.kill()
 	_movimento = create_tween().set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+	if _acompanha:
+		_movimento.tween_property(self, "_zoom", _zoom * factor, segundos)
+		return
 	_movimento.tween_method(func(a: float) -> void: _por(_centro, a), _altura, _altura * factor, segundos)
 
 
@@ -76,6 +86,20 @@ func seguir(x: float, sobe: float, ja: bool, delta: float) -> void:
 	var l: Array = planos[plano].get("limites", [-INF, INF])
 	var para := Vector2(clampf(x, l[0], l[1]), float(planos[plano].centro[1]) + sobe)
 	_por(para if ja else _centro.lerp(para, 1.0 - exp(-4.5 * delta)), _altura)
+
+
+## Vai para onde o cenário manda, a cada imagem. "ja" salta para lá, para os cortes.
+func acompanhar(centro: Vector2, altura: float, ja: bool, delta: float) -> void:
+	if ja or not _acompanha:
+		if _movimento and not _acompanha:
+			_movimento.kill()
+		_acompanha = true
+		_altura_dita = altura
+		_por(centro, altura * _zoom)
+		return
+	var t := 1.0 - exp(-3.0 * delta)
+	_altura_dita = lerpf(_altura_dita, altura, t)
+	_por(_centro.lerp(centro, t), _altura_dita * _zoom)
 
 
 ## Pancada: treme um instante, também a 12 imagens por segundo.

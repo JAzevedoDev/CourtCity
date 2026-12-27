@@ -38,8 +38,9 @@ miniatura. Fica tudo em `gravacoes/<episódio>/`, que não vai para o Git.
   100 % é o volume com que o episódio foi feito. Ficam em `volumes.json`, na pasta do episódio, e valem
   também a ver.
 - Uma língua a que faltem falas aparece, mas não se pode escolher.
-- Ao alto, os planos são sempre escolhidos pelo motor, porque os escritos são para um ecrã
-  deitado. As legendas vão na imagem e o genérico não passa. Sem `shorts` no guião, vai o episódio inteiro.
+- Ao alto, cada plano escrito diz quem entra, e o motor enquadra essas pessoas inteiras. Se não
+  couberem todas, fica o maior grupo, com quem fala. O fundo do ecrã fica livre para os botões
+  das aplicações. As legendas vão na imagem e o genérico não passa. Sem `shorts` no guião, vai o episódio inteiro.
 - Com o `ffmpeg` instalado, os vídeos saem em MP4. Sem ele, ficam em AVI, que é muito maior.
 - Enquanto grava, existe um `override.cfg` na raiz, com o tamanho do vídeo. Sai sozinho no fim.
 

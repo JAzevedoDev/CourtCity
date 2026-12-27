@@ -36,6 +36,6 @@ As falas seguintes vão sempre atrás, porque cada uma começa quando a anterior
 
 - O que não tiver campo próprio, como `actores`, `mover` ou `cartao`, muda-se na caixa do JSON da fala.
 - Mudar o texto de uma fala não muda o áudio dela, que tem de se gravar outra vez.
-- «Ao alto» mostra como a cena fica num Short, com os planos escolhidos pelo motor.
+- «Ao alto» mostra como a cena fica num Short, com as pessoas de cada plano enquadradas para um ecrã estreito.
 - Os `shorts` e a `miniatura` continuam a apontar para as mesmas falas quando se juntam, apagam ou trocam outras.
 - O editor não cria bonecos nem cenários, nem partes novas. Isso faz-se nos JSON.

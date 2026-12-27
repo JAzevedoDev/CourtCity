@@ -1317,7 +1317,7 @@
 					"nome": "Titulo",
 					"z": -2.2,
 					"sombra": false,
-					"pecas": [{"texto": "TITULO", "em": [0, 650], "tamanho": 150, "cor": "#fff3dc"}, {"texto": "SUB", "em": [0, 552], "tamanho": 40, "cor": "#fff3dc"}]
+					"pecas": [{"texto": "TITULO", "em": [0, 650], "tamanho": 150, "cabe": true, "cor": "#fff3dc"}, {"texto": "SUB", "em": [0, 552], "tamanho": 40, "cabe": true, "cor": "#fff3dc"}]
 				},
 				{
 					"nome": "Frente",
@@ -1718,7 +1718,7 @@
 				"geral": {"centro": [0, 400], "altura": 900},
 				"perto": {"centro": [0, 320], "altura": 660},
 				"alto": {"centro": [0, 430], "altura": 980},
-				"ossos": {"centro": [20, 170], "altura": 420},
+				"ossos": {"centro": [20, 170], "altura": 420, "ao_alto": {"centro": [90, 190], "altura": 640}},
 				"miniatura": {"centro": [-40, 140], "altura": 600}
 			},
 			"grupos": [
@@ -1940,7 +1940,7 @@
 				"geral": {"centro": [0, 400], "altura": 900},
 				"perto": {"centro": [0, 320], "altura": 660},
 				"alto": {"centro": [0, 430], "altura": 980},
-				"ossos": {"centro": [20, 170], "altura": 420},
+				"ossos": {"centro": [20, 170], "altura": 420, "ao_alto": {"centro": [90, 190], "altura": 640}},
 				"miniatura": {"centro": [-40, 140], "altura": 600}
 			},
 			"grupos": [
@@ -2292,7 +2292,7 @@
 					"nome": "Titulo",
 					"z": -0.9,
 					"sombra": false,
-					"pecas": [{"texto": "FIM", "em": [0, 560], "tamanho": 110, "cor": "#fff3dc"}, {"texto": "SUB", "em": [0, 470], "tamanho": 30, "cor": "#fff3dc"}]
+					"pecas": [{"texto": "FIM", "em": [0, 560], "tamanho": 110, "cabe": true, "cor": "#fff3dc"}, {"texto": "SUB", "em": [0, 470], "tamanho": 30, "cabe": true, "cor": "#fff3dc"}]
 				}
 			],
 			"actores": []

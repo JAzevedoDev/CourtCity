@@ -68,6 +68,7 @@ Medidas em pontos: 100 são 1 metro, `x = 0` é o centro e `y = 0` é o chão.
 | `planos` | Enquadramentos: `{"centro": [x, y], "altura": 560}`. Tem de haver um chamado `geral` |
 | … `lado` | Um cenário pode ter vários lados, como os dois sentidos de uma sala. O corte troca de lado |
 | … `seguir`, `limites` | A câmara vai atrás de um actor, sem passar dos limites `[x mínimo, x máximo]` |
+| … `ao_alto` | O enquadramento num ecrã ao alto, `{"centro", "altura"}`. Sem isto, o motor enquadra quem o plano mostra. Serve para planos de coisas, e não de pessoas |
 | … `sem` | Actores que não aparecem neste plano |
 | `grupos` | Peças: `nome`, `z` (metros, negativo é atrás), `lado` (ou `todos`), `pecas` ou `adereco` |
 | … `pivo` | O ponto à volta do qual o grupo roda |
@@ -78,6 +79,9 @@ Medidas em pontos: 100 são 1 metro, `x = 0` é o centro e `y = 0` é o chão.
 | `luz` | A hora do dia: `{"cor": "#ffd9a0", "forca": 1.1, "ambiente": "#c0c8ff", "ambiente_forca": 0.4}` |
 
 As formas das peças são as dos bonecos.
+
+Um título escreve-se com `"cabe": true`: `{"texto": "TITULO", "em": [0, 650], "tamanho": 150, "cabe": true}`.
+Parte-se em linhas ou diminui a letra para caber em qualquer ecrã, e o que estiver por baixo desce.
 
 Numa lista de peças também pode haver fumo, que sobe sempre a direito e fica para trás quando a
 peça anda: `{"efeito": "fumo", "em": [x, y], "tamanho": [150, 280]}`. `forca` e `cor` são opcionais.

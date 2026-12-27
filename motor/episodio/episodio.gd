@@ -194,11 +194,6 @@ func _fila(guiao: Dictionary) -> Array:
 
 
 func _passar_fila(fila: Array) -> void:
-	var ecra := get_viewport().get_visible_rect().size
-	# Ao alto não cabem os planos feitos para um ecrã deitado.
-	var ao_alto := ecra.y > ecra.x
-	if ao_alto:
-		planos_auto = true
 	var nomes := PackedStringArray(fila.map(func(f: Dictionary) -> String: return f._onde))
 	var primeira := maxi(nomes.find(fala), 0)
 	if fala != "" and not fala in nomes:
@@ -479,6 +474,8 @@ func _encenar(d: Dictionary, onde := "") -> void:
 		_ecra.show()
 	if d.has("cenario") or onde != "":
 		_abrir_cenario(d.get("cenario", onde))
+	if d.has("personagem"):
+		cenario.principal = d.personagem
 	# Uma fala nova sem "filtro" volta ao aspecto normal; um corte a meio mantém o que está.
 	if d.has("filtro") or onde != "":
 		_transicoes.filtrar(d.get("filtro", ""))

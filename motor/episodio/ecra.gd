@@ -8,12 +8,13 @@ extends CanvasLayer
 const ALTURA := 648.0
 ## Ao alto (telemóvel), é a largura que manda.
 const LARGURA_AO_ALTO := 620.0
-## E o fundo do ecrã fica livre, que é onde as aplicações põem os botões.
-const FUNDO_AO_ALTO := 250.0
+## O fundo do ecrã e a margem direita ficam livres, que é onde as aplicações põem os botões.
+const FUNDO_AO_ALTO := 290.0
 ## Uma legenda maior do que isto passa em vários bocados.
 const MAXIMO := 84
 const MAXIMO_AO_ALTO := 46
-const AUMENTO_AO_ALTO := 1.4
+const AUMENTO_AO_ALTO := 1.35
+const MARGEM_AO_ALTO := 76.0
 ## No ficheiro .srt, uma legenda que dure menos do que isto só se via piscar.
 const PISCA := 0.35
 
@@ -59,7 +60,8 @@ func _medir() -> void:
 		_legenda.label_settings = _legenda.label_settings.duplicate()
 		_legenda.set_meta("letra", _legenda.label_settings.font_size)
 	_legenda.label_settings.font_size = roundi(_legenda.get_meta("letra") * (AUMENTO_AO_ALTO if _ao_alto else 1.0))
-	_legenda.offset_left = 30.0 if _ao_alto else 70.0
+	_legenda.label_settings.outline_size = 14 if _ao_alto else 10
+	_legenda.offset_left = MARGEM_AO_ALTO if _ao_alto else 70.0
 	_legenda.offset_right = -_legenda.offset_left
 	$Area.scale = Vector2.ONE * s
 	$Area.size = tamanho / s
@@ -94,6 +96,9 @@ static func repartir(texto: String, maximo := MAXIMO) -> PackedStringArray:
 			valor += 45.0
 		elif texto[i - 1] in ",;:":
 			valor += 22.0
+		elif texto.left(i).get_slice(" ", texto.left(i).get_slice_count(" ") - 1).length() <= 3:
+			# Um "de" ou um "the" fica com a palavra que vem a seguir.
+			valor -= 9.0
 		if valor > pontos:
 			pontos = valor
 			melhor = i
@@ -148,7 +153,28 @@ func _escrever() -> void:
 	if texto.strip_edges() not in ["", "–"]:
 		_escritas.append([_relogio, -1.0, texto])
 	if legendas:
-		_legenda.text = texto
+		_legenda.text = _repartida(texto) if _ao_alto else texto
+
+
+## Ao alto há poucas palavras por linha: reparte-as por igual, e nunca fica uma sozinha.
+func _repartida(texto: String) -> String:
+	var letra := _legenda.label_settings
+	var tipo := letra.font if letra.font else _legenda.get_theme_default_font()
+	var saida := PackedStringArray()
+	for fala in texto.split("\n"):
+		saida.append_array(Recorte.caber(fala, tipo, letra.font_size, LARGURA_AO_ALTO - 2.0 * MARGEM_AO_ALTO, 4).linhas)
+	return "\n".join(saida)
+
+
+## Põe um texto numa etiqueta, em linhas e com a letra que for preciso para caber.
+static func _caber(l: Label, texto: String, largura: float, linhas_max: int) -> void:
+	if not l.has_meta("letra"):
+		l.label_settings = l.label_settings.duplicate()
+		l.set_meta("letra", l.label_settings.font_size)
+	var tipo := l.label_settings.font if l.label_settings.font else l.get_theme_default_font()
+	var c := Recorte.caber(texto, tipo, l.get_meta("letra"), largura, linhas_max)
+	l.label_settings.font_size = floori(c.tamanho)
+	l.text = "\n".join(c.linhas)
 
 
 ## Título grande para a miniatura do vídeo.
@@ -156,7 +182,6 @@ func cartaz(texto: String) -> void:
 	_legenda.hide()
 	_oraculo.hide()
 	var l := Label.new()
-	l.text = texto.to_upper()
 	l.label_settings = LabelSettings.new()
 	l.label_settings.font = Recorte.TIPO
 	l.label_settings.font_size = 74
@@ -167,13 +192,14 @@ func cartaz(texto: String) -> void:
 	l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	l.vertical_alignment = VERTICAL_ALIGNMENT_BOTTOM
 	$Area.add_child(l)
+	_caber(l, texto.to_upper(), $Area.size.x - 100.0, 2 if not _ao_alto else 4)
 	l.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT, Control.PRESET_MODE_MINSIZE, 28)
 
 
 ## Nome e descrição de quem aparece, à esquerda, por cima das legendas.
 func oraculo(nome: String, descricao: String, segundos := 3.5) -> void:
-	$Area/Oraculo/Nome.text = nome
-	$Area/Oraculo/Descricao.text = descricao
+	_caber($Area/Oraculo/Nome, nome, $Area.size.x - 110.0, 1)
+	_caber($Area/Oraculo/Descricao, descricao, $Area.size.x - 110.0, 1)
 	var largo := maxf(520.0, 74.0 + maxf(_largura($Area/Oraculo/Nome), _largura($Area/Oraculo/Descricao)))
 	$Area/Oraculo/Fundo.size.x = largo
 	_oraculo.size.x = largo
@@ -196,8 +222,8 @@ func tirar_oraculo() -> void:
 
 
 func cartao(titulo: String, texto: String) -> void:
-	$Area/Cartao/Titulo.text = titulo
-	$Area/Cartao/Texto.text = texto
+	_caber($Area/Cartao/Titulo, titulo, $Area.size.x - 130.0, 3)
+	_caber($Area/Cartao/Texto, texto, $Area.size.x - 170.0, 6)
 	_cartao.show()
 
 
@@ -219,4 +245,5 @@ static func _largura(l: Label) -> float:
 
 
 func creditos(linhas: Array) -> void:
+	$Area/Creditos.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	$Area/Creditos.text = "\n".join(PackedStringArray(linhas))

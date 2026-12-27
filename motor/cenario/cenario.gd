@@ -17,6 +17,21 @@ const PASSO_TEMPO := 1.0 / 12.0
 ## Quanto sobe quem se levanta, em pontos.
 const LEVANTAR := 42.0
 
+# Num ecrã ao alto cabe menos de um terço da largura. Os planos escritos servem para dizer quem
+# entra, e o enquadramento faz-se à volta dessas pessoas.
+## Quanto um plano de pessoas se abre, para caberem chapéus e mãos.
+const ABRE_PESSOAS := 1.22
+## O mais que se pode afastar a câmara, em pontos de alto a baixo.
+const ALTO_MAXIMO := 1350.0
+## Do meio da cabeça até onde chegam as mãos.
+const MEIA_PESSOA := 140.0
+## Um plano sem ninguém abre-se, para não se perderem os lados todos.
+const ABRE_VAZIO := 1.6
+## Quanto a cabeça fica acima do meio, e o chão que há por baixo dos pés, em partes da altura.
+## É aí que vão as legendas, acima dos botões das aplicações.
+const CABECA_ACIMA := 0.13
+const CHAO_POR_BAIXO := 0.36
+
 @export_file("*.json") var ficheiro := ""
 ## Em vez de um ficheiro, o nome de um cenário da série. É assim que o episódio os abre.
 var nome_na_serie := ""
@@ -37,6 +52,8 @@ var nome_na_serie := ""
 var actores := {}
 ## De 0 a 1: com que frequência os figurantes cochicham uns com os outros.
 var agitacao := 0.0
+## Quem está a falar. Num ecrã ao alto, se não couberem todos, fica quem fala.
+var principal := ""
 var camara: CamaraCena
 var objectos: Objectos
 var _marcas := {}
@@ -58,7 +75,8 @@ var _acaso := RandomNumberGenerator.new()
 var _lado_geral := ""
 var _dist := 0.0
 var _centro := Vector2.ZERO
-
+## Quem está enquadrado num ecrã ao alto.
+var _grupo: Array = []
 
 func _ready() -> void:
 	RenderingServer.directional_shadow_atlas_set_size(8192, true)
@@ -108,7 +126,8 @@ func montar() -> void:
 			pecas = ad.frente
 			paleta = paleta.merged(ad.get("cores", {}))
 			textos = textos.merged(_textos(ad))
-		Recorte.montar(pecas.map(func(p: Dictionary) -> Dictionary: return _traduzir(p, textos)), no, paleta)
+		pecas = pecas.map(func(p: Dictionary) -> Dictionary: return _traduzir(p, textos))
+		Recorte.montar(_caber_textos(pecas, geral), no, paleta)
 		if not g.get("sombra", true):
 			for f: GeometryInstance3D in no.find_children("*", "GeometryInstance3D", true, false):
 				f.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
@@ -153,14 +172,14 @@ func cortar(pedido: Variant, leva := 0.0) -> void:
 		lado = camara.planos[plano].get("lado", _lado_geral)
 	else:
 		_por_lado()
+	_grupo = []
 	_seguir(true)
 
 
 ## Faz um plano para as pessoas pedidas, onde quer que estejam, e devolve o nome dele.
 func enquadrar(d: Dictionary) -> String:
 	var no_lado := str(d.get("lado", lado if d.quem is String else lado_para(d.quem)))
-	if not d.get("medido", false):
-		d = _caber(d, no_lado)
+	d = _caber(d)
 	var largo := _plano_largo(no_lado)
 	if d.quem is String and d.quem == "todos":
 		return largo
@@ -168,60 +187,131 @@ func enquadrar(d: Dictionary) -> String:
 	ids = ids.filter(func(id: String) -> bool: return tem_marca(id, no_lado))
 	if ids.is_empty():
 		return largo
-	var ecra := get_viewport().get_visible_rect().size
-	var forma := ecra.x / maxf(ecra.y, 1.0)
 	var tamanho := Realizador.tamanho(str(d.get("como", "perto")))
-	var de := Vector2(INF, INF)
-	var ate := -de
-	var fundo := 0.0
-	for id: String in ids:
-		var em := onde_esta(id, no_lado)
-		var escala := float(_marcas[id][no_lado].get("escala", 1)) * _compensar(em.z)
-		var cabeca := Vector2(em.x, em.y + float(actores[id].dados.cabeca.y) * float(_marcas[id][no_lado].get("escala", 1)))
-		if _senta.has(id):
-			cabeca.y += LEVANTAR * float(_de_pe[id])
-		cabeca = _centro_em_pontos() + (cabeca - _centro_em_pontos()) * _compensar(em.z)
-		de = de.min(cabeca - Vector2(150, 0) * escala)
-		ate = ate.max(cabeca + Vector2(150, 0) * escala)
-		fundo += em.z / ids.size()
+	var nome := "%s, %s" % [" e ".join(PackedStringArray(ids)), d.get("como", "perto")]
+	if _ao_alto():
+		if d.get("seguir", false):
+			ids = [ids[0]]
+		camara.planos[nome] = {"lado": no_lado, "centro": camara.planos[largo].centro, "altura": tamanho[0], "quem": ids,
+			"sem": _sem_estes(largo, ids[0], no_lado, d.get("limpo", false)), "feito": true}
+		return nome
+	var forma := _forma()
+	var r := _a_volta_de(ids, no_lado, 150.0)
+	var de: Vector2 = r.de
+	var ate: Vector2 = r.ate
+	var fundo: float = r.fundo
 	# Uma coisa mais ao fundo precisa de a câmara se chegar.
 	var altura: float = maxf(tamanho[0], maxf((ate.x - de.x) / forma, (ate.y - de.y) + tamanho[0] * 0.8))
 	var centro := Vector2((de.x + ate.x) * 0.5, (de.y + ate.y) * 0.5 + tamanho[1] * altura / tamanho[0])
 	altura += fundo * 2.0 * tan(deg_to_rad(CamaraCena.ANGULO * 0.5)) / Recorte.ESCALA
 	# Nunca se mostra mais do que os planos escritos mostram: para lá disso não há cenário.
-	var l: Dictionary = camara.planos[largo]
 	var ha := _ha_cenario(no_lado)
 	altura = minf(altura, ha.size.y)
 	var folga := Vector2(maxf(ha.size.x - altura * forma, 0.0), ha.size.y - altura) * 0.5
 	var meio := ha.get_center()
 	centro = centro.clamp(meio - folga, meio + folga)
-	var sem: Array = l.get("sem", []).duplicate()
-	if d.get("limpo", false):
-		sem.append_array(_a_frente_de(ids[0], no_lado))
-	var nome := "%s, %s" % [" e ".join(PackedStringArray(ids)), d.get("como", "perto")]
+	var sem := _sem_estes(largo, ids[0], no_lado, d.get("limpo", false))
 	camara.planos[nome] = {"lado": no_lado, "centro": [centro.x, centro.y], "altura": altura, "desfoque": altura < 700.0, "sem": sem, "feito": true}
 	if d.get("seguir", false):
 		camara.planos[nome].merge({"seguir": ids[0], "limites": [meio.x - folga.x, meio.x + folga.x]})
 	return nome
 
 
-## Num ecrã ao alto, quem não cabe com os outros fica de fora: mostra-se só o primeiro.
-func _caber(d: Dictionary, no_lado: String) -> Dictionary:
+func _sem_estes(largo: String, id: String, no_lado: String, limpo: bool) -> Array:
+	var sem: Array = camara.planos[largo].get("sem", []).duplicate()
+	if limpo:
+		sem.append_array(_a_frente_de(id, no_lado))
+	return sem
+
+
+## O espaço que estas pessoas ocupam: {"de", "ate"} à volta das cabeças, {"pes"} e {"fundo"} (z médio).
+func _a_volta_de(ids: Array, no_lado: String, margem: float) -> Dictionary:
+	var de := Vector2(INF, INF)
+	var ate := -de
+	var fundo := 0.0
+	var pes := INF
+	var meio := _centro_em_pontos()
+	for id: String in ids:
+		var em := onde_esta(id, no_lado)
+		var tamanho := float(_marcas[id][no_lado].get("escala", 1))
+		var escala := tamanho * _compensar(em.z)
+		var cabeca := Vector2(em.x, em.y + float(actores[id].dados.cabeca.y) * tamanho)
+		if _senta.has(id):
+			cabeca.y += LEVANTAR * float(_de_pe[id])
+		cabeca = meio + (cabeca - meio) * _compensar(em.z)
+		de = de.min(cabeca - Vector2(margem, 0) * escala)
+		ate = ate.max(cabeca + Vector2(margem, 0) * escala)
+		pes = minf(pes, meio.y + (em.y - meio.y) * _compensar(em.z))
+		fundo += em.z / ids.size()
+	return {"de": de, "ate": ate, "pes": pes, "fundo": fundo}
+
+
+func _forma() -> float:
 	var ecra := get_viewport().get_visible_rect().size
-	if ecra.x >= ecra.y:
+	return ecra.x / maxf(ecra.y, 1.0)
+
+
+func _ao_alto() -> bool:
+	return not Engine.is_editor_hint() and _forma() < 1.0
+
+
+## O centro e a altura de um plano num ecrã ao alto. Um plano pode trazer os seus:
+## "ao_alto": {"centro": [x, y], "altura": pontos}.
+func _enquadrar_ao_alto(p: Dictionary) -> Array:
+	if p.has("ao_alto"):
+		return [Recorte.v2(p.ao_alto.centro), float(p.ao_alto.altura)]
+	var no_lado := str(p.get("lado", _lado_geral))
+	var ids := _quem_cabe(p, no_lado)
+	_grupo = ids
+	if ids.is_empty():
+		return [Recorte.v2(p.centro), altura_vazia(p)]
+	var r := _a_volta_de(ids, no_lado, MEIA_PESSOA)
+	var altura := minf(maxf((r.ate.x - r.de.x) / _forma(), float(p.altura) * (ABRE_PESSOAS if p.has("quem") else 0.85)), maxf(ALTO_MAXIMO, float(p.altura)))
+	var centro := Vector2((r.de.x + r.ate.x) * 0.5, maxf((r.de.y + r.ate.y) * 0.5 - CABECA_ACIMA * altura, r.pes + (0.5 - CHAO_POR_BAIXO) * altura))
+	var ha := _ha_cenario(no_lado)
+	var folga := maxf(ha.size.x - altura * _forma(), 0.0) * 0.5
+	centro.x = clampf(centro.x, ha.get_center().x - folga, ha.get_center().x + folga)
+	return [centro, altura + r.fundo * 2.0 * tan(deg_to_rad(CamaraCena.ANGULO * 0.5)) / Recorte.ESCALA]
+
+
+static func altura_vazia(p: Dictionary) -> float:
+	return minf(float(p.altura) * ABRE_VAZIO, maxf(ALTO_MAXIMO, float(p.altura)))
+
+
+## De quem o plano mostra deitado, os que cabem juntos ao alto: o maior grupo, com quem fala.
+func _quem_cabe(p: Dictionary, no_lado: String) -> Array:
+	var ids: Array = p.quem if p.has("quem") else [p.seguir] if p.has("seguir") else []
+	var meia := float(p.altura) * 8.0 / 9.0
+	if ids.is_empty():
+		ids = actores.keys().filter(func(id: String) -> bool:
+			return tem_marca(id, no_lado) and not id in p.get("sem", []) and absf(onde_esta(id, no_lado).x - float(p.centro[0])) < meia)
+	ids = ids.filter(func(id: String) -> bool: return tem_marca(id, no_lado))
+	ids.sort_custom(func(a: String, b: String) -> bool: return onde_esta(a, no_lado).x < onde_esta(b, no_lado).x)
+	var melhor: Array = []
+	var pontos := -INF
+	for i in ids.size():
+		for j in range(i, ids.size()):
+			var grupo := ids.slice(i, j + 1)
+			var r := _a_volta_de(grupo, no_lado, MEIA_PESSOA)
+			if j > i and (r.ate.x - r.de.x) / _forma() > ALTO_MAXIMO:
+				break
+			var valor := grupo.size() - absf((r.de.x + r.ate.x) * 0.5 - float(p.centro[0])) / 2000.0
+			if principal in grupo:
+				valor += 1.5
+			# Quem já lá estava pesa um pouco, para a câmara não andar de um lado para o outro.
+			for id: String in grupo:
+				valor += 0.2 if id in _grupo else 0.0
+			if valor > pontos:
+				pontos = valor
+				melhor = grupo
+	return melhor
+
+
+## Num ecrã ao alto, um plano de toda a gente passa a ser de quem fala.
+func _caber(d: Dictionary) -> Dictionary:
+	if not _ao_alto() or not d.has("principal") or not (d.quem is String and d.quem == "todos"):
 		return d
-	d = d.duplicate()
-	d["medido"] = true
-	if d.quem is String and d.quem == "todos":
-		if not d.has("principal"):
-			return d
-		d.quem = [d.principal]
-		d["como"] = "meio"
-	var ids: Array = d.quem if d.quem is Array else [d.quem]
-	var xs := ids.filter(func(id: String) -> bool: return tem_marca(id, no_lado)).map(func(id: String) -> float: return onde_esta(id, no_lado).x)
-	if xs.size() > 1 and (xs.max() - xs.min() + 300.0) * ecra.y / ecra.x > _ha_cenario(no_lado).size.y:
-		d.quem = [ids[0]]
-	return d
+	return d.merged({"quem": [d.principal], "como": "meio"}, true)
 
 
 ## Quem tapa a cara desta pessoa. Num plano só dela, sai da frente.
@@ -490,6 +580,10 @@ func _burburinho() -> void:
 
 ## Planos com "seguir": a câmara vai atrás do actor, com um pequeno atraso.
 func _seguir(ja: bool, delta := 0.0) -> void:
+	if _ao_alto() and camara.planos.has(camara.plano):
+		var q := _enquadrar_ao_alto(camara.planos[camara.plano])
+		camara.acompanhar(q[0], q[1], ja, delta)
+		return
 	var quem := str(camara.planos.get(camara.plano, {}).get("seguir", ""))
 	if quem == "" or not actores.has(quem) or not _marcas[quem].has(lado):
 		return
@@ -521,6 +615,35 @@ func _traduzir(p: Dictionary, textos: Dictionary) -> Dictionary:
 	var q := p.duplicate()
 	q.texto = textos.get(p.texto, p.texto)
 	return q
+
+
+## Um texto com "cabe": true cabe sempre no plano geral, em qualquer ecrã: parte-se em linhas e, se
+## for preciso, a letra diminui. Os que estiverem por baixo dele, no mesmo grupo, descem.
+func _caber_textos(pecas: Array, geral: Dictionary) -> Array:
+	var textos := pecas.filter(func(p: Dictionary) -> bool: return p.get("cabe", false))
+	if textos.is_empty():
+		return pecas
+	var largura := (altura_vazia(geral) if _ao_alto() else float(geral.altura)) * _forma() * 0.76
+	textos.sort_custom(func(a: Dictionary, b: Dictionary) -> bool: return a.em[1] > b.em[1])
+	var saida := pecas.filter(func(p: Dictionary) -> bool: return not p.get("cabe", false))
+	var desce := 0.0
+	for p: Dictionary in textos:
+		var antes := float(p.get("tamanho", 26))
+		var c := Recorte.caber(str(p.texto), Recorte.TIPO, antes, largura, 3 if _ao_alto() else 2, 1.5 if _ao_alto() else 1.0)
+		# A primeira linha fica encostada ao cimo da que lá estava.
+		var y: float = p.em[1] - desce + (antes - c.tamanho) * 0.5
+		for linha: String in c.linhas:
+			saida.append(p.merged({"texto": linha, "em": [p.em[0], y], "tamanho": c.tamanho}, true))
+			y -= c.tamanho * 1.15
+		desce += c.linhas.size() * c.tamanho * 1.15 - antes * 1.15 + (c.tamanho * 0.25 if c.linhas.size() > 1 else 0.0)
+	if desce > 0.0:
+		# O que cresceu para baixo reparte-se para cima, sem chegar ao cimo do ecrã.
+		var letra := float(textos[0].get("tamanho", 26))
+		var livre: float = geral.centro[1] + (altura_vazia(geral) if _ao_alto() else float(geral.altura)) * 0.36 - textos[0].em[1] - letra * 0.5
+		var sobe := clampf(livre, 0.0, desce * 0.7)
+		for i in range(pecas.size() - textos.size(), saida.size()):
+			saida[i].em = [saida[i].em[0], saida[i].em[1] + sobe]
+	return saida
 
 
 func _chao(cor: Color) -> void:
