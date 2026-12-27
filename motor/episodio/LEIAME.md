@@ -148,7 +148,10 @@ Para experimentar num episódio que já tem planos: `-- planos=auto`.
 
 Para mudar o guião com o rato, há o [editor](../editor/LEIAME.md).
 
-Com o episódio a correr (F6 em `motor/episodio/episodio.tscn`), guardar um JSON faz recomeçar na
+Enquanto se vê o episódio, mexer o rato mostra uma barra em baixo: recua, pára, avança, e carregando
+na linha vai-se para esse ponto. Salta-se de fala em fala. Nunca aparece num vídeo gravado.
+
+Com o episódio a correr (pelo menu, ou F6 em `motor/episodio/episodio.tscn`), guardar um JSON faz recomeçar na
 fala em que se ia, já com a mudança. Um erro fica escrito no ecrã até se corrigir.
 
 | Tecla | O que faz |

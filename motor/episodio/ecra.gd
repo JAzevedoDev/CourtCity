@@ -23,6 +23,8 @@ var _ao_alto := false
 var _escritas: Array = []
 var _relogio := 0.0
 var _entrada: Tween
+## Quanto as letras sobem para deixarem ver o que está no fundo do ecrã.
+var _folga := 0.0
 
 @onready var _legenda: Label = $Area/Legenda
 @onready var _oraculo: Control = $Area/Oraculo
@@ -37,6 +39,12 @@ func _ready() -> void:
 	_medir()
 
 
+## Sobe as legendas e o nome de quem aparece, nas medidas de um ecrã com ALTURA. Zero volta ao sítio.
+func subir(quanto: float) -> void:
+	_folga = quanto
+	_medir()
+
+
 func _medir() -> void:
 	var tamanho := get_viewport().get_visible_rect().size
 	_ao_alto = tamanho.y > tamanho.x
@@ -45,8 +53,8 @@ func _medir() -> void:
 		if not no.has_meta("casa"):
 			no.set_meta("casa", [no.offset_top, no.offset_bottom])
 		var casa: Array = no.get_meta("casa")
-		no.offset_top = casa[0] - (FUNDO_AO_ALTO if _ao_alto else 0.0)
-		no.offset_bottom = casa[1] - (FUNDO_AO_ALTO if _ao_alto else 0.0)
+		no.offset_top = casa[0] - (FUNDO_AO_ALTO if _ao_alto else 0.0) - _folga
+		no.offset_bottom = casa[1] - (FUNDO_AO_ALTO if _ao_alto else 0.0) - _folga
 	if not _legenda.has_meta("letra"):
 		_legenda.label_settings = _legenda.label_settings.duplicate()
 		_legenda.set_meta("letra", _legenda.label_settings.font_size)

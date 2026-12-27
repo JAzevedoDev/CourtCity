@@ -6,7 +6,7 @@ extends Camera3D
 ## Opcionais: "seguir" (nome de um actor: a câmara anda com ele, e sobe se ele subir),
 ## "limites" ([x mínimo, x máximo] do centro, para não mostrar o fim do cenário), "sem" (actores
 ## que não entram neste plano), "angulo" (graus, roda à volta do centro; no máximo 15, senão os
-## bonecos ficam um risco), "desfoque" (true desfoca o que está para trás) e "mao" (quanto treme,
+## bonecos ficam um risco), "desfoque" (true desfoca o que está para trás, se o serie.json tiver "desfoque": true em "camara") e "mao" (quanto treme,
 ## como se alguém a segurasse: 1 é muito; sem isto, vale o "camara" do serie.json).
 
 const ANGULO := 35.0
@@ -54,7 +54,7 @@ func _escolher(nome: String) -> bool:
 	if _movimento:
 		_movimento.kill()
 	plano = nome
-	_desfoque = planos[nome].get("desfoque", false)
+	_desfoque = planos[nome].get("desfoque", false) and Serie.dado("camara", {}).get("desfoque", false)
 	_mao = float(planos[nome].get("mao", Serie.dado("camara", {}).get("mao", 0.0)))
 	return true
 

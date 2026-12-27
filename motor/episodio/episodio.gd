@@ -132,6 +132,7 @@ func _ready() -> void:
 			_ensaio.erros(verificador.erros() if not guiao.is_empty() else PackedStringArray(["O JSON não se consegue ler: falta ou sobra uma vírgula, aspas ou chavetas."]))
 			if fala != "":
 				_ensaio.falas = [fala]
+				_ensaio.onde = 0
 		if OS.has_feature("movie"):
 			get_tree().quit(1)
 		return
@@ -139,9 +140,12 @@ func _ready() -> void:
 	if foto != "":
 		com_generico = false
 		_fotografar(guiao)
+	var fila := _fila(guiao)
+	if _ensaio:
+		_ensaio.preparar(fila)
 	if com_generico and fala == "":
 		await _generico("generico")
-	await _passar_guiao(guiao)
+	await _passar_fila(fila)
 	if com_generico and ate == "":
 		_ecra.creditos(_na_lingua(guiao.get("creditos", {}), []))
 		await _generico("fecho")
@@ -171,7 +175,8 @@ func _generico(qual: String) -> void:
 	cena.queue_free()
 
 
-func _passar_guiao(guiao: Dictionary) -> void:
+## As falas e os momentos das partes pedidas, por ordem, já com o que herdam da parte.
+func _fila(guiao: Dictionary) -> Array:
 	var fila: Array = []
 	for parte: Dictionary in guiao.partes:
 		if partes == "" or parte.nome in partes.split(","):
@@ -183,15 +188,18 @@ func _passar_guiao(guiao: Dictionary) -> void:
 				if parte.has("lado") and not f.has("lado"):
 					f["lado"] = parte.lado
 				f["_onde"] = "%s:%d" % [parte.nome, i + 1]
+				f["_titulo"] = str(parte.get("titulo", parte.nome))
 				fila.append(f)
+	return fila
+
+
+func _passar_fila(fila: Array) -> void:
 	var ecra := get_viewport().get_visible_rect().size
 	# Ao alto não cabem os planos feitos para um ecrã deitado.
 	var ao_alto := ecra.y > ecra.x
 	if ao_alto:
 		planos_auto = true
 	var nomes := PackedStringArray(fila.map(func(f: Dictionary) -> String: return f._onde))
-	if _ensaio:
-		_ensaio.falas = nomes
 	var primeira := maxi(nomes.find(fala), 0)
 	if fala != "" and not fala in nomes:
 		push_error("Não há a fala %s" % fala)
@@ -302,6 +310,7 @@ func _fotografar(guiao: Dictionary) -> void:
 func _ensaiar() -> void:
 	_ensaio = Ensaio.new()
 	add_child(_ensaio)
+	_ensaio.barra.connect(_ecra.subir)
 	_ensaio.vigiar([pasta, Serie.pasta("elenco"), Serie.pasta("aderecos"), Serie.pasta("cenarios")])
 	_ensaio.recomecar.connect(func(onde: String) -> void:
 		_recomecou = true

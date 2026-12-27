@@ -11,6 +11,9 @@ Carrega em **F5**: abre o menu inicial (`motor/menu/menu.tscn`), com botões par
 do princípio ou a partir de uma cena, editá-lo, gravá-lo e ver os personagens. **Esc** volta sempre
 ao menu.
 
+A ver o episódio: **→** e **←** passam à fala seguinte ou à anterior, **espaço** pára e continua,
+e mexer o rato mostra uma barra em baixo para ir para qualquer ponto.
+
 O episódio que aparece escolhido é o `episodio` do `serie.json`.
 
 Para ver só a sala do tribunal, abre `cenarios/tribunal/tribunal.tscn` e carrega em **F6**.
