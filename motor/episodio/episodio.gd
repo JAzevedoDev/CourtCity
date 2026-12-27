@@ -4,7 +4,7 @@ extends Node
 ##
 ## Gravar em vídeo:
 ##   godot --path . --write-movie saida.avi --fixed-fps 24 motor/episodio/episodio.tscn
-## Outra língua ou episódio: acrescentar  -- lingua=en pasta=res://series/...
+## Outra língua ou episódio: acrescentar  -- lingua=en pasta=res://assets/series/...
 ## Só uma parte: -- partes=entrevistas,juri
 ## A partir de uma fala, e até outra: -- fala=audiencia:12 ate=audiencia:20
 ## Ver motor/episodio/LEIAME.md para os campos do guião.

@@ -5,9 +5,11 @@ extends RefCounted
 ## de um serie.json. Os caminhos são relativos à pasta desse ficheiro. Ver motor/LEIAME.md.
 
 const FICHEIRO := "serie.json"
+## Tudo o que é da série está aqui dentro. Sem esta pasta, fica o motor sozinho, com o exemplo.
+const CONTEUDO := "res://assets"
 
 static var _dados: Dictionary
-static var _raiz := "res://"
+static var _raiz := CONTEUDO
 ## Bonecos, adereços e cenários escritos dentro do próprio guião. Passam à frente dos ficheiros.
 static var _embutidos := {}
 
@@ -16,12 +18,20 @@ static var _embutidos := {}
 static var escolhido := ""
 
 
-## O episódio a abrir: o do menu ou, à falta dele, o que estiver em "episodio" no serie.json.
+## O episódio a abrir: o do menu, o que estiver em "episodio" no serie.json ou, à falta deles, o exemplo.
 static func episodio() -> String:
-	return escolhido if escolhido != "" else caminho(str(dado("episodio", "")))
+	if escolhido != "":
+		return escolhido
+	var p := caminho(str(dado("episodio", "")))
+	return p if FileAccess.file_exists(p.path_join("guiao.json")) else exemplo()
 
 
-## Usa o serie.json mais próximo: procura na pasta dada e sobe até res://.
+## O episódio mínimo que vem com o motor.
+static func exemplo() -> String:
+	return (Serie as Script).resource_path.get_base_dir().path_join("exemplo")
+
+
+## Usa o serie.json mais próximo: procura na pasta dada e sobe até res://. Se não houver, o do conteúdo.
 static func usar(pasta: String) -> void:
 	var p := pasta.trim_suffix("/")
 	while p.length() > "res:/".length():
@@ -29,12 +39,12 @@ static func usar(pasta: String) -> void:
 			_ler(p)
 			return
 		p = p.get_base_dir().trim_suffix("/")
-	_ler("res://")
+	_ler(CONTEUDO)
 
 
 static func dado(chave: String, omissao: Variant = null) -> Variant:
 	if _dados.is_empty():
-		_ler("res://")
+		_ler(CONTEUDO)
 	return _dados.get(chave, omissao)
 
 
@@ -46,7 +56,7 @@ static func pasta(tipo: String) -> String:
 ## Caminho completo de um ficheiro indicado no serie.json.
 static func caminho(relativo: String) -> String:
 	if _dados.is_empty():
-		_ler("res://")
+		_ler(CONTEUDO)
 	return relativo if relativo.begins_with("res://") else _raiz.path_join(relativo)
 
 

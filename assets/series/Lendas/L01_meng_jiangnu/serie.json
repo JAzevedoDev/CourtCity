@@ -1,0 +1,30 @@
+{
+	"nome": "Lendas",
+	"lingua": "en",
+	"elenco": "res://assets/elenco",
+	"aderecos": "res://assets/aderecos",
+	"cenarios": "res://assets/cenarios",
+	"sons": "res://assets/sons",
+	"volumes": {
+		"sons": 0
+	},
+	"acabamento": "cinema",
+	"camara": {
+		"mao": 0.12
+	},
+	"reaccoes": false,
+	"enquadramentos": {
+		"rosto": [
+			330,
+			0
+		],
+		"perto": [
+			430,
+			-30
+		],
+		"meio": [
+			600,
+			-70
+		]
+	}
+}

@@ -14,9 +14,9 @@ ao menu.
 A ver o episódio: **→** e **←** passam à fala seguinte ou à anterior, **espaço** pára e continua,
 e mexer o rato mostra uma barra em baixo para ir para qualquer ponto.
 
-O episódio que aparece escolhido é o `episodio` do `serie.json`.
+O episódio que aparece escolhido é o `episodio` do `assets/serie.json`.
 
-Para ver só a sala do tribunal, abre `cenarios/tribunal/tribunal.tscn` e carrega em **F6**.
+Para ver só a sala do tribunal, abre `assets/cenarios/tribunal/tribunal.tscn` e carrega em **F6**.
 
 | Tecla | O que faz |
 |---|---|
@@ -41,7 +41,7 @@ pull request.
 pasta `elenco`.
 
 Para ver o episódio sem passar pelo menu, abre `motor/episodio/episodio.tscn` e carrega em F6. O genérico está em
-`cenarios/abertura/abertura.tscn`.
+`assets/cenarios/abertura/abertura.tscn`.
 
 **Editar.** `motor/editor/editor.tscn` (F6) mostra o episódio com uma linha do tempo, onde se
 mudam falas, caras, planos e tempos com o rato ([como](motor/editor/LEIAME.md)).
@@ -66,14 +66,25 @@ O `serie.json` diz-lhe onde está o conteúdo do CourtCity.
 | `motor/editor/` | Editor visual do guião, com linha do tempo |
 | `motor/gravar/` | Grava tudo o que é preciso para publicar, com um botão |
 | `motor/exemplo/` | Um episódio mínimo num só ficheiro |
-| `elenco/` | Um JSON por personagem ([como criar um novo](elenco/LEIAME.md)) |
-| `aderecos/` | Um JSON por objecto |
-| `cenarios/` | Um cenário por pasta |
-| `recursos/sons/` | Música, efeitos e ambientes, feitos por `ferramentas/sons/` |
-| `ferramentas/` | Cenas e scripts de apoio |
-| `series/S01/E01_…/` | Só conteúdo: guião, fonte, vozes, vídeo |
+| `ferramentas/` | Cenas e scripts de apoio ao motor: testes, vozes de ensaio, ver bonecos |
+| **`assets/`** | **Tudo o que é da série. O resto do projecto é só motor** |
+| `assets/serie.json` | Onde está cada coisa, e as definições da série |
+| `assets/series/` | Os episódios, uma pasta por cada: guião, fonte, vozes |
+| `assets/elenco/` | Um JSON por personagem ([como criar um novo](assets/elenco/LEIAME.md)) |
+| `assets/aderecos/` | Um JSON por objecto |
+| `assets/cenarios/` | Um cenário por pasta |
+| `assets/sons/` | Música, efeitos e ambientes, feitos por `assets/ferramentas/sons/` |
+| `assets/testes/` | Experiências de bonecos, e o que se espera de cada guião |
 
 **Regra:** um episódio só tem conteúdo, nunca código.
+
+## Usar o motor noutro projecto
+
+1. Copia a pasta do projecto toda, sem a `.git` nem a `.godot`.
+2. Apaga a pasta `assets/`. O que fica abre sem erros, e o menu mostra o exemplo do motor.
+3. Cria uma `assets/` nova com o teu conteúdo: ver [motor/LEIAME.md](motor/LEIAME.md).
+
+O nome e o ícone do projecto mudam-se em Project Settings > Application > Config.
 
 ## Git LFS
 
@@ -82,4 +93,4 @@ sons (`.ogg`) são pequenos e vão no Git normal.
 
 As vozes que lá estão são só guias, de um sintetizador livre (Piper, voz "tugão", CC0), para
 acertar o ritmo. As definitivas entram com os mesmos nomes: ver
-`series/S01/E01_guerra_das_pinhas/vozes/pt-PT/LEIAME.md`.
+`assets/series/S01/E01_guerra_das_pinhas/vozes/pt-PT/LEIAME.md`.

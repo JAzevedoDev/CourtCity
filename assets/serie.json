@@ -1,0 +1,16 @@
+{
+	"nome": "CourtCity",
+	"lingua": "pt-PT",
+	"episodio": "series/Lendas/L01_meng_jiangnu",
+	"episodios": "series",
+	"menu": [{"nome": "Ver os personagens", "cena": "ferramentas/elenco/elenco.tscn"}],
+	"elenco": "elenco",
+	"aderecos": "aderecos",
+	"cenarios": "cenarios",
+	"sons": "sons",
+	"volumes": {"sons": -7},
+	"acabamento": "cinema",
+	"camara": {"mao": 0.35},
+	"generico": {"cena": "cenarios/abertura/abertura.tscn"},
+	"fecho": {"cena": "cenarios/abertura/abertura.tscn", "comecar_em": 5.9}
+}

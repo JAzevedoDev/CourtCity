@@ -24,7 +24,8 @@ func _ready() -> void:
 		_mostrar(Serie.pasta("elenco"))
 		return
 	_por_botoes()
-	_mostrar(_quais.get_item_text(_quais.selected))
+	if _quais.item_count > 0:
+		_mostrar(_quais.get_item_text(_quais.selected))
 
 
 func _por_botoes() -> void:

@@ -46,10 +46,14 @@ static func botao_de_voltar() -> Button:
 func _ready() -> void:
 	aberto = true
 	_arrumar_janela()
-	Serie.usar("res://")
+	Serie.usar(Serie.CONTEUDO)
 	_desenhar()
 	var escolhida := Serie.episodio()
-	for p in Gravar.guioes(Serie.caminho(str(Serie.dado("episodios", "")))):
+	var lista := Gravar.guioes(Serie.caminho(str(Serie.dado("episodios", ""))))
+	if lista.is_empty():
+		lista.append(Serie.exemplo())
+		_avisar("Ainda não há episódios em %s. Este é o exemplo que vem com o motor. Em motor/LEIAME.md está como se junta conteúdo." % Serie.CONTEUDO)
+	for p in lista:
 		_episodio.add_item(_nome(p))
 		_episodio.set_item_metadata(_episodio.item_count - 1, p)
 		if p == escolhida:
@@ -184,6 +188,15 @@ func _desenhar() -> void:
 	for d: Dictionary in Serie.dado("menu", []):
 		_botao(d.nome, func() -> void: get_tree().change_scene_to_file("res://".path_join(d.cena)))
 	_botao("Sair", func() -> void: get_tree().quit(), CREME)
+
+
+func _avisar(texto: String) -> void:
+	var l := Label.new()
+	l.text = texto
+	l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	l.add_theme_font_size_override("font_size", 14)
+	_coluna.add_child(l)
+	_coluna.move_child(l, 1)
 
 
 func _por_escolha(nome: String, lista: OptionButton) -> void:

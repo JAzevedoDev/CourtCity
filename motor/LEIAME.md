@@ -5,9 +5,16 @@ nomes, cenários, sons e guiões estão todos fora desta pasta.
 
 ## Usar noutro projecto
 
-1. Copia a pasta `motor/` para a raiz de um projecto Godot 4.8 (Forward+).
-2. Cria um `guiao.json`. Podes começar por uma cópia de `motor/exemplo/guiao.json`.
-3. Abre `motor/episodio/episodio.tscn`, escolhe a pasta do guião no nó `Episodio` e carrega em F6.
+1. Copia o projecto todo e apaga a pasta `assets/`, que é a do conteúdo. O menu passa a mostrar o exemplo.
+2. Cria `assets/serie.json`, por exemplo:
+
+```json
+{"nome": "A minha série", "lingua": "pt-PT", "episodio": "series/E01", "episodios": "series"}
+```
+
+3. Cria `assets/series/E01/guiao.json`. Podes começar por uma cópia de `motor/exemplo/guiao.json`.
+4. F5. Os bonecos, objectos, cenários e sons que se repetem vão para `assets/elenco`, `assets/aderecos`,
+   `assets/cenarios` e `assets/sons`.
 
 O exemplo é um episódio completo num único ficheiro. Para o ver:
 
@@ -34,7 +41,7 @@ sítios, ganha o do guião. Só os áudios têm de ser sempre ficheiros à parte
 
 ## `serie.json`
 
-Diz onde está o conteúdo. O motor usa o mais próximo da pasta do guião, a subir até à raiz.
+Diz onde está o conteúdo. O motor usa o mais próximo da pasta do guião, a subir, ou o de `assets/`.
 Os caminhos são relativos à pasta do `serie.json`. É opcional.
 
 | Campo | O que é |
@@ -116,7 +123,7 @@ sequência: cada um tem `dura` e pode ter `mola` (estica ou encolhe o corpo), `s
 `pensar`, `bater_palmas`, `esfregar_maos`, `dizer_adeus`, `negar_com_dedo`, `dar_de_ombros`,
 `murro_no_ar`, `tapar_ouvidos`, `mao_no_peito`, `maos_na_anca`, `mao_na_anca`, `apontar`,
 `apontar_esq`, `encolher`, `bracos_no_ar`, `erguer_objecto`, `esconder`, `repouso`.
-Vêem-se todos a mexer com `-- pasta=res://ferramentas/gestos`, e os andares com `ferramentas/andar`.
+Vêem-se todos a mexer com `-- pasta=res://assets/testes/gestos`, e os andares com `assets/testes/andar`.
 
 ### De lado e de costas
 
@@ -125,7 +132,7 @@ frente do outro; de costas vê-se o que está atrás. Se uma peça de `cabeca.fr
 `"na_cara": true` fá-la andar com a cara (óculos, bigodes) e `false` deixa-a na cabeça (chapéus).
 `perfil_x`, em `cara`, é onde fica o nariz de lado (94 se faltar).
 
-Um adereço pode ter `"na_mao": 0.36`, o tamanho com que se segura. `ferramentas/objectos` mostra tudo.
+Um adereço pode ter `"na_mao": 0.36`, o tamanho com que se segura. `assets/testes/objectos` mostra tudo.
 
 ### O que fazem sozinhos
 

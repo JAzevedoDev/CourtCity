@@ -7,7 +7,9 @@ extends Node
 ##   … testes.tscn -- aceitar
 ## Só um guião:  -- so=E01
 
+## O que se espera de cada guião fica ao pé dele: o do conteúdo sai com a pasta do conteúdo.
 const ESPERADO := "res://ferramentas/testes/esperado"
+const ESPERADO_DO_CONTEUDO := Serie.CONTEUDO + "/testes/esperado"
 const EPISODIO := "res://motor/episodio/episodio.tscn"
 ## Quantas diferenças se escrevem de cada guião. As outras costumam vir atrás da primeira.
 const MOSTRAR := 8
@@ -48,7 +50,8 @@ func _process(_delta: float) -> void:
 ## Todos os bonecos se montam e sabem todos os gestos, expressões e acções.
 func _bonecos() -> void:
 	var gestos := Recorte.ler_json("res://motor/personagens/gestos.json").keys()
-	for f in DirAccess.get_files_at(Serie.pasta("elenco")):
+	var elenco := Serie.pasta("elenco")
+	for f in DirAccess.get_files_at(elenco) if DirAccess.dir_exists_absolute(elenco) else PackedStringArray():
 		if not f.ends_with(".json"):
 			continue
 		var p := Personagem.new()
@@ -65,13 +68,15 @@ func _bonecos() -> void:
 
 
 func _testar(pasta: String, aceitar: bool) -> void:
-	var nome := pasta.trim_prefix("res://").replace("/", "-")
+	var do_conteudo := pasta.begins_with(Serie.CONTEUDO + "/")
+	var nome := pasta.trim_prefix(Serie.CONTEUDO + "/" if do_conteudo else "res://").replace("/", "-")
+	var esperado := ESPERADO_DO_CONTEUDO if do_conteudo else ESPERADO
 	var visto := await _correr(pasta)
 	_dizer(nome + ": sem erros", _ouvinte.erros)
 
-	var ficheiro := ESPERADO.path_join(nome + ".json")
+	var ficheiro := esperado.path_join(nome + ".json")
 	if aceitar or not FileAccess.file_exists(ficheiro):
-		DirAccess.make_dir_recursive_absolute(ESPERADO)
+		DirAccess.make_dir_recursive_absolute(esperado)
 		FileAccess.open(ficheiro, FileAccess.WRITE).store_string(JSON.stringify(visto, "\t", false) + "\n")
 		print("  guardado     ", nome)
 	else:

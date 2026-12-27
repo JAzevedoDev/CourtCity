@@ -417,6 +417,8 @@ static func _escrever(caminho: String, texto: String) -> void:
 
 static func guioes(pasta: String) -> PackedStringArray:
 	var saida := PackedStringArray()
+	if not DirAccess.dir_exists_absolute(pasta):
+		return saida
 	if FileAccess.file_exists(pasta.path_join("guiao.json")):
 		saida.append(pasta)
 	for d in DirAccess.get_directories_at(pasta):

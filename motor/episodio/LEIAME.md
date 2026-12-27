@@ -12,7 +12,7 @@ No fim do comando, depois de `--`, pode vir:
 | Opção | O que faz |
 |---|---|
 | `lingua=en` | Muda falas, áudios, legendas e letreiros |
-| `pasta=res://series/…` | Outro episódio |
+| `pasta=res://assets/series/…` | Outro episódio |
 | `partes=juri,rua` | Só estas partes, para ensaiar depressa |
 | `acabamento=noir` | Outro estilo de imagem. `acabamento=` tira-o |
 | `sem_generico` | Salta o genérico e o fecho |
