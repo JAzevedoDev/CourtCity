@@ -45,7 +45,7 @@
 			"imperador": "zangado em 2000, 0, 0.0",
 			"oficial": "- em 2100, 0, -0.5",
 			"soldado": "zangado em -650, 0, 0.2",
-			"novo": "farto em -250, 0, -0.6",
+			"novo": "farto em -190, 0, 0.1",
 			"velho": "farto em -440, 0, 0.0",
 			"marido": "- em 1300, 0, 0.0"
 		}
@@ -110,7 +110,7 @@
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {
-			"meng": "triste, na mão dir nada em 300, 0, -0.6",
+			"meng": "triste, na mão dir nada em 370, 0, -0.6",
 			"marido": "triste em -760, 0, 0.0",
 			"soldado": "zangado em -520, 0, 0.3",
 			"oficial": "neutro a andar"

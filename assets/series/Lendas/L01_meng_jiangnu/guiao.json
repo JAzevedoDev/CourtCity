@@ -56,7 +56,7 @@
 					"personagem": "narrador",
 					"plano": "trabalho",
 					"depois": 0.9,
-					"actores": {"velho": {"em": {"geral": [-600]}, "anda": [-440], "dura": 4.5}, "soldado": {"em": {"geral": [-900]}, "anda": [-650], "dura": 4.5, "expressao": "zangado"}, "imperador": {"em": {"geral": [2000]}}, "oficial": {"em": {"geral": [2100]}}, "novo": {"gesto": "pilar", "expressao": "farto"}},
+					"actores": {"velho": {"em": {"geral": [-600]}, "anda": [-440], "dura": 4.5}, "soldado": {"em": {"geral": [-900]}, "anda": [-650], "dura": 4.5, "expressao": "zangado"}, "imperador": {"em": {"geral": [2000]}}, "oficial": {"em": {"geral": [2100]}}, "novo": {"em": {"geral": [-190, 0, 0.1]}, "gesto": "pilar", "expressao": "farto"}},
 					"vozes": {"en": {"fala": "Such a wall is hungry for hands. His soldiers went from village to village, and took the men away. Few of them ever came home.", "audio": "vozes/en/02_03_narrador.mp3"}, "pt-PT": {"fala": "Uma muralha assim tem fome de braços. Os soldados foram de aldeia em aldeia e levaram os homens. Poucos voltaram a casa.", "audio": "vozes/pt-PT/02_03_narrador.mp3"}}
 				}
 			]
@@ -121,7 +121,7 @@
 					"plano": "geral",
 					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
 					"depois": 0.2,
-					"actores": {"meng": {"em": {"geral": [300, 0, -0.6]}, "expressao": "triste", "gesto": "chamar", "olha": "marido"}, "marido": {"em": {"geral": [120]}, "expressao": "triste", "gesto": "adeus", "olha": "meng", "anda": [-760], "dura": 5.4}, "oficial": {"em": {"geral": [-110]}, "anda": [-1100], "dura": 6}, "soldado": {"em": {"geral": [350, 0, 0.3]}, "gesto": "levar", "anda": [-520], "dura": 5.4}},
+					"actores": {"meng": {"em": {"geral": [370, 0, -0.6]}, "expressao": "triste", "gesto": "chamar", "olha": "marido"}, "marido": {"em": {"geral": [-20]}, "expressao": "triste", "gesto": "adeus", "olha": "meng", "anda": [-760], "dura": 5.4}, "oficial": {"em": {"geral": [-230]}, "anda": [-1100], "dura": 6}, "soldado": {"em": {"geral": [180, 0, 0.3]}, "gesto": "levar", "anda": [-520], "dura": 5.4}},
 					"vozes": {"en": {"fala": "But they dragged him away. And she stood at the door until the road was empty.", "audio": "vozes/en/03_06_narrador.mp3"}, "pt-PT": {"fala": "Mas levaram-no à força. E ela ficou à porta até a estrada ficar vazia.", "audio": "vozes/pt-PT/03_06_narrador.mp3"}}
 				},
 				{
