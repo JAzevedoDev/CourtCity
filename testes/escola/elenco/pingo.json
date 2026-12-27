@@ -1,0 +1,44 @@
+{
+	"nome": "Pingo",
+	"papel": "primeiro dia, já quer a mãe",
+	"pele": "#f5cfb0",
+	"expressao": "triste",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {
+		"tinta": "#0f0c12",
+		"cabelo": "#c07a3a",
+		"bibe": "#7fb6dc",
+		"mochila": "#e8a52c",
+		"fecho": "#f6efdf",
+		"sapato": "#d6503f",
+		"ranho": "#a8cf6a"
+	},
+	"pernas": [{"elipse": [-24, 14, 22, 12], "cor": "sapato", "vezes": [[0, 0], [48, 0]]}],
+	"corpo": [
+		{"pontos": [[0, 104], [30, 98], [48, 38], [38, 28], [0, 28]], "espelho": true, "cor": "bibe"},
+		{"elipse": [0, 78, 6, 6], "cor": "fecho", "contorno": 0, "sombra": null},
+		{"elipse": [0, 54, 6, 6], "cor": "fecho", "contorno": 0, "sombra": null}
+	],
+	"tras": [{"ret": [0, 96, 168, 132], "canto": 30, "cor": "mochila"}],
+	"cabeca": {
+		"y": 188,
+		"tras": [],
+		"pecas": [{"elipse": [0, 0, 100, 96], "cor": "pele"}],
+		"frente_z": 4,
+		"frente": [
+			{"pontos": [[-30, 84], [-10, 130], [6, 100], [30, 126], [34, 80]], "cor": "cabelo"},
+			{"pontos": [[-8, -40], [6, -40], [8, -62], [-1, -74], [-9, -62]], "cor": "ranho"}
+		]
+	},
+	"cara": {
+		"olhos": [[-35, -4, 31, 37], [35, -4, 31, 37]],
+		"pupila": 1.45,
+		"sobrancelha": "cabelo",
+		"sobrancelha_y": 42,
+		"grossura": 9,
+		"boca_y": -70,
+		"boca_medida": [0.6, 0.55],
+		"nariz": [9, 8]
+	},
+	"bracos": {"ombro": [80, 194], "soltos": true, "mao": {"raio": 18, "cor": "pele"}, "cor": "pele"}
+}

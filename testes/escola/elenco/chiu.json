@@ -1,0 +1,52 @@
+{
+	"nome": "Senhor Chiu",
+	"papel": "ouve cair um lápis a três salas",
+	"pele": "#f3d3b8",
+	"expressao": "desconfiado",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {
+		"tinta": "#0f0c12",
+		"cabelo": "#b9b3ad",
+		"casaco": "#8a6a45",
+		"camisa": "#e9e2d0",
+		"laco": "#4a6a8a",
+		"oculos": "#8a5a2c",
+		"sapato": "#33261f"
+	},
+	"pernas": [{"elipse": [-26, 16, 28, 14], "cor": "sapato", "vezes": [[0, 0], [52, 0]]}],
+	"corpo": [
+		{"pontos": [[0, 262], [40, 256], [58, 44], [48, 34], [0, 34]], "espelho": true, "cor": "casaco"},
+		{"pontos": [[0, 262], [22, 258], [0, 170]], "espelho": true, "cor": "camisa"},
+		{"pontos": [[0, 246], [-26, 260], [-26, 232]], "cor": "laco"},
+		{"pontos": [[0, 246], [26, 260], [26, 232]], "cor": "laco"}
+	],
+	"cabeca": {
+		"y": 376,
+		"tras": [
+			{"linha": [[-4, 120], [-14, 156], [4, 172]], "largura": 7, "cor": "cabelo", "mole": {"pivo": [-4, 120], "forca": 1.2}, "contorno": 0, "sombra": null},
+			{"linha": [[8, 120], [20, 150], [14, 166]], "largura": 7, "cor": "cabelo", "mole": {"pivo": [-4, 120], "forca": 1.2}, "contorno": 0, "sombra": null},
+			{"elipse": [-86, 24, 22, 40], "cor": "cabelo"},
+			{"elipse": [86, 24, 22, 40], "cor": "cabelo"},
+			{"elipse": [-86, -20, 16, 22], "cor": "pele"},
+			{"elipse": [86, -20, 16, 22], "cor": "pele"}
+		],
+		"pecas": [{"pontos": [[0, 140], [60, 124], [84, 50], [80, -60], [46, -118], [0, -128]], "espelho": true, "curva": true, "cor": "pele"}],
+		"frente_z": 12,
+		"frente": [
+			{"anel": [-32, -6, 32, 26, 8], "cor": "oculos", "contorno": 0, "sombra": null},
+			{"anel": [32, -6, 32, 26, 8], "cor": "oculos", "z": 3, "contorno": 0, "sombra": null}
+		]
+	},
+	"cara": {
+		"olhos": [[-32, 8, 24, 27], [32, 8, 24, 27]],
+		"pupila": 0.9,
+		"sobrancelha": "cabelo",
+		"sobrancelha_y": 40,
+		"grossura": 12,
+		"boca_y": -84,
+		"boca_medida": [0.55, 0.7],
+		"nariz": [12, 22]
+	},
+	"bracos": {"ombro": [84, 288], "soltos": true, "mao": {"raio": 22, "cor": "pele"}, "cor": "pele", "segura_esq": "livro"},
+	"pose": {"esq": [24, -96]}
+}

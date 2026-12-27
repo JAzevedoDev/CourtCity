@@ -1,0 +1,30 @@
+{
+	"nome": "Palito",
+	"papel": "chega sempre primeiro",
+	"pele": "#f0c39a",
+	"expressao": "gozao",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {"tinta": "#0f0c12", "cabelo": "#6b3f24", "roupa": "#c4473a", "calca": "#2d3f63", "sapato": "#efe9dc"},
+	"pernas": [
+		{"ret": [-24, 150.0, 24, 260], "cor": "calca", "vezes": [[0, 0], [48, 0]]},
+		{"elipse": [-28, 19, 36, 17], "cor": "sapato", "vezes": [[0, 0], [56, 0]]}
+	],
+	"corpo": [{"pontos": [[0, 372], [46, 366], [52, 262], [0, 254]], "espelho": true, "cor": "roupa"}],
+	"cabeca": {
+		"y": 476,
+		"tras": [{"elipse": [-96, -8, 20, 26], "cor": "pele"}, {"elipse": [96, -8, 20, 26], "cor": "pele"}],
+		"pecas": [{"elipse": [0, 0, 92, 128], "cor": "pele"}],
+		"frente_z": 4,
+		"frente": [{"pontos": [[-88, 56], [-70, 128], [0, 160], [66, 138], [118, 168], [96, 96], [84, 50], [40, 88], [-30, 94]], "cor": "cabelo"}]
+	},
+	"cara": {
+		"olhos": [[-31, 12, 29, 36], [31, 12, 29, 36]],
+		"pupila": 1.1,
+		"sobrancelha": "tinta",
+		"sobrancelha_y": 50,
+		"boca_y": -72,
+		"nariz": [12, 20]
+	},
+	"bracos": {"ombro": [74, 400], "soltos": true, "mao": {"raio": 24, "cor": "pele"}, "cor": "pele"},
+	"andar": {"passada": 1.15, "pe": 46, "salto": 14, "ginga": 5, "inclina": 8}
+}

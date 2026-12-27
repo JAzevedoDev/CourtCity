@@ -1,0 +1,33 @@
+{
+	"nome": "Zé Calhau",
+	"papel": "pede o lanche com jeitinho",
+	"pele": "#d9a07a",
+	"expressao": "zangado",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {"tinta": "#0f0c12", "cabelo": "#3a2a26", "roupa": "#8c2f39", "risca": "#efe6d6", "sapato": "#26222a", "penso": "#f1dcb8"},
+	"pernas": [{"elipse": [-48, 19, 38, 17], "cor": "sapato", "vezes": [[0, 0], [96, 0]]}],
+	"corpo": [
+		{"pontos": [[0, 178], [92, 172], [104, 48], [94, 38], [0, 38]], "espelho": true, "cor": "roupa"},
+		{"ret": [0, 104, 186, 22], "cor": "risca", "contorno": 0, "sombra": null}
+	],
+	"cabeca": {
+		"y": 290,
+		"tras": [{"elipse": [-142, -4, 20, 28], "cor": "pele"}, {"elipse": [142, -4, 20, 28], "cor": "pele"}],
+		"pecas": [{"pontos": [[0, 110], [104, 104], [132, 60], [146, -64], [116, -108], [0, -114]], "espelho": true, "cor": "pele"}],
+		"frente_z": 12,
+		"frente": [
+			{"pontos": [[0, 128], [96, 122], [126, 84], [126, 52], [0, 60]], "espelho": true, "cor": "cabelo"},
+			{"ret": [-88, -46, 54, 20], "canto": 6, "cor": "penso", "rodar": -24}
+		]
+	},
+	"cara": {
+		"olhos": [[-33, 2, 29, 33], [33, 2, 29, 33]],
+		"pupila": 0.9,
+		"sobrancelha": "cabelo",
+		"sobrancelha_y": 40,
+		"grossura": 19,
+		"boca_y": -68,
+		"nariz": [21, 16]
+	},
+	"bracos": {"ombro": [148, 248], "soltos": true, "mao": {"raio": 33, "cor": "pele"}, "cor": "pele"}
+}

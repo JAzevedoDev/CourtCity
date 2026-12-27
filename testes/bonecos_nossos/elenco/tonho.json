@@ -1,0 +1,30 @@
+{
+	"nome": "Tonho",
+	"papel": "acordou assim",
+	"pele": "#d99a6c",
+	"expressao": "farto",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {"tinta": "#0f0c12", "cabelo": "#33506e", "roupa": "#e0b23a", "sapato": "#2f2a2c"},
+	"pernas": [{"elipse": [-38, 17, 30, 15], "cor": "sapato", "vezes": [[0, 0], [76, 0]]}],
+	"corpo": [{"ret": [0, 92, 96, 96], "canto": 22, "cor": "roupa"}],
+	"cabeca": {
+		"y": 244,
+		"tras": [],
+		"pecas": [{"pontos": [[0, 116], [112, 112], [132, 84], [134, -78], [112, -112], [0, -116]], "espelho": true, "cor": "pele"}],
+		"frente_z": 4,
+		"frente": [
+			{"pontos": [[-146, 54], [-160, 120], [-118, 106], [-120, 172], [-70, 130], [-50, 196], [-10, 136], [30, 190], [54, 128], [104, 166], [112, 106], [156, 112], [142, 50], [92, 84], [40, 62], [0, 82], [-50, 60], [-96, 84]], "cor": "cabelo"}
+		]
+	},
+	"cara": {
+		"olhos": [[-4.0, 2, 35.0, 46.0], [62.0, 2, 26.0, 36.0]],
+		"pupila": 1.1,
+		"nariz": false,
+		"sobrancelha": "tinta",
+		"sobrancelha_y": 52,
+		"grossura": 15,
+		"boca_x": 30,
+		"boca_y": -74
+	},
+	"bracos": {"ombro": [126, 222], "soltos": true, "mao": {"raio": 28, "cor": "pele"}, "cor": "pele"}
+}

@@ -1,0 +1,26 @@
+{
+	"nome": "Faneca",
+	"papel": "nunca perde o laço",
+	"pele": "#f3c9a5",
+	"expressao": "contente",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {"tinta": "#0f0c12", "cabelo": "#e2702c", "roupa": "#2f9a8c", "laco": "#f0c63c", "sapato": "#5b2c4f"},
+	"pernas": [{"elipse": [-32, 16, 27, 14], "cor": "sapato", "vezes": [[0, 0], [64, 0]]}],
+	"corpo": [{"pontos": [[0, 146], [34, 140], [74, 46], [0, 38]], "espelho": true, "cor": "roupa"}],
+	"cabeca": {
+		"y": 244,
+		"tras": [
+			{"pontos": [[0, 150], [96, 132], [146, 60], [152, -60], [140, -128], [84, -112], [0, -104]], "espelho": true, "curva": true, "cor": "cabelo"}
+		],
+		"pecas": [{"elipse": [0, 0, 124, 122], "cor": "pele"}],
+		"frente_z": 8,
+		"frente": [
+			{"pontos": [[-132, 20], [-126, 84], [-70, 136], [0, 148], [70, 136], [126, 84], [132, 20], [104, 58], [70, 40], [34, 62], [0, 42], [-36, 64], [-70, 40], [-106, 60]], "cor": "cabelo"},
+			{"pontos": [[70, 150], [24, 190], [20, 118]], "cor": "laco", "mole": {"pivo": [70, 148], "forca": 0.5}},
+			{"pontos": [[70, 150], [118, 186], [122, 112]], "cor": "laco", "mole": {"pivo": [70, 148], "forca": 0.5}},
+			{"elipse": [70, 150, 15, 15], "cor": "laco"}
+		]
+	},
+	"cara": {"olhos": [[-38, -8, 34, 40], [38, -8, 34, 40]], "pupila": 1.25, "nariz": false, "boca_y": -74, "boca_medida": [0.8, 0.9]},
+	"bracos": {"ombro": [110, 224], "soltos": true, "mao": {"raio": 22, "cor": "pele"}, "cor": "pele"}
+}

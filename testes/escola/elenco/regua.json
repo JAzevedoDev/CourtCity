@@ -1,0 +1,39 @@
+{
+	"nome": "Professora Régua",
+	"papel": "mede tudo, até o silêncio",
+	"pele": "#eebd9b",
+	"expressao": "desconfiado",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {"tinta": "#0f0c12", "cabelo": "#6e5a56", "roupa": "#50694c", "gola": "#efe8d8", "oculos": "#2a2024", "sapato": "#2a2024"},
+	"pernas": [{"elipse": [-30, 17, 30, 15], "cor": "sapato", "vezes": [[0, 0], [60, 0]]}],
+	"corpo": [
+		{"pontos": [[0, 248], [54, 242], [82, 42], [72, 32], [0, 32]], "espelho": true, "cor": "roupa"},
+		{"pontos": [[0, 254], [40, 248], [26, 212], [0, 226]], "espelho": true, "cor": "gola"},
+		{"elipse": [0, 190, 6, 6], "cor": "gola", "contorno": 0, "sombra": null},
+		{"elipse": [0, 158, 6, 6], "cor": "gola", "contorno": 0, "sombra": null},
+		{"elipse": [0, 126, 6, 6], "cor": "gola", "contorno": 0, "sombra": null}
+	],
+	"cabeca": {
+		"y": 346,
+		"tras": [{"elipse": [0, 140, 44, 42], "cor": "cabelo"}, {"elipse": [0, 22, 110, 112], "cor": "cabelo"}],
+		"pecas": [{"elipse": [0, 0, 96, 114], "cor": "pele"}],
+		"frente_z": 12,
+		"frente": [
+			{"pontos": [[0, 132], [62, 116], [104, 50], [100, 18], [66, 72], [0, 96]], "espelho": true, "cor": "cabelo"},
+			{"anel": [-37, 2, 40, 32, 9], "cor": "oculos", "contorno": 0, "sombra": null},
+			{"anel": [37, 2, 40, 32, 9], "cor": "oculos", "z": 3, "contorno": 0, "sombra": null}
+		]
+	},
+	"cara": {
+		"olhos": [[-37, 2, 29, 23], [37, 2, 29, 23]],
+		"pupila": 0.9,
+		"sobrancelha": "cabelo",
+		"sobrancelha_y": 46,
+		"grossura": 9,
+		"boca_y": -72,
+		"boca_medida": [0.7, 0.8],
+		"nariz": [12, 18]
+	},
+	"bracos": {"ombro": [102, 278], "soltos": true, "mao": {"raio": 22, "cor": "pele"}, "cor": "pele", "segura_dir": "regua"},
+	"pose": {"dir": [32, -60]}
+}

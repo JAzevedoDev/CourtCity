@@ -1,0 +1,10 @@
+{
+	"nome": "Bonecos de cartão",
+	"lingua": "pt-PT",
+	"elenco": "elenco",
+	"aderecos": "aderecos",
+	"sons": "res://recursos/sons",
+	"volumes": {
+		"sons": -7
+	}
+}

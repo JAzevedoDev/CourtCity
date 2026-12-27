@@ -1,0 +1,27 @@
+{
+	"nome": "Bolota",
+	"papel": "só cabeça e boa vontade",
+	"pele": "#e8b27c",
+	"expressao": "contente",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {"tinta": "#0f0c12", "roupa": "#3f7fb5", "sapato": "#7a3b2a"},
+	"pernas": [{"elipse": [-34, 16, 27, 14], "cor": "sapato", "vezes": [[0, 0], [68, 0]]}],
+	"corpo": [{"pontos": [[0, 140], [44, 136], [40, 54], [24, 38], [0, 36]], "espelho": true, "cor": "roupa"}],
+	"cabeca": {
+		"y": 236,
+		"tras": [
+			{"linha": [[10, 120], [-8, 162], [22, 186]], "largura": 11, "cor": "tinta", "mole": {"pivo": [10, 120], "forca": 1.2}, "contorno": 0, "sombra": null}
+		],
+		"pecas": [{"elipse": [0, 0, 138, 132], "cor": "pele"}],
+		"frente": []
+	},
+	"cara": {
+		"olhos": [[12.0, 14, 35.0, 46.0], [78.0, 14, 26.0, 36.0]],
+		"pupila": 1.2,
+		"nariz": false,
+		"boca_x": 44,
+		"boca_y": -68,
+		"boca_medida": [0.9, 1]
+	},
+	"bracos": {"ombro": [116, 224], "soltos": true, "mao": {"raio": 25, "cor": "pele"}, "cor": "pele"}
+}

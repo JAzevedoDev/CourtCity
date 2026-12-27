@@ -1,0 +1,42 @@
+{
+	"nome": "Inspector Palpite",
+	"papel": "acerta sempre à terceira",
+	"pele": "#ecb994",
+	"expressao": "desconfiado",
+	"traco": {"contorno": 0, "sombra": [0.2, 0.15], "tremor": 1.3, "lados": 15},
+	"cores": {
+		"tinta": "#0f0c12",
+		"gabardina": "#c9a468",
+		"lapela": "#b48c50",
+		"camisa": "#f0ece0",
+		"gravata": "#34435e",
+		"chapeu": "#7a5a3a",
+		"fita": "#2b2226",
+		"cabelo": "#4a332a",
+		"barba": "#c39a82",
+		"sapato": "#2b2226"
+	},
+	"pernas": [{"elipse": [-34, 17, 32, 15], "cor": "sapato", "vezes": [[0, 0], [68, 0]], "contorno": 9, "cor_contorno": "#534a57"}],
+	"corpo": [
+		{"pontos": [[0, 256], [70, 248], [100, 42], [90, 32], [0, 32]], "espelho": true, "cor": "gabardina", "contorno": 9, "cor_contorno": "#645234"},
+		{"pontos": [[0, 256], [30, 250], [0, 176]], "espelho": true, "cor": "camisa", "contorno": 9, "cor_contorno": "#787670"},
+		{"pontos": [[-9, 240], [9, 240], [13, 196], [0, 176], [-13, 196]], "cor": "gravata", "contorno": 9, "cor_contorno": "#1a222f"},
+		{"pontos": [[20, 258], [66, 250], [58, 196], [6, 150]], "cor": "lapela", "contorno": 9, "cor_contorno": "#5a4628"},
+		{"pontos": [[-20, 258], [-66, 250], [-58, 196], [-6, 150]], "cor": "lapela", "contorno": 9, "cor_contorno": "#5a4628"},
+		{"ret": [0, 122, 178, 22], "canto": 4, "cor": "lapela", "contorno": 9, "cor_contorno": "#5a4628"},
+		{"ret": [0, 122, 30, 30], "canto": 5, "cor": "fita", "contorno": 9, "cor_contorno": "#534a57"},
+		{"elipse": [26, 84, 7, 7], "cor": "fita", "contorno": 0, "sombra": null, "tremor": 0},
+		{"elipse": [26, 54, 7, 7], "cor": "fita", "contorno": 0, "sombra": null, "tremor": 0}
+	],
+	"cabeca": {
+		"y": 344,
+		"tras": [{"elipse": [-104, -10, 20, 26], "cor": "pele", "contorno": 9, "cor_contorno": "#765c4a"}, {"elipse": [104, -10, 20, 26], "cor": "pele", "contorno": 9, "cor_contorno": "#765c4a"}],
+		"pecas": [{"pontos": [[0, 104], [76, 96], [106, 30], [98, -52], [56, -104], [0, -112]], "espelho": true, "curva": true, "cor": "pele", "contorno": 9, "cor_contorno": "#765c4a"}, {"pontos": [[0, -52], [52, -44], [92, -56], [58, -98], [0, -106]], "espelho": true, "curva": true, "cor": "barba", "contorno": 0, "sombra": null, "tremor": 0}],
+		"frente_z": 16,
+		"frente": [{"pontos": [[0, 150], [34, 166], [78, 152], [96, 72], [0, 64]], "espelho": true, "cor": "chapeu", "contorno": 9, "cor_contorno": "#3d2d1d"}, {"pontos": [[0, 98], [90, 100], [96, 68], [0, 62]], "espelho": true, "cor": "fita", "contorno": 0, "sombra": null, "tremor": 0}, {"pontos": [[0, 78], [100, 76], [158, 62], [150, 46], [70, 40], [0, 44]], "espelho": true, "cor": "chapeu", "contorno": 9, "cor_contorno": "#3d2d1d"}]
+	},
+	"cara": {"olhos": [[-51, 6.0, 25, 25], [51, 9.0, 15, 15]], "pupila": 0.78, "boca_y": -74, "boca_medida": [0.8, 0.8], "nariz": [20, 16]},
+	"bracos": {"ombro": [124, 222], "soltos": true, "mao": {"raio": 25, "cor": "pele"}, "cor": "pele", "segura_dir": "lupa"},
+	"pose": {"dir": [36, -30]},
+	"andar": {"passada": 0.8, "ginga": 4, "inclina": 10}
+}

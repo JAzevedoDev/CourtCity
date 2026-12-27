@@ -1,0 +1,47 @@
+{
+	"nome": "Dona Esfregona",
+	"papel": "ai de quem pisar o molhado",
+	"pele": "#e8b48e",
+	"expressao": "zangado",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {
+		"tinta": "#0f0c12",
+		"lenco": "#d9482f",
+		"bola": "#f6eede",
+		"bata": "#6fa7c4",
+		"avental": "#f1ecdf",
+		"cabelo": "#8a7f80",
+		"sapato": "#d9482f"
+	},
+	"pernas": [{"elipse": [-34, 17, 30, 15], "cor": "sapato", "vezes": [[0, 0], [68, 0]]}],
+	"corpo": [
+		{"pontos": [[0, 222], [72, 216], [98, 42], [88, 32], [0, 32]], "espelho": true, "cor": "bata"},
+		{"pontos": [[0, 190], [48, 184], [66, 52], [0, 46]], "espelho": true, "cor": "avental"}
+	],
+	"cabeca": {
+		"y": 316,
+		"tras": [{"pontos": [[60, 80], [150, 108], [132, 58]], "cor": "lenco"}, {"pontos": [[60, 80], [142, 46], [104, 20]], "cor": "lenco"}],
+		"pecas": [{"elipse": [0, -6, 108, 104], "cor": "pele"}],
+		"frente_z": 12,
+		"frente": [
+			{"pontos": [[-104, 20], [-96, 48], [-50, 72], [0, 58], [50, 72], [96, 48], [104, 20], [70, 44], [0, 44], [-70, 44]], "cor": "cabelo"},
+			{"pontos": [[0, 128], [76, 112], [116, 48], [112, 28], [70, 62], [0, 76]], "espelho": true, "curva": true, "cor": "lenco"},
+			{"elipse": [-60, 86, 8, 8], "cor": "bola", "contorno": 0, "sombra": null},
+			{"elipse": [-20, 104, 8, 8], "cor": "bola", "contorno": 0, "sombra": null},
+			{"elipse": [24, 100, 8, 8], "cor": "bola", "contorno": 0, "sombra": null},
+			{"elipse": [64, 84, 8, 8], "cor": "bola", "contorno": 0, "sombra": null}
+		]
+	},
+	"cara": {
+		"olhos": [[-33, -2, 29, 31], [33, -2, 29, 31]],
+		"pupila": 1,
+		"sobrancelha": "cabelo",
+		"sobrancelha_y": 36,
+		"grossura": 12,
+		"boca_y": -70,
+		"boca_medida": [0.75, 0.75],
+		"nariz": [19, 17]
+	},
+	"bracos": {"ombro": [120, 266], "soltos": true, "mao": {"raio": 24, "cor": "pele"}, "cor": "pele", "segura_dir": "esfregona"},
+	"pose": {"dir": [26, -84]}
+}

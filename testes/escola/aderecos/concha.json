@@ -1,0 +1,8 @@
+{
+	"cores": {"metal": "#aeb9bf", "sopa": "#e08a2f"},
+	"tras": [
+		{"ret": [0, 52, 13, 150], "cor": "metal", "z": -6},
+		{"elipse": [0, 132, 42, 32], "cor": "metal", "z": -3},
+		{"elipse": [0, 140, 30, 15], "cor": "sopa", "contorno": 0, "sombra": null, "z": 0}
+	]
+}

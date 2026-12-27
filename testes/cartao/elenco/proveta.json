@@ -1,0 +1,38 @@
+{
+	"nome": "Professor Proveta",
+	"papel": "a sala três já não existe",
+	"pele": "#dcaf82",
+	"expressao": "espantado",
+	"traco": {"contorno": 0, "sombra": null, "tremor": 1.2, "lados": 22},
+	"cores": {
+		"tinta": "#0f0c12",
+		"cabelo": "#e9e6ee",
+		"bata": "#f4f3ee",
+		"camisa": "#7aa7c9",
+		"gravata": "#d07a2c",
+		"oculos": "#46525c",
+		"sapato": "#3a2f33"
+	},
+	"pernas": [{"elipse": [-34, 17, 32, 15], "cor": "sapato", "vezes": [[0, 0], [68, 0]], "z": 0, "contorno": 6, "cor_contorno": "#f0dcb4"}],
+	"corpo": [
+		{"pontos": [[0, 240], [50, 234], [60, 70], [50, 60], [0, 60]], "espelho": true, "cor": "camisa", "z": 0, "contorno": 6, "cor_contorno": "#f0dcb4"},
+		{"pontos": [[-10, 232], [10, 232], [14, 150], [0, 132], [-14, 150]], "cor": "gravata", "z": 3, "contorno": 6, "cor_contorno": "#f0dcb4"},
+		{"pontos": [[20, 244], [64, 236], [94, 40], [14, 36], [30, 150]], "cor": "bata", "z": 6, "contorno": 6, "cor_contorno": "#c79a62"},
+		{"pontos": [[-20, 244], [-64, 236], [-94, 40], [-14, 36], [-30, 150]], "cor": "bata", "z": 9, "contorno": 6, "cor_contorno": "#c79a62"},
+		{"linha": [[-54, 200], [-46, 224]], "largura": 6, "cor": "#6d655c", "contorno": 0, "sombra": null, "tremor": 0, "z": 15},
+		{"linha": [[-54, 202], [-46, 226]], "largura": 5, "cor": "#e3e5e6", "contorno": 0, "sombra": null, "tremor": 0, "z": 15.5},
+		{"linha": [[60, 200], [52, 224]], "largura": 6, "cor": "#6d655c", "contorno": 0, "sombra": null, "tremor": 0, "z": 18},
+		{"linha": [[60, 202], [52, 226]], "largura": 5, "cor": "#e3e5e6", "contorno": 0, "sombra": null, "tremor": 0, "z": 18.5},
+		{"pontos": [[38, 44], [78, 44], [76, 74], [64, 68], [55, 90], [41, 64]], "cor": "#c89a63", "contorno": 3, "cor_contorno": "#efdcb8", "sombra": null, "tremor": 2, "z": 21}
+	],
+	"cabeca": {
+		"y": 334,
+		"tras": [{"pontos": [[-96, -50], [-168, -40], [-140, 0], [-190, 34], [-146, 56], [-172, 112], [-116, 104], [-104, 160], [-60, 122], [-20, 176], [10, 126], [64, 168], [74, 116], [132, 140], [124, 82], [180, 80], [146, 34], [182, -6], [136, -16], [150, -60], [96, -50]], "cor": "cabelo", "z": 0, "contorno": 6, "cor_contorno": "#c79a62"}],
+		"pecas": [{"elipse": [0, -4, 106, 108], "cor": "pele", "z": 0, "contorno": 6, "cor_contorno": "#886c51"}],
+		"frente_z": 12,
+		"frente": [{"linha": [[-106, 20], [-84, 18]], "largura": 14, "cor": "oculos", "contorno": 0, "sombra": null, "z": 0, "tremor": 0}, {"linha": [[88, 18], [106, 20]], "largura": 14, "cor": "oculos", "contorno": 0, "sombra": null, "z": 3, "tremor": 0}, {"anel": [-50, 14.0, 38, 38, 7], "cor": "oculos", "contorno": 0, "sombra": null, "z": 6, "tremor": 0}, {"anel": [52, 17.0, 28, 28, 7], "cor": "oculos", "z": 3, "contorno": 0, "sombra": null, "tremor": 0}, {"pontos": [[30, -2], [25, 6], [32, 13], [27, 21], [33, 28], [-18, 34], [-13, 26], [-20, 19], [-15, 11], [-21, 4]], "cor": "#ead9a0", "contorno": 0, "sombra": null, "tremor": 0, "z": 9}]
+	},
+	"cara": {"olhos": [[-50, 14.0, 25, 25], [52, 17.0, 15, 15]], "pupila": 0.72, "boca_y": -66, "nariz": [14, 13], "nariz_x": 1},
+	"bracos": {"ombro": [116, 274], "soltos": true, "mao": {"raio": 23, "cor": "pele"}, "cor": "pele", "segura_dir": "frasco"},
+	"pose": {"dir": [30, -50]}
+}

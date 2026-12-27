@@ -1,0 +1,345 @@
+{
+	"aula:1": {
+		"tempo": 0.9,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "-, costas em -300, 0, 0.0",
+			"pingo": "- em 130, 0, 0.2",
+			"xico": "- em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "- em 290, 240, -1.1",
+			"rita": "gozao em 610, 240, -1.1",
+			"calhau": "- em 930, 240, -1.1",
+			"palito": "- em 1600, 0, 0.9"
+		}
+	},
+	"aula:2": {
+		"tempo": 2.2,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "-, costas em -300, 0, 0.0",
+			"pingo": "- em 130, 0, 0.2",
+			"xico": "- em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "- em 290, 240, -1.1",
+			"rita": "gozao em 610, 240, -1.1",
+			"calhau": "- em 930, 240, -1.1",
+			"palito": "- em 1600, 0, 0.9"
+		}
+	},
+	"aula:3": {
+		"tempo": 3.7,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "-, costas em -300, 0, 0.0",
+			"pingo": "- em 130, 0, 0.2",
+			"xico": "- em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "- em 290, 240, -1.1",
+			"rita": "contente, na mão dir nada em 610, 240, -1.1",
+			"calhau": "- em 930, 240, -1.1",
+			"palito": "- em 1600, 0, 0.9"
+		}
+	},
+	"aula:4": {
+		"tempo": 4.7,
+		"cenario": "Cenario",
+		"plano": "turma",
+		"actores": {
+			"regua": "-, costas em -300, 0, 0.0",
+			"pingo": "espantado em 130, 0, 0.2",
+			"xico": "espantado em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "espantado em 290, 240, -1.1",
+			"rita": "neutro, na mão dir nada em 610, 240, -1.1",
+			"calhau": "espantado em 930, 240, -1.1",
+			"palito": "- em 1600, 0, 0.9"
+		}
+	},
+	"aula:5": {
+		"tempo": 5.4,
+		"cenario": "Cenario",
+		"plano": "quadro",
+		"actores": {
+			"regua": "berros em -300, 0, 0.0",
+			"pingo": "espantado em 130, 0, 0.2",
+			"xico": "espantado em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "espantado em 290, 240, -1.1",
+			"rita": "neutro, na mão dir nada em 610, 240, -1.1",
+			"calhau": "espantado em 930, 240, -1.1",
+			"palito": "- em 1600, 0, 0.9"
+		}
+	},
+	"aula:6": {
+		"tempo": 6.1,
+		"cenario": "Cenario",
+		"plano": "rita, perto",
+		"actores": {
+			"regua": "berros em -300, 0, 0.0",
+			"pingo": "espantado em 130, 0, 0.2",
+			"xico": "espantado em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "espantado em 290, 240, -1.1",
+			"rita": "mentir, na mão dir nada em 610, 240, -1.1",
+			"calhau": "espantado em 930, 240, -1.1",
+			"palito": "- em 1600, 0, 0.9"
+		}
+	},
+	"aula:7": {
+		"tempo": 8.5,
+		"cenario": "Cenario",
+		"plano": "rita, rosto",
+		"actores": {
+			"regua": "desconfiado em -300, 0, 0.0",
+			"pingo": "espantado em 130, 0, 0.2",
+			"xico": "espantado em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "espantado em 290, 240, -1.1",
+			"rita": "espantado, na mão dir nada em 610, 240, -1.1",
+			"calhau": "espantado em 930, 240, -1.1",
+			"palito": "- em 1600, 0, 0.9"
+		}
+	},
+	"aula:8": {
+		"tempo": 8.9,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "desconfiado em -300, 0, 0.0",
+			"pingo": "espantado em 130, 0, 0.2",
+			"xico": "berros em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "espantado em 290, 240, -1.1",
+			"rita": "espantado, na mão dir nada em 610, 240, -1.1",
+			"calhau": "espantado em 930, 240, -1.1",
+			"palito": "- em 1600, 0, 0.9"
+		}
+	},
+	"aula:9": {
+		"tempo": 9.5,
+		"cenario": "Cenario",
+		"plano": "quadro",
+		"actores": {
+			"regua": "zangado em -300, 0, 0.0",
+			"pingo": "espantado em 130, 0, 0.2",
+			"xico": "berros em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "espantado em 290, 240, -1.1",
+			"rita": "espantado, na mão dir nada em 610, 240, -1.1",
+			"calhau": "espantado em 930, 240, -1.1",
+			"palito": "- em 1600, 0, 0.9"
+		}
+	},
+	"aula:10": {
+		"tempo": 10.6,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "zangado em -300, 0, 0.0",
+			"pingo": "espantado em 130, 0, 0.2",
+			"xico": "gozao em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "espantado em 290, 240, -1.1",
+			"rita": "espantado, na mão dir nada em 610, 240, -1.1",
+			"calhau": "espantado em 930, 240, -1.1",
+			"palito": "- em 1600, 0, 0.9"
+		}
+	},
+	"aula:11": {
+		"tempo": 12.3,
+		"cenario": "Cenario",
+		"plano": "calhau, perto",
+		"actores": {
+			"regua": "zangado em -300, 0, 0.0",
+			"pingo": "espantado em 130, 0, 0.2",
+			"xico": "gozao em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "espantado em 290, 240, -1.1",
+			"rita": "espantado, na mão dir nada em 610, 240, -1.1",
+			"calhau": "contente em 930, 240, -1.1",
+			"palito": "- em 1600, 0, 0.9"
+		}
+	},
+	"aula:12": {
+		"tempo": 13.9,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "zangado em -300, 0, 0.0",
+			"pingo": "espantado em 130, 0, 0.2",
+			"xico": "gozao em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "espantado em 290, 240, -1.1",
+			"rita": "espantado, na mão dir nada em 610, 240, -1.1",
+			"calhau": "contente em 930, 240, -1.1",
+			"palito": "- em 1600, 0, 0.9"
+		}
+	},
+	"aula:13": {
+		"tempo": 15.8,
+		"cenario": "Cenario",
+		"plano": "soneca, rosto",
+		"actores": {
+			"regua": "zangado em -300, 0, 0.0",
+			"pingo": "espantado em 130, 0, 0.2",
+			"xico": "gozao em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "espantado em 290, 240, -1.1",
+			"rita": "espantado, na mão dir nada em 610, 240, -1.1",
+			"calhau": "contente em 930, 240, -1.1",
+			"palito": "- em 1600, 0, 0.9"
+		}
+	},
+	"aula:14": {
+		"tempo": 18.7,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "farto em -300, 0, 0.0",
+			"pingo": "espantado em 130, 0, 0.2",
+			"xico": "gozao em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "espantado em 290, 240, -1.1",
+			"rita": "espantado, na mão dir nada em 610, 240, -1.1",
+			"calhau": "contente em 930, 240, -1.1",
+			"palito": "gozao em -70, 0, 0.9"
+		}
+	},
+	"aula:15": {
+		"tempo": 19.6,
+		"cenario": "Cenario",
+		"plano": "frente",
+		"actores": {
+			"regua": "farto em -300, 0, 0.0",
+			"pingo": "espantado em 130, 0, 0.2",
+			"xico": "gozao em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "espantado em 290, 240, -1.1",
+			"rita": "espantado, na mão dir nada em 610, 240, -1.1",
+			"calhau": "contente em 930, 240, -1.1",
+			"palito": "contente em -70, 0, 0.9"
+		}
+	},
+	"aula:16": {
+		"tempo": 21.0,
+		"cenario": "Cenario",
+		"plano": "frente",
+		"actores": {
+			"regua": "farto em -300, 0, 0.0",
+			"pingo": "espantado em 130, 0, 0.2",
+			"xico": "gozao em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "espantado em 290, 240, -1.1",
+			"rita": "espantado, na mão dir nada em 610, 240, -1.1",
+			"calhau": "contente em 930, 240, -1.1",
+			"palito": "contente em -70, 0, 0.9"
+		}
+	},
+	"aula:17": {
+		"tempo": 22.3,
+		"cenario": "Cenario",
+		"plano": "palito, perto",
+		"actores": {
+			"regua": "farto em -300, 0, 0.0",
+			"pingo": "espantado em 130, 0, 0.2",
+			"xico": "gozao em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "espantado em 290, 240, -1.1",
+			"rita": "espantado, na mão dir nada em 610, 240, -1.1",
+			"calhau": "contente em 930, 240, -1.1",
+			"palito": "gozao em -70, 0, 0.9"
+		}
+	},
+	"aula:18": {
+		"tempo": 23.3,
+		"cenario": "Cenario",
+		"plano": "pingo, rosto",
+		"actores": {
+			"regua": "farto em -300, 0, 0.0",
+			"pingo": "triste em 130, 0, 0.2",
+			"xico": "gozao em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "espantado em 290, 240, -1.1",
+			"rita": "espantado, na mão dir nada em 610, 240, -1.1",
+			"calhau": "contente em 930, 240, -1.1",
+			"palito": "gozao em -70, 0, 0.9"
+		}
+	},
+	"aula:19": {
+		"tempo": 24.3,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "espantado em -300, 0, 0.0",
+			"pingo": "triste em 130, 0, 0.2",
+			"xico": "gozao em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "espantado em 290, 240, -1.1",
+			"rita": "espantado, na mão dir nada em 610, 240, -1.1",
+			"calhau": "contente em 930, 240, -1.1",
+			"palito": "gozao em -70, 0, 0.9"
+		}
+	},
+	"aula:20": {
+		"tempo": 27.5,
+		"cenario": "Cenario",
+		"plano": "turma",
+		"actores": {
+			"regua": "espantado em -300, 0, 0.0",
+			"pingo": "triste em 130, 0, 0.2",
+			"xico": "contente em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "contente em 290, 240, -1.1",
+			"rita": "contente, na mão dir nada em 610, 240, -1.1",
+			"calhau": "contente em 930, 240, -1.1",
+			"palito": "farto em -70, 0, 0.9"
+		}
+	},
+	"aula:21": {
+		"tempo": 28.9,
+		"cenario": "Cenario",
+		"plano": "tome, perto",
+		"actores": {
+			"regua": "espantado em -300, 0, 0.0",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "gozao em 290, 240, -1.1",
+			"rita": "contente, na mão dir nada em 610, 240, -1.1",
+			"calhau": "contente em 930, 240, -1.1",
+			"palito": "farto em -70, 0, 0.9"
+		}
+	},
+	"aula:22": {
+		"tempo": 29.8,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "desconfiado, na mão esq bola em -300, 0, 0.0",
+			"pingo": "triste em 130, 0, 0.2",
+			"xico": "contente em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "gozao em 290, 240, -1.1",
+			"rita": "contente, na mão dir nada em 610, 240, -1.1",
+			"calhau": "contente em 930, 240, -1.1",
+			"palito": "farto em -70, 0, 0.9"
+		}
+	},
+	"aula:23": {
+		"tempo": 33.0,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "contente em -300, 0, 0.0",
+			"pingo": "triste em 130, 0, 0.2",
+			"xico": "contente em 450, 0, 0.2",
+			"soneca": "dormir em 770, 0, 0.2",
+			"tome": "gozao em 290, 240, -1.1",
+			"rita": "contente, na mão dir nada em 610, 240, -1.1",
+			"calhau": "contente em 930, 240, -1.1",
+			"palito": "espantado em -70, 0, 0.9"
+		}
+	}
+}

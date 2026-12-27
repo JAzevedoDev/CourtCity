@@ -122,6 +122,8 @@ func montar() -> void:
 	_pisca_em = _acaso.randi_range(15, 50)
 	var paleta: Dictionary = dados.get("cores", {}).duplicate()
 	paleta["pele"] = dados.pele
+	if dados.has("traco"):
+		paleta["_traco"] = dados.traco
 
 	_pernas = Pernas.new()
 	_pernas.set_meta("recorte", true)
@@ -316,7 +318,7 @@ func segurar(lado: String, nome: String, tamanho := 0.0) -> void:
 	if nome == "":
 		return
 	var ad := Serie.ler("aderecos", nome)
-	k.coisa = montar_adereco(ad, tamanho)
+	k.coisa = montar_adereco(ad, tamanho, dados.get("traco", {}))
 	k.objecto.add_child(k.coisa)
 	k.nome = nome
 	k.tamanho = tamanho
@@ -337,10 +339,14 @@ func largar(lado: String) -> Node3D:
 	return no
 
 
-static func montar_adereco(ad: Dictionary, tamanho := 0.0) -> Node3D:
+## O "traco" de quem o segura dá o contorno ao adereço.
+static func montar_adereco(ad: Dictionary, tamanho := 0.0, traco := {}) -> Node3D:
 	var no := Node3D.new()
-	Recorte.montar(ad.get("tras", []), no, ad.get("cores", {}), 4)
-	Recorte.montar(ad.get("frente", []), no, ad.get("cores", {}), 10)
+	var cores: Dictionary = ad.get("cores", {}).duplicate()
+	if not traco.is_empty():
+		cores["_traco"] = traco
+	Recorte.montar(ad.get("tras", []), no, cores, 4)
+	Recorte.montar(ad.get("frente", []), no, cores, 10)
 	var t := tamanho if tamanho > 0.0 else float(ad.get("na_mao", 1.0))
 	no.scale = Vector3(t, t, 1)
 	return no
@@ -771,20 +777,32 @@ func _montar_bracos(paleta: Dictionary) -> void:
 		return
 	var comp: Array = b.get("comprimento", [85, 68])
 	var larg: float = b.get("largura", 44)
+	# Braços soltos: só se vêem as mãos, no ar.
+	var soltos: bool = b.get("soltos", false)
+	var m: Dictionary = b.get("mao", {})
+	var raio: float = m.get("raio", 20)
 	for lado: String in ["esq", "dir"]:
 		var s := -1.0 if lado == "esq" else 1.0
 		var frente: float = b.get("z_" + lado, 0)
 		var ombro := _grupo("Braco_" + lado, Z_BRACOS + frente)
 		ombro.position += Vector3(s * float(b.ombro[0]), b.ombro[1], 0) * Recorte.ESCALA
-		Recorte.peca({"linha": [[0, 0], [comp[0], 0]], "largura": larg, "cor": b.cor}, ombro, paleta, 0)
+		if not soltos:
+			Recorte.peca({"linha": [[0, 0], [comp[0], 0]], "largura": larg, "cor": b.cor}, ombro, paleta, 0)
 		var cotovelo := Node3D.new()
 		cotovelo.position = Vector3(comp[0], 0, 0) * Recorte.ESCALA
 		ombro.add_child(cotovelo)
-		Recorte.peca({"linha": [[0, 0], [float(comp[1]) - 14.0, 0]], "largura": larg * 0.92, "cor": b.cor}, cotovelo, paleta, 1.5)
+		if not soltos:
+			Recorte.peca({"linha": [[0, 0], [float(comp[1]) - 14.0, 0]], "largura": larg * 0.92, "cor": b.cor}, cotovelo, paleta, 1.5)
 		var mao := Node3D.new()
 		mao.position = Vector3(comp[1], 0, 0) * Recorte.ESCALA
 		cotovelo.add_child(mao)
-		Recorte.peca({"elipse": [0, 0, 20, 20], "lados": 11, "cor": "pele"}, mao, paleta, 7)
+		if m.has("pecas"):
+			var forma := Node3D.new()
+			forma.scale.x = s
+			mao.add_child(forma)
+			Recorte.montar(m.pecas, forma, paleta, 7)
+		else:
+			Recorte.peca({"elipse": [0, 0, raio, raio], "lados": 11 if m.is_empty() else 24, "cor": m.get("cor", "pele")}, mao, paleta, 7)
 		var objecto := Node3D.new()
 		mao.add_child(objecto)
 		if b.get("dedo", "") == lado:

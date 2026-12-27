@@ -1,0 +1,8 @@
+{
+	"cores": {"madeira": "#8a4f2c", "borracha": "#2a2430"},
+	"tras": [
+		{"ret": [0, -34, 84, 20], "canto": 3, "cor": "borracha", "z": -6},
+		{"pontos": [[0, 40], [16, 36], [14, 4], [36, -22], [0, -24]], "espelho": true, "cor": "madeira", "z": -3},
+		{"elipse": [0, 48, 22, 20], "cor": "madeira", "z": 0}
+	]
+}

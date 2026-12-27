@@ -1,0 +1,35 @@
+{
+	"nome": "Kika",
+	"papel": "tem mil seguidores e um caderno",
+	"pele": "#f4cda8",
+	"expressao": "gozao",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {"tinta": "#0f0c12", "cabelo": "#f0c243", "elastico": "#e2568f", "roupa": "#e2568f", "saia": "#5a3f92", "sapato": "#f6f2ea"},
+	"pernas": [{"elipse": [-28, 16, 27, 14], "cor": "sapato", "vezes": [[0, 0], [56, 0]]}],
+	"corpo": [
+		{"pontos": [[0, 146], [34, 140], [46, 74], [36, 64], [0, 64]], "espelho": true, "cor": "roupa"},
+		{"pontos": [[0, 86], [44, 84], [76, 38], [0, 32]], "espelho": true, "cor": "saia"}
+	],
+	"cabeca": {
+		"y": 248,
+		"tras": [
+			{"pontos": [[70, 90], [150, 150], [206, 110], [200, 10], [168, -70], [150, 20], [96, 40]], "curva": true, "cor": "cabelo", "mole": {"pivo": [90, 86], "forca": 1.1}},
+			{"elipse": [104, 92, 24, 24], "cor": "elastico"}
+		],
+		"pecas": [{"elipse": [0, 0, 120, 120], "cor": "pele"}],
+		"frente_z": 12,
+		"frente": [
+			{"pontos": [[-126, -4], [-120, 74], [-64, 130], [14, 140], [88, 112], [122, 48], [120, 8], [84, 66], [20, 84], [-44, 68], [-92, 34]], "cor": "cabelo"}
+		]
+	},
+	"cara": {
+		"olhos": [[-2.0, -10, 35.0, 46.0], [64.0, -10, 26.0, 36.0]],
+		"pupila": 1.15,
+		"nariz": false,
+		"boca_x": 34,
+		"boca_y": -80,
+		"boca_medida": [0.8, 0.8]
+	},
+	"bracos": {"ombro": [106, 226], "soltos": true, "mao": {"raio": 22, "cor": "pele"}, "cor": "pele", "segura_dir": "telemovel"},
+	"pose": {"dir": [62, -84]}
+}

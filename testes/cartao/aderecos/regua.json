@@ -1,0 +1,17 @@
+{
+	"cores": {"madeira": "#e8b850", "risco": "#5a3c1c"},
+	"tras": [
+		{"ret": [0, 96, 30, 236], "cor": "madeira", "z": -33, "tremor": 0, "contorno": 6, "cor_contorno": "#f0dcb4"},
+		{"ret": [9, 0, 18, 4], "cor": "risco", "contorno": 0, "sombra": null, "z": -30, "tremor": 0},
+		{"ret": [9, 20, 12, 4], "cor": "risco", "contorno": 0, "sombra": null, "z": -27, "tremor": 0},
+		{"ret": [9, 40, 18, 4], "cor": "risco", "contorno": 0, "sombra": null, "z": -24, "tremor": 0},
+		{"ret": [9, 60, 12, 4], "cor": "risco", "contorno": 0, "sombra": null, "z": -21, "tremor": 0},
+		{"ret": [9, 80, 18, 4], "cor": "risco", "contorno": 0, "sombra": null, "z": -18, "tremor": 0},
+		{"ret": [9, 100, 12, 4], "cor": "risco", "contorno": 0, "sombra": null, "z": -15, "tremor": 0},
+		{"ret": [9, 120, 18, 4], "cor": "risco", "contorno": 0, "sombra": null, "z": -12, "tremor": 0},
+		{"ret": [9, 140, 12, 4], "cor": "risco", "contorno": 0, "sombra": null, "z": -9, "tremor": 0},
+		{"ret": [9, 160, 18, 4], "cor": "risco", "contorno": 0, "sombra": null, "z": -6, "tremor": 0},
+		{"ret": [9, 180, 12, 4], "cor": "risco", "contorno": 0, "sombra": null, "z": -3, "tremor": 0},
+		{"ret": [9, 200, 18, 4], "cor": "risco", "contorno": 0, "sombra": null, "z": 0, "tremor": 0}
+	]
+}

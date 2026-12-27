@@ -1,0 +1,38 @@
+{
+	"nome": "Cebola",
+	"papel": "faz chorar os outros",
+	"pele": "#efe0ea",
+	"expressao": "triste",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {"tinta": "#0f0c12", "rama": "#5f9c3e", "risca": "#b98ab0", "roupa": "#a24a86", "sapato": "#5f9c3e"},
+	"pernas": [
+		{"ret": [-28, 85.0, 16, 130], "cor": "tinta", "vezes": [[0, 0], [56, 0]]},
+		{"elipse": [-32, 17, 30, 15], "cor": "sapato", "vezes": [[0, 0], [64, 0]]}
+	],
+	"corpo": [{"pontos": [[0, 206], [44, 196], [52, 130], [0, 120]], "espelho": true, "cor": "roupa"}],
+	"cabeca": {
+		"y": 306,
+		"tras": [
+			{"linha": [[0, 130], [-34, 196], [-78, 214]], "largura": 20, "cor": "rama", "sombra": null, "mole": {"pivo": [0, 128], "forca": 1.3}},
+			{"linha": [[0, 130], [40, 206], [92, 200]], "largura": 20, "cor": "rama", "sombra": null, "mole": {"pivo": [0, 128], "forca": 1.3}},
+			{"linha": [[0, 130], [2, 232]], "largura": 22, "cor": "rama", "sombra": null, "mole": {"pivo": [0, 128], "forca": 1.3}}
+		],
+		"pecas": [
+			{"pontos": [[0, 156], [26, 130], [104, 82], [142, 0], [112, -84], [44, -116], [0, -118]], "espelho": true, "curva": true, "cor": "pele"},
+			{"linha": [[-34, 116], [-92, 40], [-94, -40], [-54, -98]], "largura": 6, "cor": "risca", "contorno": 0, "sombra": null},
+			{"linha": [[38, 116], [104, 40], [108, -40], [64, -98]], "largura": 6, "cor": "risca", "contorno": 0, "sombra": null}
+		],
+		"frente": []
+	},
+	"cara": {
+		"olhos": [[-36, -2, 32, 40], [36, -2, 32, 40]],
+		"pupila": 1.3,
+		"nariz": false,
+		"sobrancelha": "tinta",
+		"sobrancelha_y": 46,
+		"grossura": 9,
+		"boca_y": -74,
+		"boca_medida": [0.8, 0.85]
+	},
+	"bracos": {"ombro": [108, 288], "soltos": true, "mao": {"raio": 22, "cor": "pele"}, "cor": "pele"}
+}

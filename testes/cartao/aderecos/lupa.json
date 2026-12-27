@@ -1,0 +1,8 @@
+{
+	"cores": {"cabo": "#5e3d28", "aro": "#d9a53c", "vidro": "#d5ebee"},
+	"tras": [
+		{"linha": [[0, -24], [0, 46]], "largura": 18, "cor": "cabo", "z": -6, "tremor": 0, "contorno": 5, "cor_contorno": "#f0dcb4"},
+		{"elipse": [0, 88, 48, 48], "cor": "aro", "z": -3, "tremor": 0, "contorno": 5, "cor_contorno": "#f0dcb4"},
+		{"elipse": [0, 88, 36, 36], "cor": "vidro", "contorno": 0, "z": 0, "tremor": 0}
+	]
+}

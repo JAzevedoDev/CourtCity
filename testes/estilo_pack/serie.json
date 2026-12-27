@@ -1,0 +1,10 @@
+{
+	"nome": "No estilo do pack",
+	"lingua": "pt-PT",
+	"elenco": "elenco",
+	"aderecos": "aderecos",
+	"sons": "res://recursos/sons",
+	"volumes": {
+		"sons": -7
+	}
+}

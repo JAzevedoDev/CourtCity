@@ -1,0 +1,8 @@
+{
+	"cores": {"pano": "#f2efe6", "risca": "#9cc0d8"},
+	"tras": [
+		{"pontos": [[0, 66], [70, 78], [62, 14], [74, -48], [0, -36]], "espelho": true, "curva": true, "cor": "pano", "z": -6},
+		{"ret": [-24, 16, 9, 84], "cor": "risca", "contorno": 0, "sombra": null, "z": -3},
+		{"ret": [24, 16, 9, 84], "cor": "risca", "contorno": 0, "sombra": null, "z": 0}
+	]
+}

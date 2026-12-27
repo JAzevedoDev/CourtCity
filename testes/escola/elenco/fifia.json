@@ -1,0 +1,41 @@
+{
+	"nome": "Maestrina Fífia",
+	"papel": "desafina com convicção",
+	"pele": "#7d4c34",
+	"expressao": "contente",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {"tinta": "#0f0c12", "cabelo": "#3a2140", "roupa": "#a83260", "colar": "#f0c43a", "sapato": "#f0c43a"},
+	"pernas": [{"elipse": [-30, 16, 28, 14], "cor": "sapato", "vezes": [[0, 0], [60, 0]]}],
+	"corpo": [
+		{"pontos": [[0, 236], [46, 230], [100, 40], [90, 30], [0, 30]], "espelho": true, "cor": "roupa"},
+		{"elipse": [-34, 222, 10, 10], "cor": "colar"},
+		{"elipse": [-20, 204, 10, 10], "cor": "colar"},
+		{"elipse": [0, 197, 10, 10], "cor": "colar"},
+		{"elipse": [20, 204, 10, 10], "cor": "colar"},
+		{"elipse": [34, 222, 10, 10], "cor": "colar"}
+	],
+	"cabeca": {
+		"y": 328,
+		"tras": [
+			{"elipse": [-112, -20, 64, 60], "cor": "cabelo"},
+			{"elipse": [112, -20, 64, 60], "cor": "cabelo"},
+			{"elipse": [-116, 56, 64, 60], "cor": "cabelo"},
+			{"elipse": [116, 56, 64, 60], "cor": "cabelo"},
+			{"elipse": [-68, 116, 64, 60], "cor": "cabelo"},
+			{"elipse": [68, 116, 64, 60], "cor": "cabelo"},
+			{"elipse": [0, 138, 64, 60], "cor": "cabelo"}
+		],
+		"pecas": [{"elipse": [0, -14, 98, 100], "cor": "pele"}],
+		"frente_z": 12,
+		"frente": [
+			{"elipse": [-52, 76, 44, 32], "cor": "cabelo"},
+			{"elipse": [52, 76, 44, 32], "cor": "cabelo"},
+			{"elipse": [0, 88, 46, 34], "cor": "cabelo"},
+			{"elipse": [-100, -62, 12, 12], "cor": "colar"},
+			{"elipse": [100, -62, 12, 12], "cor": "colar"}
+		]
+	},
+	"cara": {"olhos": [[-33, -12, 29, 36], [33, -12, 29, 36]], "pupila": 1.15, "boca_y": -74, "boca_medida": [0.95, 1], "nariz": [14, 12]},
+	"bracos": {"ombro": [126, 274], "soltos": true, "mao": {"raio": 22, "cor": "pele"}, "cor": "pele", "segura_dir": "batuta"},
+	"pose": {"esq": [50, -40], "dir": [40, -20]}
+}

@@ -1,0 +1,35 @@
+{
+	"nome": "Capitão Alforreca",
+	"papel": "enjoa a bordo",
+	"pele": "#e8a878",
+	"expressao": "zangado",
+	"traco": {"contorno": 17, "cor_contorno": "#060507", "sombra": [-0.3, 0.12], "tremor": 0, "lados": 56},
+	"cores": {"preto": "#060507", "tinta": "#060507", "corpo": "#2f8f8a"},
+	"pernas": [
+		{"pontos": [[-62, 2], [-60, 16], [-46, 25], [-24, 20], [-4, 8], [-6, 0], [-58, 0]], "curva": true, "cor": "preto", "contorno": 0, "sombra": null, "vezes": [[0, 0], [68, 0]]}
+	],
+	"corpo": [{"pontos": [[0, 128], [37, 124], [34, 76], [31, 62], [26, 52], [19, 44], [10, 39], [0, 37]], "espelho": true, "cor": "corpo"}],
+	"cabeca": {
+		"y": 226,
+		"tras": [],
+		"pecas": [{"elipse": [0, 0, 108, 106], "cor": "pele"}],
+		"frente_z": 12,
+		"frente": [{"pontos": [[-134, 62], [-98, 82], [-60, 140], [0, 168], [60, 140], [100, 80], [136, 56], [70, 44], [0, 52], [-70, 48]], "curva": true, "cor": "#3a3448"}, {"elipse": [0, 112, 21, 20], "cor": "#f6f2e8", "contorno": 0, "sombra": null}, {"elipse": [-8, 112, 5, 6], "cor": "preto", "contorno": 0, "sombra": null}, {"elipse": [8, 112, 5, 6], "cor": "preto", "contorno": 0, "sombra": null}, {"ret": [0, 94, 20, 10], "cor": "#f6f2e8", "contorno": 0, "sombra": null}, {"elipse": [-2, -10, 44, 50], "cor": "preto", "contorno": 0, "sombra": null}, {"linha": [[30, 20], [104, 52]], "largura": 10, "cor": "preto", "contorno": 0, "sombra": null}]
+	},
+	"cara": {
+		"olhos": [[-68, -10, 22, 30], [-2, -10, 30, 38]],
+		"aro": 13,
+		"pupila": 0.95,
+		"nariz": false,
+		"boca_x": -38,
+		"boca_y": -78,
+		"boca_medida": [0.62, 0.7]
+	},
+	"bracos": {
+		"ombro": [92, 150],
+		"soltos": true,
+		"cor": "corpo",
+		"mao": {"pecas": [{"pontos": [[-34, 4], [-26, 28], [-6, 36], [8, 26], [22, 32], [34, 14], [30, -14], [10, -34], [-12, -34], [-30, -18]], "curva": true, "cor": "preto", "contorno": 0, "sombra": null}]}
+	},
+	"pose": {"dir": [46, -84], "esq": [46, -84]}
+}

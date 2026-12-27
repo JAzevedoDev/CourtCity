@@ -1,0 +1,33 @@
+{
+	"nome": "Zarolho",
+	"papel": "vê tudo, mas só de um lado",
+	"pele": "#9a62c7",
+	"expressao": "espantado",
+	"traco": {"contorno": 11, "sombra": [0.2, 0.15], "tremor": 0, "lados": 36},
+	"cores": {"tinta": "#0f0c12", "corno": "#eadfc4", "sapato": "#3a2350", "barriga": "#c9a3e4"},
+	"pernas": [
+		{"ret": [-40, 73.0, 32, 106], "cor": "pele", "vezes": [[0, 0], [80, 0]]},
+		{"elipse": [-44, 20, 36, 18], "cor": "sapato", "vezes": [[0, 0], [88, 0]]}
+	],
+	"corpo": [
+		{"pontos": [[0, 214], [70, 200], [88, 130], [62, 88], [0, 80]], "espelho": true, "curva": true, "cor": "pele"},
+		{"elipse": [0, 132, 44, 36], "cor": "barriga", "contorno": 0, "sombra": null}
+	],
+	"cabeca": {
+		"y": 300,
+		"tras": [{"pontos": [[62, 96], [142, 186], [122, 50]], "cor": "corno"}, {"pontos": [[-62, 96], [-142, 186], [-122, 50]], "cor": "corno"}],
+		"pecas": [{"elipse": [0, 0, 136, 126], "cor": "pele"}],
+		"frente": []
+	},
+	"cara": {
+		"olhos": [[0, 20, 62, 62]],
+		"pupila": 0.95,
+		"nariz": false,
+		"sobrancelha": "tinta",
+		"sobrancelha_y": 48,
+		"grossura": 14,
+		"boca_y": -80,
+		"boca_medida": [1, 0.9]
+	},
+	"bracos": {"ombro": [118, 288], "soltos": true, "mao": {"raio": 28, "cor": "pele"}, "cor": "pele"}
+}
