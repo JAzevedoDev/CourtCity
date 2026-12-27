@@ -1,7 +1,9 @@
 {
 	"nome": "CourtCity",
 	"lingua": "pt-PT",
-	"episodio": "series/S01/E01_guerra_das_pinhas",
+	"episodio": "series/S01/E02_30_centimetros",
+	"episodios": "series",
+	"menu": [{"nome": "Ver os personagens", "cena": "ferramentas/elenco/elenco.tscn"}],
 	"elenco": "elenco",
 	"aderecos": "aderecos",
 	"cenarios": "cenarios",

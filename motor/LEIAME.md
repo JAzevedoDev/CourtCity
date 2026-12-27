@@ -40,12 +40,15 @@ Os caminhos são relativos à pasta do `serie.json`. É opcional.
 | Campo | O que é |
 |---|---|
 | `lingua`, `episodio` | O que passa quando não se escolhe nada |
+| `episodios` | Pasta onde o menu (`motor/menu/menu.tscn`) procura episódios |
+| `menu` | Mais botões para o menu: `[{"nome": "Ver os personagens", "cena": "ferramentas/elenco/elenco.tscn"}]` |
 | `elenco`, `aderecos`, `sons` | Pastas com um ficheiro por boneco, objecto ou som (`.ogg`) |
 | `cenarios` | Pasta com `<nome>/<nome>.json` e, se for preciso luz própria, `<nome>/<nome>.tscn` |
 | `volumes` | Em decibéis, para toda a série: `{"vozes": 0, "sons": -7}`. `sons` são os efeitos, os fundos e a música das passagens |
 | `acabamento` | O estilo de toda a imagem: um nome de `motor/efeitos/estilos/`, ou `{"nome": "cinema", "forca": 0.8}` |
 | `camara` | `{"mao": 0.35}`: quanto treme a câmara, como se alguém a segurasse. 0 é parada |
 | `planos` | `"auto"` para o motor escolher os planos das falas que não os tragam |
+| `enquadramentos` | Altura e desvio dos planos de pessoas, se os bonecos forem mais baixos ou mais altos: `{"perto": [500, -40]}` |
 | `reaccoes` | `false` para ninguém reagir sozinho |
 | `generico`, `fecho` | Cenas antes e depois do episódio: `{"cena": "…tscn", "comecar_em": 5.9}` |
 
@@ -95,6 +98,7 @@ Na `cara`, `olhos` são quantos se quiser, `[[x, y, raio_x, raio_y], …]`; `"br
 dois pontos, `pupila` é a medida das pupilas, `boca_medida` a da boca, e `"nariz": false` tira-o.
 `"veias": true` raia-os de sangue. `aro` é a grossura do contorno deles.
 Nos `bracos`, `mao` é `{"raio": 25, "cor": "pele"}` ou `{"pecas": […]}` (a mão direita; a outra sai ao espelho), e `"soltos": true` deixa só as mãos, no ar.
+Quem só tiver uma mão leva `"lados": ["dir"]`.
 
 Uma peça da cabeça ou do corpo com `"mole": {"pivo": [x, y], "forca": 1}` fica solta: abana atrás
 do movimento à volta desse ponto. Serve para cabelos, laços e pompons.

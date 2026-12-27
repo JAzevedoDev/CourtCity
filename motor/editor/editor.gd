@@ -55,7 +55,12 @@ func _ready() -> void:
 	if DisplayServer.get_name() != "headless" and not OS.has_feature("movie"):
 		janela.mode = Window.MODE_MAXIMIZED
 	_ligar()
-	var escolhida := Serie.caminho(str(Serie.dado("episodio", "")))
+	var menu := Menu.botao_de_voltar()
+	if menu:
+		$V/Cima.add_child(menu)
+		$V/Cima.move_child(menu, 0)
+		menu.pressed.connect(_ao_menu)
+	var escolhida := Serie.episodio()
 	for arg in OS.get_cmdline_user_args():
 		if arg.begins_with("pasta="):
 			escolhida = arg.trim_prefix("pasta=")
@@ -164,6 +169,10 @@ func _sem_perder(coisa: Callable) -> void:
 		return
 	_ao_responder = coisa
 	%Sair.popup_centered()
+
+
+func _ao_menu() -> void:
+	_sem_perder(func() -> void: Menu.voltar(get_tree()))
 
 
 func _notification(que: int) -> void:
@@ -453,6 +462,11 @@ func _unhandled_key_input(e: InputEvent) -> void:
 			KEY_LEFT: escolher(parte, maxi(fala - 1, 0))
 			KEY_R: tocar(true)
 			KEY_DELETE: apagar()
+			KEY_ESCAPE when Menu.aberto:
+				# Pode trocar de cena logo ali: a tecla dá-se por usada antes.
+				get_viewport().set_input_as_handled()
+				_ao_menu()
+				return
 			_: feito = false
 	if feito:
 		get_viewport().set_input_as_handled()

@@ -63,6 +63,8 @@ var _ensaio: Ensaio
 ## Onde recomeçar depois de o guião mudar. Sobrevive à troca de cena.
 static var _recomecar_em := ""
 static var _recomecou := false
+## O que se escolheu no menu: {"pasta", "lingua", "fala", "legendas"}.
+static var _do_menu := {}
 var _acabamento := Acabamento.new()
 var _reaccoes := Reaccoes.new()
 var _realizador := Realizador.new()
@@ -72,7 +74,17 @@ var _realizador := Realizador.new()
 @onready var _transicoes: Transicoes = $Transicoes
 
 
+## Para o menu dizer como se vê o próximo episódio.
+static func preparar(escolhas: Dictionary) -> void:
+	_do_menu = escolhas
+	_recomecou = false
+
+
 func _ready() -> void:
+	var sozinho := get_tree().current_scene == self
+	if sozinho:
+		for campo: String in _do_menu:
+			set(campo, _do_menu[campo])
 	var estilo: Variant = null
 	for arg in OS.get_cmdline_user_args():
 		if arg.begins_with("pasta="):
@@ -101,7 +113,7 @@ func _ready() -> void:
 	if _recomecou:
 		fala = _recomecar_em
 	if pasta == "":
-		pasta = Serie.caminho(str(Serie.dado("episodio", "")))
+		pasta = Serie.episodio()
 	Serie.usar(pasta)
 	add_child(_acabamento)
 	if lingua == "":
@@ -113,7 +125,7 @@ func _ready() -> void:
 	Serie.embutir(guiao)
 	_acabamento.usar(estilo if estilo != null else guiao.get("acabamento", Serie.dado("acabamento", "")))
 	var verificador := Verificador.new()
-	if not OS.has_feature("movie") and foto == "" and get_tree().current_scene == self:
+	if not OS.has_feature("movie") and foto == "" and sozinho:
 		_ensaiar()
 	if guiao.is_empty() or not verificador.aprovar(guiao, lingua, pasta):
 		if _ensaio:
@@ -141,6 +153,8 @@ func _ready() -> void:
 		_som.free()
 		await get_tree().process_frame
 		get_tree().quit()
+	elif sozinho and Menu.aberto:
+		Menu.voltar(get_tree())
 
 
 ## A cena vem do serie.json. Tem de ter o sinal "terminou"; "lingua" e "comecar_em" são opcionais.

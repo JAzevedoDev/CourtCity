@@ -12,6 +12,15 @@ static var _raiz := "res://"
 static var _embutidos := {}
 
 
+## O episódio escolhido no menu.
+static var escolhido := ""
+
+
+## O episódio a abrir: o do menu ou, à falta dele, o que estiver em "episodio" no serie.json.
+static func episodio() -> String:
+	return escolhido if escolhido != "" else caminho(str(dado("episodio", "")))
+
+
 ## Usa o serie.json mais próximo: procura na pasta dada e sobe até res://.
 static func usar(pasta: String) -> void:
 	var p := pasta.trim_suffix("/")

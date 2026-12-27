@@ -65,8 +65,13 @@ anchor_right = 1.0
 anchor_bottom = 0.5
 offset_top = -90.0
 offset_bottom = -10.0
+offset_left = 60.0
+offset_right = -60.0
+grow_vertical = 0
 label_settings = SubResource("titulo")
 horizontal_alignment = 1
+vertical_alignment = 2
+autowrap_mode = 3
 
 [node name="Texto" type="Label" parent="Ecra/Area/Cartao"]
 anchors_preset = 14

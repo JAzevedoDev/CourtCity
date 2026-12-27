@@ -1,0 +1,5573 @@
+{
+	"desapareceu:1": {
+		"tempo": 3.2,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "neutro em -900, 0, 0.0",
+			"xico": "neutro em 400, 0, 0.0",
+			"kika": "neutro em 90, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"desapareceu:2": {
+		"tempo": 5.2,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "neutro em -250, 0, 0.0",
+			"xico": "neutro em 400, 0, 0.0",
+			"kika": "neutro em 90, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"desapareceu:3": {
+		"tempo": 6.7,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "neutro em -250, 0, 0.0",
+			"xico": "neutro em 400, 0, 0.0",
+			"kika": "neutro em 90, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"desapareceu:4": {
+		"tempo": 7.5,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "neutro em -250, 0, 0.0",
+			"xico": "mentir em 400, 0, 0.0",
+			"kika": "neutro em 90, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"desapareceu:5": {
+		"tempo": 9.0,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "desconfiado em -250, 0, 0.0",
+			"xico": "mentir em 400, 0, 0.0",
+			"kika": "neutro em 90, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"desapareceu:6": {
+		"tempo": 10.5,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "desconfiado em -250, 0, 0.0",
+			"xico": "contente em 400, 0, 0.0",
+			"kika": "neutro em 90, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"desapareceu:7": {
+		"tempo": 14.1,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "neutro em -250, 0, 0.0",
+			"xico": "contente em 400, 0, 0.0",
+			"kika": "neutro em 90, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"desapareceu:8": {
+		"tempo": 15.3,
+		"cenario": "Cenario",
+		"plano": "kika, perto",
+		"actores": {
+			"regua": "neutro em -250, 0, 0.0",
+			"xico": "contente em 400, 0, 0.0",
+			"kika": "gozao em 90, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"desapareceu:9": {
+		"tempo": 18.5,
+		"cenario": "Cenario",
+		"plano": "regua, meio",
+		"actores": {
+			"regua": "contente em -250, 0, 0.0",
+			"xico": "contente em 400, 0, 0.0",
+			"kika": "gozao em 90, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"desapareceu:10": {
+		"tempo": 21.2,
+		"cenario": "Cenario",
+		"plano": "prego",
+		"actores": {}
+	},
+	"desapareceu:11": {
+		"tempo": 22.2,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "espantado em -250, 0, 0.0",
+			"xico": "contente em 400, 0, 0.0",
+			"kika": "gozao em 90, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"desapareceu:12": {
+		"tempo": 22.9,
+		"cenario": "Cenario",
+		"plano": "kika e regua, perto",
+		"actores": {
+			"regua": "espantado em -250, 0, 0.0",
+			"xico": "contente em 400, 0, 0.0",
+			"kika": "neutro em 90, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"desapareceu:13": {
+		"tempo": 24.2,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "triste em -250, 0, 0.0",
+			"xico": "contente em 400, 0, 0.0",
+			"kika": "neutro em 90, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"desapareceu:14": {
+		"tempo": 25.2,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "triste em -250, 0, 0.0",
+			"xico": "berros em 400, 0, 0.0",
+			"kika": "neutro em 90, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"desapareceu:15": {
+		"tempo": 29.2,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "berros em -250, 0, 0.0",
+			"xico": "berros em 400, 0, 0.0",
+			"kika": "neutro em 90, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"desapareceu:16": {
+		"tempo": 32.4,
+		"cenario": "Cenario",
+		"plano": "kika, perto",
+		"actores": {
+			"regua": "berros em -250, 0, 0.0",
+			"xico": "berros em 400, 0, 0.0",
+			"kika": "contente em 90, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"desapareceu:17": {
+		"tempo": 35.1,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "zangado em -250, 0, 0.0",
+			"xico": "berros em 400, 0, 0.0",
+			"kika": "contente em 90, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"desapareceu:18": {
+		"tempo": 35.9,
+		"cenario": "Cenario",
+		"plano": "xico e regua, perto",
+		"actores": {
+			"regua": "zangado em -250, 0, 0.0",
+			"xico": "neutro em 400, 0, 0.0",
+			"kika": "contente em 90, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"desapareceu:19": {
+		"tempo": 38.5,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "desconfiado em -250, 0, 0.0",
+			"xico": "neutro em 400, 0, 0.0",
+			"kika": "contente em 90, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"desapareceu:20": {
+		"tempo": 42.1,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "berros em -250, 0, 0.0",
+			"xico": "neutro em 400, 0, 0.0",
+			"kika": "contente em 90, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"desapareceu:21": {
+		"tempo": 42.9,
+		"cenario": "Cenario",
+		"plano": "xico e kika, perto",
+		"actores": {
+			"regua": "berros em -250, 0, 0.0",
+			"xico": "desconfiado em 400, 0, 0.0",
+			"kika": "contente em 90, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"desapareceu:22": {
+		"tempo": 45.0,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "berros em -250, 0, 0.0",
+			"xico": "desconfiado em 400, 0, 0.0",
+			"kika": "contente em 90, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:1": {
+		"tempo": 47.6,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "desconfiado em -150, 0, 0.0",
+			"xico": "neutro em 175, 0, 0.0",
+			"kika": "neutro em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:2": {
+		"tempo": 50.1,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "desconfiado em -150, 0, 0.0",
+			"xico": "mentir em 175, 0, 0.0",
+			"kika": "neutro em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:3": {
+		"tempo": 52.8,
+		"cenario": "Cenario",
+		"plano": "regua e xico, perto",
+		"actores": {
+			"regua": "desconfiado em -150, 0, 0.0",
+			"xico": "mentir em 175, 0, 0.0",
+			"kika": "neutro em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:4": {
+		"tempo": 53.7,
+		"cenario": "Cenario",
+		"plano": "xico e regua, perto",
+		"actores": {
+			"regua": "desconfiado em -150, 0, 0.0",
+			"xico": "neutro em 175, 0, 0.0",
+			"kika": "neutro em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:5": {
+		"tempo": 54.2,
+		"cenario": "Cenario",
+		"plano": "regua e xico, perto",
+		"actores": {
+			"regua": "neutro em -150, 0, 0.0",
+			"xico": "neutro em 175, 0, 0.0",
+			"kika": "neutro em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:6": {
+		"tempo": 57.6,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "neutro em -150, 0, 0.0",
+			"xico": "mentir em 175, 0, 0.0",
+			"kika": "neutro em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:7": {
+		"tempo": 58.5,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "neutro em -150, 0, 0.0",
+			"xico": "espantado em 175, 0, 0.0",
+			"kika": "neutro em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:8": {
+		"tempo": 60.8,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "zangado em -150, 0, 0.0",
+			"xico": "espantado em 175, 0, 0.0",
+			"kika": "neutro em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:9": {
+		"tempo": 63.2,
+		"cenario": "Cenario",
+		"plano": "kika, perto",
+		"actores": {
+			"regua": "zangado em -150, 0, 0.0",
+			"xico": "espantado em 175, 0, 0.0",
+			"kika": "gozao em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:10": {
+		"tempo": 64.2,
+		"cenario": "Cenario",
+		"plano": "xico e kika, perto",
+		"actores": {
+			"regua": "zangado em -150, 0, 0.0",
+			"xico": "triste em 175, 0, 0.0",
+			"kika": "gozao em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:11": {
+		"tempo": 65.3,
+		"cenario": "Cenario",
+		"plano": "kika, perto",
+		"actores": {
+			"regua": "zangado em -150, 0, 0.0",
+			"xico": "triste em 175, 0, 0.0",
+			"kika": "contente em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:12": {
+		"tempo": 67.3,
+		"cenario": "Cenario",
+		"plano": "cadeira",
+		"actores": {
+			"regua": "espantado em -150, 0, 0.0",
+			"xico": "triste em 175, 0, 0.0",
+			"kika": "contente em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:13": {
+		"tempo": 68.7,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "espantado em -150, 0, 0.0",
+			"xico": "neutro em 175, 0, 0.0",
+			"kika": "contente em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:14": {
+		"tempo": 70.0,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "farto em -150, 0, 0.0",
+			"xico": "neutro em 175, 0, 0.0",
+			"kika": "contente em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:15": {
+		"tempo": 71.4,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "farto em -150, 0, 0.0",
+			"xico": "desconfiado em 175, 0, 0.0",
+			"kika": "contente em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:16": {
+		"tempo": 72.6,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "neutro em -150, 0, 0.0",
+			"xico": "desconfiado em 175, 0, 0.0",
+			"kika": "contente em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:17": {
+		"tempo": 73.7,
+		"cenario": "Cenario",
+		"plano": "regua e kika, meio",
+		"actores": {
+			"regua": "neutro em -150, 0, 0.0",
+			"xico": "desconfiado em 175, 0, 0.0",
+			"kika": "neutro em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:18": {
+		"tempo": 77.0,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "espantado em -150, 0, 0.0",
+			"xico": "espantado em 175, 0, 0.0",
+			"kika": "espantado em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:19": {
+		"tempo": 79.4,
+		"cenario": "Cenario",
+		"plano": "marcas",
+		"actores": {}
+	},
+	"ninguem:20": {
+		"tempo": 81.5,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "desconfiado em -150, 0, 0.0",
+			"xico": "espantado em 175, 0, 0.0",
+			"kika": "espantado em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:21": {
+		"tempo": 82.9,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "desconfiado em -150, 0, 0.0",
+			"xico": "contente em 175, 0, 0.0",
+			"kika": "espantado em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:22": {
+		"tempo": 85.5,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "zangado em -150, 0, 0.0",
+			"xico": "contente em 175, 0, 0.0",
+			"kika": "espantado em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:23": {
+		"tempo": 86.4,
+		"cenario": "Cenario",
+		"plano": "kika, perto",
+		"actores": {
+			"regua": "zangado em -150, 0, 0.0",
+			"xico": "contente em 175, 0, 0.0",
+			"kika": "espantado em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:24": {
+		"tempo": 88.6,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "berros em -150, 0, 0.0",
+			"xico": "contente em 175, 0, 0.0",
+			"kika": "espantado em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"ninguem:25": {
+		"tempo": 91.0,
+		"cenario": "Cenario",
+		"plano": "kika, perto",
+		"actores": {
+			"regua": "berros em -150, 0, 0.0",
+			"xico": "contente em 175, 0, 0.0",
+			"kika": "contente em 430, 0, 0.0",
+			"palpite": "- em 3000, 0, 0.0",
+			"multa": "- em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"investigacao:1": {
+		"tempo": 94.4,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "neutro em -330, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "desconfiado em 60, 0, 0.0",
+			"multa": "neutro em 360, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"investigacao:2": {
+		"tempo": 96.5,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "neutro em -330, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "desconfiado em 60, 0, 0.0",
+			"multa": "neutro em 360, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"investigacao:3": {
+		"tempo": 98.5,
+		"cenario": "Cenario",
+		"plano": "multa, perto",
+		"actores": {
+			"regua": "neutro em -330, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "desconfiado em 60, 0, 0.0",
+			"multa": "neutro em 360, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"investigacao:4": {
+		"tempo": 100.0,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "neutro em -330, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "desconfiado em 60, 0, 0.0",
+			"multa": "neutro em 360, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"investigacao:5": {
+		"tempo": 101.8,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "neutro em -330, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "desconfiado em 60, 0, 0.0",
+			"multa": "neutro em 360, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"investigacao:6": {
+		"tempo": 102.9,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "espantado em -330, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "desconfiado em 60, 0, 0.0",
+			"multa": "neutro em 360, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"investigacao:7": {
+		"tempo": 104.9,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "espantado em -330, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "gozao em 60, 0, 0.0",
+			"multa": "neutro em 360, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"investigacao:8": {
+		"tempo": 107.8,
+		"cenario": "Cenario",
+		"plano": "multa, perto",
+		"actores": {
+			"regua": "espantado em -330, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "gozao em 60, 0, 0.0",
+			"multa": "zangado em 360, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"investigacao:9": {
+		"tempo": 108.9,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "espantado em -330, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "gozao em 60, 0, 0.0",
+			"multa": "zangado em 360, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"investigacao:10": {
+		"tempo": 110.6,
+		"cenario": "Cenario",
+		"plano": "multa, perto",
+		"actores": {
+			"regua": "espantado em -330, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "gozao em 60, 0, 0.0",
+			"multa": "neutro em 360, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"investigacao:11": {
+		"tempo": 112.5,
+		"cenario": "Cenario",
+		"plano": "letreiro",
+		"actores": {}
+	},
+	"investigacao:12": {
+		"tempo": 114.5,
+		"cenario": "Cenario",
+		"plano": "multa, rosto",
+		"actores": {
+			"regua": "zangado em -330, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "gozao em 60, 0, 0.0",
+			"multa": "neutro em 360, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"investigacao:13": {
+		"tempo": 115.6,
+		"cenario": "Cenario",
+		"plano": "regua e palpite, meio",
+		"actores": {
+			"regua": "zangado em -330, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 60, 0, 0.0",
+			"multa": "neutro em 360, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"investigacao:14": {
+		"tempo": 118.4,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "triste em -330, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 60, 0, 0.0",
+			"multa": "neutro em 360, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"investigacao:15": {
+		"tempo": 119.3,
+		"cenario": "Cenario",
+		"plano": "palpite e regua, perto",
+		"actores": {
+			"regua": "triste em -330, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "desconfiado em 60, 0, 0.0",
+			"multa": "neutro em 360, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"investigacao:16": {
+		"tempo": 120.4,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "zangado em -330, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "desconfiado em 60, 0, 0.0",
+			"multa": "neutro em 360, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"investigacao:17": {
+		"tempo": 124.3,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "zangado em -330, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 60, 0, 0.0",
+			"multa": "neutro em 360, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"investigacao:18": {
+		"tempo": 125.1,
+		"cenario": "Cenario",
+		"plano": "multa e palpite, perto",
+		"actores": {
+			"regua": "zangado em -330, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 60, 0, 0.0",
+			"multa": "neutro em 360, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"investigacao:19": {
+		"tempo": 126.6,
+		"cenario": "Cenario",
+		"plano": "palpite e multa, perto",
+		"actores": {
+			"regua": "zangado em -330, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 60, 0, 0.0",
+			"multa": "neutro em 360, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"investigacao:20": {
+		"tempo": 129.3,
+		"cenario": "Cenario",
+		"plano": "marcas",
+		"actores": {}
+	},
+	"investigacao:21": {
+		"tempo": 132.7,
+		"cenario": "Cenario",
+		"plano": "multa, rosto",
+		"actores": {
+			"regua": "espantado em -330, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 60, 0, 0.0",
+			"multa": "zangado em 360, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"investigacao:22": {
+		"tempo": 134.4,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "espantado em -330, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 60, 0, 0.0",
+			"multa": "zangado em 360, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"investigacao:23": {
+		"tempo": 137.7,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "espantado em -330, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 60, 0, 0.0",
+			"multa": "neutro, costas em 360, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:1": {
+		"tempo": 140.1,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 120, 0, 0.0",
+			"palpite": "neutro em -250, 0, 0.0",
+			"multa": "neutro em -480, 0, 0.0",
+			"maozinhas": "mentir em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:2": {
+		"tempo": 141.4,
+		"cenario": "Cenario",
+		"plano": "multa, perto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 120, 0, 0.0",
+			"palpite": "neutro em -250, 0, 0.0",
+			"multa": "berros em -480, 0, 0.0",
+			"maozinhas": "mentir em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:3": {
+		"tempo": 145.9,
+		"cenario": "Cenario",
+		"plano": "maozinhas, perto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 120, 0, 0.0",
+			"palpite": "neutro em -250, 0, 0.0",
+			"multa": "berros em -480, 0, 0.0",
+			"maozinhas": "mentir em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:4": {
+		"tempo": 147.3,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 120, 0, 0.0",
+			"palpite": "neutro em -250, 0, 0.0",
+			"multa": "berros em -480, 0, 0.0",
+			"maozinhas": "triste em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:5": {
+		"tempo": 147.9,
+		"cenario": "Cenario",
+		"plano": "palpite e maozinhas, perto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 120, 0, 0.0",
+			"palpite": "neutro em -250, 0, 0.0",
+			"multa": "berros em -480, 0, 0.0",
+			"maozinhas": "triste em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:6": {
+		"tempo": 148.8,
+		"cenario": "Cenario",
+		"plano": "maozinhas e palpite, perto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 120, 0, 0.0",
+			"palpite": "neutro em -250, 0, 0.0",
+			"multa": "berros em -480, 0, 0.0",
+			"maozinhas": "neutro em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:7": {
+		"tempo": 150.3,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 120, 0, 0.0",
+			"palpite": "desconfiado em -250, 0, 0.0",
+			"multa": "berros em -480, 0, 0.0",
+			"maozinhas": "neutro em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:8": {
+		"tempo": 150.9,
+		"cenario": "Cenario",
+		"plano": "maozinhas e palpite, perto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 120, 0, 0.0",
+			"palpite": "desconfiado em -250, 0, 0.0",
+			"multa": "berros em -480, 0, 0.0",
+			"maozinhas": "neutro em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:9": {
+		"tempo": 151.9,
+		"cenario": "Cenario",
+		"plano": "palpite e maozinhas, perto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 120, 0, 0.0",
+			"palpite": "desconfiado em -250, 0, 0.0",
+			"multa": "berros em -480, 0, 0.0",
+			"maozinhas": "neutro em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:10": {
+		"tempo": 154.8,
+		"cenario": "Cenario",
+		"plano": "maozinhas, perto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 120, 0, 0.0",
+			"palpite": "desconfiado em -250, 0, 0.0",
+			"multa": "berros em -480, 0, 0.0",
+			"maozinhas": "triste em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:11": {
+		"tempo": 155.9,
+		"cenario": "Cenario",
+		"plano": "multa e maozinhas, perto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 120, 0, 0.0",
+			"palpite": "desconfiado em -250, 0, 0.0",
+			"multa": "espantado em -480, 0, 0.0",
+			"maozinhas": "triste em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:12": {
+		"tempo": 161.0,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 120, 0, 0.0",
+			"palpite": "desconfiado em -250, 0, 0.0",
+			"multa": "espantado em -480, 0, 0.0",
+			"maozinhas": "triste em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:13": {
+		"tempo": 163.4,
+		"cenario": "Cenario",
+		"plano": "kika, perto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "contente em 120, 0, 0.0",
+			"palpite": "desconfiado em -250, 0, 0.0",
+			"multa": "espantado em -480, 0, 0.0",
+			"maozinhas": "triste em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:14": {
+		"tempo": 164.9,
+		"cenario": "Cenario",
+		"plano": "palpite, rosto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "contente em 120, 0, 0.0",
+			"palpite": "zangado em -250, 0, 0.0",
+			"multa": "espantado em -480, 0, 0.0",
+			"maozinhas": "triste em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:15": {
+		"tempo": 169.3,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "contente em 120, 0, 0.0",
+			"palpite": "zangado em -250, 0, 0.0",
+			"multa": "espantado em -480, 0, 0.0",
+			"maozinhas": "espantado em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:16": {
+		"tempo": 171.4,
+		"cenario": "Cenario",
+		"plano": "palpite e maozinhas, perto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "contente em 120, 0, 0.0",
+			"palpite": "desconfiado em -250, 0, 0.0",
+			"multa": "espantado em -480, 0, 0.0",
+			"maozinhas": "espantado em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:17": {
+		"tempo": 174.6,
+		"cenario": "Cenario",
+		"plano": "maozinhas, perto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "contente em 120, 0, 0.0",
+			"palpite": "desconfiado em -250, 0, 0.0",
+			"multa": "espantado, na mão dir nada em -480, 0, 0.0",
+			"maozinhas": "contente, na mão dir multas em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:18": {
+		"tempo": 175.7,
+		"cenario": "Cenario",
+		"plano": "multa, perto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "contente em 120, 0, 0.0",
+			"palpite": "desconfiado em -250, 0, 0.0",
+			"multa": "espantado, na mão dir nada em -480, 0, 0.0",
+			"maozinhas": "contente, na mão dir multas em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:19": {
+		"tempo": 178.6,
+		"cenario": "Cenario",
+		"plano": "multa e maozinhas, meio",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "contente em 120, 0, 0.0",
+			"palpite": "desconfiado em -250, 0, 0.0",
+			"multa": "espantado, na mão dir nada em -480, 0, 0.0",
+			"maozinhas": "zangado, na mão dir multas em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:20": {
+		"tempo": 181.5,
+		"cenario": "Cenario",
+		"plano": "multa, rosto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "contente em 120, 0, 0.0",
+			"palpite": "desconfiado em -250, 0, 0.0",
+			"multa": "zangado, na mão dir nada em -480, 0, 0.0",
+			"maozinhas": "zangado, na mão dir multas em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:21": {
+		"tempo": 182.2,
+		"cenario": "Cenario",
+		"plano": "maozinhas e multa, perto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "contente em 120, 0, 0.0",
+			"palpite": "desconfiado em -250, 0, 0.0",
+			"multa": "zangado, na mão dir nada em -480, 0, 0.0",
+			"maozinhas": "neutro, na mão dir multas em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:22": {
+		"tempo": 183.1,
+		"cenario": "Cenario",
+		"plano": "multa, rosto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "contente em 120, 0, 0.0",
+			"palpite": "desconfiado em -250, 0, 0.0",
+			"multa": "berros, na mão dir nada em -480, 0, 0.0",
+			"maozinhas": "neutro, na mão dir multas em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:23": {
+		"tempo": 184.5,
+		"cenario": "Cenario",
+		"plano": "maozinhas e multa, perto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "contente em 120, 0, 0.0",
+			"palpite": "desconfiado em -250, 0, 0.0",
+			"multa": "berros, na mão dir nada em -480, 0, 0.0",
+			"maozinhas": "triste, na mão dir multas em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:24": {
+		"tempo": 189.8,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "contente em 120, 0, 0.0",
+			"palpite": "contente em -250, 0, 0.0",
+			"multa": "berros, na mão dir nada em -480, 0, 0.0",
+			"maozinhas": "triste, na mão dir multas em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:25": {
+		"tempo": 192.2,
+		"cenario": "Cenario",
+		"plano": "marcas",
+		"actores": {}
+	},
+	"maos:26": {
+		"tempo": 194.8,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "espantado em 120, 0, 0.0",
+			"palpite": "desconfiado em -250, 0, 0.0",
+			"multa": "berros, na mão dir nada em -480, 0, 0.0",
+			"maozinhas": "triste, na mão dir multas em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:27": {
+		"tempo": 196.1,
+		"cenario": "Cenario",
+		"plano": "maozinhas, perto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "espantado em 120, 0, 0.0",
+			"palpite": "desconfiado em -250, 0, 0.0",
+			"multa": "berros, na mão dir nada em -480, 0, 0.0",
+			"maozinhas": "neutro, na mão dir multas em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"maos:28": {
+		"tempo": 197.4,
+		"cenario": "Cenario",
+		"plano": "multa, rosto",
+		"actores": {
+			"regua": "espantado em 3000, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "espantado em 120, 0, 0.0",
+			"palpite": "desconfiado em -250, 0, 0.0",
+			"multa": "zangado, na mão dir nada em -480, 0, 0.0",
+			"maozinhas": "neutro, na mão dir multas em 440, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"medicao:1": {
+		"tempo": 200.8,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "farto em -430, 0, 0.0",
+			"xico": "neutro em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "neutro em -120, 0, 0.0",
+			"multa": "neutro em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:2": {
+		"tempo": 201.8,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "farto em -430, 0, 0.0",
+			"xico": "neutro em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "neutro em -120, 0, 0.0",
+			"multa": "neutro em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:3": {
+		"tempo": 202.7,
+		"cenario": "Cenario",
+		"plano": "xico e palpite, perto",
+		"actores": {
+			"regua": "farto em -430, 0, 0.0",
+			"xico": "mentir em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "neutro em -120, 0, 0.0",
+			"multa": "neutro em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:4": {
+		"tempo": 203.5,
+		"cenario": "Cenario",
+		"plano": "palpite e xico, perto",
+		"actores": {
+			"regua": "farto em -430, 0, 0.0",
+			"xico": "mentir em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "desconfiado em -120, 0, 0.0",
+			"multa": "neutro em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:5": {
+		"tempo": 204.5,
+		"cenario": "Cenario",
+		"plano": "xico e palpite, perto",
+		"actores": {
+			"regua": "farto em -430, 0, 0.0",
+			"xico": "neutro em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "desconfiado em -120, 0, 0.0",
+			"multa": "neutro em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:6": {
+		"tempo": 206.1,
+		"cenario": "Cenario",
+		"plano": "palpite e xico, perto",
+		"actores": {
+			"regua": "farto em -430, 0, 0.0",
+			"xico": "neutro em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "zangado em -120, 0, 0.0",
+			"multa": "neutro em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:7": {
+		"tempo": 207.3,
+		"cenario": "Cenario",
+		"plano": "xico e palpite, perto",
+		"actores": {
+			"regua": "farto em -430, 0, 0.0",
+			"xico": "neutro em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "zangado em -120, 0, 0.0",
+			"multa": "neutro em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:8": {
+		"tempo": 208.7,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "farto em -430, 0, 0.0",
+			"xico": "neutro em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "desconfiado em -120, 0, 0.0",
+			"multa": "neutro em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:9": {
+		"tempo": 210.4,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "farto em -430, 0, 0.0",
+			"xico": "triste em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "desconfiado em -120, 0, 0.0",
+			"multa": "neutro em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:10": {
+		"tempo": 211.7,
+		"cenario": "Cenario",
+		"plano": "palpite e xico, perto",
+		"actores": {
+			"regua": "farto em -430, 0, 0.0",
+			"xico": "triste em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "gozao em -120, 0, 0.0",
+			"multa": "neutro em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:11": {
+		"tempo": 214.5,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "triste em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "gozao em -120, 0, 0.0",
+			"multa": "neutro em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:12": {
+		"tempo": 219.1,
+		"cenario": "Cenario",
+		"plano": "regua e palpite, meio",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "triste em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "contente em -120, 0, 0.0",
+			"multa": "neutro em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:13": {
+		"tempo": 219.9,
+		"cenario": "Cenario",
+		"plano": "regua e palpite, perto",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "triste em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "contente em -120, 0, 0.0",
+			"multa": "neutro em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:14": {
+		"tempo": 220.7,
+		"cenario": "Cenario",
+		"plano": "palpite e regua, perto",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "triste em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "espantado em -120, 0, 0.0",
+			"multa": "neutro em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:15": {
+		"tempo": 222.0,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "farto em -430, 0, 0.0",
+			"xico": "triste em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "espantado em -120, 0, 0.0",
+			"multa": "neutro em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:16": {
+		"tempo": 223.3,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "farto em -430, 0, 0.0",
+			"xico": "triste em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "mentir em -120, 0, 0.0",
+			"multa": "neutro em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:17": {
+		"tempo": 224.9,
+		"cenario": "Cenario",
+		"plano": "regua e palpite, perto",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "triste em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "mentir em -120, 0, 0.0",
+			"multa": "neutro em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:18": {
+		"tempo": 226.3,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "espantado em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "mentir em -120, 0, 0.0",
+			"multa": "neutro em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:19": {
+		"tempo": 228.6,
+		"cenario": "Cenario",
+		"plano": "cadeira",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "espantado em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "mentir em -120, 0, 0.0",
+			"multa": "zangado em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:20": {
+		"tempo": 230.5,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "espantado em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "mentir em -120, 0, 0.0",
+			"multa": "zangado em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:21": {
+		"tempo": 231.9,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "espantado em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "desconfiado em -120, 0, 0.0",
+			"multa": "zangado em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:22": {
+		"tempo": 233.9,
+		"cenario": "Cenario",
+		"plano": "multa, perto",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "espantado em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "desconfiado em -120, 0, 0.0",
+			"multa": "neutro em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:23": {
+		"tempo": 234.5,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "triste em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "desconfiado em -120, 0, 0.0",
+			"multa": "neutro em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:24": {
+		"tempo": 236.0,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "triste em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "espantado em -120, 0, 0.0",
+			"multa": "espantado em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:25": {
+		"tempo": 237.1,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "triste em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "berros em -120, 0, 0.0",
+			"multa": "espantado em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:26": {
+		"tempo": 239.0,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "triste em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "berros em -120, 0, 0.0",
+			"multa": "espantado em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:27": {
+		"tempo": 241.2,
+		"cenario": "Cenario",
+		"plano": "marcas",
+		"actores": {}
+	},
+	"medicao:28": {
+		"tempo": 243.3,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "berros em -430, 0, 0.0",
+			"xico": "espantado em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "espantado em -120, 0, 0.0",
+			"multa": "espantado em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:29": {
+		"tempo": 246.6,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "berros em -430, 0, 0.0",
+			"xico": "contente em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "espantado em -120, 0, 0.0",
+			"multa": "espantado em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"medicao:30": {
+		"tempo": 249.0,
+		"cenario": "Cenario",
+		"plano": "palpite, rosto",
+		"actores": {
+			"regua": "berros em -430, 0, 0.0",
+			"xico": "contente em 190, 0, 0.0",
+			"kika": "contente em 3000, 0, 0.0",
+			"palpite": "desconfiado em -120, 0, 0.0",
+			"multa": "espantado em 470, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.5"
+		}
+	},
+	"pista:1": {
+		"tempo": 251.8,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 190, 0, 0.0",
+			"palpite": "desconfiado em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "neutro, na mão dir multas em 1000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"pista:2": {
+		"tempo": 253.0,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 190, 0, 0.0",
+			"palpite": "desconfiado em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "neutro, na mão dir multas em 1000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"pista:3": {
+		"tempo": 254.8,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "desconfiado em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 190, 0, 0.0",
+			"palpite": "desconfiado em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "neutro, na mão dir multas em 1000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"pista:4": {
+		"tempo": 255.7,
+		"cenario": "Cenario",
+		"plano": "palpite e regua, perto",
+		"actores": {
+			"regua": "desconfiado em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 190, 0, 0.0",
+			"palpite": "contente em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "neutro, na mão dir multas em 1000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"pista:5": {
+		"tempo": 256.4,
+		"cenario": "Cenario",
+		"plano": "regua e palpite, perto",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 190, 0, 0.0",
+			"palpite": "contente em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "neutro, na mão dir multas em 1000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"pista:6": {
+		"tempo": 257.5,
+		"cenario": "Cenario",
+		"plano": "kika e regua, perto",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "espantado em 190, 0, 0.0",
+			"palpite": "contente em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "neutro, na mão dir multas em 1000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"pista:7": {
+		"tempo": 261.5,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "contente em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "espantado em 190, 0, 0.0",
+			"palpite": "contente em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "neutro, na mão dir multas em 1000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"pista:8": {
+		"tempo": 263.2,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "contente em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "espantado em 190, 0, 0.0",
+			"palpite": "espantado em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "neutro, na mão dir multas em 1000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"pista:9": {
+		"tempo": 264.7,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "triste em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "espantado em 190, 0, 0.0",
+			"palpite": "espantado em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "neutro, na mão dir multas em 1000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"pista:10": {
+		"tempo": 266.2,
+		"cenario": "Cenario",
+		"plano": "kika, perto",
+		"actores": {
+			"regua": "triste em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "contente em 190, 0, 0.0",
+			"palpite": "espantado em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "neutro, na mão dir multas em 1000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"pista:11": {
+		"tempo": 268.0,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "triste em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "contente em 190, 0, 0.0",
+			"palpite": "neutro em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "neutro, na mão dir multas em 1000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"pista:12": {
+		"tempo": 269.7,
+		"cenario": "Cenario",
+		"plano": "kika, perto",
+		"actores": {
+			"regua": "triste em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 190, 0, 0.0",
+			"palpite": "neutro em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "neutro, na mão dir multas em 1000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"pista:13": {
+		"tempo": 271.6,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "triste em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 190, 0, 0.0",
+			"palpite": "neutro em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "triste, na mão dir multas em 470, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"pista:14": {
+		"tempo": 272.3,
+		"cenario": "Cenario",
+		"plano": "palpite e maozinhas, perto",
+		"actores": {
+			"regua": "triste em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 190, 0, 0.0",
+			"palpite": "desconfiado em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "triste, na mão dir multas em 470, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"pista:15": {
+		"tempo": 274.8,
+		"cenario": "Cenario",
+		"plano": "maozinhas, perto",
+		"actores": {
+			"regua": "triste em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 190, 0, 0.0",
+			"palpite": "desconfiado em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "triste, na mão dir multas em 470, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"pista:16": {
+		"tempo": 277.5,
+		"cenario": "Cenario",
+		"plano": "dedadas",
+		"actores": {}
+	},
+	"pista:17": {
+		"tempo": 279.6,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 190, 0, 0.0",
+			"palpite": "desconfiado em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "triste, na mão dir multas em 470, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"pista:18": {
+		"tempo": 281.4,
+		"cenario": "Cenario",
+		"plano": "maozinhas, perto",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 190, 0, 0.0",
+			"palpite": "desconfiado em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "contente, na mão dir multas em 470, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, -0.9"
+		}
+	},
+	"pista:19": {
+		"tempo": 285.0,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "desconfiado em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "espantado em 190, 0, 0.0",
+			"palpite": "desconfiado em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "contente, na mão dir multas em 470, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 950, 0, -0.9"
+		}
+	},
+	"pista:20": {
+		"tempo": 286.1,
+		"cenario": "Cenario",
+		"plano": "kika, perto",
+		"actores": {
+			"regua": "desconfiado em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 190, 0, 0.0",
+			"palpite": "desconfiado em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "contente, na mão dir multas em 470, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 950, 0, -0.9"
+		}
+	},
+	"pista:21": {
+		"tempo": 288.3,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "desconfiado em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 190, 0, 0.0",
+			"palpite": "farto em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "contente, na mão dir multas em 470, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 950, 0, -0.9"
+		}
+	},
+	"pista:22": {
+		"tempo": 289.4,
+		"cenario": "Cenario",
+		"plano": "kika e regua, perto",
+		"actores": {
+			"regua": "desconfiado em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 190, 0, 0.0",
+			"palpite": "farto em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "contente, na mão dir multas em 470, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 950, 0, -0.9"
+		}
+	},
+	"pista:23": {
+		"tempo": 290.3,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "berros em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 190, 0, 0.0",
+			"palpite": "farto em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "contente, na mão dir multas em 470, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 950, 0, -0.9"
+		}
+	},
+	"pista:24": {
+		"tempo": 291.5,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "berros em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 190, 0, 0.0",
+			"palpite": "berros em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "contente, na mão dir multas em 470, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 950, 0, -0.9"
+		}
+	},
+	"pista:25": {
+		"tempo": 293.7,
+		"cenario": "Cenario",
+		"plano": "kika, perto",
+		"actores": {
+			"regua": "berros em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 190, 0, 0.0",
+			"palpite": "berros em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "contente, na mão dir multas em 470, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 950, 0, -0.9"
+		}
+	},
+	"pista:26": {
+		"tempo": 296.5,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "berros em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "neutro em 190, 0, 0.0",
+			"palpite": "berros em -120, 0, 0.0",
+			"multa": "zangado, na mão dir nada em 3000, 0, 0.0",
+			"maozinhas": "contente, na mão dir multas em 470, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 950, 0, -0.9"
+		}
+	},
+	"requisicao:1": {
+		"tempo": 298.9,
+		"cenario": "Cenario",
+		"plano": "ementa",
+		"actores": {}
+	},
+	"requisicao:2": {
+		"tempo": 301.8,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em -200, 0, 0.0",
+			"multa": "berros em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:3": {
+		"tempo": 303.2,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "mentir em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em -200, 0, 0.0",
+			"multa": "berros em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:4": {
+		"tempo": 303.9,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "mentir em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "desconfiado em -200, 0, 0.0",
+			"multa": "berros em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:5": {
+		"tempo": 304.5,
+		"cenario": "Cenario",
+		"plano": "xico e palpite, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "desconfiado em -200, 0, 0.0",
+			"multa": "berros em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:6": {
+		"tempo": 305.1,
+		"cenario": "Cenario",
+		"plano": "palpite e xico, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "desconfiado em -200, 0, 0.0",
+			"multa": "berros em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:7": {
+		"tempo": 305.9,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "desconfiado em -200, 0, 0.0",
+			"multa": "berros em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:8": {
+		"tempo": 307.1,
+		"cenario": "Cenario",
+		"plano": "palpite e xico, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "espantado em -200, 0, 0.0",
+			"multa": "berros em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:9": {
+		"tempo": 308.1,
+		"cenario": "Cenario",
+		"plano": "xico, rosto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "farto em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "espantado em -200, 0, 0.0",
+			"multa": "berros em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:10": {
+		"tempo": 309.4,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "farto em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "nojo em -200, 0, 0.0",
+			"multa": "berros em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:11": {
+		"tempo": 311.3,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "farto em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "nojo em -200, 0, 0.0",
+			"multa": "neutro em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:12": {
+		"tempo": 314.0,
+		"cenario": "Cenario",
+		"plano": "multa, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "farto em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "nojo em -200, 0, 0.0",
+			"multa": "espantado, na mão dir folha em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:13": {
+		"tempo": 315.2,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "farto em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em -200, 0, 0.0",
+			"multa": "espantado, na mão dir folha em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:14": {
+		"tempo": 316.8,
+		"cenario": "Cenario",
+		"plano": "regua e palpite, meio",
+		"actores": {
+			"regua": "espantado em -450, 0, 0.0",
+			"xico": "farto em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em -200, 0, 0.0",
+			"multa": "espantado, na mão dir folha em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:15": {
+		"tempo": 323.5,
+		"cenario": "Cenario",
+		"plano": "multa, perto",
+		"actores": {
+			"regua": "espantado em -450, 0, 0.0",
+			"xico": "farto em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em -200, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:16": {
+		"tempo": 324.2,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "farto em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em -200, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:17": {
+		"tempo": 325.1,
+		"cenario": "Cenario",
+		"plano": "multa e regua, perto",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "farto em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em -200, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:18": {
+		"tempo": 328.9,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "espantado em -450, 0, 0.0",
+			"xico": "espantado em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "espantado em -200, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:19": {
+		"tempo": 332.1,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "zangado em -450, 0, 0.0",
+			"xico": "espantado em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "espantado em -200, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:20": {
+		"tempo": 333.7,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "zangado em -450, 0, 0.0",
+			"xico": "triste em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "espantado em -200, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:21": {
+		"tempo": 335.3,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "triste em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "espantado em -200, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:22": {
+		"tempo": 337.8,
+		"cenario": "Cenario",
+		"plano": "multa, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "triste em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "espantado em -200, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:23": {
+		"tempo": 339.7,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "triste em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em -200, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:24": {
+		"tempo": 342.0,
+		"cenario": "Cenario",
+		"plano": "multa, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "triste em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em -200, 0, 0.0",
+			"multa": "triste, na mão dir folha em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:25": {
+		"tempo": 344.1,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "triste em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "zangado em -200, 0, 0.0",
+			"multa": "triste, na mão dir folha em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:26": {
+		"tempo": 345.4,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "mentir em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "zangado em -200, 0, 0.0",
+			"multa": "triste, na mão dir folha em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:27": {
+		"tempo": 347.3,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "espantado em -450, 0, 0.0",
+			"xico": "mentir em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "espantado em -200, 0, 0.0",
+			"multa": "espantado, na mão dir folha em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:28": {
+		"tempo": 348.9,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "espantado em -450, 0, 0.0",
+			"xico": "mentir em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "espantado em -200, 0, 0.0",
+			"multa": "espantado, na mão dir folha em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"requisicao:29": {
+		"tempo": 350.8,
+		"cenario": "Cenario",
+		"plano": "xico, rosto",
+		"actores": {
+			"regua": "espantado em -450, 0, 0.0",
+			"xico": "berros em 540, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "espantado em -200, 0, 0.0",
+			"multa": "espantado, na mão dir folha em 150, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:1": {
+		"tempo": 355.1,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "neutro em 520, 0, 0.0",
+			"palpite": "contente, na mão dir pao em -180, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:2": {
+		"tempo": 356.1,
+		"cenario": "Cenario",
+		"plano": "regua e palpite, perto",
+		"actores": {
+			"regua": "desconfiado em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "neutro em 520, 0, 0.0",
+			"palpite": "contente, na mão dir pao em -180, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:3": {
+		"tempo": 358.0,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "desconfiado em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "neutro em 520, 0, 0.0",
+			"palpite": "mentir, na mão dir pao em -180, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:4": {
+		"tempo": 359.3,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "neutro em 520, 0, 0.0",
+			"palpite": "mentir, na mão dir pao em -180, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:5": {
+		"tempo": 360.5,
+		"cenario": "Cenario",
+		"plano": "palpite e regua, perto",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "neutro em 520, 0, 0.0",
+			"palpite": "triste, na mão dir pao em -180, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:6": {
+		"tempo": 364.2,
+		"cenario": "Cenario",
+		"plano": "kika, perto",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "contente em 520, 0, 0.0",
+			"palpite": "triste, na mão dir pao em -180, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:7": {
+		"tempo": 366.5,
+		"cenario": "Cenario",
+		"plano": "multa, perto",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "contente em 520, 0, 0.0",
+			"palpite": "triste, na mão dir pao em -180, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:8": {
+		"tempo": 368.8,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "contente em 520, 0, 0.0",
+			"palpite": "triste, na mão dir pao em -180, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:9": {
+		"tempo": 369.2,
+		"cenario": "Cenario",
+		"plano": "multa, perto",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "contente em 520, 0, 0.0",
+			"palpite": "triste, na mão dir pao em -180, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:10": {
+		"tempo": 370.8,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "contente em 520, 0, 0.0",
+			"palpite": "triste, na mão dir pao em -180, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:11": {
+		"tempo": 371.9,
+		"cenario": "Cenario",
+		"plano": "multa, rosto",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "contente em 520, 0, 0.0",
+			"palpite": "triste, na mão dir pao em -180, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:12": {
+		"tempo": 374.9,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "mentir em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "espantado em 520, 0, 0.0",
+			"palpite": "espantado, na mão dir pao em -180, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:13": {
+		"tempo": 375.6,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "mentir em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "espantado em 520, 0, 0.0",
+			"palpite": "espantado, na mão dir pao em -180, 0, 0.0",
+			"multa": "neutro, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:14": {
+		"tempo": 377.1,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "mentir em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "espantado em 520, 0, 0.0",
+			"palpite": "espantado, na mão dir pao em -180, 0, 0.0",
+			"multa": "desconfiado, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:15": {
+		"tempo": 378.0,
+		"cenario": "Cenario",
+		"plano": "regua e multa, perto",
+		"actores": {
+			"regua": "mentir em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "espantado em 520, 0, 0.0",
+			"palpite": "espantado, na mão dir pao em -180, 0, 0.0",
+			"multa": "desconfiado, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:16": {
+		"tempo": 379.9,
+		"cenario": "Cenario",
+		"plano": "kika, perto",
+		"actores": {
+			"regua": "mentir em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "desconfiado em 520, 0, 0.0",
+			"palpite": "espantado, na mão dir pao em -180, 0, 0.0",
+			"multa": "desconfiado, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:17": {
+		"tempo": 381.1,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "mentir em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "desconfiado em 520, 0, 0.0",
+			"palpite": "contente em -180, 0, 0.0",
+			"multa": "desconfiado, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:18": {
+		"tempo": 382.9,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "triste em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "desconfiado em 520, 0, 0.0",
+			"palpite": "contente em -180, 0, 0.0",
+			"multa": "desconfiado, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:19": {
+		"tempo": 383.6,
+		"cenario": "Cenario",
+		"plano": "regua e palpite, perto",
+		"actores": {
+			"regua": "triste em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "desconfiado em 520, 0, 0.0",
+			"palpite": "contente em -180, 0, 0.0",
+			"multa": "desconfiado, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:20": {
+		"tempo": 385.2,
+		"cenario": "Cenario",
+		"plano": "kika, perto",
+		"actores": {
+			"regua": "triste em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "berros em 520, 0, 0.0",
+			"palpite": "contente em -180, 0, 0.0",
+			"multa": "desconfiado, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:21": {
+		"tempo": 388.8,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "triste em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "berros em 520, 0, 0.0",
+			"palpite": "contente em -180, 0, 0.0",
+			"multa": "desconfiado, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:22": {
+		"tempo": 393.6,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "triste em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "berros em 520, 0, 0.0",
+			"palpite": "espantado em -180, 0, 0.0",
+			"multa": "desconfiado, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:23": {
+		"tempo": 395.7,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "zangado em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "berros em 520, 0, 0.0",
+			"palpite": "espantado em -180, 0, 0.0",
+			"multa": "desconfiado, na mão dir folha em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:24": {
+		"tempo": 396.6,
+		"cenario": "Cenario",
+		"plano": "multa e regua, perto",
+		"actores": {
+			"regua": "zangado em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "berros em 520, 0, 0.0",
+			"palpite": "espantado em -180, 0, 0.0",
+			"multa": "neutro em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:25": {
+		"tempo": 397.7,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "berros em 520, 0, 0.0",
+			"palpite": "espantado em -180, 0, 0.0",
+			"multa": "neutro em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:26": {
+		"tempo": 398.6,
+		"cenario": "Cenario",
+		"plano": "multa e regua, perto",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "berros em 520, 0, 0.0",
+			"palpite": "espantado em -180, 0, 0.0",
+			"multa": "neutro em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:27": {
+		"tempo": 400.7,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "berros em 520, 0, 0.0",
+			"palpite": "espantado em -180, 0, 0.0",
+			"multa": "neutro em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"comprometida:28": {
+		"tempo": 402.8,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "berros em 3000, 0, 0.0",
+			"kika": "berros em 520, 0, 0.0",
+			"palpite": "farto em -180, 0, 0.0",
+			"multa": "neutro em 130, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "- em 3000, 0, 0.0",
+			"mao": "- em 3000, 0, 0.0"
+		}
+	},
+	"documento:1": {
+		"tempo": 405.0,
+		"cenario": "Cenario",
+		"plano": "retrato",
+		"actores": {}
+	},
+	"documento:2": {
+		"tempo": 406.3,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:3": {
+		"tempo": 407.2,
+		"cenario": "Cenario",
+		"plano": "multa e juiz, perto",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:4": {
+		"tempo": 408.1,
+		"cenario": "Cenario",
+		"plano": "juiz e multa, perto",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "desconfiado em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:5": {
+		"tempo": 409.7,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "desconfiado em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:6": {
+		"tempo": 411.9,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:7": {
+		"tempo": 414.0,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:8": {
+		"tempo": 416.3,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:9": {
+		"tempo": 420.6,
+		"cenario": "Cenario",
+		"plano": "secretaria",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "zangado em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:10": {
+		"tempo": 421.8,
+		"cenario": "Cenario",
+		"plano": "multa, perto",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "espantado em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "zangado em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:11": {
+		"tempo": 422.7,
+		"cenario": "Cenario",
+		"plano": "juiz e multa, perto",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "espantado em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "zangado em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:12": {
+		"tempo": 425.1,
+		"cenario": "Cenario",
+		"plano": "multa, perto",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "zangado em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:13": {
+		"tempo": 426.2,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:14": {
+		"tempo": 426.8,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "zangado em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:15": {
+		"tempo": 427.5,
+		"cenario": "Cenario",
+		"plano": "juiz e regua, perto",
+		"actores": {
+			"regua": "zangado em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "neutro em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:16": {
+		"tempo": 428.3,
+		"cenario": "Cenario",
+		"plano": "regua e juiz, perto",
+		"actores": {
+			"regua": "zangado em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "neutro em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:17": {
+		"tempo": 429.5,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "zangado em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "desconfiado em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:18": {
+		"tempo": 431.5,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "triste em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "desconfiado em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:19": {
+		"tempo": 433.5,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "triste em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "neutro, na mão dir folha em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:20": {
+		"tempo": 437.1,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "triste em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "neutro, na mão dir folha em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:21": {
+		"tempo": 438.2,
+		"cenario": "Cenario",
+		"plano": "juiz e regua, perto",
+		"actores": {
+			"regua": "triste em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto, na mão dir folha em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:22": {
+		"tempo": 439.1,
+		"cenario": "Cenario",
+		"plano": "regua e juiz, perto",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto, na mão dir folha em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:23": {
+		"tempo": 440.5,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "espantado, na mão dir folha em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:24": {
+		"tempo": 443.8,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "triste em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "espantado, na mão dir folha em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:25": {
+		"tempo": 446.2,
+		"cenario": "Cenario",
+		"plano": "secretaria",
+		"actores": {
+			"regua": "triste em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:26": {
+		"tempo": 448.8,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "triste em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "berros em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:27": {
+		"tempo": 449.6,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "triste em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "berros em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:28": {
+		"tempo": 451.3,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "triste em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"documento:29": {
+		"tempo": 453.4,
+		"cenario": "Cenario",
+		"plano": "juiz, rosto",
+		"actores": {
+			"regua": "triste em -430, 0, 0.0",
+			"xico": "- em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 560, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "triste em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:1": {
+		"tempo": 455.0,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "neutro em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:2": {
+		"tempo": 456.3,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:3": {
+		"tempo": 457.2,
+		"cenario": "Cenario",
+		"plano": "palpite e juiz, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:4": {
+		"tempo": 458.0,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:5": {
+		"tempo": 459.3,
+		"cenario": "Cenario",
+		"plano": "palpite, rosto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "desconfiado em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:6": {
+		"tempo": 460.7,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "desconfiado em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:7": {
+		"tempo": 462.6,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente, na mão esq taca, na mão dir nada em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:8": {
+		"tempo": 463.2,
+		"cenario": "Cenario",
+		"plano": "juiz e palpite, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente, na mão esq taca, na mão dir nada em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "nojo em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:9": {
+		"tempo": 464.3,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente, na mão esq taca, na mão dir nada em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "nojo em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:10": {
+		"tempo": 466.0,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente, na mão esq envelope, na mão dir nada em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "nojo em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:11": {
+		"tempo": 466.8,
+		"cenario": "Cenario",
+		"plano": "juiz e palpite, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente, na mão esq envelope, na mão dir nada em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:12": {
+		"tempo": 469.0,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro, na mão esq envelope, na mão dir nada em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:13": {
+		"tempo": 470.0,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro, na mão esq envelope, na mão dir nada em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:14": {
+		"tempo": 470.6,
+		"cenario": "Cenario",
+		"plano": "juiz e regua, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro, na mão esq envelope, na mão dir nada em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "desconfiado em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:15": {
+		"tempo": 472.5,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro, na mão esq envelope, na mão dir nada em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "desconfiado em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:16": {
+		"tempo": 474.8,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro, na mão esq envelope, na mão dir nada em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:17": {
+		"tempo": 475.6,
+		"cenario": "Cenario",
+		"plano": "palpite e juiz, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:18": {
+		"tempo": 476.5,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "mentir em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:19": {
+		"tempo": 478.3,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "mentir em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "desconfiado em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:20": {
+		"tempo": 479.4,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "desconfiado em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:21": {
+		"tempo": 481.2,
+		"cenario": "Cenario",
+		"plano": "secretaria",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "neutro em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "zangado em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:22": {
+		"tempo": 484.2,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "desconfiado em -450, 0, 0.0",
+			"xico": "mentir em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "zangado em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:23": {
+		"tempo": 485.1,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "mentir em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "zangado em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:24": {
+		"tempo": 486.6,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "mentir em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:25": {
+		"tempo": 488.8,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "mentir em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:26": {
+		"tempo": 489.7,
+		"cenario": "Cenario",
+		"plano": "juiz e regua, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "mentir em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "espantado em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:27": {
+		"tempo": 490.5,
+		"cenario": "Cenario",
+		"plano": "regua e juiz, perto",
+		"actores": {
+			"regua": "contente em -450, 0, 0.0",
+			"xico": "mentir em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "espantado em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:28": {
+		"tempo": 493.3,
+		"cenario": "Cenario",
+		"plano": "palpite, rosto",
+		"actores": {
+			"regua": "contente em -450, 0, 0.0",
+			"xico": "mentir em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "espantado em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "espantado em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:29": {
+		"tempo": 495.0,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "contente em -450, 0, 0.0",
+			"xico": "mentir em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "espantado em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:30": {
+		"tempo": 499.3,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "espantado em -450, 0, 0.0",
+			"xico": "espantado em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "berros em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:31": {
+		"tempo": 501.9,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "espantado em -450, 0, 0.0",
+			"xico": "espantado em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "berros em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "neutro em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"julgamento:32": {
+		"tempo": 505.2,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "espantado em -450, 0, 0.0",
+			"xico": "espantado em 590, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "mentir em 400, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "- em 3000, 0, 0.0",
+			"juiz": "neutro em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"testemunha:1": {
+		"tempo": 507.2,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "berros em 390, 0, 0.0",
+			"juiz": "neutro em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"testemunha:2": {
+		"tempo": 507.9,
+		"cenario": "Cenario",
+		"plano": "juiz e maozinhas, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "berros em 390, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"testemunha:3": {
+		"tempo": 510.9,
+		"cenario": "Cenario",
+		"plano": "maozinhas, perto",
+		"actores": {
+			"regua": "neutro em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "contente em 390, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em 3000, 0, -0.3"
+		}
+	},
+	"testemunha:4": {
+		"tempo": 514.5,
+		"cenario": "Cenario",
+		"plano": "secretaria",
+		"actores": {
+			"regua": "espantado em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "contente em 390, 0, 0.0",
+			"juiz": "espantado em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:5": {
+		"tempo": 515.5,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "contente em 390, 0, 0.0",
+			"juiz": "espantado em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:6": {
+		"tempo": 520.1,
+		"cenario": "Cenario",
+		"plano": "secretaria",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "contente em 390, 0, 0.0",
+			"juiz": "zangado em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:7": {
+		"tempo": 521.2,
+		"cenario": "Cenario",
+		"plano": "maozinhas e juiz, perto",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "neutro em 390, 0, 0.0",
+			"juiz": "zangado em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:8": {
+		"tempo": 522.7,
+		"cenario": "Cenario",
+		"plano": "secretaria",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "neutro em 390, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:9": {
+		"tempo": 524.2,
+		"cenario": "Cenario",
+		"plano": "secretaria",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "neutro em 390, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:10": {
+		"tempo": 526.5,
+		"cenario": "Cenario",
+		"plano": "maozinhas, perto",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "contente em 390, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:11": {
+		"tempo": 527.5,
+		"cenario": "Cenario",
+		"plano": "juiz e mao, perto",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "contente em 390, 0, 0.0",
+			"juiz": "neutro em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:12": {
+		"tempo": 528.5,
+		"cenario": "Cenario",
+		"plano": "secretaria",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "contente em 390, 0, 0.0",
+			"juiz": "neutro em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:13": {
+		"tempo": 532.8,
+		"cenario": "Cenario",
+		"plano": "maozinhas, perto",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "triste em 390, 0, 0.0",
+			"juiz": "neutro em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:14": {
+		"tempo": 534.2,
+		"cenario": "Cenario",
+		"plano": "secretaria",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "triste em 390, 0, 0.0",
+			"juiz": "desconfiado em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:15": {
+		"tempo": 535.3,
+		"cenario": "Cenario",
+		"plano": "secretaria",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "triste em 390, 0, 0.0",
+			"juiz": "desconfiado em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:16": {
+		"tempo": 537.5,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "neutro em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "neutro em 390, 0, 0.0",
+			"juiz": "desconfiado em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:17": {
+		"tempo": 539.8,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "neutro em 390, 0, 0.0",
+			"juiz": "desconfiado em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:18": {
+		"tempo": 540.7,
+		"cenario": "Cenario",
+		"plano": "secretaria",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "neutro em 390, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:19": {
+		"tempo": 545.5,
+		"cenario": "Cenario",
+		"plano": "secretaria",
+		"actores": {
+			"regua": "berros em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "neutro em 390, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:20": {
+		"tempo": 546.8,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "triste em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "neutro em 390, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:21": {
+		"tempo": 548.5,
+		"cenario": "Cenario",
+		"plano": "maozinhas, perto",
+		"actores": {
+			"regua": "triste em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "neutro em 390, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:22": {
+		"tempo": 551.8,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "triste em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "neutro em 390, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:23": {
+		"tempo": 554.0,
+		"cenario": "Cenario",
+		"plano": "secretaria",
+		"actores": {
+			"regua": "triste em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "neutro em 390, 0, 0.0",
+			"juiz": "neutro em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:24": {
+		"tempo": 555.2,
+		"cenario": "Cenario",
+		"plano": "secretaria",
+		"actores": {
+			"regua": "triste em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "neutro em 390, 0, 0.0",
+			"juiz": "neutro em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:25": {
+		"tempo": 556.5,
+		"cenario": "Cenario",
+		"plano": "maozinhas, perto",
+		"actores": {
+			"regua": "triste em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "neutro em 390, 0, 0.0",
+			"juiz": "neutro em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:26": {
+		"tempo": 557.2,
+		"cenario": "Cenario",
+		"plano": "juiz e maozinhas, perto",
+		"actores": {
+			"regua": "triste em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "neutro em 390, 0, 0.0",
+			"juiz": "desconfiado em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:27": {
+		"tempo": 558.7,
+		"cenario": "Cenario",
+		"plano": "maozinhas, rosto",
+		"actores": {
+			"regua": "triste em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "neutro em 390, 0, 0.0",
+			"juiz": "desconfiado em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"testemunha:28": {
+		"tempo": 562.2,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "triste em -450, 0, 0.0",
+			"xico": "espantado em 3000, 0, 0.0",
+			"kika": "- em 3000, 0, 0.0",
+			"palpite": "contente em 610, 0, 0.0",
+			"multa": "neutro em 3000, 0, 0.0",
+			"maozinhas": "neutro em 390, 0, 0.0",
+			"juiz": "farto em 0, 96, -1.1",
+			"mao": "- em -285, 206, -0.3"
+		}
+	},
+	"silencio:1": {
+		"tempo": 566.0,
+		"cenario": "Cenario",
+		"plano": "cartaz",
+		"actores": {}
+	},
+	"silencio:2": {
+		"tempo": 568.6,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "espantado em -460, 0, 0.0",
+			"xico": "contente em 3000, 0, 0.0",
+			"kika": "neutro em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 190, 0, 0.0",
+			"juiz": "neutro em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"silencio:3": {
+		"tempo": 570.1,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "espantado em -460, 0, 0.0",
+			"xico": "contente em 3000, 0, 0.0",
+			"kika": "neutro em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 190, 0, 0.0",
+			"juiz": "farto em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"silencio:4": {
+		"tempo": 571.3,
+		"cenario": "Cenario",
+		"plano": "regua e juiz, perto",
+		"actores": {
+			"regua": "neutro em -460, 0, 0.0",
+			"xico": "contente em 3000, 0, 0.0",
+			"kika": "neutro em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 190, 0, 0.0",
+			"juiz": "farto em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"silencio:5": {
+		"tempo": 572.4,
+		"cenario": "Cenario",
+		"plano": "kika, perto",
+		"actores": {
+			"regua": "neutro em -460, 0, 0.0",
+			"xico": "contente em 3000, 0, 0.0",
+			"kika": "neutro em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 190, 0, 0.0",
+			"juiz": "farto em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"silencio:6": {
+		"tempo": 576.2,
+		"cenario": "Cenario",
+		"plano": "maozinhas, perto",
+		"actores": {
+			"regua": "neutro em -460, 0, 0.0",
+			"xico": "contente em 3000, 0, 0.0",
+			"kika": "neutro em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 190, 0, 0.0",
+			"juiz": "farto em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"silencio:7": {
+		"tempo": 577.7,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "espantado em -460, 0, 0.0",
+			"xico": "contente em 3000, 0, 0.0",
+			"kika": "neutro em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 190, 0, 0.0",
+			"juiz": "farto em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"silencio:8": {
+		"tempo": 580.2,
+		"cenario": "Cenario",
+		"plano": "maozinhas, perto",
+		"actores": {
+			"regua": "espantado em -460, 0, 0.0",
+			"xico": "contente em 3000, 0, 0.0",
+			"kika": "neutro em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "mentir em 190, 0, 0.0",
+			"juiz": "farto em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"silencio:9": {
+		"tempo": 581.0,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "berros em -460, 0, 0.0",
+			"xico": "contente em 3000, 0, 0.0",
+			"kika": "neutro em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "mentir em 190, 0, 0.0",
+			"juiz": "farto em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"silencio:10": {
+		"tempo": 581.6,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "berros em -460, 0, 0.0",
+			"xico": "contente em 3000, 0, 0.0",
+			"kika": "neutro em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 190, 0, 0.0",
+			"juiz": "farto em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"silencio:11": {
+		"tempo": 583.0,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "berros em -460, 0, 0.0",
+			"xico": "contente em 3000, 0, 0.0",
+			"kika": "neutro em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 190, 0, 0.0",
+			"juiz": "zangado em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"silencio:12": {
+		"tempo": 584.1,
+		"cenario": "Cenario",
+		"plano": "regua e juiz, perto",
+		"actores": {
+			"regua": "berros em -460, 0, 0.0",
+			"xico": "contente em 3000, 0, 0.0",
+			"kika": "neutro em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 190, 0, 0.0",
+			"juiz": "zangado em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"silencio:13": {
+		"tempo": 585.0,
+		"cenario": "Cenario",
+		"plano": "maozinhas, perto",
+		"actores": {
+			"regua": "berros em -460, 0, 0.0",
+			"xico": "contente em 3000, 0, 0.0",
+			"kika": "neutro em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 190, 0, 0.0",
+			"juiz": "zangado em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"silencio:14": {
+		"tempo": 586.6,
+		"cenario": "Cenario",
+		"plano": "kika, perto",
+		"actores": {
+			"regua": "berros em -460, 0, 0.0",
+			"xico": "contente em 3000, 0, 0.0",
+			"kika": "berros em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 190, 0, 0.0",
+			"juiz": "zangado em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"silencio:15": {
+		"tempo": 586.8,
+		"cenario": "Cenario",
+		"plano": "maozinhas e kika, perto",
+		"actores": {
+			"regua": "berros em -460, 0, 0.0",
+			"xico": "contente em 3000, 0, 0.0",
+			"kika": "berros em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 190, 0, 0.0",
+			"juiz": "zangado em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"silencio:16": {
+		"tempo": 587.7,
+		"cenario": "Cenario",
+		"plano": "juiz, rosto",
+		"actores": {
+			"regua": "berros em -460, 0, 0.0",
+			"xico": "contente em 3000, 0, 0.0",
+			"kika": "berros em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 190, 0, 0.0",
+			"juiz": "berros em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"silencio:17": {
+		"tempo": 588.2,
+		"cenario": "Cenario",
+		"plano": "maozinhas e juiz, perto",
+		"actores": {
+			"regua": "berros em -460, 0, 0.0",
+			"xico": "contente em 3000, 0, 0.0",
+			"kika": "berros em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 190, 0, 0.0",
+			"juiz": "berros em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"silencio:18": {
+		"tempo": 589.0,
+		"cenario": "Cenario",
+		"plano": "juiz, rosto",
+		"actores": {
+			"regua": "berros em -460, 0, 0.0",
+			"xico": "contente em 3000, 0, 0.0",
+			"kika": "berros em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 190, 0, 0.0",
+			"juiz": "berros em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"silencio:19": {
+		"tempo": 589.7,
+		"cenario": "Cenario",
+		"plano": "maozinhas, perto",
+		"actores": {
+			"regua": "berros em -460, 0, 0.0",
+			"xico": "contente em 3000, 0, 0.0",
+			"kika": "berros em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "triste em 190, 0, 0.0",
+			"juiz": "berros em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"silencio:20": {
+		"tempo": 591.1,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "berros em -460, 0, 0.0",
+			"xico": "contente em 3000, 0, 0.0",
+			"kika": "berros em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "triste em 190, 0, 0.0",
+			"juiz": "neutro em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"silencio:21": {
+		"tempo": 596.4,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "espantado em -460, 0, 0.0",
+			"xico": "contente em 3000, 0, 0.0",
+			"kika": "espantado em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "mentir em 190, 0, 0.0",
+			"juiz": "neutro em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"silencio:22": {
+		"tempo": 597.6,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "espantado em -460, 0, 0.0",
+			"xico": "berros em -660, 0, 0.0",
+			"kika": "espantado em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "mentir em 190, 0, 0.0",
+			"juiz": "neutro em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"silencio:23": {
+		"tempo": 599.1,
+		"cenario": "Cenario",
+		"plano": "maozinhas, rosto",
+		"actores": {
+			"regua": "espantado em -460, 0, 0.0",
+			"xico": "berros em -660, 0, 0.0",
+			"kika": "espantado em 520, 0, 0.0",
+			"palpite": "desconfiado em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 190, 0, 0.0",
+			"juiz": "neutro em -140, 0, 0.0",
+			"mao": "neutro em 330, 0, -0.5"
+		}
+	},
+	"verdade:1": {
+		"tempo": 601.6,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "neutro em -460, 0, 0.0",
+			"xico": "neutro em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "contente em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "neutro em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:2": {
+		"tempo": 602.4,
+		"cenario": "Cenario",
+		"plano": "xico e palpite, perto",
+		"actores": {
+			"regua": "neutro em -460, 0, 0.0",
+			"xico": "mentir em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "contente em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "neutro em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:3": {
+		"tempo": 603.0,
+		"cenario": "Cenario",
+		"plano": "palpite, rosto",
+		"actores": {
+			"regua": "neutro em -460, 0, 0.0",
+			"xico": "mentir em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "berros em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "neutro em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:4": {
+		"tempo": 603.7,
+		"cenario": "Cenario",
+		"plano": "xico, rosto",
+		"actores": {
+			"regua": "neutro em -460, 0, 0.0",
+			"xico": "espantado em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "berros em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "neutro em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:5": {
+		"tempo": 607.5,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "neutro em -460, 0, 0.0",
+			"xico": "espantado em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "neutro em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "neutro em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:6": {
+		"tempo": 609.0,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "neutro em -460, 0, 0.0",
+			"xico": "espantado em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "neutro em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "farto em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:7": {
+		"tempo": 613.8,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "triste em -460, 0, 0.0",
+			"xico": "espantado em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "neutro em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "farto em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:8": {
+		"tempo": 616.3,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "triste em -460, 0, 0.0",
+			"xico": "espantado em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "neutro em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "farto em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:9": {
+		"tempo": 618.4,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "triste em -460, 0, 0.0",
+			"xico": "espantado em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "farto em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "farto em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:10": {
+		"tempo": 622.1,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "triste em -460, 0, 0.0",
+			"xico": "espantado em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "farto em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "farto em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:11": {
+		"tempo": 623.5,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "triste em -460, 0, 0.0",
+			"xico": "espantado em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "contente em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "farto em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:12": {
+		"tempo": 625.1,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "desconfiado em -460, 0, 0.0",
+			"xico": "espantado em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "contente em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "farto em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:13": {
+		"tempo": 628.7,
+		"cenario": "Cenario",
+		"plano": "palpite, perto",
+		"actores": {
+			"regua": "desconfiado em -460, 0, 0.0",
+			"xico": "espantado em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "contente, na mão dir bocadinho em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "farto em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:14": {
+		"tempo": 629.3,
+		"cenario": "Cenario",
+		"plano": "juiz e palpite, perto",
+		"actores": {
+			"regua": "desconfiado em -460, 0, 0.0",
+			"xico": "espantado em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "contente, na mão dir bocadinho em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "desconfiado em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:15": {
+		"tempo": 630.5,
+		"cenario": "Cenario",
+		"plano": "palpite, rosto",
+		"actores": {
+			"regua": "desconfiado em -460, 0, 0.0",
+			"xico": "espantado em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "mentir, na mão dir bocadinho em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "desconfiado em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:16": {
+		"tempo": 632.5,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "desconfiado em -460, 0, 0.0",
+			"xico": "espantado em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "mentir, na mão dir bocadinho em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "desconfiado em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:17": {
+		"tempo": 634.3,
+		"cenario": "Cenario",
+		"plano": "regua e xico, perto",
+		"actores": {
+			"regua": "contente em -460, 0, 0.0",
+			"xico": "espantado em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "mentir, na mão dir bocadinho em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "desconfiado em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:18": {
+		"tempo": 635.7,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "contente em -460, 0, 0.0",
+			"xico": "triste em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "mentir, na mão dir bocadinho em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "desconfiado em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:19": {
+		"tempo": 636.4,
+		"cenario": "Cenario",
+		"plano": "regua e xico, perto",
+		"actores": {
+			"regua": "neutro em -460, 0, 0.0",
+			"xico": "triste em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "mentir, na mão dir bocadinho em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "desconfiado em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:20": {
+		"tempo": 639.0,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "neutro em -460, 0, 0.0",
+			"xico": "mentir em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "mentir, na mão dir bocadinho em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "desconfiado em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:21": {
+		"tempo": 641.0,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "berros em -460, 0, 0.0",
+			"xico": "mentir em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "mentir, na mão dir bocadinho em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "desconfiado em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:22": {
+		"tempo": 644.2,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "berros em -460, 0, 0.0",
+			"xico": "mentir em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "mentir, na mão dir bocadinho em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "contente em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:23": {
+		"tempo": 645.4,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "berros em -460, 0, 0.0",
+			"xico": "mentir em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "mentir, na mão dir bocadinho em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "neutro em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:24": {
+		"tempo": 646.0,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "contente em -460, 0, 0.0",
+			"xico": "mentir em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "mentir, na mão dir bocadinho em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "neutro em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:25": {
+		"tempo": 647.4,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "contente em -460, 0, 0.0",
+			"xico": "mentir em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "mentir, na mão dir bocadinho em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "neutro em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:26": {
+		"tempo": 648.4,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "espantado em -460, 0, 0.0",
+			"xico": "mentir em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "mentir, na mão dir bocadinho em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "neutro em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:27": {
+		"tempo": 652.1,
+		"cenario": "Cenario",
+		"plano": "juiz, perto",
+		"actores": {
+			"regua": "espantado em -460, 0, 0.0",
+			"xico": "mentir em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "mentir, na mão dir bocadinho em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "farto em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:28": {
+		"tempo": 654.5,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "triste em -460, 0, 0.0",
+			"xico": "mentir em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "mentir, na mão dir bocadinho em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "farto em -170, 0, 0.0",
+			"mao": "neutro em 600, 0, -0.5"
+		}
+	},
+	"verdade:29": {
+		"tempo": 657.2,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "triste em -460, 0, 0.0",
+			"xico": "triste em 400, 0, 0.0",
+			"kika": "espantado em 3000, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 130, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "farto em 3000, 0, 0.0",
+			"juiz": "farto em -170, 0, 0.0",
+			"mao": "neutro em 1000, 0, -0.5"
+		}
+	},
+	"emprego:1": {
+		"tempo": 660.2,
+		"cenario": "Cenario",
+		"plano": "prego",
+		"actores": {}
+	},
+	"emprego:2": {
+		"tempo": 662.1,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "neutro em 330, 0, 0.0",
+			"kika": "neutro em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro em -150, 0, -0.5"
+		}
+	},
+	"emprego:3": {
+		"tempo": 664.2,
+		"cenario": "Cenario",
+		"plano": "kika, perto",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "neutro em 330, 0, 0.0",
+			"kika": "neutro em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro em -150, 0, -0.5"
+		}
+	},
+	"emprego:4": {
+		"tempo": 668.8,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "neutro em -430, 0, 0.0",
+			"xico": "neutro em 330, 0, 0.0",
+			"kika": "neutro em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro em -150, 0, -0.5"
+		}
+	},
+	"emprego:5": {
+		"tempo": 669.9,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "contente em -430, 0, 0.0",
+			"xico": "neutro em 330, 0, 0.0",
+			"kika": "neutro em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro em -150, 0, -0.5"
+		}
+	},
+	"emprego:6": {
+		"tempo": 674.2,
+		"cenario": "Cenario",
+		"plano": "mao, rosto",
+		"actores": {
+			"regua": "contente em -430, 0, 0.0",
+			"xico": "mentir em 330, 0, 0.0",
+			"kika": "espantado em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro em -150, 0, -0.5"
+		}
+	},
+	"emprego:7": {
+		"tempo": 675.4,
+		"cenario": "Cenario",
+		"plano": "maozinhas, perto",
+		"actores": {
+			"regua": "contente em -430, 0, 0.0",
+			"xico": "mentir em 330, 0, 0.0",
+			"kika": "espantado em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro em -150, 0, -0.5"
+		}
+	},
+	"emprego:8": {
+		"tempo": 676.6,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "mentir em 330, 0, 0.0",
+			"kika": "espantado em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "espantado em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro em -150, 0, -0.5"
+		}
+	},
+	"emprego:9": {
+		"tempo": 677.8,
+		"cenario": "Cenario",
+		"plano": "maozinhas, rosto",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "mentir em 330, 0, 0.0",
+			"kika": "espantado em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "espantado em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro em -150, 0, -0.5"
+		}
+	},
+	"emprego:10": {
+		"tempo": 678.4,
+		"cenario": "Cenario",
+		"plano": "xico, rosto",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "mentir em 330, 0, 0.0",
+			"kika": "espantado em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "espantado em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro em -150, 0, -0.5"
+		}
+	},
+	"emprego:11": {
+		"tempo": 679.4,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "mentir em 330, 0, 0.0",
+			"kika": "espantado em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "espantado em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro em -150, 0, -0.5"
+		}
+	},
+	"emprego:12": {
+		"tempo": 680.0,
+		"cenario": "Cenario",
+		"plano": "xico, rosto",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "mentir em 330, 0, 0.0",
+			"kika": "espantado em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "espantado em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro em -150, 0, -0.5"
+		}
+	},
+	"emprego:13": {
+		"tempo": 680.9,
+		"cenario": "Cenario",
+		"plano": "xico e kika, perto",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "mentir em 330, 0, 0.0",
+			"kika": "triste em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "espantado em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro em -150, 0, -0.5"
+		}
+	},
+	"emprego:14": {
+		"tempo": 683.0,
+		"cenario": "Cenario",
+		"plano": "maozinhas, rosto",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "mentir em 330, 0, 0.0",
+			"kika": "triste em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "espantado em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro em -150, 0, -0.5"
+		}
+	},
+	"emprego:15": {
+		"tempo": 685.1,
+		"cenario": "Cenario",
+		"plano": "cadeira",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "berros em 330, 0, 0.0",
+			"kika": "triste em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "espantado em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro em -150, 0, -0.5"
+		}
+	},
+	"emprego:16": {
+		"tempo": 686.0,
+		"cenario": "Cenario",
+		"plano": "maozinhas, perto",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "triste em 330, 0, 0.0",
+			"kika": "triste em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "triste em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro em -150, 0, -0.5"
+		}
+	},
+	"emprego:17": {
+		"tempo": 688.3,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "triste em 330, 0, 0.0",
+			"kika": "triste em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "espantado em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro em -150, 0, -0.5"
+		}
+	},
+	"emprego:18": {
+		"tempo": 689.0,
+		"cenario": "Cenario",
+		"plano": "kika, perto",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "triste em 330, 0, 0.0",
+			"kika": "espantado em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "espantado em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro em -150, 0, -0.5"
+		}
+	},
+	"emprego:19": {
+		"tempo": 691.2,
+		"cenario": "Cenario",
+		"plano": "maozinhas, perto",
+		"actores": {
+			"regua": "espantado em -430, 0, 0.0",
+			"xico": "triste em 330, 0, 0.0",
+			"kika": "espantado em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro em -150, 0, -0.5"
+		}
+	},
+	"emprego:20": {
+		"tempo": 692.4,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "zangado, na mão dir regua em -300, 0, 0.0",
+			"xico": "triste em 330, 0, 0.0",
+			"kika": "espantado em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro, na mão dir nada em -150, 0, -0.5"
+		}
+	},
+	"emprego:21": {
+		"tempo": 695.3,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "desconfiado, na mão dir regua em -300, 0, 0.0",
+			"xico": "triste em 330, 0, 0.0",
+			"kika": "espantado em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro, na mão dir nada em -150, 0, -0.5"
+		}
+	},
+	"emprego:22": {
+		"tempo": 696.5,
+		"cenario": "Cenario",
+		"plano": "regua, perto",
+		"actores": {
+			"regua": "espantado, na mão dir regua em -300, 0, 0.0",
+			"xico": "triste em 330, 0, 0.0",
+			"kika": "espantado em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro, na mão dir nada em -150, 0, -0.5"
+		}
+	},
+	"emprego:23": {
+		"tempo": 697.3,
+		"cenario": "Cenario",
+		"plano": "xico, perto",
+		"actores": {
+			"regua": "espantado, na mão dir regua em -300, 0, 0.0",
+			"xico": "triste em 330, 0, 0.0",
+			"kika": "espantado em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro, na mão dir nada em -150, 0, -0.5"
+		}
+	},
+	"emprego:24": {
+		"tempo": 699.3,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "espantado, na mão dir regua em -300, 0, 0.0",
+			"xico": "triste em 330, 0, 0.0",
+			"kika": "triste em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro, na mão dir nada em -150, 0, -0.5"
+		}
+	},
+	"emprego:25": {
+		"tempo": 702.3,
+		"cenario": "Cenario",
+		"plano": "regua, rosto",
+		"actores": {
+			"regua": "farto, na mão dir regua em -300, 0, 0.0",
+			"xico": "triste em 330, 0, 0.0",
+			"kika": "triste em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro, na mão dir nada em -150, 0, -0.5"
+		}
+	},
+	"fim:1": {
+		"tempo": 706.3,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"regua": "farto, na mão dir regua em -300, 0, 0.0",
+			"xico": "triste em 330, 0, 0.0",
+			"kika": "triste em 560, 0, 0.0",
+			"palpite": "triste, na mão dir bocadinho em 3000, 0, 0.0",
+			"multa": "espantado em 3000, 0, 0.0",
+			"maozinhas": "neutro em 110, 0, 0.0",
+			"juiz": "farto em 3000, 0, 0.0",
+			"mao": "neutro, na mão dir nada em -150, 0, -0.5"
+		}
+	}
+}

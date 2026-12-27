@@ -781,7 +781,8 @@ func _montar_bracos(paleta: Dictionary) -> void:
 	var soltos: bool = b.get("soltos", false)
 	var m: Dictionary = b.get("mao", {})
 	var raio: float = m.get("raio", 20)
-	for lado: String in ["esq", "dir"]:
+	# Há quem só tenha uma mão: "lados": ["dir"].
+	for lado: String in b.get("lados", ["esq", "dir"]):
 		var s := -1.0 if lado == "esq" else 1.0
 		var frente: float = b.get("z_" + lado, 0)
 		var ombro := _grupo("Braco_" + lado, Z_BRACOS + frente)

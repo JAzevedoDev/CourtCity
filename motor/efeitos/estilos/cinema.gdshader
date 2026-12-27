@@ -15,7 +15,10 @@ void fragment() {
 	vec2 q = SCREEN_UV - vec2(0.5, 0.47);
 	float r = dot(q, q);
 	// Os cantos perdem foco.
-	vec3 c = mix(orig, desfocar(ecra, SCREEN_UV, px * 9.0, 1.5), smoothstep(0.13, 0.36, r));
+	vec3 c = orig;
+	if (r > 0.13) {
+		c = mix(orig, desfocar(ecra, SCREEN_UV, px * 9.0, 1.5), smoothstep(0.13, 0.36, r));
+	}
 	c = mix(c, c * c * (3.0 - 2.0 * c), 0.75);
 	float l = luz(c);
 	c *= mix(vec3(0.78, 0.94, 1.20), vec3(1.07, 1.0, 0.95), smoothstep(0.08, 0.62, l));

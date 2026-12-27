@@ -7,7 +7,13 @@ Godot 4.8, Forward+, GDScript.
 
 ## Ver a funcionar
 
-Abre `cenarios/tribunal/tribunal.tscn` e carrega em **F6**.
+Abre `motor/menu/menu.tscn` e carrega em **F6**: é o menu inicial, com botões para ver o episódio
+do princípio ou a partir de uma cena, editá-lo, gravá-lo e ver os personagens. **Esc** volta sempre
+ao menu. Para abrir com F5, botão direito no ficheiro e *Set as Main Scene*.
+
+O episódio que aparece escolhido é o `episodio` do `serie.json`.
+
+Para ver só a sala do tribunal, abre `cenarios/tribunal/tribunal.tscn` e carrega em **F6**.
 
 | Tecla | O que faz |
 |---|---|
@@ -28,9 +34,10 @@ guiões sem imagem, em segundos, e diz o que ficou diferente de antes: tempos, p
 caras. Se a mudança for de propósito, junta-se `-- aceitar`. No GitHub correm sozinhos em cada
 pull request.
 
-`ferramentas/elenco/elenco.tscn` mostra os personagens lado a lado.
+`ferramentas/elenco/elenco.tscn` mostra os personagens lado a lado: os do episódio ou os de qualquer
+pasta `elenco`.
 
-Para ver o episódio, abre `motor/episodio/episodio.tscn` e carrega em F6. O genérico está em
+Para ver o episódio sem passar pelo menu, abre `motor/episodio/episodio.tscn` e carrega em F6. O genérico está em
 `cenarios/abertura/abertura.tscn`.
 
 **Editar.** `motor/editor/editor.tscn` (F6) mostra o episódio com uma linha do tempo, onde se
@@ -52,6 +59,7 @@ O `serie.json` diz-lhe onde está o conteúdo do CourtCity.
 | `motor/camara/` | Planos, cortes e aproximações |
 | `motor/cenario/` | Monta um cenário a partir do seu JSON |
 | `motor/episodio/` | Passa e grava um episódio a partir do guião ([campos](motor/episodio/LEIAME.md)) |
+| `motor/menu/` | O menu inicial |
 | `motor/editor/` | Editor visual do guião, com linha do tempo |
 | `motor/gravar/` | Grava tudo o que é preciso para publicar, com um botão |
 | `motor/exemplo/` | Um episódio mínimo num só ficheiro |

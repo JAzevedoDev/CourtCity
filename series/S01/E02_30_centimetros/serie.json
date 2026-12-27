@@ -1,0 +1,29 @@
+{
+	"nome": "CourtCity",
+	"lingua": "pt-PT",
+	"elenco": "res://elenco",
+	"aderecos": "res://aderecos",
+	"cenarios": "res://cenarios",
+	"sons": "res://recursos/sons",
+	"volumes": {
+		"sons": -7
+	},
+	"acabamento": "cinema",
+	"camara": {
+		"mao": 0.2
+	},
+	"enquadramentos": {
+		"rosto": [
+			390,
+			2
+		],
+		"perto": [
+			500,
+			-32
+		],
+		"meio": [
+			640,
+			-70
+		]
+	}
+}

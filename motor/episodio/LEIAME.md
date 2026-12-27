@@ -157,6 +157,7 @@ fala em que se ia, já com a mudança. Um erro fica escrito no ecrã até se cor
 | R | Repete a fala |
 | Espaço | Pára e continua |
 | Home | Volta ao princípio |
+| Esc | Volta ao menu, se se veio de lá |
 
 Para abrir logo numa fala, escreve-a em `fala` no Inspector, por exemplo `audiencia:12`. Na linha
 de comandos é `-- fala=audiencia:12 ate=audiencia:20`, que também serve para gravar só um bocado.

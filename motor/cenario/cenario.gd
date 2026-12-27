@@ -164,7 +164,7 @@ func enquadrar(d: Dictionary) -> String:
 		return largo
 	var ecra := get_viewport().get_visible_rect().size
 	var forma := ecra.x / maxf(ecra.y, 1.0)
-	var tamanho: Array = Realizador.TAMANHOS.get(d.get("como", "perto"), Realizador.TAMANHOS.perto)
+	var tamanho := Realizador.tamanho(str(d.get("como", "perto")))
 	var de := Vector2(INF, INF)
 	var ate := -de
 	var fundo := 0.0

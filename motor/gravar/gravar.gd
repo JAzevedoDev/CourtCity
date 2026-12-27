@@ -22,6 +22,8 @@ var _shorts: CheckBox
 var _miniatura: CheckBox
 var _queimar: CheckBox
 var _botao: Button
+## Volta ao menu. A gravar não se pode, que se perdia o vídeo.
+var _menu: Button
 var _diz: Label
 var _barra: ProgressBar
 var _fila: Array[Dictionary] = []
@@ -43,7 +45,7 @@ func _ready() -> void:
 	_ffmpeg = "ffmpeg" if OS.execute("ffmpeg", ["-version"]) == 0 else ""
 	for p in guioes("res://"):
 		_pasta.add_item(p)
-	var escolhida := Serie.caminho(str(Serie.dado("episodio", "")))
+	var escolhida := Serie.episodio()
 	for arg in OS.get_cmdline_user_args():
 		if arg.begins_with("pasta="):
 			escolhida = arg.trim_prefix("pasta=")
@@ -134,6 +136,8 @@ func _gravar() -> void:
 		_acabar("Não há nada escolhido para gravar.")
 		return
 	_botao.text = "Parar"
+	if _menu:
+		_menu.disabled = true
 	_barra.max_value = _fila.size()
 	_seguinte()
 
@@ -165,6 +169,11 @@ func _seguinte() -> void:
 	_processo = OS.create_process(OS.get_executable_path(), args)
 	if _processo < 0:
 		_acabou_uma(false)
+
+
+func _unhandled_key_input(e: InputEvent) -> void:
+	if e.is_pressed() and (e as InputEventKey).keycode == KEY_ESCAPE and _menu and not _menu.disabled:
+		Menu.voltar(get_tree())
 
 
 func _process(_delta: float) -> void:
@@ -223,6 +232,8 @@ func _acabar(texto: String) -> void:
 	_tirar_medidas()
 	_diz.text = texto
 	_botao.text = "Gravar tudo"
+	if _menu:
+		_menu.disabled = false
 	print(texto)
 	if _sozinho:
 		get_tree().quit(0 if _falhas.is_empty() else 1)
@@ -239,6 +250,11 @@ func _desenhar() -> void:
 	var v := VBoxContainer.new()
 	v.add_theme_constant_override("separation", 14)
 	margem.add_child(v)
+	_menu = Menu.botao_de_voltar()
+	if _menu:
+		_menu.size_flags_horizontal = SIZE_SHRINK_BEGIN
+		_menu.pressed.connect(func() -> void: Menu.voltar(get_tree()))
+		v.add_child(_menu)
 	_pasta = OptionButton.new()
 	_pasta.item_selected.connect(func(_i: int) -> void: _mudou())
 	_linguas = HBoxContainer.new()

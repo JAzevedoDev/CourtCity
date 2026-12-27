@@ -128,6 +128,11 @@ func _guardar(e: EditorDoGuiao, pasta: String) -> void:
 		return
 	DirAccess.make_dir_recursive_absolute(RASCUNHO)
 	DirAccess.copy_absolute(pasta.path_join("guiao.json"), RASCUNHO.path_join("guiao.json"))
+	# O rascunho está fora do projecto: precisa de um serie.json que aponte para o conteúdo do guião.
+	var serie := {}
+	for tipo: String in ["elenco", "aderecos", "cenarios", "sons"]:
+		serie[tipo] = Serie.pasta(tipo)
+	FileAccess.open(RASCUNHO.path_join(Serie.FICHEIRO), FileAccess.WRITE).store_string(JSON.stringify(serie))
 	e.abrir(RASCUNHO)
 	e.por("leva", 0.4)
 	_igual("guardar", e.guardar(), true)
@@ -136,6 +141,7 @@ func _guardar(e: EditorDoGuiao, pasta: String) -> void:
 	FileAccess.open(RASCUNHO.path_join("guiao.json"), FileAccess.WRITE).store_string("{\"de\": \"outra pessoa\"}")
 	_igual("não apagar o que outra pessoa mudou", e.guardar(), false)
 	DirAccess.remove_absolute(RASCUNHO.path_join("guiao.json"))
+	DirAccess.remove_absolute(RASCUNHO.path_join(Serie.FICHEIRO))
 	DirAccess.remove_absolute(RASCUNHO)
 
 

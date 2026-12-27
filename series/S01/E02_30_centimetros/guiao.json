@@ -1,0 +1,3723 @@
+{
+	"titulo": {"pt-PT": "O desaparecimento dos 30 centímetros"},
+	"cenario": "sala",
+	"miniatura": {"fala": "desapareceu:9", "em": 0.8, "plano": {"quem": ["regua"], "como": "perto"}, "texto": {"pt-PT": "Quem levou a régua?"}},
+	"partes": [
+		{
+			"nome": "desapareceu",
+			"titulo": "1. A régua desapareceu",
+			"cenario": "sala",
+			"planos": "auto",
+			"falas": [
+				{
+					"momento": "Cartão do título.",
+					"dura": 3.2,
+					"plano": "geral",
+					"actores": {"regua": {"em": {"geral": [-900]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "xico": {"em": {"geral": [400]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "kika": {"em": {"geral": [90]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "palpite": {"em": {"geral": [3000]}}, "multa": {"em": {"geral": [3000]}}, "maozinhas": {"em": {"geral": [3000]}}, "juiz": {"em": {"geral": [3000]}}, "mao": {"em": {"geral": [3000]}}},
+					"mover": [{"grupo": "Marca12", "de": [-4000, 0], "para": [-4000, 0], "dura": 0}, {"grupo": "Marca5", "de": [-4000, 0], "para": [-4000, 0], "dura": 0}, {"grupo": "Certificado", "de": [-4000, 0], "para": [-4000, 0], "dura": 0}, {"grupo": "Recado", "de": [-4000, 0], "para": [-4000, 0], "dura": 0}, {"grupo": "ReguaNoPrego", "de": [-4000, 0], "para": [-4000, 0], "dura": 0}],
+					"cartao": {"pt-PT": ["O desaparecimento dos 30 centímetros", "Um caso com princípio, meio e régua."]},
+					"som": {"nome": "cartao", "volume": -3}
+				},
+				{
+					"momento": "A professora entra na sala.",
+					"dura": 2.0,
+					"plano": "geral",
+					"actores": {"regua": {"anda": [-250], "dura": 1.8, "vira": true}, "xico": {"olha": "regua"}, "kika": {"olha": "xico", "gesto": "filmar"}},
+					"som": {"nome": "passos", "volume": -8}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "neutro",
+					"olha": "xico",
+					"oraculo": {"pt-PT": ["Professora Régua", "Mede tudo."]},
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"vozes": {"pt-PT": {"fala": "Bom dia. Atrasei-me quatro centímetros.", "audio": "vozes/pt-PT/01_01_regua.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "mentir",
+					"olha": "regua",
+					"oraculo": {"pt-PT": ["Xico Fisga", "Não foi ele."]},
+					"plano": {"quem": ["xico"], "como": "perto", "limpo": true},
+					"entra": -0.1,
+					"vozes": {"pt-PT": {"fala": "Não fui eu!", "audio": "vozes/pt-PT/01_02_xico.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "desconfiado",
+					"olha": "xico",
+					"vozes": {"pt-PT": {"fala": "Ainda não disse nada, Xico.", "audio": "vozes/pt-PT/01_03_regua.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "contente",
+					"olha": "regua",
+					"depois": 0.4,
+					"vozes": {"pt-PT": {"fala": "Estou só a adiantar trabalho.", "audio": "vozes/pt-PT/01_04_xico.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "neutro",
+					"olha": "kika",
+					"vozes": {"pt-PT": {"fala": "Hoje vamos medir a distância entre duas palavras. Kika, diga duas palavras.", "audio": "vozes/pt-PT/01_05_regua.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "gozao",
+					"olha": "camara",
+					"oraculo": {"pt-PT": ["Kika", "Mil seguidores e um telemóvel."]},
+					"plano": {"quem": ["kika"], "como": "perto", "limpo": true},
+					"gesto": "selfie",
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Olá, pessoal.", "audio": "vozes/pt-PT/01_06_kika.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "contente",
+					"plano": {"quem": ["regua"], "como": "meio", "limpo": true},
+					"olha": "camara",
+					"gesto": "tirar",
+					"actores": {"kika": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Muito bem. E agora passo à régua, que está, como sempre, no seu...", "audio": "vozes/pt-PT/01_07_regua.mp3"}}
+				},
+				{"momento": "O prego está vazio.", "dura": 2.6, "plano": "prego", "som": {"nome": "suspense", "volume": -4}},
+				{
+					"personagem": "regua",
+					"expressao": "espantado",
+					"plano": {"quem": ["regua"], "como": "rosto", "limpo": true},
+					"olha": "camara",
+					"actores": {"regua": {"gesto": "pose"}},
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "A minha régua!", "audio": "vozes/pt-PT/01_08_regua.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "neutro",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "O que é que tem?", "audio": "vozes/pt-PT/01_09_kika.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "triste",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "kika",
+					"vozes": {"pt-PT": {"fala": "Não tem! É esse o problema!", "audio": "vozes/pt-PT/01_10_regua.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "berros",
+					"plano": {"quem": ["xico"], "como": "perto", "limpo": true},
+					"olha": "regua",
+					"entra": -0.2,
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Não fui eu!", "audio": "vozes/pt-PT/01_11_xico.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "berros",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"gesto": "bracos_no_ar",
+					"depois": 0.5,
+					"cortes": [{"em": 0.36, "filtro": "preto_e_branco", "plano": "prego", "mover": [{"grupo": "ReguaNoPrego", "de": [0, 0], "para": [0, 0], "dura": 0}]}, {"em": 0.93, "filtro": "", "plano": "geral", "mover": [{"grupo": "ReguaNoPrego", "de": [-4000, 0], "para": [-4000, 0], "dura": 0}]}],
+					"vozes": {"pt-PT": {"fala": "Dezassete anos! Dezassete anos no mesmo prego! Nunca saiu dali, nem nas férias!", "audio": "vozes/pt-PT/01_12_regua.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "contente",
+					"plano": {"quem": ["kika"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"gesto": "selfie",
+					"vozes": {"pt-PT": {"fala": "Pessoal, estou em directo do local do crime! Ponham gosto, que a professora está quase a chorar!", "audio": "vozes/pt-PT/01_13_kika.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "zangado",
+					"olha": "kika",
+					"actores": {"regua": {"gesto": "pose"}, "kika": {"gesto": "filmar"}},
+					"vozes": {"pt-PT": {"fala": "Eu não choro! Eu verto, no máximo, dois centímetros!", "audio": "vozes/pt-PT/01_14_regua.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "neutro",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "Se calhar caiu.", "audio": "vozes/pt-PT/01_15_xico.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "desconfiado",
+					"olha": "xico",
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Uma régua não cai, Xico. Uma régua desce com rigor.", "audio": "vozes/pt-PT/01_16_regua.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "berros",
+					"plano": "geral",
+					"olha": "camara",
+					"gesto": "apontar",
+					"vozes": {"pt-PT": {"fala": "Ninguém sai desta sala! Não estamos a falar de uma régua. Estamos a falar de medidas!", "audio": "vozes/pt-PT/01_17_regua.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "desconfiado",
+					"plano": {"quem": ["xico", "kika"], "como": "perto", "limpo": true},
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "Que medidas?", "audio": "vozes/pt-PT/01_18_xico.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "berros",
+					"plano": {"quem": ["regua"], "como": "rosto", "limpo": true},
+					"olha": "xico",
+					"actores": {"regua": {"gesto": "bracos_no_ar"}},
+					"depois": 0.7,
+					"vozes": {"pt-PT": {"fala": "Não sei! Não tenho régua!", "audio": "vozes/pt-PT/01_19_regua.mp3"}}
+				}
+			]
+		},
+		{
+			"nome": "ninguem",
+			"titulo": "2. Ninguém tocou em nada",
+			"cenario": "sala",
+			"planos": "auto",
+			"falas": [
+				{
+					"personagem": "regua",
+					"expressao": "desconfiado",
+					"plano": "geral",
+					"olha": "xico",
+					"actores": {"regua": {"em": {"geral": [-150]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "xico": {"em": {"geral": [175]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "kika": {"em": {"geral": [430]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "palpite": {"em": {"geral": [3000]}}, "multa": {"em": {"geral": [3000]}}, "maozinhas": {"em": {"geral": [3000]}}, "juiz": {"em": {"geral": [3000]}}, "mao": {"em": {"geral": [3000]}}},
+					"transicao": "folha",
+					"som": {"nome": "passagem", "volume": -6},
+					"mover": [{"grupo": "Marca12", "de": [0, 0], "para": [0, 0], "dura": 0}],
+					"gesto": "medir",
+					"vozes": {"pt-PT": {"fala": "Vamos reconstituir. Quem foi a última pessoa a ver a régua?", "audio": "vozes/pt-PT/02_01_regua.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "mentir",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "Eu não vi nada. Eu nunca vi. O que é uma régua?", "audio": "vozes/pt-PT/02_02_xico.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "desconfiado",
+					"olha": "xico",
+					"vozes": {"pt-PT": {"fala": "Demorou zero vírgula três segundos a negar. É muito suspeito.", "audio": "vozes/pt-PT/02_03_regua.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "neutro",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "Posso demorar mais.", "audio": "vozes/pt-PT/02_04_xico.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "neutro",
+					"olha": "xico",
+					"depois": 0.1,
+					"vozes": {"pt-PT": {"fala": "Experimente.", "audio": "vozes/pt-PT/02_05_regua.mp3"}}
+				},
+				{
+					"momento": "O Xico aguenta o que pode.",
+					"dura": 3.4,
+					"plano": {"quem": ["xico"], "como": "perto"},
+					"actores": {"xico": {"expressao": "mentir", "olha": "camara"}},
+					"som": {"nome": "grilos", "volume": -6}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "espantado",
+					"plano": {"quem": ["xico"], "como": "perto", "limpo": true},
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "Não fui eu!", "audio": "vozes/pt-PT/02_06_xico.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "zangado",
+					"olha": "xico",
+					"vozes": {"pt-PT": {"fala": "Quatro segundos! Ainda pior! Esteve a pensar!", "audio": "vozes/pt-PT/02_07_regua.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "gozao",
+					"plano": {"quem": ["kika"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"gesto": "selfie",
+					"vozes": {"pt-PT": {"fala": "Pessoal, sondagem! Foi o Xico? Sim, ou claro que sim?", "audio": "vozes/pt-PT/02_08_kika.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "triste",
+					"olha": "kika",
+					"vozes": {"pt-PT": {"fala": "E a terceira opção?", "audio": "vozes/pt-PT/02_09_xico.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "contente",
+					"olha": "xico",
+					"depois": 0.4,
+					"actores": {"kika": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "A terceira é partilhar.", "audio": "vozes/pt-PT/02_10_kika.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "espantado",
+					"plano": {"quem": ["regua"], "como": "meio", "limpo": true},
+					"olha": "camara",
+					"gesto": "apontar_esq",
+					"cortes": [{"em": 0.45, "plano": "cadeira"}],
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "E isto? Quem é que pôs a cadeira torta?", "audio": "vozes/pt-PT/02_11_regua.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "neutro",
+					"plano": {"quem": ["xico"], "como": "perto", "limpo": true},
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "Essa já nasceu assim.", "audio": "vozes/pt-PT/02_12_xico.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "farto",
+					"olha": "xico",
+					"actores": {"regua": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Está três graus para a esquerda.", "audio": "vozes/pt-PT/02_13_regua.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "desconfiado",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "Como é que sabe, sem régua?", "audio": "vozes/pt-PT/02_14_xico.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "neutro",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "xico",
+					"depois": 0.5,
+					"vozes": {"pt-PT": {"fala": "Sinto nos joelhos.", "audio": "vozes/pt-PT/02_15_regua.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "neutro",
+					"plano": {"quem": ["regua", "kika"], "como": "meio", "limpo": true},
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "A senhora não tem joelhos.", "audio": "vozes/pt-PT/02_16_kika.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "espantado",
+					"plano": {"quem": ["xico"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"depois": 1.1,
+					"cortes": [{"em": "fim", "dura": 1.2, "plano": "geral", "actores": {"regua": {"olha": "camara", "expressao": "espantado"}, "kika": {"olha": "camara", "expressao": "espantado"}, "xico": {"olha": "camara"}}}],
+					"vozes": {"pt-PT": {"fala": "Aqui ninguém tem joelhos.", "audio": "vozes/pt-PT/02_17_xico.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "espantado",
+					"plano": {"quem": ["kika"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"cortes": [{"em": 0.75, "plano": "marcas", "som": {"nome": "suspense", "volume": -8}}],
+					"depois": 1.1,
+					"vozes": {"pt-PT": {"fala": "Esperem lá. O que é aquilo na parede?", "audio": "vozes/pt-PT/02_18_kika.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "desconfiado",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"vozes": {"pt-PT": {"fala": "Um traço a lápis. Doze. E está direito!", "audio": "vozes/pt-PT/02_19_regua.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "contente",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "Então não fui eu de certeza.", "audio": "vozes/pt-PT/02_20_xico.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "zangado",
+					"plano": "geral",
+					"olha": "xico",
+					"vozes": {"pt-PT": {"fala": "Isto já passa a minha competência. Vou chamar a polícia!", "audio": "vozes/pt-PT/02_21_regua.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "espantado",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "Por causa de uma régua?", "audio": "vozes/pt-PT/02_22_kika.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "berros",
+					"plano": {"quem": ["regua"], "como": "rosto", "limpo": true},
+					"olha": "kika",
+					"gesto": "apontar",
+					"vozes": {"pt-PT": {"fala": "Por trinta centímetros! Um a um, são trinta crimes!", "audio": "vozes/pt-PT/02_23_regua.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "contente",
+					"plano": {"quem": ["kika"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"gesto": "selfie",
+					"depois": 0.6,
+					"vozes": {"pt-PT": {"fala": "Trinta crimes! Pessoal, isto dá uma série!", "audio": "vozes/pt-PT/02_24_kika.mp3"}}
+				}
+			]
+		},
+		{
+			"nome": "investigacao",
+			"titulo": "3. Chegou a investigação",
+			"cenario": "corredor",
+			"planos": "auto",
+			"falas": [
+				{
+					"momento": "A polícia entra no corredor.",
+					"dura": 3.4,
+					"plano": "geral",
+					"actores": {"regua": {"em": {"geral": [-330]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "palpite"}, "xico": {"em": {"geral": [3000]}}, "kika": {"em": {"geral": [3000]}}, "palpite": {"em": {"geral": [900]}, "vira": false, "expressao": "desconfiado", "gesto": "lupa", "olha": "camara", "anda": [60], "dura": 3.0}, "multa": {"em": {"geral": [1150]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "palpite", "anda": [360], "dura": 3.0}, "maozinhas": {"em": {"geral": [3000]}}, "juiz": {"em": {"geral": [3000]}}, "mao": {"em": {"geral": [3000]}}},
+					"transicao": "folha",
+					"som": {"nome": "juiz_entra", "volume": -7},
+					"mover": [{"grupo": "Marca8", "de": [-4000, 0], "para": [-4000, 0], "dura": 0}, {"grupo": "Dedadas", "de": [-4000, 0], "para": [-4000, 0], "dura": 0}]
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "desconfiado",
+					"olha": "camara",
+					"oraculo": {"pt-PT": ["Inspector Palpite", "Acerta sempre à terceira."]},
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"vozes": {"pt-PT": {"fala": "Ninguém se mexa! Cheira-me a crime.", "audio": "vozes/pt-PT/03_01_palpite.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "neutro",
+					"olha": "palpite",
+					"oraculo": {"pt-PT": ["Agente Multa", "Já lhe passou uma."]},
+					"plano": {"quem": ["multa"], "como": "perto", "limpo": true},
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "É a cantina, senhor inspector.", "audio": "vozes/pt-PT/03_02_multa.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "neutro",
+					"olha": "palpite",
+					"actores": {"palpite": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "O senhor é o Inspector Palpite?", "audio": "vozes/pt-PT/03_03_regua.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "desconfiado",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "Depende. Quem pergunta é culpado?", "audio": "vozes/pt-PT/03_04_palpite.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "espantado",
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "Fui eu que o chamei!", "audio": "vozes/pt-PT/03_05_regua.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "gozao",
+					"olha": "regua",
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "É exactamente o que diria um culpado.", "audio": "vozes/pt-PT/03_06_palpite.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "zangado",
+					"plano": {"quem": ["multa"], "como": "perto", "limpo": true},
+					"olha": "regua",
+					"gesto": "passar",
+					"vozes": {"pt-PT": {"fala": "A senhora está parada num corredor. São quinze euros.", "audio": "vozes/pt-PT/03_07_multa.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "espantado",
+					"olha": "multa",
+					"vozes": {"pt-PT": {"fala": "É proibido estar parada?", "audio": "vozes/pt-PT/03_08_regua.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "neutro",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "É um corredor. É para correr.", "audio": "vozes/pt-PT/03_09_multa.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "zangado",
+					"olha": "multa",
+					"gesto": "apontar",
+					"cortes": [{"em": 0.45, "plano": "letreiro"}],
+					"depois": 0.4,
+					"vozes": {"pt-PT": {"fala": "Mas está ali escrito que é proibido correr!", "audio": "vozes/pt-PT/03_10_regua.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "neutro",
+					"plano": {"quem": ["multa"], "como": "rosto", "limpo": true},
+					"olha": "regua",
+					"depois": 0.6,
+					"actores": {"regua": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Também são quinze euros.", "audio": "vozes/pt-PT/03_11_multa.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "neutro",
+					"plano": {"quem": ["regua", "palpite"], "como": "meio", "limpo": true},
+					"olha": "regua",
+					"actores": {"multa": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Descreva-me a vítima.", "audio": "vozes/pt-PT/03_12_palpite.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "triste",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "Trinta centímetros. Magra. De madeira. Muito direita.", "audio": "vozes/pt-PT/03_13_regua.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "desconfiado",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "Tinha inimigos?", "audio": "vozes/pt-PT/03_14_palpite.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "zangado",
+					"plano": {"quem": ["regua"], "como": "rosto", "limpo": true},
+					"olha": "palpite",
+					"depois": 0.5,
+					"vozes": {"pt-PT": {"fala": "As curvas.", "audio": "vozes/pt-PT/03_15_regua.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "contente",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"gesto": "teoria",
+					"vozes": {"pt-PT": {"fala": "Já tenho uma teoria. A régua não desapareceu. Nós é que ficámos maiores!", "audio": "vozes/pt-PT/03_16_palpite.mp3"}}
+				},
+				{"personagem": "multa", "expressao": "neutro", "olha": "palpite", "vozes": {"pt-PT": {"fala": "Tomo nota?", "audio": "vozes/pt-PT/03_17_multa.mp3"}}},
+				{
+					"personagem": "palpite",
+					"expressao": "neutro",
+					"olha": "multa",
+					"som": {"nome": "rasgao", "volume": -8},
+					"depois": 0.3,
+					"actores": {"palpite": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Toma nota e rasga.", "audio": "vozes/pt-PT/03_18_palpite.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "espantado",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"gesto": "apontar",
+					"cortes": [{"em": 0.55, "plano": "marcas"}],
+					"depois": 0.5,
+					"vozes": {"pt-PT": {"fala": "Inspector! Outra marca na parede! Esta diz dez!", "audio": "vozes/pt-PT/03_19_regua.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "zangado",
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "Riscar paredes são quarenta euros. A quem é que passo a multa?", "audio": "vozes/pt-PT/03_20_multa.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "neutro",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "multa",
+					"vozes": {"pt-PT": {"fala": "À parede. Deixou-se riscar.", "audio": "vozes/pt-PT/03_21_palpite.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "neutro",
+					"plano": {"quem": ["multa"], "como": "meio", "limpo": true},
+					"olha": "camara",
+					"gesto": "ler",
+					"depois": 1.5,
+					"actores": {"multa": {"vista": "costas"}},
+					"cortes": [{"em": "fim", "dura": 0.9, "plano": "geral", "som": {"nome": "grilos", "volume": -6}}],
+					"vozes": {"pt-PT": {"fala": "Nome completo?", "audio": "vozes/pt-PT/03_22_multa.mp3"}}
+				}
+			]
+		},
+		{
+			"nome": "maos",
+			"titulo": "4. O suspeito tem mãos",
+			"cenario": "corredor",
+			"planos": "auto",
+			"falas": [
+				{
+					"momento": "O Mãozinhas entra encostado à parede.",
+					"dura": 2.4,
+					"plano": "geral",
+					"actores": {"regua": {"em": {"geral": [3000]}}, "xico": {"em": {"geral": [3000]}}, "kika": {"em": {"geral": [120]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "maozinhas"}, "palpite": {"em": {"geral": [-250]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "maozinhas"}, "multa": {"em": {"geral": [-480]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "camara", "vista": "frente"}, "maozinhas": {"em": {"geral": [900]}, "vira": false, "expressao": "mentir", "gesto": "pose", "olha": "camara", "anda": [440], "dura": 1.8}, "juiz": {"em": {"geral": [3000]}}, "mao": {"em": {"geral": [3000]}}},
+					"transicao": "folha",
+					"som": {"nome": "passagem", "volume": -6}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "berros",
+					"plano": {"quem": ["multa"], "como": "perto", "limpo": true},
+					"olha": "maozinhas",
+					"gesto": "apontar_esq",
+					"vozes": {"pt-PT": {"fala": "Alto! Documentos!", "audio": "vozes/pt-PT/04_01_multa.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "mentir",
+					"olha": "multa",
+					"oraculo": {"pt-PT": ["Mãozinhas", "No plural, por enquanto."]},
+					"plano": {"quem": ["maozinhas"], "como": "perto", "limpo": true},
+					"depois": 0.9,
+					"vozes": {"pt-PT": {"fala": "Estão no bolso, mas eu nela não mando. Ó mão, mostra os papéis ao senhor agente.", "audio": "vozes/pt-PT/04_02_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "triste",
+					"olha": "multa",
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Hoje está de mau humor.", "audio": "vozes/pt-PT/04_03_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "neutro",
+					"olha": "maozinhas",
+					"actores": {"multa": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Nome?", "audio": "vozes/pt-PT/04_04_palpite.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "neutro",
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "Mãozinhas.", "audio": "vozes/pt-PT/04_05_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "desconfiado",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "maozinhas",
+					"gesto": "lupa",
+					"vozes": {"pt-PT": {"fala": "Mãozinhas. No plural.", "audio": "vozes/pt-PT/04_06_palpite.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "neutro",
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "Sim.", "audio": "vozes/pt-PT/04_07_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "desconfiado",
+					"olha": "maozinhas",
+					"depois": 0.2,
+					"vozes": {"pt-PT": {"fala": "Só vejo uma.", "audio": "vozes/pt-PT/04_08_palpite.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "triste",
+					"plano": {"quem": ["maozinhas"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"actores": {"palpite": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Pois. Era disso que eu queria falar. Perdi a esquerda.", "audio": "vozes/pt-PT/04_09_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "espantado",
+					"olha": "maozinhas",
+					"vozes": {"pt-PT": {"fala": "Perdeu uma mão?!", "audio": "vozes/pt-PT/04_10_multa.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "triste",
+					"plano": {"quem": ["maozinhas"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"cortes": [{"em": 0.3, "transicao": "sonho", "filtro": "memoria", "plano": "geral", "actores": {"palpite": {"em": {"geral": [3000]}}, "multa": {"em": {"geral": [3000]}}, "kika": {"em": {"geral": [3000]}}, "maozinhas": {"em": {"geral": [-420]}, "expressao": "dormir"}, "mao": {"em": {"geral": [-250]}, "anda": [560], "dura": 3.4, "segura": {"dir": null}}}}, {"em": 0.96, "transicao": "sonho", "filtro": "", "plano": "geral", "actores": {"palpite": {"em": {"geral": [-250]}}, "multa": {"em": {"geral": [-480]}}, "kika": {"em": {"geral": [120]}}, "maozinhas": {"em": {"geral": [440]}, "expressao": "triste"}, "mao": {"em": {"geral": [3000]}, "segura": {"dir": "regua"}}}}],
+					"depois": 0.4,
+					"vozes": {"pt-PT": {"fala": "Perder, não perdi. Ela saiu. À noite ainda estava comigo. De manhã, já tinha ido trabalhar.", "audio": "vozes/pt-PT/04_11_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "contente",
+					"plano": {"quem": ["kika"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"gesto": "selfie",
+					"vozes": {"pt-PT": {"fala": "Pessoal, mão em fuga! Se a virem, não a cumprimentem!", "audio": "vozes/pt-PT/04_12_kika.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "zangado",
+					"olha": "maozinhas",
+					"gesto": "apontar",
+					"actores": {"kika": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Foi o senhor que roubou a régua?", "audio": "vozes/pt-PT/04_13_palpite.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "espantado",
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "Eu? Eu nunca roubei nada! Elas é que roubam. Eu vou atrás, para pedir desculpa.", "audio": "vozes/pt-PT/04_14_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "desconfiado",
+					"olha": "maozinhas",
+					"actores": {"palpite": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "E essa que lhe resta, é de confiança?", "audio": "vozes/pt-PT/04_15_palpite.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "contente",
+					"plano": {"quem": ["maozinhas"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"actores": {"maozinhas": {"gesto": "mostrar", "segura": {"dir": "multas"}}, "multa": {"segura": {"dir": null}}},
+					"depois": 0.4,
+					"vozes": {"pt-PT": {"fala": "A direita? A direita é honesta. Quase sempre.", "audio": "vozes/pt-PT/04_16_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "espantado",
+					"plano": {"quem": ["multa"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"vozes": {"pt-PT": {"fala": "Onde está o meu bloco?!", "audio": "vozes/pt-PT/04_17_multa.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "zangado",
+					"plano": {"quem": ["multa", "maozinhas"], "como": "meio", "limpo": true},
+					"olha": "multa",
+					"vozes": {"pt-PT": {"fala": "Ó mão! Desculpe, senhor agente. Ela gosta de papel.", "audio": "vozes/pt-PT/04_18_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "zangado",
+					"olha": "maozinhas",
+					"vozes": {"pt-PT": {"fala": "Furtar um bloco são oitenta euros! Onde é que eu escrevo?", "audio": "vozes/pt-PT/04_19_multa.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "neutro",
+					"olha": "multa",
+					"vozes": {"pt-PT": {"fala": "No bloco.", "audio": "vozes/pt-PT/04_20_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "berros",
+					"plano": {"quem": ["multa"], "como": "rosto", "limpo": true},
+					"olha": "maozinhas",
+					"vozes": {"pt-PT": {"fala": "Dê cá o bloco!", "audio": "vozes/pt-PT/04_21_multa.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "triste",
+					"olha": "multa",
+					"depois": 0.6,
+					"vozes": {"pt-PT": {"fala": "Ela não quer.", "audio": "vozes/pt-PT/04_22_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "contente",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"gesto": "teoria",
+					"mover": [{"grupo": "Marca8", "de": [0, 0], "para": [0, 0], "dura": 0}],
+					"vozes": {"pt-PT": {"fala": "Está resolvido! Trinta centímetros, cinco dedos. Dá seis centímetros por dedo. Isto foi planeado!", "audio": "vozes/pt-PT/04_23_palpite.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "espantado",
+					"plano": {"quem": ["kika"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"cortes": [{"em": 0.5, "plano": "marcas"}],
+					"depois": 0.4,
+					"vozes": {"pt-PT": {"fala": "Olhem, mais uma marca! E esta está fresquinha!", "audio": "vozes/pt-PT/04_24_kika.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "desconfiado",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "multa",
+					"actores": {"palpite": {"gesto": "lupa"}},
+					"vozes": {"pt-PT": {"fala": "Doze. Dez. Oito. O que é que mede oito centímetros?", "audio": "vozes/pt-PT/04_25_palpite.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "neutro",
+					"olha": "multa",
+					"vozes": {"pt-PT": {"fala": "O bigode do senhor agente?", "audio": "vozes/pt-PT/04_26_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "zangado",
+					"plano": {"quem": ["multa"], "como": "rosto", "limpo": true},
+					"olha": "camara",
+					"depois": 0.8,
+					"actores": {"maozinhas": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Nove.", "audio": "vozes/pt-PT/04_27_multa.mp3"}}
+				}
+			]
+		},
+		{
+			"nome": "medicao",
+			"titulo": "5. A primeira medição",
+			"cenario": "sala",
+			"planos": "auto",
+			"falas": [
+				{
+					"personagem": "regua",
+					"expressao": "farto",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"actores": {"regua": {"em": {"geral": [-430]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "xico": {"em": {"geral": [190]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "kika": {"em": {"geral": [3000]}}, "palpite": {"em": {"geral": [-120]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "xico"}, "multa": {"em": {"geral": [470]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara", "segura": {"dir": "multas"}}, "maozinhas": {"em": {"geral": [3000]}, "segura": {"dir": null}}, "juiz": {"em": {"geral": [3000]}}, "mao": {"em": {"geral": [3000]}}},
+					"transicao": "folha",
+					"som": {"nome": "passagem", "volume": -6},
+					"mover": [{"grupo": "Marca12", "de": [0, 0], "para": [0, 0], "dura": 0}],
+					"vozes": {"pt-PT": {"fala": "Enquanto não há régua, trabalho com fita métrica. É como comer sopa com um garfo.", "audio": "vozes/pt-PT/05_01_regua.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "neutro",
+					"plano": "geral",
+					"olha": "xico",
+					"vozes": {"pt-PT": {"fala": "Sente-se, Xico.", "audio": "vozes/pt-PT/05_02_palpite.mp3"}}
+				},
+				{"personagem": "xico", "expressao": "mentir", "olha": "palpite", "vozes": {"pt-PT": {"fala": "Não fui eu!", "audio": "vozes/pt-PT/05_03_xico.mp3"}}},
+				{
+					"personagem": "palpite",
+					"expressao": "desconfiado",
+					"olha": "xico",
+					"vozes": {"pt-PT": {"fala": "Que se sentou?", "audio": "vozes/pt-PT/05_04_palpite.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "neutro",
+					"olha": "palpite",
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Também não.", "audio": "vozes/pt-PT/05_05_xico.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "zangado",
+					"olha": "xico",
+					"gesto": "apontar",
+					"vozes": {"pt-PT": {"fala": "Onde é que estava na noite do crime?", "audio": "vozes/pt-PT/05_06_palpite.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "neutro",
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "Em casa, a dormir.", "audio": "vozes/pt-PT/05_07_xico.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "desconfiado",
+					"olha": "xico",
+					"vozes": {"pt-PT": {"fala": "E alguém o viu a dormir?", "audio": "vozes/pt-PT/05_08_palpite.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "triste",
+					"plano": {"quem": ["xico"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "Eu, não. Tinha os olhos fechados.", "audio": "vozes/pt-PT/05_09_xico.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "gozao",
+					"olha": "xico",
+					"depois": 0.3,
+					"actores": {"palpite": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Muito conveniente.", "audio": "vozes/pt-PT/05_10_palpite.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "neutro",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"gesto": "medir",
+					"vozes": {"pt-PT": {"fala": "Esta resposta mediu quarenta centímetros. A verdade costuma ter vinte.", "audio": "vozes/pt-PT/05_11_regua.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "contente",
+					"plano": {"quem": ["regua", "palpite"], "como": "meio", "limpo": true},
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "Minha senhora, eu já resolvi casos maiores. Uma vez encontrei um elefante dentro de um envelope!", "audio": "vozes/pt-PT/05_12_palpite.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "neutro",
+					"olha": "palpite",
+					"gesto": "medir",
+					"vozes": {"pt-PT": {"fala": "Um metro e dez.", "audio": "vozes/pt-PT/05_13_regua.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "espantado",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "O elefante?", "audio": "vozes/pt-PT/05_14_palpite.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "farto",
+					"plano": {"quem": ["regua"], "como": "rosto", "limpo": true},
+					"olha": "palpite",
+					"depois": 0.6,
+					"vozes": {"pt-PT": {"fala": "A mentira.", "audio": "vozes/pt-PT/05_15_regua.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "mentir",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"vozes": {"pt-PT": {"fala": "Era um elefante pequeno.", "audio": "vozes/pt-PT/05_16_palpite.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "espantado",
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "Um metro e vinte! Está a crescer!", "audio": "vozes/pt-PT/05_17_regua.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "espantado",
+					"plano": {"quem": ["xico"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"depois": 0.3,
+					"actores": {"regua": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "E eu é que sou o suspeito?", "audio": "vozes/pt-PT/05_18_xico.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "zangado",
+					"olha": "camara",
+					"gesto": "passar",
+					"cortes": [{"em": 0.4, "plano": "cadeira"}],
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Aquela cadeira está mal estacionada.", "audio": "vozes/pt-PT/05_19_multa.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "espantado",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"vozes": {"pt-PT": {"fala": "Quatro graus! Hoje de manhã eram três!", "audio": "vozes/pt-PT/05_20_regua.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "desconfiado",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"gesto": "lupa",
+					"vozes": {"pt-PT": {"fala": "Está a fugir. Devagarinho.", "audio": "vozes/pt-PT/05_21_palpite.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "neutro",
+					"olha": "palpite",
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Excesso de lentidão. Vinte euros.", "audio": "vozes/pt-PT/05_22_multa.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "triste",
+					"plano": {"quem": ["xico"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"actores": {"multa": {"gesto": "pose"}, "palpite": {"gesto": "pose"}},
+					"depois": 0.1,
+					"vozes": {"pt-PT": {"fala": "Eu confesso.", "audio": "vozes/pt-PT/05_23_xico.mp3"}}
+				},
+				{
+					"momento": "Toda a gente olha para ele.",
+					"dura": 1.5,
+					"plano": "geral",
+					"actores": {"regua": {"expressao": "espantado", "olha": "xico"}, "palpite": {"expressao": "espantado", "olha": "xico"}, "multa": {"expressao": "espantado", "olha": "xico"}},
+					"som": {"nome": "espanto", "volume": -6}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "berros",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "xico",
+					"vozes": {"pt-PT": {"fala": "Confessa o quê?!", "audio": "vozes/pt-PT/05_24_palpite.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "triste",
+					"plano": {"quem": ["xico"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"depois": 0.5,
+					"vozes": {"pt-PT": {"fala": "Que preciso de ir à casa de banho.", "audio": "vozes/pt-PT/05_25_xico.mp3"}}
+				},
+				{
+					"momento": "Ouve-se um lápis a riscar.",
+					"dura": 2.2,
+					"plano": "geral",
+					"actores": {"regua": {"expressao": "espantado", "olha": "camara"}, "palpite": {"expressao": "espantado", "olha": "camara"}, "multa": {"expressao": "espantado", "olha": "camara"}, "xico": {"expressao": "espantado", "olha": "camara"}},
+					"som": "lapis",
+					"mover": [{"grupo": "Marca5", "de": [0, 0], "para": [0, 0], "dura": 0}],
+					"cortes": [{"em": 0.45, "plano": "marcas"}]
+				},
+				{
+					"personagem": "regua",
+					"expressao": "berros",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"gesto": "apontar",
+					"vozes": {"pt-PT": {"fala": "Outra marca! Cinco! E ainda agora não estava aqui!", "audio": "vozes/pt-PT/05_26_regua.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "contente",
+					"plano": {"quem": ["xico"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"gesto": "bracos_no_ar",
+					"vozes": {"pt-PT": {"fala": "Vêem? Eu estava aqui! Pela primeira vez na vida, não fui eu!", "audio": "vozes/pt-PT/05_27_xico.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "desconfiado",
+					"plano": {"quem": ["palpite"], "como": "rosto", "limpo": true},
+					"olha": "camara",
+					"depois": 0.7,
+					"som": {"nome": "suspense", "volume": -9},
+					"vozes": {"pt-PT": {"fala": "É exactamente isso que me preocupa.", "audio": "vozes/pt-PT/05_28_palpite.mp3"}}
+				}
+			]
+		},
+		{
+			"nome": "pista",
+			"titulo": "6. A pista dos centímetros",
+			"cenario": "corredor",
+			"planos": "auto",
+			"falas": [
+				{
+					"personagem": "palpite",
+					"expressao": "desconfiado",
+					"plano": "geral",
+					"olha": "camara",
+					"actores": {"regua": {"em": {"geral": [-430]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "xico": {"em": {"geral": [3000]}}, "kika": {"em": {"geral": [190]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "palpite": {"em": {"geral": [-120]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "multa": {"em": {"geral": [3000]}}, "maozinhas": {"em": {"geral": [1000]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "juiz": {"em": {"geral": [3000]}}, "mao": {"em": {"geral": [3000]}}},
+					"transicao": "folha",
+					"som": {"nome": "passagem", "volume": -6},
+					"gesto": "lupa",
+					"vozes": {"pt-PT": {"fala": "Doze. Dez. Oito. Cinco. O que é que isto nos diz?", "audio": "vozes/pt-PT/06_01_palpite.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "neutro",
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "Que alguém está a encolher.", "audio": "vozes/pt-PT/06_02_kika.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "desconfiado",
+					"olha": "palpite",
+					"actores": {"palpite": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Ou que alguém anda a medir uma coisa que se gasta.", "audio": "vozes/pt-PT/06_03_regua.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "contente",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "Um sabonete!", "audio": "vozes/pt-PT/06_04_palpite.mp3"}}
+				},
+				{"personagem": "regua", "expressao": "neutro", "olha": "palpite", "vozes": {"pt-PT": {"fala": "Um lápis.", "audio": "vozes/pt-PT/06_05_regua.mp3"}}},
+				{
+					"personagem": "kika",
+					"expressao": "espantado",
+					"olha": "camara",
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "A minha bateria!", "audio": "vozes/pt-PT/06_06_kika.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "contente",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"gesto": "mao_no_peito",
+					"cortes": [{"em": 0.35, "plano": "marcas"}, {"em": 0.8, "plano": {"quem": ["regua"], "como": "rosto"}}],
+					"vozes": {"pt-PT": {"fala": "As marcas têm todas a mesma largura. O mesmo ângulo. A mesma pressão. É lindo.", "audio": "vozes/pt-PT/06_07_regua.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "espantado",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "A senhora está a admirar o criminoso?", "audio": "vozes/pt-PT/06_08_palpite.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "triste",
+					"olha": "palpite",
+					"depois": 0.4,
+					"vozes": {"pt-PT": {"fala": "Estou a admirar o espaçamento.", "audio": "vozes/pt-PT/06_09_regua.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "contente",
+					"plano": {"quem": ["kika"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"gesto": "filmar",
+					"actores": {"regua": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Os meus seguidores dizem que foi o director!", "audio": "vozes/pt-PT/06_10_kika.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "neutro",
+					"olha": "kika",
+					"vozes": {"pt-PT": {"fala": "E algum deles viu alguma coisa?", "audio": "vozes/pt-PT/06_11_palpite.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "neutro",
+					"olha": "palpite",
+					"depois": 0.4,
+					"vozes": {"pt-PT": {"fala": "Não. Mas têm muita certeza.", "audio": "vozes/pt-PT/06_12_kika.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "triste",
+					"plano": "geral",
+					"olha": "palpite",
+					"actores": {"maozinhas": {"anda": [470], "dura": 1.6}, "kika": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Desculpem. Viram passar uma mão?", "audio": "vozes/pt-PT/06_13_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "desconfiado",
+					"olha": "maozinhas",
+					"vozes": {"pt-PT": {"fala": "Descreva-a.", "audio": "vozes/pt-PT/06_14_palpite.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "triste",
+					"plano": {"quem": ["maozinhas"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "Esquerda. Cinco dedos. Responde por estalinhos.", "audio": "vozes/pt-PT/06_15_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "espantado",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"gesto": "apontar",
+					"mover": [{"grupo": "Dedadas", "de": [0, 0], "para": [0, 0], "dura": 0}],
+					"cortes": [{"em": 0.35, "plano": "dedadas"}],
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Esperem! Há dedadas na parede! São dedadas de lápis!", "audio": "vozes/pt-PT/06_16_regua.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "desconfiado",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "maozinhas",
+					"gesto": "lupa",
+					"vozes": {"pt-PT": {"fala": "Quem é que anda por aí com os dedos na parede?", "audio": "vozes/pt-PT/06_17_palpite.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "contente",
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "Ela! Quando está com pressa!", "audio": "vozes/pt-PT/06_18_maozinhas.mp3"}}
+				},
+				{
+					"momento": "A mão passa a correr por trás deles, com a régua. Só a Kika olha.",
+					"dura": 3.6,
+					"plano": "geral",
+					"actores": {"mao": {"em": {"geral": [-900]}, "anda": [950], "dura": 3.2, "segura": {"dir": "regua"}}, "regua": {"olha": "palpite", "expressao": "desconfiado", "gesto": "pose"}, "palpite": {"olha": "maozinhas", "expressao": "desconfiado"}, "maozinhas": {"olha": "palpite"}, "kika": {"olha": "camara", "gesto": "selfie", "expressao": "contente"}},
+					"som": {"nome": "passos", "volume": -4},
+					"cortes": [{"em": 0.6, "actores": {"kika": {"olha": "mao", "expressao": "espantado"}}}]
+				},
+				{
+					"personagem": "kika",
+					"expressao": "neutro",
+					"plano": {"quem": ["kika"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"actores": {"kika": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Passou uma mão atrás de nós.", "audio": "vozes/pt-PT/06_19_kika.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "farto",
+					"olha": "camara",
+					"gesto": "lupa",
+					"vozes": {"pt-PT": {"fala": "Agora não, menina. Estou a investigar.", "audio": "vozes/pt-PT/06_20_palpite.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "neutro",
+					"olha": "regua",
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Levava a régua.", "audio": "vozes/pt-PT/06_21_kika.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "berros",
+					"plano": {"quem": ["regua"], "como": "rosto", "limpo": true},
+					"olha": "kika",
+					"gesto": "bracos_no_ar",
+					"vozes": {"pt-PT": {"fala": "A minha régua?!", "audio": "vozes/pt-PT/06_22_regua.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "berros",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "kika",
+					"actores": {"palpite": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Para onde é que ela foi?!", "audio": "vozes/pt-PT/06_23_palpite.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "neutro",
+					"plano": {"quem": ["kika"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"depois": 0.8,
+					"vozes": {"pt-PT": {"fala": "Não sei. Estava a filmar-me a mim.", "audio": "vozes/pt-PT/06_24_kika.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "contente",
+					"plano": "geral",
+					"olha": "palpite",
+					"depois": 0.4,
+					"vozes": {"pt-PT": {"fala": "Foi para a cantina! Ela não come. Só tira.", "audio": "vozes/pt-PT/06_25_maozinhas.mp3"}}
+				}
+			]
+		},
+		{
+			"nome": "requisicao",
+			"titulo": "7. A requisição secreta",
+			"cenario": "cantina",
+			"planos": "auto",
+			"falas": [
+				{
+					"momento": "A ementa.",
+					"dura": 2.4,
+					"plano": "ementa",
+					"actores": {"regua": {"em": {"geral": [-450]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "xico": {"em": {"geral": [540]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "kika": {"em": {"geral": [3000]}}, "palpite": {"em": {"geral": [-200]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "multa": {"em": {"geral": [150]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "maozinhas": {"em": {"geral": [3000]}}, "juiz": {"em": {"geral": [3000]}}, "mao": {"em": {"geral": [3000]}}},
+					"transicao": "folha",
+					"som": {"nome": "passagem", "volume": -6}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "berros",
+					"plano": "geral",
+					"olha": "camara",
+					"gesto": "passar",
+					"vozes": {"pt-PT": {"fala": "Ninguém almoça! Isto é uma operação policial!", "audio": "vozes/pt-PT/07_01_multa.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "mentir",
+					"olha": "multa",
+					"depois": 0.2,
+					"vozes": {"pt-PT": {"fala": "Não fui eu que almocei!", "audio": "vozes/pt-PT/07_02_xico.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "desconfiado",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "xico",
+					"gesto": "lupa",
+					"actores": {"multa": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "O que é isto?", "audio": "vozes/pt-PT/07_03_palpite.mp3"}}
+				},
+				{"personagem": "xico", "expressao": "neutro", "olha": "palpite", "vozes": {"pt-PT": {"fala": "Sopa.", "audio": "vozes/pt-PT/07_04_xico.mp3"}}},
+				{
+					"personagem": "palpite",
+					"expressao": "desconfiado",
+					"olha": "xico",
+					"vozes": {"pt-PT": {"fala": "De quê?", "audio": "vozes/pt-PT/07_05_palpite.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "neutro",
+					"plano": {"quem": ["xico"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "De quinta-feira.", "audio": "vozes/pt-PT/07_06_xico.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "espantado",
+					"olha": "xico",
+					"vozes": {"pt-PT": {"fala": "Mas hoje é terça!", "audio": "vozes/pt-PT/07_07_palpite.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "farto",
+					"plano": {"quem": ["xico"], "como": "rosto", "limpo": true},
+					"olha": "camara",
+					"depois": 0.6,
+					"vozes": {"pt-PT": {"fala": "Pois.", "audio": "vozes/pt-PT/07_08_xico.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "nojo",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"actores": {"palpite": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Tem um travo a mentira.", "audio": "vozes/pt-PT/07_09_palpite.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "neutro",
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "É couve, senhor inspector.", "audio": "vozes/pt-PT/07_10_multa.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "espantado",
+					"plano": {"quem": ["multa"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"gesto": "passar",
+					"actores": {"multa": {"segura": {"dir": "folha"}}},
+					"som": {"nome": "suspense", "volume": -8},
+					"vozes": {"pt-PT": {"fala": "Esperem! Estava um papel debaixo da terrina!", "audio": "vozes/pt-PT/07_11_multa.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "contente",
+					"olha": "multa",
+					"gesto": "bracos_no_ar",
+					"vozes": {"pt-PT": {"fala": "Uma carta de resgate!", "audio": "vozes/pt-PT/07_12_palpite.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "espantado",
+					"plano": {"quem": ["regua", "palpite"], "como": "meio", "limpo": true},
+					"olha": "multa",
+					"actores": {"palpite": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Leia! Quanto é que pedem?", "audio": "vozes/pt-PT/07_13_regua.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "neutro",
+					"plano": {"quem": ["multa"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"gesto": "ler",
+					"vozes": {"pt-PT": {"fala": "Requisição oficial número trinta. Requisita-se uma régua de madeira, com trinta centímetros, em bom estado e de bons costumes.", "audio": "vozes/pt-PT/07_14_multa.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "berros",
+					"plano": {"quem": ["regua"], "como": "rosto", "limpo": true},
+					"olha": "multa",
+					"vozes": {"pt-PT": {"fala": "Requisita-se?!", "audio": "vozes/pt-PT/07_15_regua.mp3"}}
+				},
+				{"personagem": "multa", "expressao": "neutro", "olha": "regua", "vozes": {"pt-PT": {"fala": "Tem carimbo.", "audio": "vozes/pt-PT/07_16_multa.mp3"}}},
+				{
+					"personagem": "palpite",
+					"expressao": "espantado",
+					"plano": {"quem": ["palpite"], "como": "rosto", "limpo": true},
+					"olha": "camara",
+					"gesto": "bracos_no_ar",
+					"cortes": [{"em": 0.9, "som": {"nome": "espanto", "volume": -5}, "plano": "geral", "actores": {"regua": {"expressao": "espantado"}, "xico": {"expressao": "espantado"}}}],
+					"depois": 1.2,
+					"vozes": {"pt-PT": {"fala": "Então não foi um roubo. Foi pior. Foi burocracia!", "audio": "vozes/pt-PT/07_17_palpite.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "zangado",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "multa",
+					"actores": {"palpite": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "A escola não me pode tirar a régua! Nesta escola, quem tira coisas sou eu!", "audio": "vozes/pt-PT/07_18_regua.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "triste",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "A mim já me tirou três fisgas.", "audio": "vozes/pt-PT/07_19_xico.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "neutro",
+					"olha": "xico",
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "E medi-as. Estavam ilegais.", "audio": "vozes/pt-PT/07_20_regua.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "neutro",
+					"plano": {"quem": ["multa"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "Há mais. Aqui em baixo diz: finalidade.", "audio": "vozes/pt-PT/07_21_multa.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "contente",
+					"olha": "multa",
+					"vozes": {"pt-PT": {"fala": "Finalidade! Leia, homem!", "audio": "vozes/pt-PT/07_22_palpite.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "triste",
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "Não consigo. Está tapada com sopa.", "audio": "vozes/pt-PT/07_23_multa.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "zangado",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"gesto": "apontar",
+					"vozes": {"pt-PT": {"fala": "Quem é que entornou sopa em cima da prova?", "audio": "vozes/pt-PT/07_24_palpite.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "mentir",
+					"plano": {"quem": ["xico"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"antes": 0.5,
+					"depois": 0.1,
+					"vozes": {"pt-PT": {"fala": "Essa... fui eu.", "audio": "vozes/pt-PT/07_25_xico.mp3"}}
+				},
+				{
+					"momento": "Choque.",
+					"dura": 1.9,
+					"plano": "geral",
+					"actores": {"regua": {"expressao": "espantado", "olha": "xico", "gesto": "pose"}, "palpite": {"expressao": "espantado", "olha": "xico", "gesto": "pose"}, "multa": {"expressao": "espantado", "olha": "xico", "gesto": "pose"}},
+					"som": {"nome": "espanto", "volume": -3}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "espantado",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "xico",
+					"vozes": {"pt-PT": {"fala": "Xico! O menino admitiu uma coisa!", "audio": "vozes/pt-PT/07_26_regua.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "berros",
+					"plano": {"quem": ["xico"], "como": "rosto", "limpo": true},
+					"olha": "regua",
+					"gesto": "bracos_no_ar",
+					"depois": 0.6,
+					"vozes": {"pt-PT": {"fala": "Foi sem querer! Saiu-me!", "audio": "vozes/pt-PT/07_27_xico.mp3"}}
+				}
+			]
+		},
+		{
+			"nome": "comprometida",
+			"titulo": "8. A escola está comprometida",
+			"cenario": "cantina",
+			"planos": "auto",
+			"falas": [
+				{
+					"personagem": "palpite",
+					"expressao": "contente",
+					"plano": "geral",
+					"olha": "camara",
+					"actores": {"regua": {"em": {"geral": [-450]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "xico": {"em": {"geral": [3000]}}, "kika": {"em": {"geral": [520]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "palpite": {"em": {"geral": [-180]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "camara", "segura": {"dir": "pao"}}, "multa": {"em": {"geral": [130]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "palpite", "segura": {"dir": "folha"}}, "maozinhas": {"em": {"geral": [3000]}}, "juiz": {"em": {"geral": [3000]}}, "mao": {"em": {"geral": [3000]}}},
+					"transicao": "folha",
+					"som": {"nome": "passagem", "volume": -6},
+					"depois": 0.5,
+					"vozes": {"pt-PT": {"fala": "Com pão, a sopa sai toda. Ora cá está! Finalidade: medição de...", "audio": "vozes/pt-PT/08_01_palpite.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "desconfiado",
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "Medição de quê?", "audio": "vozes/pt-PT/08_02_regua.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "mentir",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Não sei. Comi essa parte.", "audio": "vozes/pt-PT/08_03_palpite.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "berros",
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "O senhor comeu a prova?!", "audio": "vozes/pt-PT/08_04_regua.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "triste",
+					"olha": "regua",
+					"depois": 0.4,
+					"vozes": {"pt-PT": {"fala": "Estava no pão.", "audio": "vozes/pt-PT/08_05_palpite.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "contente",
+					"plano": {"quem": ["kika"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"gesto": "selfie",
+					"vozes": {"pt-PT": {"fala": "Pessoal, a escola anda a requisitar coisas às escondidas! Partilhem, antes que requisitem o botão!", "audio": "vozes/pt-PT/08_06_kika.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "neutro",
+					"plano": {"quem": ["multa"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"gesto": "ler",
+					"actores": {"kika": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Falta a assinatura. Alguém autorizou isto.", "audio": "vozes/pt-PT/08_07_multa.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "berros",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "multa",
+					"gesto": "apontar",
+					"vozes": {"pt-PT": {"fala": "Um irresponsável! Um monstro! Alguém sem o mínimo de rigor!", "audio": "vozes/pt-PT/08_08_regua.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "neutro",
+					"plano": {"quem": ["multa"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"entra": -0.2,
+					"vozes": {"pt-PT": {"fala": "Assinado...", "audio": "vozes/pt-PT/08_09_multa.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "berros",
+					"plano": {"quem": ["regua"], "como": "rosto", "limpo": true},
+					"olha": "multa",
+					"entra": -0.1,
+					"vozes": {"pt-PT": {"fala": "Diga! Quero o nome e a morada!", "audio": "vozes/pt-PT/08_10_regua.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "neutro",
+					"plano": {"quem": ["multa"], "como": "rosto", "limpo": true},
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "Professora Régua.", "audio": "vozes/pt-PT/08_11_multa.mp3"}}
+				},
+				{
+					"momento": "Silêncio. Toda a gente olha para a professora.",
+					"dura": 3.0,
+					"plano": "geral",
+					"actores": {"palpite": {"olha": "regua", "expressao": "espantado"}, "multa": {"olha": "regua"}, "kika": {"olha": "regua", "expressao": "espantado"}, "regua": {"olha": "camara", "expressao": "mentir", "gesto": "pose"}},
+					"som": {"nome": "grilos", "volume": -5}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "mentir",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "multa",
+					"vozes": {"pt-PT": {"fala": "É outra.", "audio": "vozes/pt-PT/08_12_regua.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "desconfiado",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "Há outra Professora Régua?", "audio": "vozes/pt-PT/08_13_multa.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "mentir",
+					"olha": "multa",
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Há muitas.", "audio": "vozes/pt-PT/08_14_regua.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "desconfiado",
+					"plano": {"quem": ["kika"], "como": "perto", "limpo": true},
+					"olha": "regua",
+					"gesto": "filmar",
+					"vozes": {"pt-PT": {"fala": "A assinatura está sublinhada com um traço direitinho.", "audio": "vozes/pt-PT/08_15_kika.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "contente",
+					"olha": "regua",
+					"gesto": "lupa",
+					"actores": {"palpite": {"segura": {"dir": "lupa"}}},
+					"vozes": {"pt-PT": {"fala": "Dez centímetros certos!", "audio": "vozes/pt-PT/08_16_palpite.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "triste",
+					"plano": {"quem": ["regua"], "como": "rosto", "limpo": true},
+					"olha": "camara",
+					"antes": 0.6,
+					"depois": 0.5,
+					"vozes": {"pt-PT": {"fala": "Dez e meio.", "audio": "vozes/pt-PT/08_17_regua.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "triste",
+					"olha": "camara",
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Fui eu.", "audio": "vozes/pt-PT/08_18_regua.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "berros",
+					"plano": {"quem": ["kika"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"gesto": "selfie",
+					"som": {"nome": "espanto", "volume": -6},
+					"vozes": {"pt-PT": {"fala": "Reviravolta! Pessoal, foi ela!", "audio": "vozes/pt-PT/08_19_kika.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "triste",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "multa",
+					"actores": {"kika": {"gesto": "pose"}, "palpite": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Assinei sem ler! Puseram-me quarenta papéis à frente, e eu só lhes medi as margens!", "audio": "vozes/pt-PT/08_20_regua.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "espantado",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"gesto": "teoria",
+					"vozes": {"pt-PT": {"fala": "Então a vítima é a culpada. É o crime perfeito! Ninguém rouba, toda a gente assina!", "audio": "vozes/pt-PT/08_21_palpite.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "zangado",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "multa",
+					"actores": {"palpite": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Isto não fica assim! Quero apresentar queixa!", "audio": "vozes/pt-PT/08_22_regua.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "neutro",
+					"olha": "regua",
+					"gesto": "ler",
+					"actores": {"multa": {"segura": {"dir": "multas"}}},
+					"vozes": {"pt-PT": {"fala": "Contra quem?", "audio": "vozes/pt-PT/08_23_multa.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "berros",
+					"olha": "multa",
+					"gesto": "apontar",
+					"vozes": {"pt-PT": {"fala": "Contra quem assinou!", "audio": "vozes/pt-PT/08_24_regua.mp3"}}
+				},
+				{"personagem": "multa", "expressao": "neutro", "olha": "regua", "vozes": {"pt-PT": {"fala": "Contra si.", "audio": "vozes/pt-PT/08_25_multa.mp3"}}},
+				{
+					"personagem": "regua",
+					"expressao": "berros",
+					"plano": {"quem": ["regua"], "como": "rosto", "limpo": true},
+					"olha": "camara",
+					"depois": 0.6,
+					"vozes": {"pt-PT": {"fala": "Contra mim! E não me vou perdoar!", "audio": "vozes/pt-PT/08_26_regua.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "farto",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"depois": 0.5,
+					"vozes": {"pt-PT": {"fala": "Isto já só lá vai com um juiz.", "audio": "vozes/pt-PT/08_27_palpite.mp3"}}
+				}
+			]
+		},
+		{
+			"nome": "documento",
+			"titulo": "9. O documento assinado",
+			"cenario": "gabinete",
+			"planos": "auto",
+			"falas": [
+				{
+					"momento": "O director não está.",
+					"dura": 2.2,
+					"plano": "retrato",
+					"actores": {"regua": {"em": {"geral": [-430]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "xico": {"em": {"geral": [3000]}}, "kika": {"em": {"geral": [3000]}}, "palpite": {"em": {"geral": [400]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "multa": {"em": {"geral": [560]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "maozinhas": {"em": {"geral": [3000]}}, "juiz": {"em": {"geral": [0, 96]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "mao": {"em": {"geral": [3000]}}},
+					"transicao": "folha",
+					"som": {"nome": "juiz_entra", "volume": -7}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "farto",
+					"plano": {"quem": ["juiz"], "como": "perto", "limpo": true},
+					"olha": "multa",
+					"oraculo": {"pt-PT": ["O juiz", "Só veio tratar da matrícula do neto."]},
+					"vozes": {"pt-PT": {"fala": "Onde é que está o director?", "audio": "vozes/pt-PT/09_01_juiz.mp3"}}
+				},
+				{"personagem": "multa", "expressao": "neutro", "olha": "juiz", "vozes": {"pt-PT": {"fala": "Volta já.", "audio": "vozes/pt-PT/09_02_multa.mp3"}}},
+				{
+					"personagem": "juiz",
+					"expressao": "desconfiado",
+					"olha": "multa",
+					"vozes": {"pt-PT": {"fala": "Desde quando?", "audio": "vozes/pt-PT/09_03_juiz.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "neutro",
+					"olha": "juiz",
+					"depois": 0.5,
+					"vozes": {"pt-PT": {"fala": "Desde dois mil e onze.", "audio": "vozes/pt-PT/09_04_multa.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "farto",
+					"plano": {"quem": ["juiz"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"vozes": {"pt-PT": {"fala": "Eu só vim cá tratar da matrícula do meu neto.", "audio": "vozes/pt-PT/09_05_juiz.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "contente",
+					"olha": "juiz",
+					"vozes": {"pt-PT": {"fala": "E agora está a presidir a um julgamento!", "audio": "vozes/pt-PT/09_06_palpite.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "farto",
+					"olha": "camara",
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "É sempre isto. Nem à praia posso ir.", "audio": "vozes/pt-PT/09_07_juiz.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "zangado",
+					"plano": "secretaria",
+					"olha": "regua",
+					"actores": {"juiz": {"accao": "martelo"}},
+					"antes": 1.0,
+					"vozes": {"pt-PT": {"fala": "Está aberta a audiência! E despachem-se, que deixei o carro em segunda fila.", "audio": "vozes/pt-PT/09_08_juiz.mp3"}}
+				},
+				{
+					"personagem": "multa",
+					"expressao": "espantado",
+					"plano": {"quem": ["multa"], "como": "perto", "limpo": true},
+					"olha": "juiz",
+					"gesto": "ler",
+					"entra": -0.1,
+					"vozes": {"pt-PT": {"fala": "Em segunda fila?", "audio": "vozes/pt-PT/09_09_multa.mp3"}}
+				},
+				{"personagem": "juiz", "expressao": "zangado", "olha": "multa", "vozes": {"pt-PT": {"fala": "Nem pense.", "audio": "vozes/pt-PT/09_10_juiz.mp3"}}},
+				{
+					"personagem": "multa",
+					"expressao": "neutro",
+					"olha": "juiz",
+					"gesto": "passar",
+					"depois": 0.5,
+					"vozes": {"pt-PT": {"fala": "Sessenta euros, senhor doutor juiz.", "audio": "vozes/pt-PT/09_11_multa.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "farto",
+					"plano": "geral",
+					"olha": "regua",
+					"actores": {"multa": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Quem é que se queixa?", "audio": "vozes/pt-PT/09_12_juiz.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "zangado",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "juiz",
+					"vozes": {"pt-PT": {"fala": "Eu!", "audio": "vozes/pt-PT/09_13_regua.mp3"}}
+				},
+				{"personagem": "juiz", "expressao": "neutro", "olha": "regua", "vozes": {"pt-PT": {"fala": "De quem?", "audio": "vozes/pt-PT/09_14_juiz.mp3"}}},
+				{
+					"personagem": "regua",
+					"expressao": "zangado",
+					"olha": "juiz",
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "De mim!", "audio": "vozes/pt-PT/09_15_regua.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "desconfiado",
+					"plano": {"quem": ["juiz"], "como": "perto", "limpo": true},
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "E quem é que a defende?", "audio": "vozes/pt-PT/09_16_juiz.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "triste",
+					"olha": "juiz",
+					"depois": 0.4,
+					"vozes": {"pt-PT": {"fala": "Também sou eu. Mas com menos vontade.", "audio": "vozes/pt-PT/09_17_regua.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "neutro",
+					"plano": {"quem": ["juiz"], "como": "perto", "limpo": true},
+					"olha": "regua",
+					"actores": {"juiz": {"segura": {"dir": "folha"}}},
+					"vozes": {"pt-PT": {"fala": "Professora, esta assinatura é sua?", "audio": "vozes/pt-PT/09_18_juiz.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "triste",
+					"olha": "juiz",
+					"vozes": {"pt-PT": {"fala": "É. Dez centímetros e meio, com dois graus de inclinação. Estava constipada.", "audio": "vozes/pt-PT/09_19_regua.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "farto",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "E leu o que assinou?", "audio": "vozes/pt-PT/09_20_juiz.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "neutro",
+					"olha": "juiz",
+					"vozes": {"pt-PT": {"fala": "Li as margens.", "audio": "vozes/pt-PT/09_21_regua.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "espantado",
+					"plano": {"quem": ["juiz"], "como": "perto", "limpo": true},
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "E o que é que diziam as margens?", "audio": "vozes/pt-PT/09_22_juiz.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "triste",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "juiz",
+					"gesto": "mao_no_peito",
+					"vozes": {"pt-PT": {"fala": "Dois centímetros e meio de cada lado. Nunca desconfiei de umas margens tão honestas!", "audio": "vozes/pt-PT/09_23_regua.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "farto",
+					"plano": "secretaria",
+					"olha": "camara",
+					"actores": {"juiz": {"segura": {"dir": "martelo"}, "accao": "martelo"}, "regua": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Muito bem. Assinou, está assinado. Caso encerrado!", "audio": "vozes/pt-PT/09_24_juiz.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "berros",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "juiz",
+					"entra": -0.4,
+					"interrompe": true,
+					"gesto": "bracos_no_ar",
+					"vozes": {"pt-PT": {"fala": "Protesto! Ainda não apresentei as minhas provas!", "audio": "vozes/pt-PT/09_25_palpite.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "farto",
+					"plano": {"quem": ["juiz"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "E são muitas?", "audio": "vozes/pt-PT/09_26_juiz.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "contente",
+					"olha": "juiz",
+					"actores": {"palpite": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Trinta. Uma por centímetro!", "audio": "vozes/pt-PT/09_27_palpite.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "triste",
+					"plano": {"quem": ["juiz"], "como": "rosto", "limpo": true},
+					"olha": "camara",
+					"depois": 0.8,
+					"vozes": {"pt-PT": {"fala": "Eu só queria a matrícula.", "audio": "vozes/pt-PT/09_28_juiz.mp3"}}
+				}
+			]
+		},
+		{
+			"nome": "julgamento",
+			"titulo": "10. O julgamento da régua",
+			"cenario": "gabinete",
+			"planos": "auto",
+			"falas": [
+				{
+					"personagem": "palpite",
+					"expressao": "contente",
+					"plano": "geral",
+					"olha": "juiz",
+					"actores": {"regua": {"em": {"geral": [-450]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "xico": {"em": {"geral": [590]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "kika": {"em": {"geral": [3000]}}, "palpite": {"em": {"geral": [400]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "multa": {"em": {"geral": [3000]}}, "maozinhas": {"em": {"geral": [3000]}}, "juiz": {"em": {"geral": [0, 96]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "mao": {"em": {"geral": [3000]}}},
+					"transicao": "folha",
+					"som": {"nome": "passagem", "volume": -6},
+					"gesto": "apontar",
+					"vozes": {"pt-PT": {"fala": "Prova A! Esta cadeira!", "audio": "vozes/pt-PT/10_01_palpite.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "farto",
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "O que é que tem a cadeira?", "audio": "vozes/pt-PT/10_02_juiz.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "neutro",
+					"olha": "juiz",
+					"vozes": {"pt-PT": {"fala": "Está torta.", "audio": "vozes/pt-PT/10_03_palpite.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "farto",
+					"plano": {"quem": ["juiz"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "E então?", "audio": "vozes/pt-PT/10_04_juiz.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "desconfiado",
+					"plano": {"quem": ["palpite"], "como": "rosto", "limpo": true},
+					"olha": "camara",
+					"depois": 0.5,
+					"vozes": {"pt-PT": {"fala": "E estava lá.", "audio": "vozes/pt-PT/10_05_palpite.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "neutro",
+					"olha": "juiz",
+					"vozes": {"pt-PT": {"fala": "Cinco graus, senhor doutor.", "audio": "vozes/pt-PT/10_06_regua.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "contente",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "juiz",
+					"actores": {"palpite": {"segura": {"esq": "taca", "dir": null}, "gesto": "prova"}},
+					"vozes": {"pt-PT": {"fala": "Prova B! Uma taça de sopa!", "audio": "vozes/pt-PT/10_07_palpite.mp3"}}
+				},
+				{"personagem": "juiz", "expressao": "nojo", "olha": "palpite", "vozes": {"pt-PT": {"fala": "De quê?", "audio": "vozes/pt-PT/10_08_juiz.mp3"}}},
+				{
+					"personagem": "xico",
+					"expressao": "neutro",
+					"plano": {"quem": ["xico"], "como": "perto", "limpo": true},
+					"olha": "juiz",
+					"depois": 0.4,
+					"vozes": {"pt-PT": {"fala": "De quinta-feira.", "audio": "vozes/pt-PT/10_09_xico.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "contente",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "juiz",
+					"actores": {"palpite": {"segura": {"esq": "envelope"}, "gesto": "prova"}},
+					"vozes": {"pt-PT": {"fala": "Prova C! Este envelope!", "audio": "vozes/pt-PT/10_10_palpite.mp3"}}
+				},
+				{"personagem": "juiz", "expressao": "farto", "olha": "palpite", "vozes": {"pt-PT": {"fala": "Está vazio.", "audio": "vozes/pt-PT/10_11_juiz.mp3"}}},
+				{
+					"personagem": "palpite",
+					"expressao": "neutro",
+					"olha": "juiz",
+					"depois": 0.4,
+					"vozes": {"pt-PT": {"fala": "Agora, está. Já teve um elefante.", "audio": "vozes/pt-PT/10_12_palpite.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "neutro",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"gesto": "medir",
+					"vozes": {"pt-PT": {"fala": "Um metro e trinta.", "audio": "vozes/pt-PT/10_13_regua.mp3"}}
+				},
+				{"personagem": "juiz", "expressao": "desconfiado", "olha": "regua", "vozes": {"pt-PT": {"fala": "O quê?", "audio": "vozes/pt-PT/10_14_juiz.mp3"}}},
+				{
+					"personagem": "regua",
+					"expressao": "neutro",
+					"olha": "juiz",
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Nada, senhor doutor. É um estudo.", "audio": "vozes/pt-PT/10_15_regua.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "farto",
+					"plano": {"quem": ["juiz"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"actores": {"regua": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Chamem uma testemunha. Uma que saiba falar.", "audio": "vozes/pt-PT/10_16_juiz.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "contente",
+					"olha": "juiz",
+					"gesto": "apontar",
+					"actores": {"palpite": {"segura": {"dir": "lupa", "esq": null}}},
+					"vozes": {"pt-PT": {"fala": "Chamo o Xico Fisga!", "audio": "vozes/pt-PT/10_17_palpite.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "mentir",
+					"plano": {"quem": ["xico"], "como": "perto", "limpo": true},
+					"olha": "juiz",
+					"entra": -0.2,
+					"vozes": {"pt-PT": {"fala": "Não fui eu!", "audio": "vozes/pt-PT/10_18_xico.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "desconfiado",
+					"olha": "xico",
+					"vozes": {"pt-PT": {"fala": "Ainda ninguém lhe perguntou nada.", "audio": "vozes/pt-PT/10_19_juiz.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "neutro",
+					"olha": "juiz",
+					"vozes": {"pt-PT": {"fala": "É para ficar na acta.", "audio": "vozes/pt-PT/10_20_xico.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "zangado",
+					"plano": "secretaria",
+					"olha": "camara",
+					"actores": {"juiz": {"accao": "martelo"}, "palpite": {"gesto": "pose"}},
+					"depois": 1.0,
+					"vozes": {"pt-PT": {"fala": "Silêncio!", "audio": "vozes/pt-PT/10_21_juiz.mp3"}}
+				},
+				{
+					"momento": "Silêncio. A professora mede qualquer coisa no ar.",
+					"dura": 3.0,
+					"plano": "geral",
+					"actores": {"regua": {"gesto": "medir", "expressao": "desconfiado", "olha": "camara"}, "xico": {"expressao": "mentir"}},
+					"cortes": [{"em": 0.4, "plano": {"quem": ["regua"], "como": "perto"}}]
+				},
+				{
+					"personagem": "regua",
+					"expressao": "neutro",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "juiz",
+					"vozes": {"pt-PT": {"fala": "Quatro centímetros.", "audio": "vozes/pt-PT/10_22_regua.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "farto",
+					"plano": {"quem": ["juiz"], "como": "perto", "limpo": true},
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "O que é que a senhora está a medir?", "audio": "vozes/pt-PT/10_23_juiz.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "neutro",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "juiz",
+					"vozes": {"pt-PT": {"fala": "O silêncio, senhor doutor. Enquanto durou.", "audio": "vozes/pt-PT/10_24_regua.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "espantado",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "E isso mede-se?", "audio": "vozes/pt-PT/10_25_juiz.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "contente",
+					"olha": "juiz",
+					"depois": 0.2,
+					"vozes": {"pt-PT": {"fala": "Tudo se mede.", "audio": "vozes/pt-PT/10_26_regua.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "espantado",
+					"plano": {"quem": ["palpite"], "como": "rosto", "limpo": true},
+					"olha": "camara",
+					"gesto": "bracos_no_ar",
+					"vozes": {"pt-PT": {"fala": "Quatro! Doze, dez, oito, cinco, quatro!", "audio": "vozes/pt-PT/10_27_palpite.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "farto",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "Este senhor está a contar para trás?", "audio": "vozes/pt-PT/10_28_juiz.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "berros",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "juiz",
+					"cortes": [{"em": 0.95, "som": {"nome": "espanto", "volume": -4}, "plano": "geral", "actores": {"regua": {"expressao": "espantado", "gesto": "pose"}, "xico": {"expressao": "espantado"}}}],
+					"depois": 1.2,
+					"vozes": {"pt-PT": {"fala": "As marcas na parede! Alguém anda a medir o silêncio da escola!", "audio": "vozes/pt-PT/10_29_palpite.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "neutro",
+					"plano": {"quem": ["juiz"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "É a primeira coisa com pés e cabeça que ouço hoje.", "audio": "vozes/pt-PT/10_30_juiz.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "mentir",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "juiz",
+					"actores": {"palpite": {"gesto": "pose"}},
+					"depois": 0.6,
+					"vozes": {"pt-PT": {"fala": "É? Então retiro o que disse. Não estou habituado.", "audio": "vozes/pt-PT/10_31_palpite.mp3"}}
+				}
+			]
+		},
+		{
+			"nome": "testemunha",
+			"titulo": "11. A testemunha inesperada",
+			"cenario": "gabinete",
+			"planos": "auto",
+			"falas": [
+				{
+					"personagem": "maozinhas",
+					"expressao": "berros",
+					"plano": "geral",
+					"olha": "juiz",
+					"actores": {"regua": {"em": {"geral": [-450]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "xico": {"em": {"geral": [3000]}}, "kika": {"em": {"geral": [3000]}}, "palpite": {"em": {"geral": [610]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "maozinhas"}, "multa": {"em": {"geral": [3000]}}, "maozinhas": {"em": {"geral": [1000]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara", "anda": [390], "dura": 1.7}, "juiz": {"em": {"geral": [0, 96]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "mao": {"em": {"geral": [3000]}}},
+					"transicao": "folha",
+					"som": {"nome": "porta", "volume": -4},
+					"vozes": {"pt-PT": {"fala": "Senhor doutor juiz! Encontrei-a!", "audio": "vozes/pt-PT/11_01_maozinhas.mp3"}}
+				},
+				{"personagem": "juiz", "expressao": "farto", "olha": "maozinhas", "vozes": {"pt-PT": {"fala": "A quem?", "audio": "vozes/pt-PT/11_02_juiz.mp3"}}},
+				{
+					"personagem": "maozinhas",
+					"expressao": "contente",
+					"plano": {"quem": ["maozinhas"], "como": "perto", "limpo": true},
+					"olha": "juiz",
+					"vozes": {"pt-PT": {"fala": "À minha esquerda! Estava dentro de um cacifo, a medir!", "audio": "vozes/pt-PT/11_03_maozinhas.mp3"}}
+				},
+				{
+					"momento": "A mão entra e atravessa a secretária do juiz, com a régua e o lápis.",
+					"dura": 3.6,
+					"plano": "geral",
+					"actores": {"mao": {"em": {"geral": [-900, 206]}, "anda": [-285], "dura": 3.0, "segura": {"dir": "regua"}}, "juiz": {"olha": "mao", "expressao": "espantado"}, "regua": {"olha": "mao", "expressao": "espantado"}, "maozinhas": {"olha": "mao"}},
+					"som": {"nome": "passos", "volume": -5},
+					"oraculo": {"pt-PT": ["A mão esquerda", "Técnica de silêncio."]},
+					"cortes": [{"em": 0.75, "plano": "secretaria"}]
+				},
+				{
+					"personagem": "regua",
+					"expressao": "berros",
+					"plano": {"quem": ["regua"], "como": "rosto", "limpo": true},
+					"olha": "mao",
+					"gesto": "bracos_no_ar",
+					"vozes": {"pt-PT": {"fala": "A minha régua!", "audio": "vozes/pt-PT/11_04_regua.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "zangado",
+					"plano": "secretaria",
+					"olha": "mao",
+					"actores": {"juiz": {"accao": "martelo"}, "regua": {"gesto": "pose"}},
+					"antes": 0.9,
+					"vozes": {"pt-PT": {"fala": "Ordem! Primeiro, a testemunha. Levante a mão direita e jure.", "audio": "vozes/pt-PT/11_05_juiz.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "neutro",
+					"olha": "juiz",
+					"vozes": {"pt-PT": {"fala": "Ela é a esquerda.", "audio": "vozes/pt-PT/11_06_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "farto",
+					"plano": "secretaria",
+					"olha": "mao",
+					"depois": 0.2,
+					"vozes": {"pt-PT": {"fala": "Então que se levante toda.", "audio": "vozes/pt-PT/11_07_juiz.mp3"}}
+				},
+				{
+					"momento": "A mão põe-se em bicos de dedos e estala.",
+					"dura": 1.5,
+					"plano": "secretaria",
+					"actores": {"mao": {"gesto": "alto"}},
+					"som": "estalinhos"
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "contente",
+					"plano": {"quem": ["maozinhas"], "como": "perto", "limpo": true},
+					"olha": "juiz",
+					"actores": {"mao": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Eu traduzo. Diz que jura e que é técnica.", "audio": "vozes/pt-PT/11_08_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "neutro",
+					"olha": "mao",
+					"depois": 0.1,
+					"vozes": {"pt-PT": {"fala": "Técnica de quê?", "audio": "vozes/pt-PT/11_09_juiz.mp3"}}
+				},
+				{"momento": "Estalinhos.", "dura": 1.0, "plano": "secretaria", "actores": {"mao": {"gesto": "alto"}}, "som": "estalinhos"},
+				{
+					"personagem": "maozinhas",
+					"expressao": "triste",
+					"plano": {"quem": ["maozinhas"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"cortes": [{"em": 0.6, "actores": {"maozinhas": {"gesto": "aplaudir"}}}],
+					"depois": 0.9,
+					"vozes": {"pt-PT": {"fala": "De silêncio. Com contrato! E eu em casa, a aplaudir sozinho.", "audio": "vozes/pt-PT/11_10_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "desconfiado",
+					"plano": "secretaria",
+					"olha": "mao",
+					"actores": {"mao": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "E quem é que a contratou?", "audio": "vozes/pt-PT/11_11_juiz.mp3"}}
+				},
+				{"momento": "Estalinhos.", "dura": 1.0, "plano": "secretaria", "actores": {"mao": {"gesto": "alto"}}, "som": "estalinhos"},
+				{
+					"personagem": "maozinhas",
+					"expressao": "neutro",
+					"olha": "juiz",
+					"actores": {"mao": {"gesto": "pose"}},
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "A escola. Precisavam de alguém que não falasse.", "audio": "vozes/pt-PT/11_12_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "contente",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "juiz",
+					"gesto": "teoria",
+					"vozes": {"pt-PT": {"fala": "Eu sabia! Foi a minha teoria número dois!", "audio": "vozes/pt-PT/11_13_palpite.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "farto",
+					"plano": "secretaria",
+					"olha": "mao",
+					"actores": {"palpite": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "E a régua?", "audio": "vozes/pt-PT/11_14_juiz.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "neutro",
+					"plano": {"quem": ["maozinhas"], "como": "perto", "limpo": true},
+					"olha": "juiz",
+					"cortes": [{"em": 0.3, "plano": "secretaria"}],
+					"som": {"nome": "estalinhos", "volume": -6},
+					"vozes": {"pt-PT": {"fala": "Foi requisitada com ela. Andam as duas a medir o silêncio, sala a sala, e apontam a lápis na parede.", "audio": "vozes/pt-PT/11_15_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "triste",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "mao",
+					"antes": 0.3,
+					"vozes": {"pt-PT": {"fala": "E ela... trabalha bem?", "audio": "vozes/pt-PT/11_16_regua.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "neutro",
+					"olha": "regua",
+					"som": {"nome": "estalinhos", "volume": -6},
+					"depois": 0.4,
+					"vozes": {"pt-PT": {"fala": "Diz que nunca a viu torta.", "audio": "vozes/pt-PT/11_17_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "triste",
+					"plano": {"quem": ["regua"], "como": "rosto", "limpo": true},
+					"olha": "camara",
+					"gesto": "mao_no_peito",
+					"depois": 0.5,
+					"vozes": {"pt-PT": {"fala": "Dezassete anos pendurada num prego. E eu nunca lhe perguntei se queria sair.", "audio": "vozes/pt-PT/11_18_regua.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "neutro",
+					"plano": "secretaria",
+					"olha": "mao",
+					"vozes": {"pt-PT": {"fala": "E para que é que a escola quer medir o silêncio?", "audio": "vozes/pt-PT/11_19_juiz.mp3"}}
+				},
+				{"momento": "A mão fica quieta.", "dura": 1.2, "plano": "secretaria", "som": {"nome": "grilos", "volume": -6}},
+				{
+					"personagem": "maozinhas",
+					"expressao": "neutro",
+					"olha": "juiz",
+					"vozes": {"pt-PT": {"fala": "Diz que isso não pode dizer.", "audio": "vozes/pt-PT/11_20_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "desconfiado",
+					"olha": "maozinhas",
+					"vozes": {"pt-PT": {"fala": "Porquê?", "audio": "vozes/pt-PT/11_21_juiz.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "neutro",
+					"plano": {"quem": ["maozinhas"], "como": "rosto", "limpo": true},
+					"olha": "juiz",
+					"depois": 0.7,
+					"vozes": {"pt-PT": {"fala": "Fazia barulho.", "audio": "vozes/pt-PT/11_22_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "farto",
+					"plano": {"quem": ["juiz"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"depois": 0.5,
+					"vozes": {"pt-PT": {"fala": "Então mostrem-me esse silêncio. Antes que eu também precise de um.", "audio": "vozes/pt-PT/11_23_juiz.mp3"}}
+				}
+			]
+		},
+		{
+			"nome": "silencio",
+			"titulo": "12. Trinta centímetros de silêncio",
+			"cenario": "sala",
+			"planos": "auto",
+			"falas": [
+				{
+					"personagem": "juiz",
+					"expressao": "neutro",
+					"plano": "geral",
+					"olha": "camara",
+					"actores": {"regua": {"em": {"geral": [-460]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "xico": {"em": {"geral": [3000]}}, "kika": {"em": {"geral": [520]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara", "segura": {"dir": "telemovel"}}, "palpite": {"em": {"geral": [3000]}}, "multa": {"em": {"geral": [3000]}}, "maozinhas": {"em": {"geral": [190]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "juiz": {"em": {"geral": [-140]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "camara", "segura": {"dir": "martelo"}}, "mao": {"em": {"geral": [330, 0]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara", "segura": {"dir": "regua"}}},
+					"transicao": "folha",
+					"som": {"nome": "passagem", "volume": -6},
+					"mover": [{"grupo": "Certificado", "de": [0, 0], "para": [0, 0], "dura": 0}],
+					"cortes": [{"em": 0.2, "plano": "cartaz"}],
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Certificado nacional de silêncio. Mínimo exigido: trinta centímetros.", "audio": "vozes/pt-PT/12_01_juiz.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "espantado",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "juiz",
+					"vozes": {"pt-PT": {"fala": "Foi para isto que me levaram a régua? Para medir uma coisa que não existe?", "audio": "vozes/pt-PT/12_02_regua.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "farto",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "A senhora mediu uma mentira.", "audio": "vozes/pt-PT/12_03_juiz.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "neutro",
+					"olha": "juiz",
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Mas essa via-se.", "audio": "vozes/pt-PT/12_04_regua.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "neutro",
+					"plano": {"quem": ["kika"], "como": "perto", "limpo": true},
+					"olha": "maozinhas",
+					"vozes": {"pt-PT": {"fala": "E quanto silêncio é que temos?", "audio": "vozes/pt-PT/12_05_kika.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "neutro",
+					"plano": {"quem": ["maozinhas"], "como": "perto", "limpo": true},
+					"olha": "kika",
+					"som": {"nome": "estalinhos", "volume": -6},
+					"vozes": {"pt-PT": {"fala": "Na segunda-feira, doze. Hoje de manhã, cinco. No tribunal, quatro.", "audio": "vozes/pt-PT/12_06_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "espantado",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "mao",
+					"vozes": {"pt-PT": {"fala": "Está a encolher! Mas porquê?", "audio": "vozes/pt-PT/12_07_regua.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "mentir",
+					"olha": "regua",
+					"som": {"nome": "estalinhos", "volume": -6},
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Diz que começou quando a senhora gritou pela régua.", "audio": "vozes/pt-PT/12_08_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "berros",
+					"plano": {"quem": ["regua"], "como": "rosto", "limpo": true},
+					"olha": "mao",
+					"gesto": "bracos_no_ar",
+					"depois": 0.1,
+					"vozes": {"pt-PT": {"fala": "Eu não gritei!", "audio": "vozes/pt-PT/12_09_regua.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "neutro",
+					"plano": "geral",
+					"olha": "regua",
+					"som": {"nome": "lapis", "volume": -3},
+					"actores": {"mao": {"gesto": "medir"}},
+					"depois": 0.2,
+					"vozes": {"pt-PT": {"fala": "Três.", "audio": "vozes/pt-PT/12_10_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "zangado",
+					"plano": {"quem": ["juiz"], "como": "perto", "limpo": true},
+					"olha": "regua",
+					"actores": {"regua": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Fale baixo, minha senhora!", "audio": "vozes/pt-PT/12_11_juiz.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "berros",
+					"olha": "juiz",
+					"vozes": {"pt-PT": {"fala": "Eu estou a falar baixo!", "audio": "vozes/pt-PT/12_12_regua.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "neutro",
+					"plano": {"quem": ["maozinhas"], "como": "perto", "limpo": true},
+					"olha": "regua",
+					"som": {"nome": "lapis", "volume": -3},
+					"vozes": {"pt-PT": {"fala": "Dois e meio.", "audio": "vozes/pt-PT/12_13_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "berros",
+					"plano": {"quem": ["kika"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"gesto": "selfie",
+					"vozes": {"pt-PT": {"fala": "Pessoal, estamos em directo do silêncio!", "audio": "vozes/pt-PT/12_14_kika.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "neutro",
+					"olha": "kika",
+					"som": {"nome": "lapis", "volume": -3},
+					"vozes": {"pt-PT": {"fala": "Dois.", "audio": "vozes/pt-PT/12_15_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "berros",
+					"plano": {"quem": ["juiz"], "como": "rosto", "limpo": true},
+					"olha": "kika",
+					"entra": -0.1,
+					"vozes": {"pt-PT": {"fala": "Desligue isso!", "audio": "vozes/pt-PT/12_16_juiz.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "neutro",
+					"olha": "juiz",
+					"som": {"nome": "lapis", "volume": -3},
+					"vozes": {"pt-PT": {"fala": "Um e meio.", "audio": "vozes/pt-PT/12_17_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "berros",
+					"plano": {"quem": ["juiz"], "como": "rosto", "limpo": true},
+					"olha": "maozinhas",
+					"entra": -0.1,
+					"actores": {"juiz": {"accao": "martelo"}},
+					"vozes": {"pt-PT": {"fala": "Eu sou juiz!", "audio": "vozes/pt-PT/12_18_juiz.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "triste",
+					"plano": {"quem": ["maozinhas"], "como": "perto", "limpo": true},
+					"olha": "juiz",
+					"som": {"nome": "lapis", "volume": -3},
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Um.", "audio": "vozes/pt-PT/12_19_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "neutro",
+					"plano": {"quem": ["juiz"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"volume": -7,
+					"depois": 0.2,
+					"vozes": {"pt-PT": {"fala": "Ninguém diz mais nada.", "audio": "vozes/pt-PT/12_20_juiz.mp3"}}
+				},
+				{
+					"momento": "Ninguém respira. A mão mede.",
+					"dura": 5.2,
+					"plano": "geral",
+					"actores": {"mao": {"gesto": "medir"}, "kika": {"gesto": "pose", "expressao": "espantado", "olha": "mao"}, "regua": {"expressao": "espantado", "olha": "mao"}, "juiz": {"olha": "mao"}, "maozinhas": {"expressao": "mentir", "olha": "mao"}},
+					"cortes": [{"em": 0.35, "plano": {"quem": ["regua"], "como": "rosto"}}, {"em": 0.6, "plano": {"quem": ["maozinhas"], "como": "perto"}}, {"em": 0.82, "plano": "geral"}]
+				},
+				{
+					"personagem": "xico",
+					"expressao": "berros",
+					"plano": "geral",
+					"olha": "juiz",
+					"som": {"nome": "porta", "volume": 3},
+					"actores": {"xico": {"em": {"geral": [-1000]}, "vira": true, "anda": [-660], "dura": 0.5}},
+					"depois": 0.5,
+					"vozes": {"pt-PT": {"fala": "Não fui eu!", "audio": "vozes/pt-PT/12_21_xico.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "farto",
+					"plano": {"quem": ["maozinhas"], "como": "rosto", "limpo": true},
+					"olha": "camara",
+					"som": {"nome": "lapis", "volume": -3},
+					"depois": 1.0,
+					"vozes": {"pt-PT": {"fala": "Zero.", "audio": "vozes/pt-PT/12_22_maozinhas.mp3"}}
+				}
+			]
+		},
+		{
+			"nome": "verdade",
+			"titulo": "13. A verdade estava à vista",
+			"cenario": "sala",
+			"planos": "auto",
+			"falas": [
+				{
+					"personagem": "palpite",
+					"expressao": "contente",
+					"plano": "geral",
+					"olha": "camara",
+					"actores": {"regua": {"em": {"geral": [-460]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "xico": {"em": {"geral": [400]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "kika": {"em": {"geral": [3000]}}, "palpite": {"em": {"geral": [130]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "multa": {"em": {"geral": [3000]}}, "maozinhas": {"em": {"geral": [3000]}}, "juiz": {"em": {"geral": [-170]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "mao": {"em": {"geral": [600, 0]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}},
+					"transicao": "folha",
+					"som": {"nome": "passagem", "volume": -6},
+					"gesto": "teoria",
+					"vozes": {"pt-PT": {"fala": "Reuni-vos aqui porque já sei quem roubou o silêncio!", "audio": "vozes/pt-PT/13_01_palpite.mp3"}}
+				},
+				{"personagem": "xico", "expressao": "mentir", "olha": "palpite", "vozes": {"pt-PT": {"fala": "Não fui eu!", "audio": "vozes/pt-PT/13_02_xico.mp3"}}},
+				{
+					"personagem": "palpite",
+					"expressao": "berros",
+					"plano": {"quem": ["palpite"], "como": "rosto", "limpo": true},
+					"olha": "xico",
+					"gesto": "apontar",
+					"vozes": {"pt-PT": {"fala": "Foi!", "audio": "vozes/pt-PT/13_03_palpite.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "espantado",
+					"plano": {"quem": ["xico"], "como": "rosto", "limpo": true},
+					"olha": "palpite",
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Fui?!", "audio": "vozes/pt-PT/13_04_xico.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "neutro",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "E a professora. E o senhor doutor juiz. E a menina dos seguidores. E eu!", "audio": "vozes/pt-PT/13_05_palpite.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "farto",
+					"plano": {"quem": ["juiz"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "Explique-se. Depressa e baixo.", "audio": "vozes/pt-PT/13_06_juiz.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "neutro",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "juiz",
+					"cortes": [{"em": 0.36, "transicao": "sonho", "cenario": "sala", "filtro": "memoria", "plano": {"quem": ["regua"], "como": "rosto"}, "actores": {"regua": {"expressao": "berros", "gesto": "bracos_no_ar"}}}, {"em": 0.68, "cenario": "corredor", "filtro": "memoria", "plano": "marcas", "mover": [{"grupo": "Dedadas", "de": [-4000, 0], "para": [-4000, 0], "dura": 0}]}, {"em": 0.94, "transicao": "sonho", "cenario": "sala", "filtro": "", "plano": "geral", "actores": {"regua": {"expressao": "triste", "gesto": "pose"}}}],
+					"vozes": {"pt-PT": {"fala": "A escola tinha doze centímetros de silêncio. Chegou a professora aos gritos: dez. Cheguei eu: oito.", "audio": "vozes/pt-PT/13_07_palpite.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "triste",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "Quanto mais procurávamos a régua, menos havia para medir.", "audio": "vozes/pt-PT/13_08_regua.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "farto",
+					"olha": "regua",
+					"depois": 0.3,
+					"actores": {"palpite": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Eu ia dizer isso. Mas com mais gestos.", "audio": "vozes/pt-PT/13_09_palpite.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "farto",
+					"plano": {"quem": ["juiz"], "como": "perto", "limpo": true},
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "Portanto, investigaram um crime que não houve, e gastaram o silêncio que havia.", "audio": "vozes/pt-PT/13_10_juiz.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "contente",
+					"olha": "juiz",
+					"depois": 0.4,
+					"vozes": {"pt-PT": {"fala": "Chama-se serviço público.", "audio": "vozes/pt-PT/13_11_palpite.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "desconfiado",
+					"olha": "palpite",
+					"vozes": {"pt-PT": {"fala": "E estava tudo escrito na requisição?", "audio": "vozes/pt-PT/13_12_regua.mp3"}}
+				},
+				{
+					"personagem": "palpite",
+					"expressao": "contente",
+					"plano": {"quem": ["palpite"], "como": "perto", "limpo": true},
+					"olha": "regua",
+					"actores": {"palpite": {"segura": {"dir": "bocadinho"}, "gesto": "erguer_objecto"}},
+					"vozes": {"pt-PT": {"fala": "Estava! Medição de silêncio. Encontrei agora o bocado que faltava.", "audio": "vozes/pt-PT/13_13_palpite.mp3"}}
+				},
+				{"personagem": "juiz", "expressao": "desconfiado", "olha": "palpite", "vozes": {"pt-PT": {"fala": "Onde?", "audio": "vozes/pt-PT/13_14_juiz.mp3"}}},
+				{
+					"personagem": "palpite",
+					"expressao": "mentir",
+					"plano": {"quem": ["palpite"], "como": "rosto", "limpo": true},
+					"olha": "camara",
+					"depois": 0.6,
+					"vozes": {"pt-PT": {"fala": "Num dente.", "audio": "vozes/pt-PT/13_15_palpite.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "espantado",
+					"plano": {"quem": ["xico"], "como": "perto", "limpo": true},
+					"olha": "regua",
+					"actores": {"palpite": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Então, desta vez, não fui mesmo eu?", "audio": "vozes/pt-PT/13_16_xico.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "contente",
+					"olha": "xico",
+					"vozes": {"pt-PT": {"fala": "Não, Xico. Desta vez, não foste.", "audio": "vozes/pt-PT/13_17_regua.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "triste",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "E agora, o que é que eu digo?", "audio": "vozes/pt-PT/13_18_xico.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "neutro",
+					"olha": "xico",
+					"depois": 0.2,
+					"vozes": {"pt-PT": {"fala": "Nada.", "audio": "vozes/pt-PT/13_19_regua.mp3"}}
+				},
+				{
+					"momento": "O Xico não diz nada.",
+					"dura": 2.6,
+					"plano": {"quem": ["xico"], "como": "perto"},
+					"actores": {"xico": {"expressao": "mentir", "olha": "camara"}, "mao": {"gesto": "medir"}},
+					"cortes": [{"em": 0.8, "som": {"nome": "lapis", "volume": -3}}]
+				},
+				{
+					"personagem": "regua",
+					"expressao": "berros",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"gesto": "bracos_no_ar",
+					"vozes": {"pt-PT": {"fala": "Um centímetro! O Xico calado dá um centímetro!", "audio": "vozes/pt-PT/13_20_regua.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "contente",
+					"plano": {"quem": ["juiz"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"actores": {"juiz": {"accao": "martelo"}, "regua": {"gesto": "pose"}},
+					"antes": 0.9,
+					"vozes": {"pt-PT": {"fala": "Então há esperança. Vou dar a sentença.", "audio": "vozes/pt-PT/13_21_juiz.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "neutro",
+					"plano": "geral",
+					"olha": "regua",
+					"vozes": {"pt-PT": {"fala": "A régua volta para a professora...", "audio": "vozes/pt-PT/13_22_juiz.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "contente",
+					"plano": {"quem": ["regua"], "como": "rosto", "limpo": true},
+					"olha": "juiz",
+					"entra": -0.1,
+					"gesto": "bracos_no_ar",
+					"vozes": {"pt-PT": {"fala": "Sim!", "audio": "vozes/pt-PT/13_23_regua.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "neutro",
+					"plano": {"quem": ["juiz"], "como": "perto", "limpo": true},
+					"olha": "regua",
+					"depois": 0.4,
+					"vozes": {"pt-PT": {"fala": "Aos fins-de-semana.", "audio": "vozes/pt-PT/13_24_juiz.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "espantado",
+					"plano": {"quem": ["regua"], "como": "rosto", "limpo": true},
+					"olha": "juiz",
+					"actores": {"regua": {"gesto": "pose"}},
+					"vozes": {"pt-PT": {"fala": "Guarda partilhada?!", "audio": "vozes/pt-PT/13_25_regua.mp3"}}
+				},
+				{
+					"personagem": "juiz",
+					"expressao": "farto",
+					"plano": {"quem": ["juiz"], "como": "perto", "limpo": true},
+					"olha": "regua",
+					"depois": 0.4,
+					"vozes": {"pt-PT": {"fala": "Durante a semana, tem emprego. É mais do que se pode dizer do director.", "audio": "vozes/pt-PT/13_26_juiz.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "triste",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "mao",
+					"antes": 0.6,
+					"gesto": "mao_no_peito",
+					"depois": 0.2,
+					"vozes": {"pt-PT": {"fala": "Vai, minha querida. Mas vai direita.", "audio": "vozes/pt-PT/13_27_regua.mp3"}}
+				},
+				{
+					"momento": "A mão vai-se embora com a régua.",
+					"dura": 2.6,
+					"plano": "geral",
+					"actores": {"mao": {"gesto": "pose", "anda": [1000], "dura": 2.4}, "regua": {"expressao": "triste", "olha": "mao"}, "juiz": {"olha": "mao"}, "palpite": {"olha": "mao", "expressao": "triste"}, "xico": {"olha": "mao", "expressao": "triste"}},
+					"som": {"nome": "passos", "volume": -8}
+				}
+			]
+		},
+		{
+			"nome": "emprego",
+			"titulo": "14. A régua tem outro emprego",
+			"cenario": "sala",
+			"planos": "auto",
+			"falas": [
+				{
+					"momento": "No prego está um recado: fui trabalhar.",
+					"dura": 3.0,
+					"plano": "prego",
+					"actores": {"regua": {"em": {"geral": [-430]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "xico": {"em": {"geral": [330]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "kika": {"em": {"geral": [560]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "palpite": {"em": {"geral": [3000]}}, "multa": {"em": {"geral": [3000]}}, "maozinhas": {"em": {"geral": [110]}, "vira": false, "expressao": "neutro", "gesto": "pose", "olha": "camara"}, "juiz": {"em": {"geral": [3000]}}, "mao": {"em": {"geral": [-150, 0]}, "vira": true, "expressao": "neutro", "gesto": "pose", "olha": "camara"}},
+					"transicao": "folha",
+					"som": {"nome": "volta_a_sala", "volume": -6},
+					"mover": [{"grupo": "Recado", "de": [0, 0], "para": [0, 0], "dura": 0}],
+					"marca": {"pt-PT": "UMA SEMANA DEPOIS"}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "neutro",
+					"plano": "geral",
+					"olha": "camara",
+					"volume": -6,
+					"marca": null,
+					"vozes": {"pt-PT": {"fala": "Bom dia. Hoje atrasei-me zero centímetros.", "audio": "vozes/pt-PT/14_01_regua.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "neutro",
+					"plano": {"quem": ["kika"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"gesto": "selfie",
+					"volume": -6,
+					"vozes": {"pt-PT": {"fala": "Pessoal, este vídeo não tem som. É de propósito.", "audio": "vozes/pt-PT/14_02_kika.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "neutro",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"volume": -6,
+					"actores": {"kika": {"gesto": "pose"}},
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Hoje é a certificação. Precisamos de trinta centímetros de silêncio. Ninguém pisca os olhos com força.", "audio": "vozes/pt-PT/14_03_regua.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "contente",
+					"plano": "geral",
+					"olha": "mao",
+					"volume": -6,
+					"depois": 0.2,
+					"vozes": {"pt-PT": {"fala": "Mão, pode medir.", "audio": "vozes/pt-PT/14_04_regua.mp3"}}
+				},
+				{
+					"momento": "A mão estica a régua. Silêncio completo.",
+					"dura": 4.2,
+					"plano": "geral",
+					"actores": {"mao": {"gesto": "medir"}, "kika": {"olha": "mao", "expressao": "espantado"}, "xico": {"olha": "mao", "expressao": "mentir"}, "maozinhas": {"olha": "mao"}, "regua": {"olha": "mao"}},
+					"cortes": [{"em": 0.4, "plano": {"quem": ["xico"], "como": "rosto"}}, {"em": 0.7, "plano": {"quem": ["mao"], "como": "rosto"}}]
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "neutro",
+					"plano": {"quem": ["maozinhas"], "como": "perto", "limpo": true},
+					"olha": "regua",
+					"volume": -6,
+					"som": {"nome": "lapis", "volume": -10},
+					"depois": 0.5,
+					"vozes": {"pt-PT": {"fala": "Vinte e sete.", "audio": "vozes/pt-PT/14_05_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "espantado",
+					"olha": "regua",
+					"volume": -6,
+					"som": {"nome": "lapis", "volume": -10},
+					"depois": 0.4,
+					"cortes": [{"em": 0.6, "plano": {"quem": ["regua"], "como": "rosto"}}],
+					"actores": {"regua": {"expressao": "espantado"}},
+					"vozes": {"pt-PT": {"fala": "Vinte e oito.", "audio": "vozes/pt-PT/14_06_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "espantado",
+					"plano": {"quem": ["maozinhas"], "como": "rosto", "limpo": true},
+					"olha": "regua",
+					"volume": -6,
+					"som": {"nome": "lapis", "volume": -10},
+					"depois": 0.4,
+					"vozes": {"pt-PT": {"fala": "Vinte e nove.", "audio": "vozes/pt-PT/14_07_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "mentir",
+					"plano": {"quem": ["xico"], "como": "rosto", "limpo": true},
+					"olha": "camara",
+					"depois": 0.2,
+					"vozes": {"pt-PT": {"fala": "N...", "audio": "vozes/pt-PT/14_08_xico.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "espantado",
+					"plano": {"quem": ["regua"], "como": "rosto", "limpo": true},
+					"olha": "xico",
+					"volume": -6,
+					"depois": 0.2,
+					"vozes": {"pt-PT": {"fala": "Xico. Não.", "audio": "vozes/pt-PT/14_09_regua.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "mentir",
+					"plano": {"quem": ["xico"], "como": "rosto", "limpo": true},
+					"olha": "camara",
+					"depois": 0.2,
+					"vozes": {"pt-PT": {"fala": "Nã...", "audio": "vozes/pt-PT/14_10_xico.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "triste",
+					"plano": {"quem": ["xico", "kika"], "como": "perto", "limpo": true},
+					"olha": "xico",
+					"volume": -6,
+					"vozes": {"pt-PT": {"fala": "Aguenta, Xico.", "audio": "vozes/pt-PT/14_11_kika.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "espantado",
+					"plano": {"quem": ["maozinhas"], "como": "rosto", "limpo": true},
+					"olha": "mao",
+					"volume": -6,
+					"som": {"nome": "suspense", "volume": -6},
+					"depois": 0.7,
+					"vozes": {"pt-PT": {"fala": "Vinte e nove e meio.", "audio": "vozes/pt-PT/14_12_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "berros",
+					"plano": "geral",
+					"olha": "camara",
+					"gesto": "bracos_no_ar",
+					"volume": 3,
+					"cortes": [{"em": 0.75, "plano": "cadeira", "mover": {"grupo": "Cadeira", "de": [0, 0], "para": [0, -36], "dura": 0.4, "cai": true, "rodar": 82}}, {"em": 0.97, "som": {"nome": "poste", "volume": 0}}],
+					"depois": 1.3,
+					"vozes": {"pt-PT": {"fala": "Não fui eu!", "audio": "vozes/pt-PT/14_13_xico.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "triste",
+					"plano": {"quem": ["maozinhas"], "como": "perto", "limpo": true},
+					"olha": "regua",
+					"som": {"nome": "lapis", "volume": -5},
+					"actores": {"xico": {"gesto": "pose", "expressao": "triste"}},
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Zero.", "audio": "vozes/pt-PT/14_14_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "espantado",
+					"olha": "mao",
+					"som": {"nome": "lapis", "volume": -5},
+					"depois": 0.2,
+					"vozes": {"pt-PT": {"fala": "Menos um. Menos dois. Menos quatro!", "audio": "vozes/pt-PT/14_15_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "espantado",
+					"plano": {"quem": ["kika"], "como": "perto", "limpo": true},
+					"olha": "maozinhas",
+					"vozes": {"pt-PT": {"fala": "Isso existe?", "audio": "vozes/pt-PT/14_16_kika.mp3"}}
+				},
+				{
+					"personagem": "maozinhas",
+					"expressao": "neutro",
+					"olha": "kika",
+					"som": {"nome": "estalinhos", "volume": -6},
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Diz que já passou para o outro lado da parede.", "audio": "vozes/pt-PT/14_17_maozinhas.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "zangado",
+					"plano": "geral",
+					"olha": "mao",
+					"actores": {"regua": {"anda": [-300], "dura": 0.8}},
+					"depois": 0.3,
+					"cortes": [{"em": 0.95, "actores": {"mao": {"segura": {"dir": null}, "gesto": "pose"}, "regua": {"segura": {"dir": "regua"}, "gesto": "medir"}}}],
+					"vozes": {"pt-PT": {"fala": "Dê-me cá a régua.", "audio": "vozes/pt-PT/14_18_regua.mp3"}}
+				},
+				{
+					"momento": "A professora mede o ar.",
+					"dura": 2.8,
+					"plano": {"quem": ["regua"], "como": "perto"},
+					"actores": {"regua": {"expressao": "desconfiado", "olha": "camara"}},
+					"som": {"nome": "lapis", "volume": -6}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "espantado",
+					"plano": {"quem": ["regua"], "como": "perto", "limpo": true},
+					"olha": "camara",
+					"depois": 0.3,
+					"vozes": {"pt-PT": {"fala": "Silêncio negativo.", "audio": "vozes/pt-PT/14_19_regua.mp3"}}
+				},
+				{
+					"personagem": "xico",
+					"expressao": "triste",
+					"plano": {"quem": ["xico"], "como": "perto", "limpo": true},
+					"olha": "regua",
+					"depois": 0.2,
+					"vozes": {"pt-PT": {"fala": "E isso é grave?", "audio": "vozes/pt-PT/14_20_xico.mp3"}}
+				},
+				{
+					"personagem": "kika",
+					"expressao": "triste",
+					"plano": "geral",
+					"olha": "regua",
+					"depois": 0.9,
+					"vozes": {"pt-PT": {"fala": "Professora? O que é que é?", "audio": "vozes/pt-PT/14_21_kika.mp3"}}
+				},
+				{
+					"personagem": "regua",
+					"expressao": "farto",
+					"plano": {"quem": ["regua"], "como": "rosto", "limpo": true},
+					"olha": "camara",
+					"antes": 0.6,
+					"depois": 0.45,
+					"vozes": {"pt-PT": {"fala": "Isto não é silêncio. É uma dívida de ruído.", "audio": "vozes/pt-PT/14_22_regua.mp3"}}
+				}
+			]
+		},
+		{
+			"nome": "fim",
+			"titulo": "Corte seco e créditos",
+			"cenario": "sala",
+			"falas": [
+				{
+					"momento": "Corte seco.",
+					"dura": 4.0,
+					"plano": "geral",
+					"cartao": {"pt-PT": ["FIM", "Vozes de ensaio: Piper, voz tugão (CC0). Nenhuma régua foi dobrada."]}
+				}
+			]
+		}
+	],
+	"elenco": {
+		"regua": {
+			"nome": "Professora Régua",
+			"papel": "mede tudo, até o silêncio",
+			"pele": "#eebd9b",
+			"expressao": "desconfiado",
+			"traco": {"contorno": 17, "cor_contorno": "#060507", "sombra": [-0.3, 0.12], "tremor": 0, "lados": 56},
+			"cores": {"preto": "#060507", "tinta": "#060507", "corpo": "#4f8a4c"},
+			"pernas": [
+				{
+					"pontos": [[-62, 2], [-60, 16], [-46, 25], [-24, 20], [-4, 8], [-6, 0], [-58, 0]],
+					"curva": true,
+					"cor": "preto",
+					"contorno": 0,
+					"sombra": null,
+					"vezes": [[0, 0], [68, 0]]
+				}
+			],
+			"corpo": [{"pontos": [[0, 128], [37, 124], [34, 76], [31, 62], [26, 52], [19, 44], [10, 39], [0, 37]], "espelho": true, "cor": "corpo"}],
+			"cabeca": {
+				"y": 226,
+				"tras": [{"elipse": [20, 136, 40, 36], "cor": "#7a5a50"}],
+				"pecas": [{"elipse": [0, 0, 108, 106], "cor": "pele"}],
+				"frente_z": 12,
+				"frente": [
+					{"pontos": [[-108, 30], [-96, 84], [-34, 120], [34, 118], [94, 82], [112, 20], [78, 50], [10, 84], [-60, 66]], "curva": true, "cor": "#7a5a50"},
+					{"anel": [-68, -10, 33, 41, 8], "cor": "#efe6cf", "contorno": 0, "sombra": null},
+					{"anel": [-2, -10, 41, 49, 8], "cor": "#efe6cf", "contorno": 0, "sombra": null}
+				]
+			},
+			"cara": {
+				"olhos": [[-68, -10, 22, 30], [-2, -10, 30, 38]],
+				"aro": 13,
+				"pupila": 0.95,
+				"nariz": false,
+				"boca_x": -38,
+				"boca_y": -78,
+				"boca_medida": [0.62, 0.7]
+			},
+			"bracos": {
+				"ombro": [92, 150],
+				"soltos": true,
+				"cor": "corpo",
+				"mao": {
+					"pecas": [{"pontos": [[-34, 4], [-26, 28], [-6, 36], [8, 26], [22, 32], [34, 14], [30, -14], [10, -34], [-12, -34], [-30, -18]], "curva": true, "cor": "preto", "contorno": 0, "sombra": null}]
+				},
+				"segura_dir": "fita"
+			},
+			"pose": {"dir": [62, -74], "esq": [46, -84]},
+			"andar": {"passada": 0.8, "pe": 26, "salto": 16, "ginga": 5, "inclina": 5, "rodar": 10},
+			"gestos": {"medir": {"dir": [96, -6], "esq": [30, -30]}, "abracar": {"dir": [-26, -64], "esq": [-30, -80]}, "tirar": {"dir": [110, 70]}}
+		},
+		"xico": {
+			"nome": "Xico Fisga",
+			"papel": "não foi ele, foi o outro",
+			"pele": "#f5c49e",
+			"expressao": "contente",
+			"traco": {"contorno": 17, "cor_contorno": "#060507", "sombra": [-0.3, 0.12], "tremor": 0, "lados": 56},
+			"cores": {"preto": "#060507", "tinta": "#060507", "corpo": "#3f7fd0"},
+			"pernas": [
+				{
+					"pontos": [[-62, 2], [-60, 16], [-46, 25], [-24, 20], [-4, 8], [-6, 0], [-58, 0]],
+					"curva": true,
+					"cor": "preto",
+					"contorno": 0,
+					"sombra": null,
+					"vezes": [[0, 0], [68, 0]]
+				}
+			],
+			"corpo": [{"pontos": [[0, 128], [37, 124], [34, 76], [31, 62], [26, 52], [19, 44], [10, 39], [0, 37]], "espelho": true, "cor": "corpo"}],
+			"cabeca": {
+				"y": 226,
+				"tras": [],
+				"pecas": [{"elipse": [0, 0, 108, 106], "cor": "pele"}],
+				"frente_z": 12,
+				"frente": [
+					{"pontos": [[-56.7, 59.3], [-63.9, 44.9], [-73.8, 37.3], [-85.9, 34.1], [-98.3, 35.7], [-109.1, 41.9], [-116.7, 51.8], [-119.9, 63.9], [-118.3, 76.3], [-113.4, 85.5], [-105.8, 92.6], [-96.3, 96.9], [-85.4, 97.9], [-85.7, 108.4], [-83.4, 117.0], [-77.6, 126.4], [-70.9, 132.3], [-60.8, 136.8], [-52.0, 138.0], [-43.2, 136.8], [-34.3, 133.0], [-29.9, 142.0], [-21.9, 150.6], [-13.8, 155.3], [-2.4, 157.9], [9.3, 156.8], [20.0, 151.9], [28.6, 143.9], [33.3, 135.6], [42.9, 139.8], [52.0, 141.0], [61.1, 139.8], [71.4, 135.1], [78.3, 129.1], [83.4, 121.5], [86.3, 112.8], [86.7, 101.6], [100.8, 100.8], [112.7, 95.0], [117.6, 90.4], [122.5, 83.0], [125.9, 70.2], [124.2, 57.1], [117.6, 45.6], [107.0, 37.5], [94.2, 34.1], [81.1, 35.8], [71.3, 41.0], [63.7, 49.1], [59.1, 59.3], [49.7, 56.2], [40.5, 56.5], [30.4, 60.7], [23.5, 67.4], [15.0, 61.5], [4.4, 58.3], [-4.4, 58.3], [-10.9, 59.8], [-22.9, 66.9], [-28.2, 61.4], [-35.6, 57.4], [-45.7, 56.1]], "cor": "#e8571f"},
+					{"elipse": [52, -34, 5, 5], "cor": "#c9713f", "contorno": 0, "sombra": null},
+					{"elipse": [70, -22, 5, 5], "cor": "#c9713f", "contorno": 0, "sombra": null},
+					{"elipse": [68, -46, 5, 5], "cor": "#c9713f", "contorno": 0, "sombra": null}
+				]
+			},
+			"cara": {
+				"olhos": [[-68, -10, 22, 30], [-2, -10, 30, 38]],
+				"aro": 13,
+				"pupila": 0.95,
+				"nariz": false,
+				"boca_x": -38,
+				"boca_y": -78,
+				"boca_medida": [0.62, 0.7]
+			},
+			"bracos": {
+				"ombro": [92, 150],
+				"soltos": true,
+				"cor": "corpo",
+				"mao": {
+					"pecas": [{"pontos": [[-34, 4], [-26, 28], [-6, 36], [8, 26], [22, 32], [34, 14], [30, -14], [10, -34], [-12, -34], [-30, -18]], "curva": true, "cor": "preto", "contorno": 0, "sombra": null}]
+				},
+				"segura_dir": "fisga"
+			},
+			"pose": {"dir": [78, -66], "esq": [46, -84]},
+			"andar": {"passada": 0.8, "pe": 26, "salto": 16, "ginga": 5, "inclina": 5, "rodar": 10},
+			"gestos": {}
+		},
+		"kika": {
+			"nome": "Kika",
+			"papel": "tem mil seguidores e um caderno",
+			"pele": "#f6cda6",
+			"expressao": "gozao",
+			"traco": {"contorno": 17, "cor_contorno": "#060507", "sombra": [-0.3, 0.12], "tremor": 0, "lados": 56},
+			"cores": {"preto": "#060507", "tinta": "#060507", "corpo": "#e2508f"},
+			"pernas": [
+				{
+					"pontos": [[-62, 2], [-60, 16], [-46, 25], [-24, 20], [-4, 8], [-6, 0], [-58, 0]],
+					"curva": true,
+					"cor": "preto",
+					"contorno": 0,
+					"sombra": null,
+					"vezes": [[0, 0], [68, 0]]
+				}
+			],
+			"corpo": [{"pontos": [[0, 128], [37, 124], [34, 76], [31, 62], [26, 52], [19, 44], [10, 39], [0, 37]], "espelho": true, "cor": "corpo"}],
+			"cabeca": {
+				"y": 226,
+				"tras": [
+					{"pontos": [[60, 104], [120, 146], [176, 110], [182, 20], [160, -50], [140, 10], [104, 40]], "curva": true, "cor": "#f2c638"},
+					{"elipse": [94, 88, 22, 22], "cor": "#e2508f", "contorno": 11}
+				],
+				"pecas": [{"elipse": [0, 0, 108, 106], "cor": "pele"}],
+				"frente_z": 12,
+				"frente": [
+					{"pontos": [[-112, 20], [-104, 84], [-40, 122], [30, 120], [92, 88], [112, 30], [74, 60], [10, 68], [-50, 52], [-86, 24]], "curva": true, "cor": "#f2c638"}
+				]
+			},
+			"cara": {
+				"olhos": [[-68, -10, 22, 30], [-2, -10, 30, 38]],
+				"aro": 13,
+				"pupila": 0.95,
+				"nariz": false,
+				"boca_x": -38,
+				"boca_y": -78,
+				"boca_medida": [0.62, 0.7]
+			},
+			"bracos": {
+				"ombro": [92, 150],
+				"soltos": true,
+				"cor": "corpo",
+				"mao": {
+					"pecas": [{"pontos": [[-34, 4], [-26, 28], [-6, 36], [8, 26], [22, 32], [34, 14], [30, -14], [10, -34], [-12, -34], [-30, -18]], "curva": true, "cor": "preto", "contorno": 0, "sombra": null}]
+				},
+				"segura_dir": "telemovel"
+			},
+			"pose": {"dir": [78, -66], "esq": [46, -84]},
+			"andar": {"passada": 0.8, "pe": 26, "salto": 16, "ginga": 5, "inclina": 5, "rodar": 10},
+			"gestos": {"filmar": {"dir": [74, 10]}, "selfie": {"dir": [96, 58]}}
+		},
+		"palpite": {
+			"nome": "Inspector Palpite",
+			"papel": "acerta sempre à terceira",
+			"pele": "#eeb07c",
+			"expressao": "desconfiado",
+			"traco": {"contorno": 17, "cor_contorno": "#060507", "sombra": [-0.3, 0.12], "tremor": 0, "lados": 56},
+			"cores": {"preto": "#060507", "tinta": "#060507", "corpo": "#d9a441"},
+			"pernas": [
+				{
+					"pontos": [[-62, 2], [-60, 16], [-46, 25], [-24, 20], [-4, 8], [-6, 0], [-58, 0]],
+					"curva": true,
+					"cor": "preto",
+					"contorno": 0,
+					"sombra": null,
+					"vezes": [[0, 0], [68, 0]]
+				}
+			],
+			"corpo": [{"pontos": [[0, 128], [37, 124], [34, 76], [31, 62], [26, 52], [19, 44], [10, 39], [0, 37]], "espelho": true, "cor": "corpo"}],
+			"cabeca": {
+				"y": 226,
+				"tras": [],
+				"pecas": [{"elipse": [0, 0, 108, 106], "cor": "pele"}],
+				"frente_z": 12,
+				"frente": [
+					{"pontos": [[-74, 60], [-84, 120], [-66, 160], [-30, 166], [-4, 146], [30, 168], [66, 156], [82, 112], [84, 58]], "curva": true, "cor": "#9a5a2c"},
+					{"pontos": [[-82, 66], [-84, 90], [0, 98], [86, 88], [86, 62], [0, 72]], "cor": "preto", "contorno": 0, "sombra": null},
+					{"pontos": [[-158, 40], [-150, 62], [-80, 74], [0, 80], [86, 70], [150, 56], [154, 34], [84, 40], [0, 46], [-84, 42]], "curva": true, "cor": "#9a5a2c"}
+				]
+			},
+			"cara": {
+				"olhos": [[-68, -10, 22, 30], [-2, -10, 30, 38]],
+				"aro": 13,
+				"pupila": 0.95,
+				"nariz": false,
+				"boca_x": -38,
+				"boca_y": -78,
+				"boca_medida": [0.62, 0.7]
+			},
+			"bracos": {
+				"ombro": [92, 150],
+				"soltos": true,
+				"cor": "corpo",
+				"mao": {
+					"pecas": [{"pontos": [[-34, 4], [-26, 28], [-6, 36], [8, 26], [22, 32], [34, 14], [30, -14], [10, -34], [-12, -34], [-30, -18]], "curva": true, "cor": "preto", "contorno": 0, "sombra": null}]
+				},
+				"segura_dir": "lupa"
+			},
+			"pose": {"dir": [78, -66], "esq": [46, -84]},
+			"andar": {"passada": 0.8, "pe": 26, "salto": 16, "ginga": 5, "inclina": 5, "rodar": 10},
+			"gestos": {
+				"lupa": {"dir": {"na": "cabeca", "em": [-20, -112]}, "frente": true},
+				"prova": {"esq": {"na": "cabeca", "em": [178, -120]}, "frente": true},
+				"teoria": {"esq": [70, 96]}
+			}
+		},
+		"multa": {
+			"nome": "Agente Multa",
+			"papel": "já lhe passou uma",
+			"pele": "#e0a074",
+			"expressao": "zangado",
+			"traco": {"contorno": 17, "cor_contorno": "#060507", "sombra": [-0.3, 0.12], "tremor": 0, "lados": 56},
+			"cores": {"preto": "#060507", "tinta": "#060507", "corpo": "#2f5fae"},
+			"pernas": [
+				{
+					"pontos": [[-62, 2], [-60, 16], [-46, 25], [-24, 20], [-4, 8], [-6, 0], [-58, 0]],
+					"curva": true,
+					"cor": "preto",
+					"contorno": 0,
+					"sombra": null,
+					"vezes": [[0, 0], [68, 0]]
+				}
+			],
+			"corpo": [{"pontos": [[0, 128], [37, 124], [34, 76], [31, 62], [26, 52], [19, 44], [10, 39], [0, 37]], "espelho": true, "cor": "corpo"}],
+			"cabeca": {
+				"y": 226,
+				"tras": [],
+				"pecas": [{"elipse": [0, 0, 108, 106], "cor": "pele"}],
+				"frente_z": 12,
+				"frente": [
+					{"pontos": [[-120, 92], [-96, 138], [-20, 166], [70, 150], [124, 100], [96, 70], [0, 78], [-90, 70]], "curva": true, "cor": "#2f5fae"},
+					{"pontos": [[-114, 72], [-90, 46], [-20, 40], [40, 52], [60, 72], [0, 78]], "curva": true, "cor": "#1a1a22", "contorno": 8, "sombra": null},
+					{"elipse": [-34, 118, 17, 18], "cor": "#f2c233", "contorno": 9},
+					{"pontos": [[-38, -54], [-10, -52], [16, -78], [-2, -80], [-38, -72], [-74, -80], [-88, -76], [-66, -52]], "curva": true, "cor": "#3a231a", "contorno": 11}
+				]
+			},
+			"cara": {
+				"olhos": [[-68, -10, 22, 30], [-2, -10, 30, 38]],
+				"aro": 13,
+				"pupila": 0.95,
+				"nariz": false,
+				"boca_x": -38,
+				"boca_y": -90,
+				"boca_medida": [0.62, 0.7]
+			},
+			"bracos": {
+				"ombro": [92, 150],
+				"soltos": true,
+				"cor": "corpo",
+				"mao": {
+					"pecas": [{"pontos": [[-34, 4], [-26, 28], [-6, 36], [8, 26], [22, 32], [34, 14], [30, -14], [10, -34], [-12, -34], [-30, -18]], "curva": true, "cor": "preto", "contorno": 0, "sombra": null}]
+				},
+				"segura_dir": "multas"
+			},
+			"pose": {"dir": [40, -52], "esq": [46, -84]},
+			"andar": {"passada": 0.8, "pe": 26, "salto": 16, "ginga": 5, "inclina": 5, "rodar": 10},
+			"gestos": {"passar": {"dir": [104, -20]}, "ler": {"dir": [14, -34]}}
+		},
+		"maozinhas": {
+			"nome": "Mãozinhas",
+			"papel": "não era ele, era a mão",
+			"pele": "#dca27c",
+			"expressao": "mentir",
+			"traco": {"contorno": 17, "cor_contorno": "#060507", "sombra": [-0.3, 0.12], "tremor": 0, "lados": 56},
+			"cores": {"preto": "#060507", "tinta": "#060507", "corpo": "#e9e4d6"},
+			"pernas": [
+				{
+					"pontos": [[-62, 2], [-60, 16], [-46, 25], [-24, 20], [-4, 8], [-6, 0], [-58, 0]],
+					"curva": true,
+					"cor": "preto",
+					"contorno": 0,
+					"sombra": null,
+					"vezes": [[0, 0], [68, 0]]
+				}
+			],
+			"corpo": [{"pontos": [[0, 128], [37, 124], [34, 76], [31, 62], [26, 52], [19, 44], [10, 39], [0, 37]], "espelho": true, "cor": "corpo"}],
+			"cabeca": {
+				"y": 226,
+				"tras": [],
+				"pecas": [
+					{"elipse": [0, 0, 108, 106], "cor": "pele"},
+					{"pontos": [[-106, 14], [-60, 34], [0, 32], [104, 18], [106, -22], [40, -46], [-20, -54], [-60, -50], [-104, -26]], "curva": true, "cor": "preto", "contorno": 0, "sombra": null}
+				],
+				"frente_z": 12,
+				"frente": [
+					{"pontos": [[-114, 26], [-112, 78], [-66, 124], [0, 140], [66, 124], [112, 74], [114, 18], [60, 38], [0, 46], [-64, 40]], "curva": true, "cor": "#4a4658"},
+					{"pontos": [[-108, 30], [-104, 54], [0, 70], [106, 48], [110, 20], [0, 42]], "curva": false, "cor": "#5f5a70"}
+				]
+			},
+			"cara": {
+				"olhos": [[-68, -10, 22, 30], [-2, -10, 30, 38]],
+				"aro": 13,
+				"pupila": 0.95,
+				"nariz": false,
+				"boca_x": -38,
+				"boca_y": -78,
+				"boca_medida": [0.62, 0.7]
+			},
+			"bracos": {
+				"ombro": [92, 150],
+				"soltos": true,
+				"cor": "corpo",
+				"mao": {
+					"pecas": [{"pontos": [[-34, 4], [-26, 28], [-6, 36], [8, 26], [22, 32], [34, 14], [30, -14], [10, -34], [-12, -34], [-30, -18]], "curva": true, "cor": "preto", "contorno": 0, "sombra": null}]
+				},
+				"lados": ["dir"]
+			},
+			"pose": {"dir": [46, -84], "esq": [46, -84]},
+			"andar": {"passada": 0.8, "pe": 26, "salto": 16, "ginga": 5, "inclina": 5, "rodar": 10},
+			"gestos": {"aplaudir": {"repete": 5, "passos": [{"dir": [-30, -40], "dura": 0.12}, {"dir": [34, -40], "dura": 0.12}]}, "mostrar": {"dir": [70, 40]}}
+		},
+		"juiz": {
+			"nome": "Juiz",
+			"papel": "a cabeleira pesa mais do que ele",
+			"pele": "#f2a274",
+			"expressao": "farto",
+			"traco": {"contorno": 17, "cor_contorno": "#060507", "sombra": [-0.3, 0.12], "tremor": 0, "lados": 56},
+			"cores": {"preto": "#060507", "tinta": "#060507", "corpo": "#c4303a"},
+			"pernas": [
+				{
+					"pontos": [[-62, 2], [-60, 16], [-46, 25], [-24, 20], [-4, 8], [-6, 0], [-58, 0]],
+					"curva": true,
+					"cor": "preto",
+					"contorno": 0,
+					"sombra": null,
+					"vezes": [[0, 0], [68, 0]]
+				}
+			],
+			"corpo": [{"pontos": [[0, 128], [37, 124], [34, 76], [31, 62], [26, 52], [19, 44], [10, 39], [0, 37]], "espelho": true, "cor": "corpo"}],
+			"cabeca": {
+				"y": 226,
+				"tras": [
+					{"elipse": [-112, -86, 36, 27], "cor": "#f4efe2"},
+					{"elipse": [-120, -44, 36, 27], "cor": "#f4efe2"},
+					{"elipse": [-118, 0, 36, 27], "cor": "#f4efe2"},
+					{"elipse": [116, -90, 36, 27], "cor": "#f4efe2"},
+					{"elipse": [124, -46, 36, 27], "cor": "#f4efe2"},
+					{"elipse": [122, 0, 36, 27], "cor": "#f4efe2"}
+				],
+				"pecas": [{"elipse": [0, 0, 108, 106], "cor": "pele"}],
+				"frente_z": 12,
+				"frente": [
+					{"pontos": [[141.3, 53.0], [135.9, 40.0], [126.0, 30.1], [113.0, 24.7], [99.0, 24.7], [86.0, 30.1], [76.1, 40.0], [70.7, 53.0], [70.0, 60.0], [71.0, 68.3], [60.8, 68.3], [51.1, 70.9], [44.0, 70.0], [36.8, 71.0], [28.4, 74.7], [20.8, 82.4], [15.0, 78.0], [7.8, 75.0], [-5.9, 74.6], [-15.0, 78.0], [-22.2, 83.9], [-28.0, 79.2], [-33.8, 76.8], [-44.8, 76.5], [-51.5, 72.9], [-61.0, 70.3], [-73.2, 70.7], [-72.1, 64.1], [-72.6, 55.8], [-74.4, 49.8], [-78.6, 42.5], [-82.9, 37.9], [-89.8, 33.3], [-97.8, 30.6], [-106.1, 30.1], [-118.2, 33.3], [-128.1, 40.9], [-134.3, 51.7], [-135.9, 64.1], [-132.7, 76.2], [-125.1, 86.1], [-114.3, 92.3], [-101.3, 93.9], [-103.9, 105.5], [-102.7, 117.8], [-97.6, 129.1], [-89.1, 138.1], [-78.2, 144.0], [-66.0, 146.0], [-53.8, 144.0], [-43.2, 138.4], [-38.1, 152.0], [-33.1, 159.0], [-26.8, 164.9], [-14.1, 171.7], [-5.7, 173.6], [2.9, 173.9], [16.8, 170.7], [29.0, 163.1], [38.1, 152.0], [42.7, 140.5], [55.6, 146.6], [68.6, 147.9], [81.3, 145.0], [92.4, 138.1], [99.3, 130.2], [104.6, 118.4], [106.0, 108.0], [104.1, 95.9], [113.0, 95.3], [119.8, 93.3], [126.0, 89.9], [133.1, 83.7], [137.2, 78.0], [140.8, 69.3], [141.9, 62.4]], "cor": "#f4efe2"},
+					{"linha": [[-81, 124], [-85, 115], [-83, 106], [-77, 100], [-70, 99], [-63, 101], [-59, 106], [-58, 112], [-60, 116], [-64, 119], [-68, 119], [-71, 117], [-72, 114]], "largura": 6, "cor": "preto", "contorno": 0, "sombra": null},
+					{"linha": [[-13, 148], [-17, 138], [-15, 128], [-8, 121], [0, 118], [8, 121], [13, 127], [14, 134], [11, 139], [6, 142], [2, 142], [-2, 139], [-3, 136]], "largura": 6, "cor": "preto", "contorno": 0, "sombra": null},
+					{"linha": [[56, 123], [53, 113], [54, 104], [61, 98], [68, 96], [76, 98], [80, 103], [81, 110], [78, 115], [74, 117], [70, 117], [67, 115], [66, 112]], "largura": 6, "cor": "preto", "contorno": 0, "sombra": null}
+				]
+			},
+			"cara": {
+				"olhos": [[-68, -10, 22, 30], [-2, -10, 30, 38]],
+				"aro": 13,
+				"pupila": 0.95,
+				"nariz": false,
+				"boca_x": -38,
+				"boca_y": -78,
+				"boca_medida": [0.62, 0.7]
+			},
+			"bracos": {
+				"ombro": [92, 150],
+				"soltos": true,
+				"cor": "corpo",
+				"mao": {
+					"pecas": [{"pontos": [[-34, 4], [-26, 28], [-6, 36], [8, 26], [22, 32], [34, 14], [30, -14], [10, -34], [-12, -34], [-30, -18]], "curva": true, "cor": "preto", "contorno": 0, "sombra": null}]
+				},
+				"segura_dir": "martelo"
+			},
+			"pose": {"dir": [78, -66], "esq": [46, -84]},
+			"andar": {"passada": 0.8, "pe": 26, "salto": 16, "ginga": 5, "inclina": 5, "rodar": 10},
+			"gestos": {"martelo_alto": {"dir": [84, 64]}, "martelo_bate": {"dir": [92, -46]}},
+			"reage": 0.4,
+			"accoes": {
+				"martelo": [
+					{"gesto": "martelo_alto", "dura": 0.3},
+					{"gesto": "martelo_bate", "dura": 0.08},
+					{"som": "martelo", "abana": 0.04, "dura": 0.14},
+					{"gesto": "martelo_alto", "dura": 0.12},
+					{"gesto": "martelo_bate", "dura": 0.08},
+					{"som": "martelo", "abana": 0.04, "dura": 0.35},
+					{"gesto": "pose"}
+				]
+			}
+		},
+		"mao": {
+			"nome": "A mão esquerda",
+			"papel": "técnica de silêncio, com contrato",
+			"pele": "#17151c",
+			"expressao": "neutro",
+			"reage": 0,
+			"cores": {"mao": "#17151c"},
+			"pernas": [{"ret": [-24, 44, 26, 62], "vezes": [[0, 0], [48, 0]], "cor": "mao"}, {"elipse": [-24, 13, 17, 14], "vezes": [[0, 0], [48, 0]], "cor": "mao"}],
+			"corpo": [
+				{"linha": [[-30, 92], [72, 168]], "largura": 13, "cor": "#f2a63c", "contorno": 7, "cor_contorno": "#060507", "tremor": 0},
+				{"linha": [[66, 164], [80, 174]], "largura": 9, "cor": "#f7e7c0", "tremor": 0},
+				{"pontos": [[-52, 70], [-56, 112], [-34, 140], [0, 146], [36, 138], [54, 108], [50, 72], [24, 58], [-26, 58]], "curva": true, "cor": "mao"},
+				{"linha": [[-46, 98], [-78, 124]], "largura": 25, "cor": "mao"},
+				{"linha": [[18, 132], [24, 166]], "largura": 23, "cor": "mao"},
+				{"linha": [[-10, 134], [-14, 172]], "largura": 23, "cor": "mao"}
+			],
+			"cabeca": {"y": 120, "pecas": []},
+			"cara": {"olhos": [], "nariz": false, "boca_medida": [0.001, 0.001]},
+			"bracos": {"ombro": [60, 90], "soltos": true, "cor": "mao", "lados": ["dir"], "mao": {"pecas": []}, "segura_dir": "regua"},
+			"pose": {"dir": [40, -52]},
+			"gestos": {"medir": {"dir": [60, 20]}, "alto": {"dir": [50, 80]}},
+			"andar": {"passada": 1.0, "pe": 24, "salto": 10, "ginga": 6, "inclina": 7, "rodar": 0}
+		}
+	},
+	"aderecos": {
+		"lupa": {
+			"cores": {},
+			"tras": [
+				{"linha": [[0, -14], [8, 52]], "largura": 17, "cor": "#a65a2e", "z": -24, "sombra": null},
+				{"elipse": [16, 102, 46, 46], "cor": "#f0b429", "z": -18, "sombra": null},
+				{"elipse": [16, 102, 33, 33], "cor": "#d9f1f5", "z": -14, "contorno": 0, "sombra": null},
+				{"linha": [[-2, 112], [10, 124]], "largura": 8, "cor": "#ffffff", "z": -11, "contorno": 0, "sombra": null}
+			]
+		},
+		"martelo": {
+			"cores": {},
+			"tras": [
+				{"linha": [[0, -20], [14, 92]], "largura": 17, "cor": "#c98a4b", "z": -24, "sombra": null},
+				{"ret": [18, 112, 112, 56], "canto": 12, "cor": "#a65a2e", "rodar": -7, "z": -18}
+			]
+		},
+		"fisga": {
+			"cores": {},
+			"tras": [
+				{"linha": [[-34, 104], [-28, 68], [0, 44], [28, 68], [34, 104]], "largura": 14, "cor": "#a65a2e", "z": -26, "contorno": 11, "sombra": null},
+				{"linha": [[0, -14], [0, 44]], "largura": 14, "cor": "#a65a2e", "z": -23, "contorno": 11, "sombra": null},
+				{"linha": [[-34, 98], [0, 80], [34, 98]], "largura": 8, "cor": "#e8432f", "z": -19, "contorno": 0, "sombra": null}
+			]
+		},
+		"telemovel": {
+			"cores": {},
+			"tras": [
+				{"ret": [4, 56, 62, 104], "canto": 10, "cor": "#58c4e0", "z": -24, "contorno": 14},
+				{"elipse": [-12, 92, 6, 6], "cor": "#060507", "z": -18, "contorno": 0, "sombra": null}
+			]
+		},
+		"regua": {
+			"cores": {},
+			"tras": [
+				{"ret": [4, 76, 34, 170], "cor": "#f2c23c", "z": -24, "contorno": 13},
+				{"ret": [12, 30, 10, 5], "cor": "#060507", "z": -20, "contorno": 0, "sombra": null},
+				{"ret": [12, 52, 16, 5], "cor": "#060507", "z": -19, "contorno": 0, "sombra": null},
+				{"ret": [12, 74, 10, 5], "cor": "#060507", "z": -18, "contorno": 0, "sombra": null},
+				{"ret": [12, 96, 16, 5], "cor": "#060507", "z": -17, "contorno": 0, "sombra": null},
+				{"ret": [12, 118, 10, 5], "cor": "#060507", "z": -16, "contorno": 0, "sombra": null},
+				{"ret": [12, 140, 16, 5], "cor": "#060507", "z": -15, "contorno": 0, "sombra": null}
+			]
+		},
+		"fita": {
+			"cores": {},
+			"tras": [
+				{"linha": [[30, 14], [96, 14]], "largura": 12, "cor": "#f7f1e1", "z": -26, "contorno": 7, "sombra": null},
+				{"ret": [4, 14, 58, 58], "canto": 14, "cor": "#e2453a", "z": -24, "contorno": 13},
+				{"elipse": [4, 16, 13, 13], "cor": "#f2c233", "z": -18, "contorno": 0, "sombra": null}
+			]
+		},
+		"multas": {
+			"cores": {},
+			"tras": [
+				{"ret": [2, 52, 74, 92], "cor": "#fff3a0", "z": -24, "contorno": 13},
+				{"ret": [2, 94, 74, 14], "cor": "#2f5fae", "z": -20, "contorno": 0, "sombra": null},
+				{"linha": [[-22, 72], [24, 72]], "largura": 5, "cor": "#060507", "z": -19, "contorno": 0, "sombra": null},
+				{"linha": [[-22, 55], [24, 55]], "largura": 5, "cor": "#060507", "z": -18, "contorno": 0, "sombra": null},
+				{"linha": [[-22, 38], [24, 38]], "largura": 5, "cor": "#060507", "z": -17, "contorno": 0, "sombra": null}
+			]
+		},
+		"folha": {
+			"cores": {},
+			"tras": [
+				{"ret": [4, 66, 100, 124], "cor": "#fffdf5", "z": -24, "contorno": 13},
+				{"linha": [[-32, 106], [38, 106]], "largura": 5, "cor": "#6a6874", "z": -20, "contorno": 0, "sombra": null},
+				{"linha": [[-32, 88], [38, 88]], "largura": 5, "cor": "#6a6874", "z": -19, "contorno": 0, "sombra": null},
+				{"linha": [[-32, 70], [38, 70]], "largura": 5, "cor": "#6a6874", "z": -18, "contorno": 0, "sombra": null},
+				{"linha": [[-32, 52], [38, 52]], "largura": 5, "cor": "#6a6874", "z": -17, "contorno": 0, "sombra": null},
+				{"elipse": [28, 28, 14, 14], "cor": "#e2453a", "z": -15, "contorno": 0, "sombra": null}
+			]
+		},
+		"pao": {
+			"cores": {},
+			"tras": [{"pontos": [[-46, 20], [-30, 52], [10, 62], [46, 46], [54, 16], [10, 4]], "curva": true, "cor": "#d9964a", "z": -24, "contorno": 13}]
+		},
+		"taca": {
+			"cores": {},
+			"tras": [
+				{"pontos": [[-44, 62], [52, 62], [34, 16], [-26, 16]], "cor": "#5aa0e0", "z": -24, "contorno": 13},
+				{"ret": [4, 58, 84, 9], "cor": "#e8a23a", "z": -19, "contorno": 0, "sombra": null}
+			]
+		},
+		"envelope": {
+			"cores": {},
+			"tras": [
+				{"ret": [4, 48, 112, 76], "cor": "#fffdf5", "z": -24, "contorno": 13},
+				{"linha": [[-46, 80], [4, 44], [54, 80]], "largura": 6, "cor": "#060507", "z": -19, "contorno": 0, "sombra": null}
+			]
+		},
+		"bocadinho": {
+			"cores": {},
+			"tras": [
+				{"pontos": [[-24, 30], [-14, 58], [16, 62], [30, 40], [22, 18], [-6, 14]], "cor": "#fffdf5", "z": -24, "contorno": 11},
+				{"linha": [[-8, 42], [16, 42]], "largura": 5, "cor": "#060507", "z": -19, "contorno": 0, "sombra": null}
+			]
+		}
+	},
+	"cenarios": {
+		"sala": {
+			"nome": "Sala de aula",
+			"textos": {
+				"pt-PT": {
+					"LICAO": "Hoje:",
+					"CONTA": "medir tudo",
+					"NAO": "NÃO MEXER",
+					"CM": "30 CM",
+					"CERT": "SILÊNCIO",
+					"CERT2": "mínimo: 30 cm",
+					"RECADO": "Fui trabalhar."
+				}
+			},
+			"cores": {"parede": "#a9d2a4", "lambril": "#6fa98a", "chao": "#c9a46c"},
+			"chao": "chao",
+			"planos": {
+				"geral": {"centro": [0, 322], "altura": 744},
+				"prego": {"centro": [120, 480], "altura": 330, "sem": ["regua", "xico", "kika", "palpite", "multa", "maozinhas", "juiz", "mao"]},
+				"marcas": {"centro": [245, 440], "altura": 330, "sem": ["regua", "xico", "kika", "palpite", "multa", "maozinhas", "juiz", "mao"]},
+				"cartaz": {"centro": [300, 590], "altura": 330, "sem": ["regua", "xico", "kika", "palpite", "multa", "maozinhas", "juiz", "mao"]},
+				"cadeira": {"centro": [-352, 170], "altura": 420}
+			},
+			"grupos": [
+				{
+					"nome": "Parede",
+					"z": -3.2,
+					"pecas": [{"ret": [0, 700, 5200, 1500], "cor": "parede", "tremor": 0}, {"ret": [0, 110, 5200, 190], "cor": "lambril", "tremor": 0}, {"ret": [0, 206, 5200, 12], "cor": "#060507", "tremor": 0}]
+				},
+				{
+					"nome": "Porta",
+					"z": -3.05,
+					"pecas": [{"ret": [-570, 290.0, 234, 470], "cor": "#7a4b2a", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [-570, 286.0, 200, 440], "cor": "#e06a3c", "contorno": 6, "cor_contorno": "#060507", "tremor": 0}, {"ret": [-570, 382.8, 110.00000000000001, 123.20000000000002], "cor": "#cfe9ee", "tremor": 0}, {"elipse": [-498.0, 250.79999999999998, 10, 10], "lados": 28, "cor": "#f2c233", "contorno": 5, "cor_contorno": "#060507", "tremor": 0}]
+				},
+				{
+					"nome": "Quadro",
+					"z": -3.0,
+					"pecas": [{"ret": [-190, 500, 470, 290], "cor": "#a8693a", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [-190, 500, 430, 250], "cor": "#2f6b57", "tremor": 0}, {"texto": "LICAO", "em": [-290, 560], "tamanho": 40, "cor": "#eef4ea"}, {"texto": "CONTA", "em": [-190, 480], "tamanho": 52, "cor": "#eef4ea"}, {"ret": [-190, 346, 430, 16], "cor": "#a8693a", "contorno": 7, "cor_contorno": "#060507", "tremor": 0}, {"ret": [-330, 360, 40, 10], "cor": "#ffffff", "tremor": 0}, {"ret": [-60, 362, 60, 16], "cor": "#5aa0e0", "tremor": 0}]
+				},
+				{
+					"nome": "Prego",
+					"z": -3.0,
+					"pecas": [{"ret": [120, 490, 110, 290], "cor": "#f7e7c0", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [120, 482, 46, 224], "cor": "#e3cc94", "tremor": 0}, {"ret": [120, 662, 150, 42], "cor": "#e2453a", "contorno": 7, "cor_contorno": "#060507", "tremor": 0}, {"texto": "NAO", "em": [120, 662], "tamanho": 17, "cor": "#ffffff"}, {"elipse": [120, 600, 9, 9], "lados": 28, "cor": "#8d8f98", "contorno": 5, "cor_contorno": "#060507", "tremor": 0}]
+				},
+				{
+					"nome": "ReguaNoPrego",
+					"z": -2.8,
+					"pivo": [120, 482],
+					"pecas": [{"ret": [0, 0, 38, 216], "cor": "#f2c23c", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [9, -88, 11, 5], "cor": "#060507", "tremor": 0, "contorno": 0}, {"ret": [9, -66, 18, 5], "cor": "#060507", "tremor": 0, "contorno": 0}, {"ret": [9, -44, 11, 5], "cor": "#060507", "tremor": 0, "contorno": 0}, {"ret": [9, -22, 18, 5], "cor": "#060507", "tremor": 0, "contorno": 0}, {"ret": [9, 0, 11, 5], "cor": "#060507", "tremor": 0, "contorno": 0}, {"ret": [9, 22, 18, 5], "cor": "#060507", "tremor": 0, "contorno": 0}, {"ret": [9, 44, 11, 5], "cor": "#060507", "tremor": 0, "contorno": 0}, {"ret": [9, 66, 18, 5], "cor": "#060507", "tremor": 0, "contorno": 0}, {"ret": [9, 88, 11, 5], "cor": "#060507", "tremor": 0, "contorno": 0}]
+				},
+				{
+					"nome": "Recado",
+					"z": -2.8,
+					"pecas": [{"ret": [122, 470, 96, 80], "cor": "#fff3a0", "contorno": 6, "cor_contorno": "#060507", "tremor": 0, "rodar": -5}, {"texto": "RECADO", "em": [122, 470], "tamanho": 12, "cor": "#060507"}]
+				},
+				{
+					"nome": "Certificado",
+					"z": -2.95,
+					"pecas": [{"ret": [308, 630, 204, 120], "cor": "#fffaf0", "contorno": 8, "cor_contorno": "#060507", "tremor": 0}, {"texto": "CERT", "em": [308, 652], "tamanho": 28, "cor": "#c4303a"}, {"texto": "CERT2", "em": [308, 606], "tamanho": 19, "cor": "#060507"}]
+				},
+				{
+					"nome": "Marca12",
+					"z": -3.17,
+					"pecas": [{"linha": [[191, 440], [259, 440]], "largura": 7, "cor": "#3b3a44", "tremor": 0}, {"linha": [[225, 394], [225, 432]], "largura": 5, "cor": "#3b3a44", "tremor": 0}, {"linha": [[215, 420], [225, 432], [235, 420]], "largura": 5, "cor": "#3b3a44", "tremor": 0}, {"texto": "12", "em": [225, 474], "tamanho": 38, "cor": "#3b3a44"}]
+				},
+				{
+					"nome": "Marca5",
+					"z": -3.17,
+					"pecas": [{"linha": [[276, 440], [344, 440]], "largura": 7, "cor": "#3b3a44", "tremor": 0}, {"linha": [[310, 394], [310, 432]], "largura": 5, "cor": "#3b3a44", "tremor": 0}, {"linha": [[300, 420], [310, 432], [320, 420]], "largura": 5, "cor": "#3b3a44", "tremor": 0}, {"texto": "5", "em": [310, 474], "tamanho": 38, "cor": "#3b3a44"}]
+				},
+				{
+					"nome": "Janela",
+					"z": -3.0,
+					"pecas": [{"ret": [515, 500, 230, 250], "cor": "#f7f1e1", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [515, 500, 196, 216], "cor": "#8fd0ea", "tremor": 0}, {"elipse": [485, 520, 36, 17], "lados": 28, "cor": "#ffffff", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"elipse": [519, 530, 32, 20], "lados": 28, "cor": "#ffffff", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"ret": [515, 500, 11, 216], "cor": "#f7f1e1", "tremor": 0}, {"ret": [515, 500, 196, 11], "cor": "#f7f1e1", "tremor": 0}, {"ret": [515, 369.0, 260, 18], "cor": "#f7f1e1", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}]
+				},
+				{
+					"nome": "Relogio",
+					"z": -3.0,
+					"pecas": [{"elipse": [-420, 640, 44, 44], "lados": 28, "cor": "#ffffff", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"linha": [[-420, 640], [-420, 668]], "largura": 7, "cor": "#060507", "tremor": 0}, {"linha": [[-420, 640], [-400, 630]], "largura": 7, "cor": "#060507", "tremor": 0}]
+				},
+				{
+					"nome": "Secretaria",
+					"z": -1.7,
+					"pecas": [{"ret": [420, 120, 300, 170], "cor": "#c07a40", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [420, 216, 336, 26], "cor": "#e09a55", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [420, 120, 220, 100], "cor": "#a8652f", "contorno": 5, "cor_contorno": "#060507", "tremor": 0}, {"ret": [340, 244, 70, 26], "cor": "#e2453a", "contorno": 7, "cor_contorno": "#060507", "tremor": 0}, {"ret": [345, 266, 60, 18], "cor": "#3f7fd0", "contorno": 7, "cor_contorno": "#060507", "tremor": 0}, {"elipse": [520, 252, 20, 22], "lados": 28, "cor": "#e2453a", "contorno": 7, "cor_contorno": "#060507", "tremor": 0}, {"linha": [[520, 272], [528, 290]], "largura": 6, "cor": "#060507", "tremor": 0}]
+				},
+				{
+					"nome": "Cadeira",
+					"z": -0.8,
+					"pivo": [-352, 72],
+					"pecas": [{"ret": [-48, -20, 14, 86], "cor": "#8d8f98", "contorno": 9, "cor_contorno": "#060507", "tremor": 0, "rodar": 3}, {"ret": [44, -22, 14, 82], "cor": "#8d8f98", "contorno": 9, "cor_contorno": "#060507", "tremor": 0, "rodar": -2}, {"ret": [-46, 84, 14, 150], "cor": "#8d8f98", "contorno": 9, "cor_contorno": "#060507", "tremor": 0, "rodar": 5}, {"ret": [0, 28, 124, 22], "cor": "#d8873a", "contorno": 9, "cor_contorno": "#060507", "tremor": 0, "canto": 6, "rodar": -5}, {"ret": [-44, 136, 34, 84], "cor": "#d8873a", "contorno": 9, "cor_contorno": "#060507", "tremor": 0, "canto": 8, "rodar": 5}]
+				}
+			],
+			"actores": [
+				{"id": "regua", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "xico", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "kika", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "palpite", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "multa", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "maozinhas", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "juiz", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "mao", "marcas": {"geral": {"em": [3000, 0], "z": -0.5}}}
+			]
+		},
+		"corredor": {
+			"nome": "Corredor",
+			"textos": {"pt-PT": {"CORRER": "PROIBIDO CORRER", "SALA": "SALA 3", "AVISOS": "AVISOS", "CANTINA": "CANTINA"}},
+			"cores": {"parede": "#f0cf86", "lambril": "#d98a4e", "chao": "#8fb7c4"},
+			"chao": "chao",
+			"planos": {
+				"geral": {"centro": [0, 322], "altura": 744},
+				"marcas": {"centro": [60, 440], "altura": 330, "sem": ["regua", "xico", "kika", "palpite", "multa", "maozinhas", "juiz", "mao"]},
+				"dedadas": {"centro": [200, 330], "altura": 330, "sem": ["regua", "xico", "kika", "palpite", "multa", "maozinhas", "juiz", "mao"]},
+				"letreiro": {"centro": [20, 600], "altura": 300, "sem": ["regua", "xico", "kika", "palpite", "multa", "maozinhas", "juiz", "mao"]}
+			},
+			"grupos": [
+				{
+					"nome": "Parede",
+					"z": -3.2,
+					"pecas": [{"ret": [0, 700, 5200, 1500], "cor": "parede", "tremor": 0}, {"ret": [0, 110, 5200, 190], "cor": "lambril", "tremor": 0}, {"ret": [0, 206, 5200, 12], "cor": "#060507", "tremor": 0}]
+				},
+				{
+					"nome": "Cacifos",
+					"z": -3.0,
+					"pecas": [{"ret": [-640, 290, 104, 430], "cor": "#4f8fd0", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [-640, 440, 60, 8], "cor": "#060507", "tremor": 0}, {"ret": [-640, 420, 60, 8], "cor": "#060507", "tremor": 0}, {"ret": [-640, 400, 60, 8], "cor": "#060507", "tremor": 0}, {"elipse": [-608, 290, 8, 8], "lados": 28, "cor": "#f7f1e1", "contorno": 4, "cor_contorno": "#060507", "tremor": 0}, {"ret": [-528, 290, 104, 430], "cor": "#58b8a8", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [-528, 440, 60, 8], "cor": "#060507", "tremor": 0}, {"ret": [-528, 420, 60, 8], "cor": "#060507", "tremor": 0}, {"ret": [-528, 400, 60, 8], "cor": "#060507", "tremor": 0}, {"elipse": [-496, 290, 8, 8], "lados": 28, "cor": "#f7f1e1", "contorno": 4, "cor_contorno": "#060507", "tremor": 0}, {"ret": [-416, 290, 104, 430], "cor": "#4f8fd0", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [-416, 440, 60, 8], "cor": "#060507", "tremor": 0}, {"ret": [-416, 420, 60, 8], "cor": "#060507", "tremor": 0}, {"ret": [-416, 400, 60, 8], "cor": "#060507", "tremor": 0}, {"elipse": [-384, 290, 8, 8], "lados": 28, "cor": "#f7f1e1", "contorno": 4, "cor_contorno": "#060507", "tremor": 0}, {"ret": [-304, 290, 104, 430], "cor": "#58b8a8", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [-304, 440, 60, 8], "cor": "#060507", "tremor": 0}, {"ret": [-304, 420, 60, 8], "cor": "#060507", "tremor": 0}, {"ret": [-304, 400, 60, 8], "cor": "#060507", "tremor": 0}, {"elipse": [-272, 290, 8, 8], "lados": 28, "cor": "#f7f1e1", "contorno": 4, "cor_contorno": "#060507", "tremor": 0}]
+				},
+				{
+					"nome": "Letreiro",
+					"z": -3.0,
+					"pecas": [{"ret": [20, 620, 330, 66], "cor": "#e2453a", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"texto": "CORRER", "em": [20, 620], "tamanho": 30, "cor": "#ffffff"}]
+				},
+				{
+					"nome": "Marca10",
+					"z": -3.17,
+					"pecas": [{"linha": [[-44, 440], [24, 440]], "largura": 7, "cor": "#3b3a44", "tremor": 0}, {"linha": [[-10, 394], [-10, 432]], "largura": 5, "cor": "#3b3a44", "tremor": 0}, {"linha": [[-20, 420], [-10, 432], [0, 420]], "largura": 5, "cor": "#3b3a44", "tremor": 0}, {"texto": "10", "em": [-10, 474], "tamanho": 38, "cor": "#3b3a44"}]
+				},
+				{
+					"nome": "Marca8",
+					"z": -3.17,
+					"pecas": [{"linha": [[96, 440], [164, 440]], "largura": 7, "cor": "#3b3a44", "tremor": 0}, {"linha": [[130, 394], [130, 432]], "largura": 5, "cor": "#3b3a44", "tremor": 0}, {"linha": [[120, 420], [130, 432], [140, 420]], "largura": 5, "cor": "#3b3a44", "tremor": 0}, {"texto": "8", "em": [130, 474], "tamanho": 38, "cor": "#3b3a44"}]
+				},
+				{
+					"nome": "Extintor",
+					"z": -2.9,
+					"pecas": [{"ret": [-150, 330, 46, 120], "cor": "#e2453a", "contorno": 9, "cor_contorno": "#060507", "tremor": 0, "canto": 14}, {"ret": [-150, 400, 24, 24], "cor": "#060507", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"linha": [[-150, 408], [-122, 392], [-118, 340]], "largura": 9, "cor": "#060507", "tremor": 0}]
+				},
+				{
+					"nome": "Porta",
+					"z": -3.05,
+					"pecas": [{"ret": [400, 290.0, 234, 470], "cor": "#7a4b2a", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [400, 286.0, 200, 440], "cor": "#7a5fc0", "contorno": 6, "cor_contorno": "#060507", "tremor": 0}, {"ret": [400, 382.8, 110.00000000000001, 123.20000000000002], "cor": "#cfe9ee", "tremor": 0}, {"elipse": [472.0, 250.79999999999998, 10, 10], "lados": 28, "cor": "#f2c233", "contorno": 5, "cor_contorno": "#060507", "tremor": 0}, {"ret": [400, 552, 130, 40], "cor": "#f7f1e1", "contorno": 6, "cor_contorno": "#060507", "tremor": 0}, {"texto": "SALA", "em": [400, 552], "tamanho": 20, "cor": "#060507"}]
+				},
+				{
+					"nome": "Seta",
+					"z": -3.0,
+					"pecas": [{"pontos": [[545, 520], [625, 520], [625, 545], [672, 500], [625, 455], [625, 480], [545, 480]], "cor": "#58a868", "contorno": 7, "cor_contorno": "#060507", "tremor": 0}]
+				},
+				{
+					"nome": "Dedadas",
+					"z": -3.15,
+					"pecas": [{"elipse": [108, 300, 7, 9], "lados": 28, "cor": "#2a2933", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"elipse": [118, 312, 7, 9], "lados": 28, "cor": "#2a2933", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"elipse": [130, 315, 7, 9], "lados": 28, "cor": "#2a2933", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"elipse": [141, 310, 7, 9], "lados": 28, "cor": "#2a2933", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"elipse": [150, 294, 7, 9], "lados": 28, "cor": "#2a2933", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"elipse": [170, 330, 7, 9], "lados": 28, "cor": "#2a2933", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"elipse": [180, 342, 7, 9], "lados": 28, "cor": "#2a2933", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"elipse": [192, 345, 7, 9], "lados": 28, "cor": "#2a2933", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"elipse": [203, 340, 7, 9], "lados": 28, "cor": "#2a2933", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"elipse": [212, 324, 7, 9], "lados": 28, "cor": "#2a2933", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"elipse": [232, 300, 7, 9], "lados": 28, "cor": "#2a2933", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"elipse": [242, 312, 7, 9], "lados": 28, "cor": "#2a2933", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"elipse": [254, 315, 7, 9], "lados": 28, "cor": "#2a2933", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"elipse": [265, 310, 7, 9], "lados": 28, "cor": "#2a2933", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"elipse": [274, 294, 7, 9], "lados": 28, "cor": "#2a2933", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}]
+				}
+			],
+			"actores": [
+				{"id": "regua", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "xico", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "kika", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "palpite", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "multa", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "maozinhas", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "juiz", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "mao", "marcas": {"geral": {"em": [3000, 0], "z": -0.9}}}
+			]
+		},
+		"cantina": {
+			"nome": "Cantina",
+			"textos": {"pt-PT": {"EMENTA": "EMENTA", "HOJE": "Hoje: sopa", "AMANHA": "Amanhã: o resto"}},
+			"cores": {"parede": "#f3b7a0", "lambril": "#e5785f", "chao": "#e9dcc0"},
+			"chao": "chao",
+			"planos": {
+				"geral": {"centro": [0, 322], "altura": 744},
+				"ementa": {"centro": [-440, 540], "altura": 340, "sem": ["regua", "xico", "kika", "palpite", "multa", "maozinhas", "juiz", "mao"]},
+				"mesa": {"centro": [-10, 250], "altura": 380, "sem": ["regua", "xico", "kika", "palpite", "multa", "maozinhas", "juiz", "mao"]}
+			},
+			"grupos": [
+				{
+					"nome": "Parede",
+					"z": -3.2,
+					"pecas": [{"ret": [0, 700, 5200, 1500], "cor": "parede", "tremor": 0}, {"ret": [0, 110, 5200, 190], "cor": "lambril", "tremor": 0}, {"ret": [0, 206, 5200, 12], "cor": "#060507", "tremor": 0}]
+				},
+				{
+					"nome": "Ementa",
+					"z": -3.0,
+					"pecas": [{"ret": [-440, 540, 330, 210], "cor": "#a8693a", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [-440, 540, 296, 176], "cor": "#2b2f3a", "tremor": 0}, {"texto": "EMENTA", "em": [-440, 598], "tamanho": 34, "cor": "#ffd23c"}, {"texto": "HOJE", "em": [-440, 544], "tamanho": 30, "cor": "#ffffff"}, {"texto": "AMANHA", "em": [-440, 496], "tamanho": 27, "cor": "#ffffff"}]
+				},
+				{
+					"nome": "Janela",
+					"z": -3.0,
+					"pecas": [{"ret": [-120, 540, 190, 210], "cor": "#f7f1e1", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [-120, 540, 156, 176], "cor": "#8fd0ea", "tremor": 0}, {"elipse": [-150, 560, 36, 17], "lados": 28, "cor": "#ffffff", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"elipse": [-116, 570, 32, 20], "lados": 28, "cor": "#ffffff", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"ret": [-120, 540, 11, 176], "cor": "#f7f1e1", "tremor": 0}, {"ret": [-120, 540, 156, 11], "cor": "#f7f1e1", "tremor": 0}, {"ret": [-120, 429.0, 220, 18], "cor": "#f7f1e1", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}]
+				},
+				{
+					"nome": "Guiche",
+					"z": -3.0,
+					"pecas": [{"ret": [380, 520, 520, 270], "cor": "#fff3dc", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [380, 520, 480, 230], "cor": "#6d4a5c", "tremor": 0}, {"ret": [380, 386, 560, 24], "cor": "#d5d9de", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}]
+				},
+				{
+					"nome": "Balcao",
+					"z": -2.5,
+					"pecas": [{"ret": [380, 210, 600, 280], "cor": "#58b8a8", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [380, 352, 640, 26], "cor": "#f7f1e1", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [150, 210, 8, 250], "cor": "#3f9587", "tremor": 0}, {"ret": [265, 210, 8, 250], "cor": "#3f9587", "tremor": 0}, {"ret": [380, 210, 8, 250], "cor": "#3f9587", "tremor": 0}, {"ret": [495, 210, 8, 250], "cor": "#3f9587", "tremor": 0}, {"ret": [610, 210, 8, 250], "cor": "#3f9587", "tremor": 0}]
+				},
+				{
+					"nome": "Tachos",
+					"z": -2.55,
+					"pecas": [{"ret": [230, 396, 100, 64], "cor": "#8d99a6", "contorno": 9, "cor_contorno": "#060507", "tremor": 0, "canto": 8}, {"ret": [230, 432, 116, 14], "cor": "#d5d9de", "contorno": 7, "cor_contorno": "#060507", "tremor": 0}, {"elipse": [230, 446, 9, 8], "lados": 28, "cor": "#060507", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"ret": [400, 396, 100, 64], "cor": "#e2453a", "contorno": 9, "cor_contorno": "#060507", "tremor": 0, "canto": 8}, {"ret": [400, 432, 116, 14], "cor": "#d5d9de", "contorno": 7, "cor_contorno": "#060507", "tremor": 0}, {"elipse": [400, 446, 9, 8], "lados": 28, "cor": "#060507", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"ret": [560, 396, 100, 64], "cor": "#8d99a6", "contorno": 9, "cor_contorno": "#060507", "tremor": 0, "canto": 8}, {"ret": [560, 432, 116, 14], "cor": "#d5d9de", "contorno": 7, "cor_contorno": "#060507", "tremor": 0}, {"elipse": [560, 446, 9, 8], "lados": 28, "cor": "#060507", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"efeito": "fumo", "em": [400, 450], "tamanho": [130, 230], "forca": 0.6}]
+				},
+				{
+					"nome": "Mesa",
+					"z": -1.3,
+					"pecas": [{"ret": [-150, 90, 20, 150], "cor": "#8d8f98", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [130, 90, 20, 150], "cor": "#8d8f98", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [-10, 172, 420, 26], "cor": "#e09a55", "contorno": 9, "cor_contorno": "#060507", "tremor": 0, "canto": 8}]
+				},
+				{
+					"nome": "Terrina",
+					"z": -1.25,
+					"pecas": [{"elipse": [-10, 222, 74, 42], "lados": 28, "cor": "#f7f1e1", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [-10, 250, 160, 16], "cor": "#f7f1e1", "contorno": 9, "cor_contorno": "#060507", "tremor": 0, "canto": 6}, {"elipse": [-10, 270, 16, 12], "lados": 28, "cor": "#e2453a", "contorno": 7, "cor_contorno": "#060507", "tremor": 0}]
+				},
+				{
+					"nome": "Tacas",
+					"z": -1.2,
+					"pecas": [{"pontos": [[-160, 214], [-90, 214], [-104, 188], [-146, 188]], "cor": "#5aa0e0", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"pontos": [[80, 214], [150, 214], [136, 188], [94, 188]], "cor": "#5aa0e0", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [-125, 216, 80, 8], "cor": "#e8a23a", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"ret": [115, 216, 80, 8], "cor": "#e8a23a", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}]
+				}
+			],
+			"actores": [
+				{"id": "regua", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "xico", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "kika", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "palpite", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "multa", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "maozinhas", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "juiz", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "mao", "marcas": {"geral": {"em": [3000, 0], "z": 0}}}
+			]
+		},
+		"gabinete": {
+			"nome": "Gabinete do director",
+			"textos": {"pt-PT": {"JA": "VOLTO JÁ", "DIR": "O Director"}},
+			"cores": {"parede": "#8f7fc4", "lambril": "#5e4a96", "chao": "#b0533f"},
+			"chao": "chao",
+			"planos": {
+				"geral": {"centro": [0, 322], "altura": 744},
+				"retrato": {"centro": [0, 590], "altura": 320, "sem": ["regua", "xico", "kika", "palpite", "multa", "maozinhas", "juiz", "mao"]},
+				"secretaria": {"centro": [0, 310], "altura": 520}
+			},
+			"grupos": [
+				{
+					"nome": "Parede",
+					"z": -3.4,
+					"pecas": [{"ret": [0, 700, 5200, 1500], "cor": "parede", "tremor": 0}, {"ret": [0, 110, 5200, 190], "cor": "lambril", "tremor": 0}, {"ret": [0, 206, 5200, 12], "cor": "#060507", "tremor": 0}]
+				},
+				{
+					"nome": "Retrato",
+					"z": -3.2,
+					"pecas": [{"ret": [0, 600, 190, 220], "cor": "#f2c233", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [0, 600, 150, 180], "cor": "#e9dcc0", "tremor": 0}, {"linha": [[-54, 520], [-54, 560], [0, 600], [54, 560], [54, 520]], "largura": 7, "cor": "#b7a57e", "tremor": 0}, {"elipse": [0, 624, 40, 44], "lados": 28, "cor": "#d9c9a0", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"ret": [0, 560, 150, 44], "cor": "#ffffff", "contorno": 6, "cor_contorno": "#060507", "tremor": 0, "rodar": -7}, {"texto": "JA", "em": [0, 560], "tamanho": 22, "cor": "#c4303a", "z": 24}, {"ret": [0, 470, 120, 26], "cor": "#f2c233", "contorno": 5, "cor_contorno": "#060507", "tremor": 0}, {"texto": "DIR", "em": [0, 470], "tamanho": 14, "cor": "#060507"}]
+				},
+				{
+					"nome": "Estante",
+					"z": -3.1,
+					"pecas": [{"ret": [-520, 340, 250, 540], "cor": "#a8693a", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [-520, 150, 216, 104], "cor": "#6b3f20", "tremor": 0}, {"ret": [-520, 275, 216, 104], "cor": "#6b3f20", "tremor": 0}, {"ret": [-520, 400, 216, 104], "cor": "#6b3f20", "tremor": 0}, {"ret": [-520, 525, 216, 104], "cor": "#6b3f20", "tremor": 0}, {"ret": [-605, 140, 24, 80], "cor": "#e2453a", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-571, 143, 24, 88], "cor": "#f2c233", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-537, 146, 24, 96], "cor": "#5aa0e0", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-503, 140, 24, 80], "cor": "#58a868", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-469, 143, 24, 88], "cor": "#f7f1e1", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-435, 146, 24, 96], "cor": "#e2453a", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-605, 265, 24, 96], "cor": "#5aa0e0", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-571, 268, 24, 80], "cor": "#58a868", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-537, 271, 24, 88], "cor": "#f7f1e1", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-503, 265, 24, 96], "cor": "#e2453a", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-469, 268, 24, 80], "cor": "#f2c233", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-435, 271, 24, 88], "cor": "#5aa0e0", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-605, 390, 24, 88], "cor": "#f7f1e1", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-571, 393, 24, 96], "cor": "#e2453a", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-537, 396, 24, 80], "cor": "#f2c233", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-503, 390, 24, 88], "cor": "#5aa0e0", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-469, 393, 24, 96], "cor": "#58a868", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-435, 396, 24, 80], "cor": "#f7f1e1", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-605, 515, 24, 80], "cor": "#f2c233", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-571, 518, 24, 88], "cor": "#5aa0e0", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-537, 521, 24, 96], "cor": "#58a868", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-503, 515, 24, 80], "cor": "#f7f1e1", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-469, 518, 24, 88], "cor": "#e2453a", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}, {"ret": [-435, 521, 24, 96], "cor": "#f2c233", "tremor": 0, "contorno": 4, "cor_contorno": "#060507"}]
+				},
+				{
+					"nome": "Janela",
+					"z": -3.2,
+					"pecas": [{"ret": [330, 540, 220, 240], "cor": "#f7f1e1", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [330, 540, 186, 206], "cor": "#8fd0ea", "tremor": 0}, {"elipse": [300, 560, 36, 17], "lados": 28, "cor": "#ffffff", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"elipse": [334, 570, 32, 20], "lados": 28, "cor": "#ffffff", "contorno": 0, "cor_contorno": "#060507", "tremor": 0}, {"ret": [330, 540, 11, 206], "cor": "#f7f1e1", "tremor": 0}, {"ret": [330, 540, 186, 11], "cor": "#f7f1e1", "tremor": 0}, {"ret": [330, 414.0, 250, 18], "cor": "#f7f1e1", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}]
+				},
+				{
+					"nome": "Planta",
+					"z": -2.6,
+					"pecas": [{"pontos": [[500, 190], [600, 190], [584, 84], [516, 84]], "cor": "#e06a3c", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"pontos": [[550, 190], [480, 340], [445.0, 300]], "cor": "#58a868", "contorno": 7, "cor_contorno": "#060507", "tremor": 0}, {"pontos": [[550, 190], [516, 400], [499.0, 360]], "cor": "#58a868", "contorno": 7, "cor_contorno": "#060507", "tremor": 0}, {"pontos": [[550, 190], [560, 430], [565.0, 390]], "cor": "#58a868", "contorno": 7, "cor_contorno": "#060507", "tremor": 0}, {"pontos": [[550, 190], [594, 390], [616.0, 350]], "cor": "#58a868", "contorno": 7, "cor_contorno": "#060507", "tremor": 0}, {"pontos": [[550, 190], [624, 330], [661.0, 290]], "cor": "#58a868", "contorno": 7, "cor_contorno": "#060507", "tremor": 0}]
+				},
+				{
+					"nome": "Cadeira",
+					"z": -1.9,
+					"pivo": [-335, 72],
+					"pecas": [{"ret": [-48, -20, 14, 86], "cor": "#8d8f98", "contorno": 9, "cor_contorno": "#060507", "tremor": 0, "rodar": 3}, {"ret": [44, -22, 14, 82], "cor": "#8d8f98", "contorno": 9, "cor_contorno": "#060507", "tremor": 0, "rodar": -2}, {"ret": [-46, 84, 14, 150], "cor": "#8d8f98", "contorno": 9, "cor_contorno": "#060507", "tremor": 0, "rodar": 5}, {"ret": [0, 28, 124, 22], "cor": "#d8873a", "contorno": 9, "cor_contorno": "#060507", "tremor": 0, "canto": 6, "rodar": -5}, {"ret": [-44, 136, 34, 84], "cor": "#d8873a", "contorno": 9, "cor_contorno": "#060507", "tremor": 0, "canto": 8, "rodar": 5}]
+				},
+				{
+					"nome": "Secretaria",
+					"z": -0.6,
+					"pecas": [{"ret": [0, 96, 560, 176], "cor": "#a8562f", "contorno": 9, "cor_contorno": "#060507", "tremor": 0}, {"ret": [-150, 96, 200, 120], "cor": "#8a4325", "contorno": 5, "cor_contorno": "#060507", "tremor": 0}, {"ret": [150, 96, 200, 120], "cor": "#8a4325", "contorno": 5, "cor_contorno": "#060507", "tremor": 0}, {"ret": [0, 190, 620, 28], "cor": "#d8873a", "contorno": 9, "cor_contorno": "#060507", "tremor": 0, "canto": 6}, {"ret": [-232, 212, 74, 16], "cor": "#ffffff", "contorno": 6, "cor_contorno": "#060507", "tremor": 0}, {"ret": [-228, 226, 74, 12], "cor": "#ffffff", "contorno": 6, "cor_contorno": "#060507", "tremor": 0}]
+				}
+			],
+			"actores": [
+				{"id": "regua", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "xico", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "kika", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "palpite", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "multa", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "maozinhas", "marcas": {"geral": {"em": [3000, 0], "z": 0}}},
+				{"id": "juiz", "marcas": {"geral": {"em": [3000, 0], "z": -1.15}}},
+				{"id": "mao", "marcas": {"geral": {"em": [3000, 0], "z": -0.35}}}
+			]
+		}
+	}
+}

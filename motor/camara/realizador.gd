@@ -24,6 +24,11 @@ var _antes_dele := ""
 var _acaso := RandomNumberGenerator.new()
 
 
+## Para bonecos de outra estatura, o serie.json troca-os: "enquadramentos": {"perto": [500, -40]}.
+static func tamanho(como: String) -> Array:
+	return Serie.dado("enquadramentos", {}).get(como, TAMANHOS.get(como, TAMANHOS.perto))
+
+
 ## O plano para uma fala, ou {} para ficar como está.
 func escolher(f: Dictionary, c: Cenario, nova_parte: bool) -> Dictionary:
 	var quem := str(f.get("personagem", ""))

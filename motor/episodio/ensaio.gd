@@ -6,6 +6,7 @@ extends CanvasLayer
 ## erros, ficam escritos no ecrã até se corrigirem.
 ##   seta direita e esquerda: fala seguinte e anterior     espaço: parar e continuar
 ##   R: repetir a fala                                      Home: do princípio
+##   Esc: voltar ao menu, se se veio de lá
 
 const DE_QUANTO_EM_QUANTO := 0.5
 
@@ -88,6 +89,8 @@ func _unhandled_key_input(tecla: InputEvent) -> void:
 			_ir(onde)
 		KEY_HOME:
 			_ir(0)
+		KEY_ESCAPE when Menu.aberto:
+			Menu.voltar(get_tree())
 		KEY_SPACE:
 			get_tree().paused = not get_tree().paused
 
