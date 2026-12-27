@@ -320,8 +320,12 @@ func _cortar_pupila(i: int, desvio: Vector2, medida: float) -> void:
 	no.set_meta("corte", chave)
 	var grande: float = 10.5 * float(_cfg.get("pupila", 1.0)) * maxf(1.0, olho.medida.x) * medida
 	var polis: Array[PackedVector2Array] = []
-	for p in Geometry2D.intersect_polygons(Recorte.elipse(desvio, Vector2(grande, grande), 24), _forma(olho.medida * RAIO, olho.lado, 32)):
-		polis.append(p)
+	var dentro: Array[PackedVector2Array] = [_forma(olho.medida * RAIO, olho.lado, 32)]
+	if _brancos[i] != null and _brancos[i].get_child_count() > 0:
+		# Entra um pouco no contorno do olho. Cortada à justa, via-se uma linha de pontinhos brancos.
+		dentro = Recorte.engrossar(dentro, 1.0)
+	for forma in dentro:
+		polis.append_array(Geometry2D.intersect_polygons(Recorte.elipse(desvio, Vector2(grande, grande), 24), forma))
 	no.mesh = Recorte.malha(polis, 1.6) if not polis.is_empty() else null
 
 

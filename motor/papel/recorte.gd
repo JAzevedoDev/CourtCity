@@ -10,6 +10,10 @@ const ESCALA := 0.01
 const ESPESSURA := 2.4
 ## Distância entre duas peças seguidas da mesma lista.
 const PASSO := 3.0
+const TREMOR := 0.9
+## Em quantos bocados direitos se parte cada curva entre dois pontos.
+const FACETAS := 3
+const LISA := 10
 const TIPO := preload("tipos/DejaVuSerif-Bold.ttf")
 const PAPEL := preload("papel.gdshader")
 
@@ -231,7 +235,7 @@ static func poligonos(d: Dictionary) -> Array[PackedVector2Array]:
 			var c := _centro(saida[i])
 			for j in saida[i].size():
 				saida[i][j] = c + (saida[i][j] - c).rotated(ang)
-	return _tremer(saida, float(d.get("tremor", 0.9)))
+	return _tremer(saida, float(d.get("tremor", TREMOR)))
 
 
 static func _vetores(a: Array) -> PackedVector2Array:
@@ -242,7 +246,7 @@ static func _vetores(a: Array) -> PackedVector2Array:
 
 
 ## "espelho": só se desenha a metade direita, de cima para baixo.
-## "curva": arredonda, mantendo as facetas de tesoura.
+## "curva": arredonda. Com tremor ficam as facetas de tesoura; sem ele, a curva sai lisa.
 static func _pontos(d: Dictionary) -> PackedVector2Array:
 	var p := _vetores(d.pontos)
 	if d.get("espelho", false):
@@ -253,9 +257,10 @@ static func _pontos(d: Dictionary) -> PackedVector2Array:
 		return p
 	var saida := PackedVector2Array()
 	var n := p.size()
+	var passos := FACETAS if float(d.get("tremor", TREMOR)) > 0.0 else LISA
 	for i in n:
-		for k in 3:
-			saida.append(p[i].cubic_interpolate(p[(i + 1) % n], p[(i - 1 + n) % n], p[(i + 2) % n], k / 3.0))
+		for k in passos:
+			saida.append(p[i].cubic_interpolate(p[(i + 1) % n], p[(i - 1 + n) % n], p[(i + 2) % n], float(k) / passos))
 	return saida
 
 

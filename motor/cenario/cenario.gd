@@ -81,6 +81,11 @@ var _grupo: Array = []
 func _ready() -> void:
 	RenderingServer.directional_shadow_atlas_set_size(8192, true)
 	RenderingServer.directional_soft_shadow_filter_set_quality(RenderingServer.SHADOW_QUALITY_SOFT_HIGH)
+	var sol: DirectionalLight3D = get_node_or_null("Luz")
+	if sol:
+		# Com o valor de origem, o Godot achata o que está mais perto da luz e às vezes não dá pela
+		# peça que faz a sombra: apareciam pontinhos claros na cara, por baixo do cabelo e dos chapéus.
+		sol.directional_shadow_pancake_size = 0.0
 	if not Engine.is_editor_hint():
 		get_viewport().msaa_3d = Viewport.MSAA_4X
 	montar()

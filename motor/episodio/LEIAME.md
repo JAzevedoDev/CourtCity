@@ -42,8 +42,11 @@ miniatura. Fica tudo em `gravacoes/<episódio>/`, que não vai para o Git.
 - Ao alto, cada plano escrito diz quem entra, e o motor enquadra essas pessoas inteiras. Se não
   couberem todas, fica o maior grupo, com quem fala. O fundo do ecrã fica livre para os botões
   das aplicações. As legendas vão na imagem e o genérico não passa. Sem `shorts` no guião, vai o episódio inteiro.
-- Com o `ffmpeg` instalado, os vídeos saem em MP4. Sem ele, ficam em AVI, que é muito maior.
-- Enquanto grava, existe um `override.cfg` na raiz, com o tamanho do vídeo. Sai sozinho no fim.
+- Com o `ffmpeg` instalado, os vídeos saem em MP4 e com melhor imagem. Enquanto grava, precisa de espaço
+  no disco: para 6 minutos, uns 6 GB a 1080p e 9 GB a 1440p, que se libertam no fim de cada vídeo.
+- Sem `ffmpeg`, ficam em AVI, muito maiores e com mais compressão, para caberem nos 4 GB que o AVI do
+  Godot aguenta. Se um passar disso, ou se o disco encher, o ecrã de gravar diz que falhou e porquê.
+- Enquanto grava, existe um `override.cfg` na raiz, com o tamanho e a qualidade. Sai sozinho no fim.
 
 Sem janela, para deixar a gravar:
 

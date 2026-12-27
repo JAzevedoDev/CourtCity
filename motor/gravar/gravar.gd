@@ -13,6 +13,15 @@ const MEDIDAS := "res://override.cfg"
 const MARCA := "; posto por motor/gravar enquanto grava"
 const GUARDADO := "res://override.cfg.guardado"
 const ALTURAS := [720, 1080, 1440]
+## Qualidade das imagens do AVI, de 0 a 1. O valor de origem do Godot, 0.75, deixa manchas nas cores
+## lisas. Com ffmpeg o AVI é só de passagem e pode ser enorme: em 6 minutos, uns 6 GB a 1080p e 9 GB a 1440p.
+const QUALIDADE := 0.95
+## Sem ffmpeg, o AVI é o vídeo final e tem de caber em LIMITE_AVI. Até 1080p, e acima disso.
+const QUALIDADE_SEM_FFMPEG := [0.85, 0.75]
+## Acima disto, o AVI do Godot fica com o índice estragado e só o ffmpeg o lê até ao fim.
+const LIMITE_AVI := 4 * 1024 * 1024 * 1024
+## Com menos do que isto livre no disco, pára-se de gravar.
+const DISCO_MINIMO := 1024 * 1024 * 1024
 const VOLUMES := {"total": "Total", "vozes": "Vozes", "fundos": "Música e fundos", "sons": "Efeitos"}
 
 var _pasta: OptionButton
@@ -43,6 +52,8 @@ var _falhas := PackedStringArray()
 var _sozinho := false
 var _pus_medidas := false
 var _ffmpeg := ""
+## Porque falhou o último vídeo, se se souber.
+var _razao := ""
 
 
 func _ready() -> void:
@@ -194,23 +205,64 @@ func _unhandled_key_input(e: InputEvent) -> void:
 
 
 func _process(_delta: float) -> void:
-	if _processo < 0 or OS.is_process_running(_processo):
+	if _processo < 0:
 		return
+	if OS.is_process_running(_processo):
+		if Engine.get_process_frames() % 60 == 0 and _disco_livre() < DISCO_MINIMO:
+			OS.kill(_processo)
+			_processo = -1
+			_razao = "o disco está quase cheio"
+			_acabou_uma(false)
+		return
+	var codigo := OS.get_process_exit_code(_processo)
 	_processo = -1
 	var t: Dictionary = _fila[0]
 	var ok := FileAccess.file_exists(t.feito) and FileAccess.open(t.feito, FileAccess.READ).get_length() > 10000
+	if not t.has("avi") and codigo == 1:
+		ok = false
+		_razao = "o episódio tem um erro; vê-se ao abri-lo no menu"
+	elif ok and t.feito.ends_with(".avi"):
+		if not _avi_inteiro(t.feito):
+			ok = false
+			_razao = "a gravação foi interrompida"
+		elif _ffmpeg == "" and FileAccess.open(t.feito, FileAccess.READ).get_length() >= LIMITE_AVI:
+			ok = false
+			_razao = "passou dos 4 GB e o vídeo pode aparecer cortado; instala o ffmpeg ou escolhe um tamanho menor"
+	elif t.has("avi") and (not ok or codigo != 0):
+		# Fica o AVI, para não se perder a gravação.
+		ok = false
+		_razao = "o ffmpeg não conseguiu comprimir; a gravação ficou em " + str(t.avi).get_file()
 	if ok and t.feito.ends_with(".avi") and _ffmpeg != "":
 		# O AVI do Godot é enorme. Em MP4 fica dez vezes mais pequeno e vê-se no telemóvel.
 		var mp4: String = t.feito.get_basename() + ".mp4"
 		_diz.text = "A comprimir " + t.nome
-		_processo = OS.create_process(_ffmpeg, ["-y", "-loglevel", "error", "-i", t.feito, "-c:v", "libx264", "-crf", "18", "-preset", "medium",
-			"-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", mp4])
+		_processo = OS.create_process(_ffmpeg, ["-y", "-loglevel", "error", "-fflags", "+ignidx", "-i", t.feito,
+			# As cores passam para a norma dos vídeos HD, que é a que o YouTube espera.
+			"-vf", "scale=out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int", "-colorspace", "bt709",
+			"-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv",
+			"-c:v", "libx264", "-crf", "19", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", mp4])
 		t.avi = t.feito
 		t.feito = mp4
 		return
 	if ok and t.has("avi"):
 		DirAccess.remove_absolute(t.avi)
 	_acabou_uma(ok)
+
+
+## O Godot só escreve o número de imagens no princípio do AVI quando a gravação chega ao fim.
+static func _avi_inteiro(caminho: String) -> bool:
+	var f := FileAccess.open(caminho, FileAccess.READ)
+	f.seek(48)
+	return f.get_32() > 0
+
+
+func _disco_livre() -> int:
+	var d := DirAccess.open(_saida)
+	return d.get_space_left() if d else DISCO_MINIMO
+
+
+func _qualidade(t: Vector2i) -> float:
+	return QUALIDADE if _ffmpeg != "" else QUALIDADE_SEM_FFMPEG[0 if mini(t.x, t.y) <= 1080 else 1]
 
 
 # --- Volumes ----------------------------------------------------------------
@@ -269,19 +321,20 @@ func _demorou() -> String:
 
 func _acabou_uma(ok: bool) -> void:
 	if not ok:
-		_falhas.append(_fila[0].nome)
+		_falhas.append(_fila[0].nome + (" (%s)" % _razao if _razao != "" else ""))
+	_razao = ""
 	_fila.pop_front()
 	_feitas += 1
 	_seguinte()
 
 
 ## O tamanho do vídeo é o do projecto, e não se pode pedir de outra maneira. O override.cfg
-## muda-o sem tocar no project.godot, e só existe enquanto se grava.
+## muda-o sem tocar no project.godot, e só existe enquanto se grava. A qualidade vai pelo mesmo caminho.
 func _por_medidas(t: Vector2i) -> void:
 	if FileAccess.file_exists(MEDIDAS) and not FileAccess.file_exists(GUARDADO) and not _pus_medidas:
 		DirAccess.rename_absolute(MEDIDAS, GUARDADO)
 	_pus_medidas = true
-	_escrever(MEDIDAS, MARCA + "\n[display]\nwindow/size/viewport_width=%d\nwindow/size/viewport_height=%d\nwindow/size/window_width_override=0\nwindow/size/window_height_override=0\n" % [t.x, t.y])
+	_escrever(MEDIDAS, MARCA + "\n[display]\nwindow/size/viewport_width=%d\nwindow/size/viewport_height=%d\nwindow/size/window_width_override=0\nwindow/size/window_height_override=0\n\n[editor]\nmovie_writer/video_quality=%s\n" % [t.x, t.y, _qualidade(t)])
 
 
 func _tirar_medidas() -> void:
