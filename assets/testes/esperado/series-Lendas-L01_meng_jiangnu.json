@@ -552,7 +552,7 @@
 		}
 	},
 	"mar:7": {
-		"tempo": 304.8,
+		"tempo": 306.4,
 		"cenario": "Cenario",
 		"plano": "agua",
 		"actores": {
@@ -563,13 +563,13 @@
 		}
 	},
 	"fim:1": {
-		"tempo": 316.5,
+		"tempo": 318.2,
 		"cenario": "Cenario",
 		"plano": "mar",
 		"actores": {}
 	},
 	"fim:2": {
-		"tempo": 323.6,
+		"tempo": 325.3,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {}

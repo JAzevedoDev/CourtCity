@@ -514,13 +514,15 @@
 					"vozes": {"en": {"fala": "And before he could reach her, she stepped from the cliff, and the waves closed over her.", "audio": "vozes/en/08_05_narrador.mp3"}, "pt-PT": {"fala": "E, antes que ele a alcançasse, lançou-se da falésia, e as ondas fecharam-se sobre ela.", "audio": "vozes/pt-PT/08_05_narrador.mp3"}}
 				},
 				{
-					"momento": "só a fita dela, a boiar",
-					"dura": 5,
+					"personagem": "narrador",
 					"plano": "agua",
-					"ambiente": {"muralha_guzheng": 0, "muralha_guzheng_erhu": 0.6},
-					"mover": [{"grupo": "Onda1", "de": [14, 0], "para": [-14, -3], "dura": 7}, {"grupo": "Onda2", "de": [24, 0], "para": [-24, -5], "dura": 7}, {"grupo": "Onda3", "de": [36, 0], "para": [-36, -7], "dura": 7}, {"grupo": "OndaPerto", "de": [46, 0], "para": [-46, 0], "dura": 7}, {"grupo": "Fita", "de": [-20, 0], "para": [70, 8], "dura": 6}],
+					"antes": 1.4,
+					"depois": 1.6,
+					"ambiente": {"muralha_guzheng": 0, "muralha_guzheng_erhu": 0.25},
+					"mover": [{"grupo": "Onda1", "de": [14, 0], "para": [-14, -3], "dura": 8}, {"grupo": "Onda2", "de": [24, 0], "para": [-24, -5], "dura": 8}, {"grupo": "Onda3", "de": [36, 0], "para": [-36, -7], "dura": 8}, {"grupo": "OndaPerto", "de": [46, 0], "para": [-46, 0], "dura": 8}, {"grupo": "Fita", "de": [-20, 0], "para": [70, 8], "dura": 8}],
 					"leva": 0,
-					"actores": {"imperador_luto": {"expressao": "triste", "olha": "camara", "gesto": "pose"}}
+					"actores": {"imperador_luto": {"expressao": "triste", "olha": "camara", "gesto": "pose"}},
+					"vozes": {"en": {"fala": "All that remained was the white ribbon from her hair.", "audio": "vozes/en/08_06_narrador.mp3"}, "pt-PT": {"fala": "Dela, restou apenas a fita branca do cabelo.", "audio": "vozes/pt-PT/08_06_narrador.mp3"}}
 				}
 			]
 		},
@@ -1066,7 +1068,14 @@
 				"frente_z": 12,
 				"frente": [
 					{"pontos": [[-114, -24], [-102, 62], [-46, 114], [28, 120], [94, 80], [116, 4], [106, -52], [88, 2], [40, 48], [-26, 86], [-74, 50], [-98, 6]], "curva": true, "cor": "#2b2430"},
-					{"pontos": [[-110, 34], [-104, 62], [-26, 92], [40, 84], [108, 44], [110, 18], [40, 54], [-26, 64]], "curva": true, "cor": "#efe8d6", "contorno": 11}
+					{"pontos": [[-110, 34], [-104, 62], [-26, 92], [40, 84], [108, 44], [110, 18], [40, 54], [-26, 64]], "curva": true, "cor": "#efe8d6", "contorno": 11},
+					{"pontos": [[102.4, 68.6], [66.4, 49.1], [49.4, 17.3], [64.5, 19.1], [70.6, 6.0], [87.6, 37.8], [109.2, 62.5]], "cor": "#fbf6ea", "contorno": 11, "cor_contorno": "#060507", "tremor": 0, "sombra": null},
+					{"pontos": [[104.0, 68.0], [103.6, 32.0], [87.0, -3.6], [101.7, 1.9], [112.1, -9.1], [122.3, 28.8], [113.6, 64.5]], "cor": "#fbf6ea", "contorno": 11, "cor_contorno": "#060507", "tremor": 0, "sombra": null},
+					{"pontos": [[102.5, 74.0], [94.6, 96.8], [77.1, 108.5], [63.3, 95.5], [57.4, 74.1], [63.5, 61.0], [84.0, 62.6], [99.1, 64.4]], "curva": true, "cor": "#fbf6ea", "contorno": 11, "cor_contorno": "#060507", "tremor": 0, "sombra": null},
+					{"pontos": [[94.7, 72.3], [82.7, 83.9], [73.2, 82.8], [78.6, 72.7]], "curva": true, "cor": "#d9ceb4", "contorno": 0, "tremor": 0, "sombra": null},
+					{"pontos": [[108.9, 71.6], [129.7, 84.0], [150.6, 81.8], [152.8, 62.9], [143.6, 42.7], [130.6, 36.6], [115.9, 51.0], [105.5, 62.0]], "curva": true, "cor": "#fbf6ea", "contorno": 11, "cor_contorno": "#060507", "tremor": 0, "sombra": null},
+					{"pontos": [[113.9, 65.3], [130.6, 66.5], [137.1, 59.6], [126.5, 55.3]], "curva": true, "cor": "#d9ceb4", "contorno": 0, "tremor": 0, "sombra": null},
+					{"pontos": [[99.0, 81.6], [116.6, 75.2], [114.4, 64.2], [109.0, 54.4], [91.4, 60.8], [93.6, 71.8]], "cor": "#fbf6ea", "contorno": 11, "cor_contorno": "#060507", "tremor": 0, "sombra": null}
 				]
 			},
 			"cara": {
@@ -2154,7 +2163,7 @@
 				"geral": {"centro": [0, 400], "altura": 900},
 				"cortejo": {"centro": [-240, 370], "altura": 680},
 				"beira": {"centro": [210, 350], "altura": 640},
-				"agua": {"centro": [520, 200], "altura": 520}
+				"agua": {"centro": [520, 200], "altura": 520, "ao_alto": {"centro": [640, 86], "altura": 700}}
 			},
 			"grupos": [
 				{
@@ -2199,7 +2208,7 @@
 					"nome": "Fita",
 					"z": -1.3,
 					"pivo": [0, 0],
-					"pecas": [{"linha": [[540, 104], [580, 116], [620, 106], [660, 116], [700, 104]], "largura": 20, "cor": "#efe8d6", "tremor": 0, "contorno": 8}, {"linha": [[540, 104], [506, 120], [486, 108]], "largura": 14, "cor": "#efe8d6", "tremor": 0, "contorno": 8}]
+					"pecas": [{"pontos": [[563.2, 126.3], [599.5, 114.1], [633.9, 128.5], [672.0, 116.6], [704.8, 128.9], [697.3, 114.4], [706.9, 100.4], [673.3, 93.8], [635.2, 105.7], [602.7, 91.5], [562.9, 114.7]], "cor": "#fbf6ea", "contorno": 8, "cor_contorno": "#060507", "tremor": 0, "sombra": null}, {"pontos": [[556.0, 123.4], [535.7, 89.8], [506.2, 81.8], [484.1, 61.4], [484.1, 74.9], [469.6, 82.4], [499.5, 102.0], [531.0, 110.2]], "cor": "#fbf6ea", "contorno": 8, "cor_contorno": "#060507", "tremor": 0, "sombra": null}, {"pontos": [[555.4, 127.1], [535.6, 145.4], [512.2, 147.9], [505.5, 127.8], [510.8, 103.6], [523.7, 93.9], [543.0, 106.2], [557.0, 115.8]], "curva": true, "cor": "#fbf6ea", "contorno": 8, "cor_contorno": "#060507", "tremor": 0, "sombra": null}, {"pontos": [[548.6, 121.4], [530.6, 126.5], [521.8, 120.5], [532.4, 113.3]], "curva": true, "cor": "#d9ceb4", "contorno": 0, "tremor": 0, "sombra": null}, {"pontos": [[563.0, 128.2], [577.0, 151.2], [598.8, 160.1], [610.8, 142.6], [612.4, 117.9], [602.7, 105.0], [580.7, 111.5], [564.6, 116.9]], "curva": true, "cor": "#fbf6ea", "contorno": 8, "cor_contorno": "#060507", "tremor": 0, "sombra": null}, {"pontos": [[571.2, 124.5], [587.0, 134.4], [597.1, 131.1], [588.9, 121.3]], "curva": true, "cor": "#d9ceb4", "contorno": 0, "tremor": 0, "sombra": null}, {"pontos": [[547.9, 132.8], [568.6, 135.7], [572.2, 123.7], [572.1, 111.2], [551.4, 108.3], [547.8, 120.3]], "cor": "#fbf6ea", "contorno": 8, "cor_contorno": "#060507", "tremor": 0, "sombra": null}]
 				},
 				{
 					"nome": "Falesia",
