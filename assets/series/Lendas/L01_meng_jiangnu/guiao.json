@@ -17,14 +17,14 @@
 					"depois": 1.0,
 					"ambiente": {"muralha_guzheng": 0, "muralha_guzheng_erhu": 0.6},
 					"cortes": [{"em": 0, "ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0}}],
-					"vozes": {"en": {"fala": "The Woman Who Wept Down the Great Wall.", "audio": "vozes/en/01_01_narrador.mp3"}, "pt-PT": {"fala": "A mulher que chorou até a Muralha cair.", "audio": "vozes/pt-PT/01_01_narrador.mp3"}}
+					"vozes": {"en": {"fala": "[slowly] The Woman Who Wept Down the Great Wall.", "audio": "vozes/en/01_01_narrador.mp3"}, "pt-PT": {"fala": "[slowly] A mulher que chorou até a Muralha cair.", "audio": "vozes/pt-PT/01_01_narrador.mp3"}}
 				},
 				{
 					"personagem": "narrador",
 					"plano": "geral",
 					"zoom": 0.86,
 					"depois": 0.9,
-					"vozes": {"en": {"fala": "Listen well. This is a tale China has told for more than two thousand years.", "audio": "vozes/en/01_02_narrador.mp3"}, "pt-PT": {"fala": "Escutem bem. Esta é uma história que a China conta há mais de dois mil anos.", "audio": "vozes/pt-PT/01_02_narrador.mp3"}}
+					"vozes": {"en": {"fala": "[quiet, reflective narration] Listen well. This is a tale China has told for more than two thousand years.", "audio": "vozes/en/01_02_narrador.mp3"}, "pt-PT": {"fala": "[quiet, reflective narration] Escutem bem. Esta é uma história que a China conta há mais de dois mil anos.", "audio": "vozes/pt-PT/01_02_narrador.mp3"}}
 				}
 			]
 		},
@@ -42,7 +42,7 @@
 					"depois": 0.4,
 					"actores": {"imperador": {"expressao": "neutro", "vira": false}, "novo": {"gesto": "pilar", "expressao": "farto"}, "velho": {"anda": [-560], "dura": 8, "expressao": "farto"}},
 					"cortes": [{"em": 0.36, "plano": "imperador"}, {"em": 0.74, "plano": "geral"}],
-					"vozes": {"en": {"fala": "Long ago, the First Emperor of China looked to the north, and he feared the riders beyond the mountains. So he commanded a wall to be built. A wall without end.", "audio": "vozes/en/02_01_narrador.mp3"}, "pt-PT": {"fala": "Há muito, muito tempo, o primeiro imperador da China olhou para norte e temeu os cavaleiros que vinham de trás dos montes. Mandou então erguer uma muralha. Uma muralha sem fim.", "audio": "vozes/pt-PT/02_01_narrador.mp3"}}
+					"vozes": {"en": {"fala": "Long ago, the First Emperor of China looked to the north, and he feared the riders beyond the mountains. So he commanded a wall to be built. [pause] A wall without end.", "audio": "vozes/en/02_01_narrador.mp3"}, "pt-PT": {"fala": "Há muito, muito tempo, o primeiro imperador da China olhou para norte e temeu os cavaleiros que vinham de trás dos montes. Mandou então erguer uma muralha. [pause] Uma muralha sem fim.", "audio": "vozes/pt-PT/02_01_narrador.mp3"}}
 				},
 				{
 					"personagem": "imperador",
@@ -50,14 +50,14 @@
 					"expressao": "zangado",
 					"gesto": "ordenar",
 					"depois": 0.5,
-					"vozes": {"en": {"fala": "Build it higher. Build it longer. And let no man rest!", "audio": "vozes/en/02_02_imperador.mp3"}, "pt-PT": {"fala": "Mais alta! Mais comprida! E que ninguém descanse!", "audio": "vozes/pt-PT/02_02_imperador.mp3"}}
+					"vozes": {"en": {"fala": "[booming] Build it higher. Build it longer. [shouts] And let no man rest!", "audio": "vozes/en/02_02_imperador.mp3"}, "pt-PT": {"fala": "[booming] Mais alta! Mais comprida! [shouts] E que ninguém descanse!", "audio": "vozes/pt-PT/02_02_imperador.mp3"}}
 				},
 				{
 					"personagem": "narrador",
 					"plano": "trabalho",
 					"depois": 0.9,
 					"actores": {"velho": {"em": {"geral": [-600]}, "anda": [-440], "dura": 4.5}, "soldado": {"em": {"geral": [-900]}, "anda": [-650], "dura": 4.5, "expressao": "zangado"}, "imperador": {"em": {"geral": [2000]}}, "oficial": {"em": {"geral": [2100]}}, "novo": {"em": {"geral": [-190, 0, 0.1]}, "gesto": "pilar", "expressao": "farto"}},
-					"vozes": {"en": {"fala": "Such a wall is hungry for hands. His soldiers went from village to village, and took the men away. Few of them ever came home.", "audio": "vozes/en/02_03_narrador.mp3"}, "pt-PT": {"fala": "Uma muralha assim tem fome de braços. Os soldados foram de aldeia em aldeia e levaram os homens. Poucos voltaram a casa.", "audio": "vozes/pt-PT/02_03_narrador.mp3"}}
+					"vozes": {"en": {"fala": "Such a wall is hungry for hands. His soldiers went from village to village, and took the men away. [pause] [quietly] Few of them ever came home.", "audio": "vozes/en/02_03_narrador.mp3"}, "pt-PT": {"fala": "Uma muralha assim tem fome de braços. Os soldados foram de aldeia em aldeia e levaram os homens. [pause] [quietly] Poucos voltaram a casa.", "audio": "vozes/pt-PT/02_03_narrador.mp3"}}
 				}
 			]
 		},
@@ -76,7 +76,7 @@
 					"mover": [{"grupo": "CopaOutono", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "NeveCasa", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "NeveChao", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Folha1", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Folha2", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Folha3", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Folha4", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Folha5", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}],
 					"actores": {"meng": {"em": {"geral": [330]}, "expressao": "contente", "gesto": "pose", "olha": "camara", "segura": {"dir": null}}, "marido": {"em": {"geral": [-1500]}}},
 					"cortes": [{"em": 0.72, "plano": "porta", "actores": {"marido": {"em": {"geral": [110]}, "expressao": "contente", "olha": "meng"}, "meng": {"olha": "marido"}}}],
-					"vozes": {"en": {"fala": "In one of those villages lived Meng Jiangnü. People said there was no woman more beautiful in all the land. But she had eyes for one man only.", "audio": "vozes/en/03_01_narrador.mp3"}, "pt-PT": {"fala": "Numa dessas aldeias vivia Meng Jiangnü. Dizia-se que não havia mulher mais bela em todo o reino. Mas ela só tinha olhos para um homem.", "audio": "vozes/pt-PT/03_01_narrador.mp3"}}
+					"vozes": {"en": {"fala": "[softly] In one of those villages lived Meng Jiangnü. People said there was no woman more beautiful in all the land. But she had eyes for one man only.", "audio": "vozes/en/03_01_narrador.mp3"}, "pt-PT": {"fala": "[softly] Numa dessas aldeias vivia Meng Jiangnü. Dizia-se que não havia mulher mais bela em todo o reino. Mas ela só tinha olhos para um homem.", "audio": "vozes/pt-PT/03_01_narrador.mp3"}}
 				},
 				{
 					"personagem": "narrador",
@@ -114,7 +114,7 @@
 					"olha": "meng",
 					"depois": 0.4,
 					"actores": {"meng": {"gesto": "pose"}},
-					"vozes": {"en": {"fala": "Wait for me. I will come home before the winter.", "audio": "vozes/en/03_05_marido.mp3"}, "pt-PT": {"fala": "Espera por mim. Volto antes do Inverno.", "audio": "vozes/pt-PT/03_05_marido.mp3"}}
+					"vozes": {"en": {"fala": "[softly] Wait for me. I will come home before the winter.", "audio": "vozes/en/03_05_marido.mp3"}, "pt-PT": {"fala": "[softly] Espera por mim. Volto antes do Inverno.", "audio": "vozes/pt-PT/03_05_marido.mp3"}}
 				},
 				{
 					"personagem": "narrador",
@@ -122,7 +122,7 @@
 					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
 					"depois": 0.2,
 					"actores": {"meng": {"em": {"geral": [370, 0, -0.6]}, "expressao": "triste", "gesto": "chamar", "olha": "marido"}, "marido": {"em": {"geral": [-20]}, "expressao": "triste", "gesto": "adeus", "olha": "meng", "anda": [-760], "dura": 5.4}, "oficial": {"em": {"geral": [-230]}, "anda": [-1100], "dura": 6}, "soldado": {"em": {"geral": [180, 0, 0.3]}, "gesto": "levar", "anda": [-520], "dura": 5.4}},
-					"vozes": {"en": {"fala": "But they dragged him away. And she stood at the door until the road was empty.", "audio": "vozes/en/03_06_narrador.mp3"}, "pt-PT": {"fala": "Mas levaram-no à força. E ela ficou à porta até a estrada ficar vazia.", "audio": "vozes/pt-PT/03_06_narrador.mp3"}}
+					"vozes": {"en": {"fala": "But they dragged him away. [pause] [quietly] And she stood at the door until the road was empty.", "audio": "vozes/en/03_06_narrador.mp3"}, "pt-PT": {"fala": "Mas levaram-no à força. [pause] [quietly] E ela ficou à porta até a estrada ficar vazia.", "audio": "vozes/pt-PT/03_06_narrador.mp3"}}
 				},
 				{
 					"momento": "ela fica sozinha à porta",
@@ -142,7 +142,7 @@
 					"actores": {"meng": {"em": {"geral": [-210]}, "expressao": "neutro", "vira": false, "olha": "camara"}},
 					"mover": [{"grupo": "PortaEsq", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "PortaDir", "de": [0, 0], "para": [0, 0], "dura": 0}],
 					"cortes": [{"em": 0.32, "transicao": {"nome": "mistura", "dura": 0.8}, "mover": [{"grupo": "CopaVerao", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "CopaOutono", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Folha1", "de": [0, 470], "para": [-60, 14], "dura": 2.4, "espera": 0.0, "rodar": 200}, {"grupo": "Folha2", "de": [0, 490], "para": [40, 14], "dura": 2.6999999999999997, "espera": 0.3, "rodar": 200}, {"grupo": "Folha3", "de": [0, 510], "para": [70, 14], "dura": 3.0, "espera": 0.6, "rodar": 200}, {"grupo": "Folha4", "de": [0, 470], "para": [-30, 14], "dura": 3.3, "espera": 0.8999999999999999, "rodar": 200}, {"grupo": "Folha5", "de": [0, 490], "para": [50, 14], "dura": 3.5999999999999996, "espera": 1.2, "rodar": 200}]}, {"em": 0.86, "transicao": {"nome": "mistura", "dura": 0.8}, "mover": [{"grupo": "CopaVerao", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "CopaOutono", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Folha1", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Folha2", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Folha3", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Folha4", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Folha5", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "NeveCasa", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "NeveChao", "de": [0, 0], "para": [0, 0], "dura": 0}], "efeitos": {"neve": 0.5}, "actores": {"meng": {"expressao": "triste"}}}],
-					"vozes": {"en": {"fala": "Summer passed. Autumn passed. And no word came.", "audio": "vozes/en/03_07_narrador.mp3"}, "pt-PT": {"fala": "Passou o Verão. Passou o Outono. E não chegou uma palavra.", "audio": "vozes/pt-PT/03_07_narrador.mp3"}}
+					"vozes": {"en": {"fala": "[slowly] Summer passed. Autumn passed. [pause] And no word came.", "audio": "vozes/en/03_07_narrador.mp3"}, "pt-PT": {"fala": "[slowly] Passou o Verão. Passou o Outono. [pause] E não chegou uma palavra.", "audio": "vozes/pt-PT/03_07_narrador.mp3"}}
 				}
 			]
 		},
@@ -161,7 +161,7 @@
 					"zoom": 0.9,
 					"actores": {"meng": {"gesto": "coser", "expressao": "triste"}},
 					"cortes": [{"em": 0.56, "plano": "costura", "actores": {"meng": {"expressao": "neutro"}}}],
-					"vozes": {"en": {"fala": "When the first snow fell, she remembered that he had left in his summer clothes. So she sat by the lamp, and sewed him a warm coat.", "audio": "vozes/en/04_01_narrador.mp3"}, "pt-PT": {"fala": "Quando caiu a primeira neve, lembrou-se de que ele partira com roupa de Verão. Sentou-se então à luz da candeia e coseu-lhe um casaco.", "audio": "vozes/pt-PT/04_01_narrador.mp3"}}
+					"vozes": {"en": {"fala": "[softly] When the first snow fell, she remembered that he had left in his summer clothes. So she sat by the lamp, and sewed him a warm coat.", "audio": "vozes/en/04_01_narrador.mp3"}, "pt-PT": {"fala": "[softly] Quando caiu a primeira neve, lembrou-se de que ele partira com roupa de Verão. Sentou-se então à luz da candeia e coseu-lhe um casaco.", "audio": "vozes/pt-PT/04_01_narrador.mp3"}}
 				},
 				{
 					"personagem": "meng",
@@ -171,7 +171,7 @@
 					"depois": 0.4,
 					"ambiente": {"muralha_guzheng": 0.2, "muralha_guzheng_erhu": 0},
 					"actores": {"meng": {"gesto": "pose"}},
-					"vozes": {"en": {"fala": "If you cannot come home to me, then I will come to you.", "audio": "vozes/en/04_02_meng.mp3"}, "pt-PT": {"fala": "Se tu não podes voltar para mim, vou eu ter contigo.", "audio": "vozes/pt-PT/04_02_meng.mp3"}}
+					"vozes": {"en": {"fala": "[thoughtful] If you cannot come home to me, then I will come to you.", "audio": "vozes/en/04_02_meng.mp3"}, "pt-PT": {"fala": "[thoughtful] Se tu não podes voltar para mim, vou eu ter contigo.", "audio": "vozes/pt-PT/04_02_meng.mp3"}}
 				},
 				{
 					"personagem": "narrador",
@@ -222,7 +222,7 @@
 					"olha": "velho",
 					"depois": 0.4,
 					"ambiente": {"muralha_guzheng": 0.2, "muralha_guzheng_erhu": 0},
-					"vozes": {"en": {"fala": "I am looking for Wan Xiliang. I have brought him a coat.", "audio": "vozes/en/05_02_meng.mp3"}, "pt-PT": {"fala": "Procuro Wan Xiliang. Trago-lhe um casaco.", "audio": "vozes/pt-PT/05_02_meng.mp3"}}
+					"vozes": {"en": {"fala": "[hopeful] I am looking for Wan Xiliang. I have brought him a coat.", "audio": "vozes/en/05_02_meng.mp3"}, "pt-PT": {"fala": "[hopeful] Procuro Wan Xiliang. Trago-lhe um casaco.", "audio": "vozes/pt-PT/05_02_meng.mp3"}}
 				},
 				{
 					"personagem": "narrador",
@@ -231,7 +231,7 @@
 					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
 					"actores": {"velho": {"expressao": "farto", "olha": "camara"}, "novo": {"expressao": "farto", "olha": "camara"}, "meng": {"gesto": "pose"}},
 					"cortes": [{"em": 0.62, "plano": {"quem": ["velho"], "como": "perto", "limpo": true}, "actores": {"velho": {"olha": "meng", "expressao": "triste"}}}],
-					"vozes": {"en": {"fala": "The men lowered their eyes. For a while, no one spoke. Then the oldest of them answered her.", "audio": "vozes/en/05_03_narrador.mp3"}, "pt-PT": {"fala": "Os homens baixaram os olhos. Durante algum tempo, ninguém falou. Depois, respondeu-lhe o mais velho.", "audio": "vozes/pt-PT/05_03_narrador.mp3"}}
+					"vozes": {"en": {"fala": "The men lowered their eyes. [quietly] For a while, no one spoke. [pause] Then the oldest of them answered her.", "audio": "vozes/en/05_03_narrador.mp3"}, "pt-PT": {"fala": "Os homens baixaram os olhos. [quietly] Durante algum tempo, ninguém falou. [pause] Depois, respondeu-lhe o mais velho.", "audio": "vozes/pt-PT/05_03_narrador.mp3"}}
 				},
 				{
 					"personagem": "velho",
@@ -241,7 +241,7 @@
 					"depois": 0.4,
 					"ambiente": {"muralha_guzheng": 0.12, "muralha_guzheng_erhu": 0},
 					"cortes": [{"em": 0.36, "plano": {"quem": ["meng"], "como": "perto", "limpo": true}, "actores": {"meng": {"expressao": "espantado"}}}],
-					"vozes": {"en": {"fala": "[sighs] Child, you have come too late. The cold took him, and the hunger. He worked until he fell.", "audio": "vozes/en/05_04_velho.mp3"}, "pt-PT": {"fala": "[sighs] Filha, chegaste tarde. Levou-o o frio, e a fome. Trabalhou até cair.", "audio": "vozes/pt-PT/05_04_velho.mp3"}}
+					"vozes": {"en": {"fala": "[sighs] Child, you have come too late. [sad] The cold took him, and the hunger. He worked until he fell.", "audio": "vozes/en/05_04_velho.mp3"}, "pt-PT": {"fala": "[sighs] Filha, chegaste tarde. [sad] Levou-o o frio, e a fome. Trabalhou até cair.", "audio": "vozes/pt-PT/05_04_velho.mp3"}}
 				},
 				{
 					"personagem": "meng",
@@ -249,7 +249,7 @@
 					"expressao": "triste",
 					"olha": "velho",
 					"depois": 0.4,
-					"vozes": {"en": {"fala": "Then show me his grave.", "audio": "vozes/en/05_05_meng.mp3"}, "pt-PT": {"fala": "Então mostra-me a sepultura dele.", "audio": "vozes/pt-PT/05_05_meng.mp3"}}
+					"vozes": {"en": {"fala": "[quietly] Then show me his grave.", "audio": "vozes/en/05_05_meng.mp3"}, "pt-PT": {"fala": "[quietly] Então mostra-me a sepultura dele.", "audio": "vozes/pt-PT/05_05_meng.mp3"}}
 				},
 				{
 					"personagem": "velho",
@@ -257,7 +257,7 @@
 					"expressao": "triste",
 					"olha": "meng",
 					"depois": 0.4,
-					"vozes": {"en": {"fala": "There are no graves here. They buried him where he fell. Inside the Wall.", "audio": "vozes/en/05_06_velho.mp3"}, "pt-PT": {"fala": "Aqui não há sepulturas. Enterraram-no onde caiu. Dentro da Muralha.", "audio": "vozes/pt-PT/05_06_velho.mp3"}}
+					"vozes": {"en": {"fala": "[sad] There are no graves here. They buried him where he fell. [pause] Inside the Wall.", "audio": "vozes/en/05_06_velho.mp3"}, "pt-PT": {"fala": "[sad] Aqui não há sepulturas. Enterraram-no onde caiu. [pause] Dentro da Muralha.", "audio": "vozes/pt-PT/05_06_velho.mp3"}}
 				},
 				{
 					"momento": "ela percebe",
@@ -284,7 +284,7 @@
 					"depois": 0.4,
 					"actores": {"meng": {"em": {"geral": [-40, 0, -1.0]}, "vista": "costas", "gesto": "encostar", "expressao": "triste", "segura": {"dir": null}}, "velho": {"em": {"geral": [1800]}}, "novo": {"em": {"geral": [1900]}}},
 					"cortes": [{"em": 0.36, "plano": {"quem": ["meng"], "como": "meio", "limpo": true}, "actores": {"meng": {"vista": "frente", "gesto": "chorar"}}}, {"em": 0.68, "transicao": {"nome": "mistura", "dura": 0.7}, "cenario": "muralha_noite", "plano": {"quem": ["meng"], "como": "meio", "limpo": true}, "efeitos": {"chuva": 0.6}, "mover": [{"grupo": "Fenda1", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Fenda2", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Fenda3", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Po1", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Po2", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Po3", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Pedras", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Ossos", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Casaco", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Fita", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}], "actores": {"meng": {"gesto": "chorar", "expressao": "triste", "segura": {"dir": null}}}}],
-					"vozes": {"en": {"fala": "She laid her hand upon the cold stone, and she wept. For three days and three nights she wept, and the sky wept with her.", "audio": "vozes/en/06_01_narrador.mp3"}, "pt-PT": {"fala": "Pousou a mão na pedra fria, e chorou. Três dias e três noites chorou, e o céu chorou com ela.", "audio": "vozes/pt-PT/06_01_narrador.mp3"}}
+					"vozes": {"en": {"fala": "[softly] She laid her hand upon the cold stone, and she wept. [slowly] For three days and three nights she wept, and the sky wept with her.", "audio": "vozes/en/06_01_narrador.mp3"}, "pt-PT": {"fala": "[softly] Pousou a mão na pedra fria, e chorou. [slowly] Três dias e três noites chorou, e o céu chorou com ela.", "audio": "vozes/pt-PT/06_01_narrador.mp3"}}
 				},
 				{
 					"momento": "segundo dia",
@@ -309,7 +309,7 @@
 					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
 					"actores": {"meng": {"em": {"geral": [-330, 0, 0.3]}, "gesto": "chorar", "expressao": "triste"}},
 					"cortes": [{"em": 0.34, "mover": [{"grupo": "Fenda1", "de": [0, 0], "para": [0, 0], "dura": 0}], "actores": {"meng": {"accao": "tremor"}}}, {"em": 0.46, "mover": [{"grupo": "Fenda2", "de": [0, 0], "para": [0, 0], "dura": 0}], "actores": {"meng": {"accao": "tremor"}}}, {"em": 0.56, "plano": "alto", "mover": [{"grupo": "Fenda3", "de": [0, 0], "para": [0, 0], "dura": 0}], "actores": {"meng": {"expressao": "espantado", "gesto": "pose"}}}, {"em": 0.72, "som": [{"nome": "derrocada", "volume": -7}], "mover": [{"grupo": "Fenda1", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Fenda2", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Fenda3", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Bloco1", "de": [0, 0], "para": [-105, -87], "dura": 0.5, "espera": 1.06, "cai": true, "rodar": 43}, {"grupo": "Bloco2", "de": [0, 0], "para": [-35, -86], "dura": 0.5, "espera": 1.04, "cai": true, "rodar": 32}, {"grupo": "Bloco3", "de": [0, 0], "para": [35, -98], "dura": 0.5, "espera": 1.04, "cai": true, "rodar": -33}, {"grupo": "Bloco4", "de": [0, 0], "para": [105, -73], "dura": 0.5, "espera": 0.92, "cai": true, "rodar": -22}, {"grupo": "Bloco5", "de": [0, 0], "para": [-45, -191], "dura": 0.62, "espera": 0.85, "cai": true, "rodar": 36}, {"grupo": "Bloco6", "de": [0, 0], "para": [-15, -193], "dura": 0.62, "espera": 0.9, "cai": true, "rodar": 45}, {"grupo": "Bloco7", "de": [0, 0], "para": [15, -169], "dura": 0.62, "espera": 0.79, "cai": true, "rodar": -17}, {"grupo": "Bloco8", "de": [0, 0], "para": [45, -194], "dura": 0.62, "espera": 0.77, "cai": true, "rodar": -14}, {"grupo": "Bloco9", "de": [0, 0], "para": [-142, -357], "dura": 0.74, "espera": 0.4, "cai": true, "rodar": 13}, {"grupo": "Bloco10", "de": [0, 0], "para": [-48, -346], "dura": 0.74, "espera": 0.46, "cai": true, "rodar": 41}, {"grupo": "Bloco11", "de": [0, 0], "para": [48, -344], "dura": 0.74, "espera": 0.52, "cai": true, "rodar": -29}, {"grupo": "Bloco12", "de": [0, 0], "para": [142, -339], "dura": 0.74, "espera": 0.47, "cai": true, "rodar": -21}, {"grupo": "Bloco13", "de": [0, 0], "para": [-15, -410], "dura": 0.86, "espera": 0.35, "cai": true, "rodar": 41}, {"grupo": "Bloco14", "de": [0, 0], "para": [-5, -422], "dura": 0.86, "espera": 0.14, "cai": true, "rodar": 20}, {"grupo": "Bloco15", "de": [0, 0], "para": [5, -438], "dura": 0.86, "espera": 0.07, "cai": true, "rodar": -38}, {"grupo": "Bloco16", "de": [0, 0], "para": [15, -434], "dura": 0.86, "espera": 0.3, "cai": true, "rodar": -25}, {"grupo": "Po1", "de": [0, -420], "para": [0, 0], "dura": 0.5, "espera": 0.45}, {"grupo": "Po2", "de": [0, -420], "para": [0, 0], "dura": 0.6, "espera": 0.6}, {"grupo": "Po3", "de": [0, -420], "para": [0, 0], "dura": 0.7, "espera": 0.75}], "actores": {"meng": {"accao": "abalo"}}}, {"em": 0.97, "mover": [{"grupo": "Pedras", "de": [0, 0], "para": [0, 0], "dura": 0}]}],
-					"vozes": {"en": {"fala": "And on the third day, the Wall itself could bear her sorrow no longer. The stones began to tremble. And mile after mile, the Great Wall came crashing down.", "audio": "vozes/en/06_02_narrador.mp3"}, "pt-PT": {"fala": "E, ao terceiro dia, nem a Muralha aguentou tanta dor. As pedras começaram a tremer. E, légua após légua, a Grande Muralha veio abaixo.", "audio": "vozes/pt-PT/06_02_narrador.mp3"}}
+					"vozes": {"en": {"fala": "And on the third day, the Wall itself could bear her sorrow no longer. [pause] The stones began to tremble. [powerful] And mile after mile, the Great Wall came crashing down.", "audio": "vozes/en/06_02_narrador.mp3"}, "pt-PT": {"fala": "E, ao terceiro dia, nem a Muralha aguentou tanta dor. [pause] As pedras começaram a tremer. [powerful] E, légua após légua, a Grande Muralha veio abaixo.", "audio": "vozes/pt-PT/06_02_narrador.mp3"}}
 				},
 				{
 					"momento": "o pó assenta",
@@ -326,7 +326,7 @@
 					"depois": 0.5,
 					"actores": {"meng": {"anda": [-270, 0, -0.2], "dura": 3, "expressao": "triste", "gesto": "pose", "segura": {"dir": "casaco"}}},
 					"cortes": [{"em": 0.36, "plano": "ossos"}],
-					"vozes": {"en": {"fala": "Among the stones lay the bones of many men. But one of them still wore a blue ribbon. She had tied it in his hair on their wedding day.", "audio": "vozes/en/06_03_narrador.mp3"}, "pt-PT": {"fala": "Entre as pedras havia ossos de muitos homens. Mas um deles tinha ainda uma fita azul. Fora ela quem lha atara no cabelo, no dia do casamento.", "audio": "vozes/pt-PT/06_03_narrador.mp3"}}
+					"vozes": {"en": {"fala": "[quietly] Among the stones lay the bones of many men. [pause] But one of them still wore a blue ribbon. She had tied it in his hair on their wedding day.", "audio": "vozes/en/06_03_narrador.mp3"}, "pt-PT": {"fala": "[quietly] Entre as pedras havia ossos de muitos homens. [pause] Mas um deles tinha ainda uma fita azul. Fora ela quem lha atara no cabelo, no dia do casamento.", "audio": "vozes/pt-PT/06_03_narrador.mp3"}}
 				},
 				{
 					"personagem": "meng",
@@ -345,7 +345,7 @@
 					"depois": 0.6,
 					"actores": {"meng": {"gesto": "oferecer"}},
 					"cortes": [{"em": 0.14, "transicao": {"nome": "mistura", "dura": 0.5}, "mover": [{"grupo": "Casaco", "de": [0, 0], "para": [0, 0], "dura": 0}], "actores": {"meng": {"gesto": "pose", "segura": {"dir": null}}}}, {"em": 0.45, "actores": {"meng": {"gesto": "chorar"}}}],
-					"vozes": {"en": {"fala": "She laid the coat over him. It was too late to keep him warm. But she would not leave him there, without a name, without a grave.", "audio": "vozes/en/06_05_narrador.mp3"}, "pt-PT": {"fala": "Cobriu-o com o casaco. Era tarde de mais para o aquecer. Mas não o ia deixar ali, sem nome e sem sepultura.", "audio": "vozes/pt-PT/06_05_narrador.mp3"}}
+					"vozes": {"en": {"fala": "[softly] She laid the coat over him. It was too late to keep him warm. But she would not leave him there, without a name, without a grave.", "audio": "vozes/en/06_05_narrador.mp3"}, "pt-PT": {"fala": "[softly] Cobriu-o com o casaco. Era tarde de mais para o aquecer. Mas não o ia deixar ali, sem nome e sem sepultura.", "audio": "vozes/pt-PT/06_05_narrador.mp3"}}
 				}
 			]
 		},
@@ -373,7 +373,7 @@
 					"olha": "meng",
 					"depois": 0.3,
 					"ambiente": {"muralha_guzheng": 0.2, "muralha_guzheng_erhu": 0},
-					"vozes": {"en": {"fala": "Was it you who broke my Wall?", "audio": "vozes/en/07_02_imperador.mp3"}, "pt-PT": {"fala": "Foste tu que derrubaste a minha Muralha?", "audio": "vozes/pt-PT/07_02_imperador.mp3"}}
+					"vozes": {"en": {"fala": "[low, threatening] Was it you who broke my Wall?", "audio": "vozes/en/07_02_imperador.mp3"}, "pt-PT": {"fala": "[low, threatening] Foste tu que derrubaste a minha Muralha?", "audio": "vozes/pt-PT/07_02_imperador.mp3"}}
 				},
 				{
 					"personagem": "meng",
@@ -382,7 +382,7 @@
 					"olha": "imperador",
 					"depois": 0.4,
 					"actores": {"imperador": {"gesto": "pose"}},
-					"vozes": {"en": {"fala": "My husband was buried under your Wall. I only wept for him.", "audio": "vozes/en/07_03_meng.mp3"}, "pt-PT": {"fala": "O meu marido estava enterrado na tua Muralha. Eu só chorei por ele.", "audio": "vozes/pt-PT/07_03_meng.mp3"}}
+					"vozes": {"en": {"fala": "[sad] My husband was buried under your Wall. I only wept for him.", "audio": "vozes/en/07_03_meng.mp3"}, "pt-PT": {"fala": "[sad] O meu marido estava enterrado na tua Muralha. Eu só chorei por ele.", "audio": "vozes/pt-PT/07_03_meng.mp3"}}
 				},
 				{
 					"personagem": "narrador",
@@ -390,7 +390,7 @@
 					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
 					"depois": 0.4,
 					"cortes": [{"em": 0.24, "plano": {"quem": ["meng"], "como": "rosto", "limpo": true}, "actores": {"meng": {"expressao": "neutro"}}}, {"em": 0.5, "plano": {"quem": ["imperador"], "como": "perto", "limpo": true}, "actores": {"imperador": {"expressao": "espantado"}}}, {"em": 0.74, "actores": {"imperador": {"expressao": "contente"}}}],
-					"vozes": {"en": {"fala": "He had come to sentence her to death. But when she raised her face, he forgot his anger. Never had he seen such beauty. And what the Emperor wanted, the Emperor took.", "audio": "vozes/en/07_04_narrador.mp3"}, "pt-PT": {"fala": "Vinha para a condenar à morte. Mas, quando ela ergueu o rosto, esqueceu a ira. Nunca vira tamanha beleza. E o que o imperador queria, o imperador tomava.", "audio": "vozes/pt-PT/07_04_narrador.mp3"}}
+					"vozes": {"en": {"fala": "He had come to sentence her to death. [slowly] But when she raised her face, he forgot his anger. Never had he seen such beauty. [pause] And what the Emperor wanted, the Emperor took.", "audio": "vozes/en/07_04_narrador.mp3"}, "pt-PT": {"fala": "Vinha para a condenar à morte. [slowly] Mas, quando ela ergueu o rosto, esqueceu a ira. Nunca vira tamanha beleza. [pause] E o que o imperador queria, o imperador tomava.", "audio": "vozes/pt-PT/07_04_narrador.mp3"}}
 				},
 				{
 					"personagem": "imperador",
@@ -401,7 +401,7 @@
 					"depois": 0.5,
 					"ambiente": {"muralha_guzheng": 0.2, "muralha_guzheng_erhu": 0},
 					"actores": {"meng": {"expressao": "espantado"}},
-					"vozes": {"en": {"fala": "Forget the dead. Marry me, and you shall be Empress of all China.", "audio": "vozes/en/07_05_imperador.mp3"}, "pt-PT": {"fala": "Esquece os mortos. Casa comigo, e serás imperatriz de toda a China.", "audio": "vozes/pt-PT/07_05_imperador.mp3"}}
+					"vozes": {"en": {"fala": "[proud] Forget the dead. Marry me, and you shall be Empress of all China.", "audio": "vozes/en/07_05_imperador.mp3"}, "pt-PT": {"fala": "[proud] Esquece os mortos. Casa comigo, e serás imperatriz de toda a China.", "audio": "vozes/pt-PT/07_05_imperador.mp3"}}
 				},
 				{
 					"personagem": "narrador",
@@ -410,7 +410,7 @@
 					"depois": 0.4,
 					"actores": {"meng": {"expressao": "zangado", "olha": "imperador"}, "imperador": {"gesto": "pose"}},
 					"cortes": [{"em": 0.62, "plano": {"quem": ["meng"], "como": "rosto", "limpo": true}, "actores": {"meng": {"expressao": "neutro"}}}],
-					"vozes": {"en": {"fala": "She looked at the man who had taken everything from her. And she did not say no.", "audio": "vozes/en/07_06_narrador.mp3"}, "pt-PT": {"fala": "Ela olhou para o homem que lhe tirara tudo. E não disse que não.", "audio": "vozes/pt-PT/07_06_narrador.mp3"}}
+					"vozes": {"en": {"fala": "She looked at the man who had taken everything from her. [pause] [quietly] And she did not say no.", "audio": "vozes/en/07_06_narrador.mp3"}, "pt-PT": {"fala": "Ela olhou para o homem que lhe tirara tudo. [pause] [quietly] E não disse que não.", "audio": "vozes/pt-PT/07_06_narrador.mp3"}}
 				},
 				{
 					"personagem": "meng",
@@ -420,7 +420,7 @@
 					"depois": 0.3,
 					"ambiente": {"muralha_guzheng": 0.2, "muralha_guzheng_erhu": 0},
 					"cortes": [{"em": 0.6, "plano": {"quem": ["imperador"], "como": "perto", "limpo": true}, "actores": {"imperador": {"expressao": "espantado"}}}],
-					"vozes": {"en": {"fala": "First, give my husband a funeral fit for a prince, there, beside the sea. And you will walk behind his coffin, dressed in mourning.", "audio": "vozes/en/07_07_meng.mp3"}, "pt-PT": {"fala": "Primeiro, dá ao meu marido um funeral de príncipe, à beira do mar. E tu irás atrás do caixão, vestido de luto.", "audio": "vozes/pt-PT/07_07_meng.mp3"}}
+					"vozes": {"en": {"fala": "[distant] First, give my husband a funeral fit for a prince, there, beside the sea. And you will walk behind his coffin, dressed in mourning.", "audio": "vozes/en/07_07_meng.mp3"}, "pt-PT": {"fala": "[distant] Primeiro, dá ao meu marido um funeral de príncipe, à beira do mar. E tu irás atrás do caixão, vestido de luto.", "audio": "vozes/pt-PT/07_07_meng.mp3"}}
 				},
 				{
 					"personagem": "imperador",
@@ -428,7 +428,7 @@
 					"expressao": "zangado",
 					"olha": "meng",
 					"depois": 0.3,
-					"vozes": {"en": {"fala": "Me? In mourning, for a common worker?", "audio": "vozes/en/07_08_imperador.mp3"}, "pt-PT": {"fala": "Eu? De luto por um trabalhador?", "audio": "vozes/pt-PT/07_08_imperador.mp3"}}
+					"vozes": {"en": {"fala": "[disbelief] Me? In mourning, for a common worker?", "audio": "vozes/en/07_08_imperador.mp3"}, "pt-PT": {"fala": "[disbelief] Eu? De luto por um trabalhador?", "audio": "vozes/pt-PT/07_08_imperador.mp3"}}
 				},
 				{
 					"personagem": "meng",
@@ -436,7 +436,7 @@
 					"expressao": "neutro",
 					"olha": "imperador",
 					"depois": 0.5,
-					"vozes": {"en": {"fala": "He was my husband.", "audio": "vozes/en/07_09_meng.mp3"}, "pt-PT": {"fala": "Era o meu marido.", "audio": "vozes/pt-PT/07_09_meng.mp3"}}
+					"vozes": {"en": {"fala": "[quietly] He was my husband.", "audio": "vozes/en/07_09_meng.mp3"}, "pt-PT": {"fala": "[quietly] Era o meu marido.", "audio": "vozes/pt-PT/07_09_meng.mp3"}}
 				},
 				{
 					"personagem": "narrador",
@@ -464,7 +464,7 @@
 					"actores": {"meng_luto": {"anda": [180], "dura": 9, "expressao": "triste", "gesto": "pose"}, "imperador_luto": {"anda": [-670], "dura": 9, "expressao": "farto"}, "soldado": {"anda": [-450], "dura": 9, "gesto": "carregar", "expressao": "farto", "segura": {"dir": null}}, "novo": {"anda": [-30], "dura": 9, "gesto": "carregar", "expressao": "farto", "segura": {"dir": null}}},
 					"mover": [{"grupo": "Onda1", "de": [-14, 0], "para": [14, 3], "dura": 11}, {"grupo": "Onda2", "de": [-24, 0], "para": [24, 5], "dura": 11}, {"grupo": "Onda3", "de": [-36, 0], "para": [36, 7], "dura": 11}, {"grupo": "OndaPerto", "de": [-46, 0], "para": [46, 0], "dura": 11}, {"grupo": "Fita", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Caixao", "de": [0, 0], "para": [240, 0], "dura": 9}],
 					"cortes": [{"em": 0.4, "plano": "geral", "leva": 2.5}],
-					"vozes": {"en": {"fala": "So the master of all China dressed in white, the colour of mourning, and walked behind the coffin of a man whose name he had never known.", "audio": "vozes/en/08_01_narrador.mp3"}, "pt-PT": {"fala": "E assim o senhor de toda a China vestiu-se de branco, a cor do luto, e seguiu o caixão de um homem de quem nunca soubera o nome.", "audio": "vozes/pt-PT/08_01_narrador.mp3"}}
+					"vozes": {"en": {"fala": "[slowly] So the master of all China dressed in white, the colour of mourning, and walked behind the coffin of a man whose name he had never known.", "audio": "vozes/en/08_01_narrador.mp3"}, "pt-PT": {"fala": "[slowly] E assim o senhor de toda a China vestiu-se de branco, a cor do luto, e seguiu o caixão de um homem de quem nunca soubera o nome.", "audio": "vozes/pt-PT/08_01_narrador.mp3"}}
 				},
 				{
 					"momento": "o cortejo chega à beira do mar",
@@ -483,7 +483,7 @@
 					"mover": [{"grupo": "Onda1", "de": [-14, 0], "para": [14, 3], "dura": 12}, {"grupo": "Onda2", "de": [-24, 0], "para": [24, 5], "dura": 12}, {"grupo": "Onda3", "de": [-36, 0], "para": [36, 7], "dura": 12}, {"grupo": "OndaPerto", "de": [-46, 0], "para": [46, 0], "dura": 12}, {"grupo": "Caixao", "de": [60, -76], "para": [60, -76], "dura": 0}],
 					"actores": {"meng_luto": {"em": {"geral": [200]}, "olha": "camara", "expressao": "triste"}, "imperador_luto": {"em": {"geral": [-60]}, "olha": "meng_luto", "expressao": "neutro"}, "soldado": {"em": {"geral": [-2500]}}, "novo": {"em": {"geral": [-2500]}}},
 					"cortes": [{"em": 0.62, "plano": {"quem": ["meng_luto"], "como": "perto", "limpo": true}, "actores": {"meng_luto": {"expressao": "neutro"}}}],
-					"vozes": {"en": {"fala": "Now her husband had his grave, and his farewell. She had done all that she came to do. And the promise she had made to the Emperor, she had never meant to keep.", "audio": "vozes/en/08_02_narrador.mp3"}, "pt-PT": {"fala": "O marido tinha, por fim, a sua sepultura e a sua despedida. Ela fizera tudo o que ali a trouxera. E a promessa ao imperador, essa, nunca a quisera cumprir.", "audio": "vozes/pt-PT/08_02_narrador.mp3"}}
+					"vozes": {"en": {"fala": "[softly] Now her husband had his grave, and his farewell. She had done all that she came to do. [pause] And the promise she had made to the Emperor, she had never meant to keep.", "audio": "vozes/en/08_02_narrador.mp3"}, "pt-PT": {"fala": "[softly] O marido tinha, por fim, a sua sepultura e a sua despedida. Ela fizera tudo o que ali a trouxera. [pause] E a promessa ao imperador, essa, nunca a quisera cumprir.", "audio": "vozes/pt-PT/08_02_narrador.mp3"}}
 				},
 				{
 					"personagem": "imperador_luto",
@@ -493,7 +493,7 @@
 					"olha": "meng_luto",
 					"depois": 0.4,
 					"ambiente": {"muralha_guzheng": 0.2, "muralha_guzheng_erhu": 0},
-					"vozes": {"en": {"fala": "It is done. Now you are mine.", "audio": "vozes/en/08_03_imperador_luto.mp3"}, "pt-PT": {"fala": "Está feito. Agora és minha.", "audio": "vozes/pt-PT/08_03_imperador_luto.mp3"}}
+					"vozes": {"en": {"fala": "[triumphant] It is done. Now you are mine.", "audio": "vozes/en/08_03_imperador_luto.mp3"}, "pt-PT": {"fala": "[triumphant] Está feito. Agora és minha.", "audio": "vozes/pt-PT/08_03_imperador_luto.mp3"}}
 				},
 				{
 					"personagem": "meng_luto",
@@ -502,7 +502,7 @@
 					"olha": "imperador_luto",
 					"depois": 0.5,
 					"actores": {"imperador_luto": {"gesto": "pose"}},
-					"vozes": {"en": {"fala": "You took his life, and you took mine. But my heart, you will never have.", "audio": "vozes/en/08_04_meng_luto.mp3"}, "pt-PT": {"fala": "Tiraste-lhe a vida, e com ela a minha. Mas o meu coração, esse, nunca o terás.", "audio": "vozes/pt-PT/08_04_meng_luto.mp3"}}
+					"vozes": {"en": {"fala": "[bitter] You took his life, and you took mine. [pause] [quietly] But my heart, you will never have.", "audio": "vozes/en/08_04_meng_luto.mp3"}, "pt-PT": {"fala": "[bitter] Tiraste-lhe a vida, e com ela a minha. [pause] [quietly] Mas o meu coração, esse, nunca o terás.", "audio": "vozes/pt-PT/08_04_meng_luto.mp3"}}
 				},
 				{
 					"personagem": "narrador",
@@ -511,7 +511,7 @@
 					"depois": 0.3,
 					"mover": [{"grupo": "Onda1", "de": [14, 0], "para": [-14, -3], "dura": 8}, {"grupo": "Onda2", "de": [24, 0], "para": [-24, -5], "dura": 8}, {"grupo": "Onda3", "de": [36, 0], "para": [-36, -7], "dura": 8}, {"grupo": "OndaPerto", "de": [46, 0], "para": [-46, 0], "dura": 8}],
 					"cortes": [{"em": 0.42, "plano": {"quem": ["imperador_luto"], "como": "perto", "limpo": true}, "actores": {"meng_luto": {"em": {"geral": [2500]}}, "imperador_luto": {"expressao": "espantado", "gesto": "chamar"}}}, {"em": 0.66, "som": [{"nome": "mergulho", "volume": -9}]}],
-					"vozes": {"en": {"fala": "And before he could reach her, she stepped from the cliff, and the waves closed over her.", "audio": "vozes/en/08_05_narrador.mp3"}, "pt-PT": {"fala": "E, antes que ele a alcançasse, lançou-se da falésia, e as ondas fecharam-se sobre ela.", "audio": "vozes/pt-PT/08_05_narrador.mp3"}}
+					"vozes": {"en": {"fala": "[slowly] And before he could reach her, she stepped from the cliff, and the waves closed over her.", "audio": "vozes/en/08_05_narrador.mp3"}, "pt-PT": {"fala": "[slowly] E, antes que ele a alcançasse, lançou-se da falésia, e as ondas fecharam-se sobre ela.", "audio": "vozes/pt-PT/08_05_narrador.mp3"}}
 				},
 				{
 					"personagem": "narrador",
@@ -522,7 +522,7 @@
 					"mover": [{"grupo": "Onda1", "de": [14, 0], "para": [-14, -3], "dura": 8}, {"grupo": "Onda2", "de": [24, 0], "para": [-24, -5], "dura": 8}, {"grupo": "Onda3", "de": [36, 0], "para": [-36, -7], "dura": 8}, {"grupo": "OndaPerto", "de": [46, 0], "para": [-46, 0], "dura": 8}, {"grupo": "Fita", "de": [-20, 0], "para": [70, 8], "dura": 8}],
 					"leva": 0,
 					"actores": {"imperador_luto": {"expressao": "triste", "olha": "camara", "gesto": "pose"}},
-					"vozes": {"en": {"fala": "All that remained was the white ribbon from her hair.", "audio": "vozes/en/08_06_narrador.mp3"}, "pt-PT": {"fala": "Dela, restou apenas a fita branca do cabelo.", "audio": "vozes/pt-PT/08_06_narrador.mp3"}}
+					"vozes": {"en": {"fala": "[softly] All that remained was the white ribbon from her hair.", "audio": "vozes/en/08_06_narrador.mp3"}, "pt-PT": {"fala": "[softly] Dela, restou apenas a fita branca do cabelo.", "audio": "vozes/pt-PT/08_06_narrador.mp3"}}
 				}
 			]
 		},
@@ -540,7 +540,7 @@
 					"zoom": 0.94,
 					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
 					"mover": [{"grupo": "Titulo", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Onda1", "de": [-20, 0], "para": [20, 4], "dura": 13}, {"grupo": "Onda2", "de": [30, 0], "para": [-30, 6], "dura": 13}, {"grupo": "Onda3", "de": [-40, 0], "para": [40, 6], "dura": 13}, {"grupo": "Onda4", "de": [50, 0], "para": [-50, 0], "dura": 13}],
-					"vozes": {"en": {"fala": "The Emperor is dust now, and so is his empire. But by the sea, where the Wall comes to its end, they still tell the story of the woman who wept.", "audio": "vozes/en/09_01_narrador.mp3"}, "pt-PT": {"fala": "O imperador é hoje pó, e o império dele também. Mas junto ao mar, onde a Muralha acaba, ainda se conta a história da mulher que chorou.", "audio": "vozes/pt-PT/09_01_narrador.mp3"}}
+					"vozes": {"en": {"fala": "[quiet, reflective narration] The Emperor is dust now, and so is his empire. [pause] But by the sea, where the Wall comes to its end, they still tell the story of the woman who wept.", "audio": "vozes/en/09_01_narrador.mp3"}, "pt-PT": {"fala": "[quiet, reflective narration] O imperador é hoje pó, e o império dele também. [pause] Mas junto ao mar, onde a Muralha acaba, ainda se conta a história da mulher que chorou.", "audio": "vozes/pt-PT/09_01_narrador.mp3"}}
 				},
 				{
 					"momento": "a Muralha entra pelo mar dentro",

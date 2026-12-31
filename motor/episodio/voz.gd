@@ -35,7 +35,7 @@ static func sem_etiquetas(texto: String) -> String:
 	if not "[" in texto:
 		return texto
 	if _etiqueta == null:
-		_etiqueta = RegEx.create_from_string("\\s*\\[[^\\]]*\\]\\s*")
+		_etiqueta = RegEx.create_from_string("(?:\\s*\\[[^\\]]*\\])+\\s*")
 	return _etiqueta.sub(texto, " ", true).strip_edges()
 
 

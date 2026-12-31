@@ -23,7 +23,7 @@ import sherpa_onnx
 
 # A voz de cada personagem está em vozes_guia.json, na pasta do conteúdo.
 VOZES = "vozes_guia.json"
-ETIQUETA = re.compile(r"\s*\[[^\]]*\]\s*")
+ETIQUETA = re.compile(r"(?:\s*\[[^\]]*\])+\s*")
 
 
 def abrir_voz(lingua="pt-PT"):
