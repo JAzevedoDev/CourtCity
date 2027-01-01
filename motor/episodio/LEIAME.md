@@ -52,7 +52,7 @@ Sem janela, para deixar a gravar:
 
     godot --path . motor/gravar/gravar.tscn -- ja altura=1080
 
-`pasta=res://…` escolhe outro episódio e `so=short,miniatura` grava só isso.
+`pasta=res://…` escolhe outro episódio, `linguas=en,pt-PT` as línguas e `so=short,miniatura` grava só isso.
 
 ## `guiao.json`
 

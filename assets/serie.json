@@ -1,5 +1,6 @@
 {
 	"canal": "lendas",
+	"gravar": ["en"],
 	"elenco": "comum/elenco",
 	"aderecos": "comum/aderecos",
 	"cenarios": "comum/cenarios",

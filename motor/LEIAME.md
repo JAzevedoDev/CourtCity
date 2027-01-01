@@ -69,6 +69,7 @@ Bonecos, objectos, cenários e sons procuram-se pela mesma ordem. Os caminhos s�
 |---|---|
 | `nome` | O nome do canal, ou um por língua: `{"en": "Legends", "pt-PT": "Lendas"}`. Sem ele, é o da pasta |
 | `linguas` | As línguas do canal, com a principal à frente: `["en", "pt-PT"]` ([como juntar outra](#várias-línguas)) |
+| `gravar` | As línguas que vêm marcadas no ecrã de gravar: `["en"]`. Se nenhuma tiver as falas todas, vem a principal. Sem este campo, vêm todas |
 | `lingua`, `episodio` | A língua, se não for a primeira de `linguas`, e o episódio que passam quando não se escolhe nada |
 | `canal` | Só em `assets/`: o canal com que o menu abre |
 | `episodios` | Pasta dos episódios do canal. Se faltar, é `episodios` |

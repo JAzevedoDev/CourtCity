@@ -2,7 +2,7 @@ class_name Gravar
 extends Control
 ## Grava tudo o que é preciso para publicar, com um botão: cada língua, deitado e ao alto,
 ## legendas e miniatura. Os volumes acertam-se aqui, a ouvir um excerto. Abre-se com F6. Sem janela, para deixar a gravar:
-##   godot --path . motor/gravar/gravar.tscn -- ja [pasta=res://…] [altura=720]
+##   godot --path . motor/gravar/gravar.tscn -- ja [pasta=res://…] [altura=720] [linguas=en,pt-PT]
 ##
 ## "so=short,miniatura" grava só o que começar por esses nomes.
 ##
@@ -88,6 +88,7 @@ func _mudou() -> void:
 		f.queue_free()
 	var guiao := _guiao()
 	Serie.usar(_pasta.get_item_text(_pasta.selected))
+	var prontas: Array[String] = []
 	for l in Serie.linguas(guiao):
 		var c := CheckBox.new()
 		var falas := Serie.faltam_falas(guiao, l)
@@ -99,9 +100,14 @@ func _mudou() -> void:
 			c.text += " (faltam %d letreiros)" % letreiros
 			c.tooltip_text = "Pode gravar-se, mas esses textos aparecem noutra língua."
 		c.disabled = falas > 0
-		c.button_pressed = falas == 0 and letreiros == 0
+		c.button_pressed = false
+		if falas == 0 and letreiros == 0:
+			prontas.append(l)
 		c.set_meta("lingua", l)
 		_linguas.add_child(c)
+	var marcadas := _de_origem(prontas)
+	for c: CheckBox in _linguas.get_children():
+		c.button_pressed = c.get_meta("lingua") in marcadas
 	_calar()
 	_por_niveis(Mistura.ler(_pasta.get_item_text(_pasta.selected)))
 	_de_onde.clear()
@@ -110,6 +116,17 @@ func _mudou() -> void:
 		_de_onde.set_item_metadata(_de_onde.item_count - 1, parte.nome + ":1")
 	var n: int = guiao.get("shorts", []).size()
 	_shorts.text = "Ao alto, para Shorts (%s)" % ("%d bocados" % n if n > 0 else "o episódio inteiro")
+
+
+## As línguas que vêm marcadas: as de "linguas=" na linha de comandos ou as de "gravar" no serie.json.
+## Se nenhuma estiver pronta, a primeira que estiver, que é a principal do canal.
+func _de_origem(prontas: Array[String]) -> Array:
+	var pedidas: Array = Serie.dado("gravar", prontas)
+	for arg in OS.get_cmdline_user_args():
+		if arg.begins_with("linguas="):
+			pedidas = Array(arg.trim_prefix("linguas=").split(","))
+	var saida := prontas.filter(func(l: String) -> bool: return l in pedidas)
+	return saida if not saida.is_empty() else prontas.slice(0, 1)
 
 
 func _gravar() -> void:
