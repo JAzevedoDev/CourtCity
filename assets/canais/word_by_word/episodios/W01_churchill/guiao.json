@@ -175,7 +175,8 @@
 							"fala": "It is victory, victory at all costs, victory in spite of all terror, victory, however long and hard the road may be; for without victory, there is no survival.",
 							"audio": "vozes/en/02_narrador.mp3"
 						}
-					}
+					},
+					"depois": 0.7
 				},
 				{
 					"personagem": "narrador",
@@ -198,7 +199,8 @@
 							"fala": "We shall fight on the beaches, we shall fight on the landing grounds, we shall fight in the fields and in the streets, we shall fight in the hills; we shall never surrender.",
 							"audio": "vozes/en/03_narrador.mp3"
 						}
-					}
+					},
+					"depois": 0.7
 				},
 				{
 					"personagem": "narrador",
@@ -243,7 +245,8 @@
 							"fala": "If the British Commonwealth and Empire lasts for a thousand years men will still say, “This was their finest hour.”",
 							"audio": "vozes/en/05_narrador.mp3"
 						}
-					}
+					},
+					"depois": 0.7
 				},
 				{
 					"personagem": "narrador",
@@ -288,7 +291,8 @@
 							"fala": "The only guide to a man is his conscience; the only shield to his memory is the rectitude and sincerity of his actions.",
 							"audio": "vozes/en/07_narrador.mp3"
 						}
-					}
+					},
+					"depois": 0.7
 				},
 				{
 					"personagem": "narrador",
@@ -356,7 +360,8 @@
 							"fala": "I cannot help reflecting that if my father had been American and my mother British, instead of the other way around, I might have got here on my own.",
 							"audio": "vozes/en/10_narrador.mp3"
 						}
-					}
+					},
+					"depois": 0.7
 				},
 				{
 					"personagem": "narrador",
@@ -401,7 +406,8 @@
 							"fala": "Now this is not the end. It is not even the beginning of the end. But it is, perhaps, the end of the beginning.",
 							"audio": "vozes/en/12_narrador.mp3"
 						}
-					}
+					},
+					"depois": 0.7
 				},
 				{
 					"personagem": "narrador",
