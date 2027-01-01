@@ -874,3 +874,9 @@ func _grupo(nome: String, z: float) -> Node3D:
 	no.position.z = z * Recorte.ESCALA
 	_tronco.add_child(no)
 	return no
+
+
+## Para um retrato: com as mãos soltas, apareciam sozinhas no fundo da imagem.
+func esconder_bracos() -> void:
+	for lado: String in _bracos:
+		_bracos[lado].ombro.hide()

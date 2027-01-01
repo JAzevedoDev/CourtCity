@@ -84,6 +84,7 @@ Bonecos, objectos, cenários e sons procuram-se pela mesma ordem. Os caminhos s�
 | `enquadramentos` | Altura e desvio dos planos de pessoas, se os bonecos forem mais baixos ou mais altos: `{"perto": [500, -40]}` |
 | `reaccoes` | `false` para ninguém reagir sozinho |
 | `generico`, `fecho` | Cenas antes e depois do episódio: `{"cena": "…tscn", "comecar_em": 5.9}` |
+| `miniatura` | O molde das miniaturas do canal: o aspecto é sempre o mesmo e cada episódio só traz a imagem e os textos ([como](miniatura/LEIAME.md)) |
 
 ## Cenário
 

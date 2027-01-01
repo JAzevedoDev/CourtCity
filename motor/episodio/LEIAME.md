@@ -63,7 +63,7 @@ Sem janela, para deixar a gravar:
 | `partes` | `{"nome", "titulo", "cenario", "falas"}`, por ordem |
 | `acabamento` | Só para este episódio, em vez do que está no `serie.json` |
 | `shorts` | Os bocados que dão Shorts: `{"nome", "de": "audiencia:35", "ate": "audiencia:42"}` |
-| `miniatura` | `{"fala": "audiencia:37", "em": 1.0, "plano", "texto": {"pt-PT": …}}`. `em` são os segundos depois de a fala começar |
+| `miniatura` | `{"fala": "audiencia:37", "em": 1.0, "plano", "texto": {"pt-PT": …}}`. `em` são os segundos depois de a fala começar. Com um molde no canal, também `etiqueta`, `figura` e `imagem` ([como](../miniatura/LEIAME.md)) |
 | `elenco`, `aderecos`, `cenarios` | Conteúdo escrito dentro do guião ([como](../LEIAME.md)) |
 
 `falas` mistura falas, que têm `personagem`, e momentos sem voz, que têm `momento` (uma nota

@@ -36,6 +36,9 @@ func aprovar(guiao: Dictionary, lingua: String, pasta: String) -> bool:
 			_aqui = "%s, %d" % [parte.get("nome", "?"), i + 1]
 			_ver(falas[i], cenario, pasta)
 	_ver_extras(guiao)
+	_aqui = "miniatura"
+	for e in Miniatura.erros(Serie.dado("miniatura", {}), guiao.get("miniatura", {}), pasta):
+		_erro(e)
 	for e in _erros:
 		push_error(e)
 	return _erros.is_empty()

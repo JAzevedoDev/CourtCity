@@ -289,7 +289,8 @@ static func _sem_planos(f: Dictionary) -> void:
 
 
 ## A miniatura vem de "miniatura", no guião: {"fala": "audiencia:37", "em": 0.5, "plano": …,
-## "texto": {"pt-PT": …}}. Sem isso, serve a primeira fala, com o título.
+## "texto": {"pt-PT": …}}. Sem isso, serve a primeira fala, com o título. O aspecto é o do molde do
+## canal, "miniatura" no serie.json (ver motor/miniatura/LEIAME.md); sem molde, é só o texto.
 func _fotografar(guiao: Dictionary) -> void:
 	var m: Dictionary = guiao.get("miniatura", {})
 	fala = str(m.get("fala", ""))
@@ -303,8 +304,19 @@ func _fotografar(guiao: Dictionary) -> void:
 				if m.has("plano"):
 					f["plano"] = m.plano
 	ate = fala
+	var molde: Dictionary = Serie.dado("miniatura", {})
+	if not molde.is_empty():
+		_ecra.legendas = false
+		_ecra.get_node("Area").hide()
+		var miniatura := Miniatura.new()
+		add_child(miniatura)
+		miniatura.montar(molde, {"texto": guiao.get("titulo", {})}.merged(m, true), pasta, lingua)
+	# O que passa até à fotografia não se vê: sem o desenhar, demora muito menos.
+	RenderingServer.render_loop_enabled = false
 	await _esperar(float(m.get("em", 0.9)))
-	_ecra.cartaz(str(_na_lingua(m.get("texto", guiao.get("titulo", {})), "")))
+	RenderingServer.render_loop_enabled = true
+	if molde.is_empty():
+		_ecra.cartaz(str(_na_lingua(m.get("texto", guiao.get("titulo", {})), "")).replace("*", "").replace("\n", " "))
 	await RenderingServer.frame_post_draw
 	await RenderingServer.frame_post_draw
 	get_viewport().get_texture().get_image().save_png(foto)

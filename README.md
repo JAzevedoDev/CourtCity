@@ -66,6 +66,7 @@ Cada canal é uma pasta em `assets/canais/`.
 | `motor/menu/` | O menu inicial |
 | `motor/editor/` | Editor visual do guião, com linha do tempo |
 | `motor/gravar/` | Grava tudo o que é preciso para publicar, com um botão |
+| `motor/miniatura/` | A miniatura do vídeo, com o molde de cada canal ([como](motor/miniatura/LEIAME.md)) |
 | `motor/exemplo/` | Um episódio mínimo num só ficheiro |
 | `ferramentas/` | Cenas e scripts de apoio ao motor: testes, vozes de ensaio, ver bonecos |
 | **`assets/`** | **Todo o conteúdo. O resto do projecto é só motor** |

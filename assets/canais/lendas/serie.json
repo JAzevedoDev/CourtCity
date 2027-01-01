@@ -26,5 +26,17 @@
 			600,
 			-70
 		]
+	},
+	"miniatura": {
+		"camadas": [
+			{"tipo": "imagem"},
+			{"tipo": "degrade", "angulo": 90, "cores": ["#7a3fa8", "#ff7a50", "#ffc27a"], "pontos": [0, 0.5, 1], "mistura": "multiplicar"},
+			{"tipo": "raios", "centro": [930, 400], "cor": "#ffcf7058", "quantos": 16},
+			{"tipo": "degrade", "centro": [930, 400], "raio": 520, "cores": ["#ffb04699", "#ff8a3000"], "mistura": "somar"},
+			{"tipo": "degrade", "angulo": 0, "cores": ["#16072ae0", "#16072ab0", "#16072a00"], "pontos": [0, 0.3, 0.62]},
+			{"tipo": "figura", "caixa": [290, 0, 1280, 720], "contorno": 9, "cor_contorno": "#fff3d6", "brilho": 46, "cor_brilho": "#ffb23cd0"},
+			{"tipo": "texto", "campo": "texto", "caixa": [48, 128, 570, 540], "letra": "tipos/Anton-Regular.ttf", "cor": "#fff6e4", "cor_forte": "#ffd02e", "contorno": 7, "cor_contorno": "#14071f", "sombra": [0, 9], "cor_sombra": "#00000090", "entre": 30, "maximo": 250, "encosta": 0.5},
+			{"tipo": "faixa", "campo": "etiqueta", "em": [44, 40], "tamanho": 42, "letra": "tipos/Anton-Regular.ttf", "cor": "#fff6e4", "cor_faixa": "#d3261a", "inclina": 14, "folga": [20, 2]}
+		]
 	}
 }
