@@ -6,7 +6,9 @@
 
 Gasta créditos: cada corrida gera tudo o que se pede, mesmo que o ficheiro já exista, e diz quanto custou.
 A voz de cada personagem está em elevenlabs.json, na pasta do canal. Um "x_luto" usa a voz de "x".
-As etiquetas de tom, como [whispers], seguem no texto: o modelo v4 cumpre-as e não as lê.
+As etiquetas de tom, como [whispers], seguem no texto: o modelo v4 cumpre-as e não as lê. Mudam a altura da voz:
+num narrador, que tem de soar sempre à mesma pessoa, só se usa [pause]. Para a voz variar menos, cada personagem
+pode ter "estabilidade" (de 0 a 1) e "como": a fala que serve de exemplo às outras.
 
 A chave lê-se da variável ELEVENLABS_API_KEY e nunca se escreve em lado nenhum. Não precisa de mais nada instalado.
 """
@@ -51,6 +53,16 @@ def ler_vozes(pasta):
         return json.load(f)
 
 
+def texto_de(guiao, lingua, numero):
+    """O texto da fala cujo ficheiro começa por este número, como "02_01"."""
+    for parte in guiao["partes"]:
+        for fala in parte["falas"]:
+            dito = fala.get("vozes", {}).get(lingua, {})
+            if os.path.basename(dito.get("audio", "")).startswith(numero + "_"):
+                return dito["fala"]
+    sys.exit("Não há fala %s em %s." % (numero, lingua))
+
+
 def main():
     pasta, lingua = sys.argv[1:3]
     so = [s for a in sys.argv[3:] if a.startswith("so=") for s in a[3:].split(",")]
@@ -67,14 +79,19 @@ def main():
             quem = fala["personagem"].removesuffix("_luto")
             if so and quem not in so and not any(nome.startswith(s + "_") for s in so):
                 continue
-            audio, custo = pedir("text-to-speech/%s?output_format=mp3_44100_128" % vozes[lingua][quem]["id"],
-                                 {"model_id": vozes["modelo"], "language_code": LINGUAS[lingua], "text": dito["fala"]})
+            voz = vozes[lingua][quem]
+            corpo = {"model_id": vozes["modelo"], "language_code": LINGUAS[lingua], "text": dito["fala"]}
+            if "estabilidade" in voz:
+                corpo["voice_settings"] = {"stability": voz["estabilidade"], "similarity_boost": 0.75}
+            if "como" in voz and not nome.startswith(voz["como"] + "_"):
+                corpo["previous_text"] = texto_de(guiao, lingua, voz["como"])
+            audio, custo = pedir("text-to-speech/%s?output_format=mp3_44100_128" % voz["id"], corpo)
             destino = os.path.join(pasta, dito["audio"])
             os.makedirs(os.path.dirname(destino), exist_ok=True)
             with open(destino, "wb") as f:
                 f.write(audio)
             total += custo
-            print("%s  %s  %d créditos" % (nome, vozes[lingua][quem]["voz"], custo), flush=True)
+            print("%s  %s  %d créditos" % (nome, voz["voz"], custo), flush=True)
     print("Total: %d créditos" % total)
 
 
