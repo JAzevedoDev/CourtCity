@@ -67,6 +67,7 @@ Cada canal é uma pasta em `assets/canais/`.
 | `motor/editor/` | Editor visual do guião, com linha do tempo |
 | `motor/gravar/` | Grava tudo o que é preciso para publicar, com um botão |
 | `motor/miniatura/` | A miniatura do vídeo, com o molde de cada canal ([como](motor/miniatura/LEIAME.md)) |
+| `motor/quadro/` | O ecrã das frases: fotografia à esquerda e frase à direita ([como](motor/quadro/LEIAME.md)) |
 | `motor/exemplo/` | Um episódio mínimo num só ficheiro |
 | `ferramentas/` | Cenas e scripts de apoio ao motor: testes, vozes de ensaio, ver bonecos |
 | **`assets/`** | **Todo o conteúdo. O resto do projecto é só motor** |
@@ -74,6 +75,7 @@ Cada canal é uma pasta em `assets/canais/`.
 | `assets/comum/` | Sons e objectos que servem a qualquer canal. Os sons fazem-se em `assets/comum/ferramentas/sons/` |
 | `assets/canais/lendas/` | O canal das lendas |
 | `assets/canais/tribunal/` | O canal do CourtCity |
+| `assets/canais/word_by_word/` | O canal History Word by Word: frases de gente conhecida |
 | … `serie.json` | O nome, a língua e o estilo desse canal |
 | … `episodios/` | Uma pasta por episódio: guião, fonte, vozes |
 | … `elenco/` | Um JSON por personagem ([como criar um novo](assets/canais/tribunal/elenco/LEIAME.md)) |

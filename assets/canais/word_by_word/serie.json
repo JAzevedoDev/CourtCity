@@ -1,0 +1,11 @@
+{
+	"nome": "History Word by Word",
+	"linguas": ["en", "pt-PT"],
+	"reaccoes": false,
+	"camara": {"mao": 0},
+	"quadro": {
+		"letra": "tipos/LeagueGothic.ttf",
+		"letra_texto": "tipos/LibreFranklin.ttf"
+	},
+	"miniatura": {"camadas": []}
+}

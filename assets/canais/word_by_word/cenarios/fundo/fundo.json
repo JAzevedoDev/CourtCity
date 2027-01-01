@@ -1,0 +1,8 @@
+{
+	"nome": "Sem cenário: o ecrã das frases tapa tudo",
+	"cores": {},
+	"chao": "#161412",
+	"planos": {"geral": {"centro": [0, 300], "altura": 600}},
+	"grupos": [],
+	"actores": []
+}

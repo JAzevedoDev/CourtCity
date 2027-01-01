@@ -18,6 +18,9 @@ const MARGEM_AO_ALTO := 76.0
 ## No ficheiro .srt, uma legenda que dure menos do que isto só se via piscar.
 const PISCA := 0.35
 
+## As legendas vão só para o ficheiro, porque o texto já está na imagem.
+var calada := false
+
 var _falas: Array[Dictionary] = []
 var _ao_alto := false
 ## Legendas para um ficheiro .srt: [de, até, texto], em segundos.
@@ -153,7 +156,7 @@ func _escrever() -> void:
 	if texto.strip_edges() not in ["", "–"]:
 		_escritas.append([_relogio, -1.0, texto])
 	if legendas:
-		_legenda.text = _repartida(texto) if _ao_alto else texto
+		_legenda.text = "" if calada else _repartida(texto) if _ao_alto else texto
 
 
 ## Ao alto há poucas palavras por linha: reparte-as por igual, e nunca fica uma sozinha.

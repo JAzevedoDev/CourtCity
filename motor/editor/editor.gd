@@ -257,9 +257,12 @@ func juntar(com_voz: bool) -> void:
 	_despachar()
 	var f := {"momento": "Alguma coisa acontece.", "dura": 1.5}
 	if com_voz:
-		var quem: Array = no_cenario().actores
-		f = {"personagem": str(a_fala().get("personagem", (quem + _elenco())[0])), "expressao": "neutro",
+		var quem: Array = no_cenario().actores + _elenco() + ["narrador"]
+		f = {"personagem": str(a_fala().get("personagem", quem[0])), "expressao": "neutro",
 			"vozes": {lingua: {"fala": "Texto da fala."}}}
+		# Num episódio de frases não há bonecos: a fala nova é mais uma frase no ecrã.
+		if a_fala().has("quadro"):
+			f["quadro"] = {}
 	_juntar_texto(TextoJson.escrever(f))
 
 
@@ -612,8 +615,17 @@ func _refazer_linha() -> void:
 		_linha.ver(_linha.cursor)
 
 
-## Quanto dura uma fala. Medir o áudio demora, por isso começa-se por calcular pelo texto.
+## Quanto dura uma fala. As frases ficam no ecrã o tempo que o guião manda; só uma voz mais comprida as prolonga.
 func _dura(f: Dictionary) -> float:
+	if not f.has("quadro") or not f.has("personagem"):
+		return _dura_a_voz(f)
+	var audio := str(f.get("vozes", {}).get(lingua, {}).get("audio", ""))
+	var com_voz := audio != "" and ResourceLoader.exists(pasta.path_join(audio))
+	return maxf(_dura_a_voz(f) if com_voz else 0.0, Quadro.segundos_de(guiao.get("quadro", {})) - Episodio.RESPIRO)
+
+
+## Medir o áudio demora, por isso começa-se por calcular pelo texto.
+func _dura_a_voz(f: Dictionary) -> float:
 	if not f.has("personagem"):
 		return float(f.get("dura", 0.0))
 	var dito: Dictionary = f.get("vozes", {}).get(lingua, {})

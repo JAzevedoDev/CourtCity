@@ -1,0 +1,588 @@
+{
+	"titulo": {
+		"en": "Twenty things Winston Churchill really said",
+		"pt-PT": "Vinte coisas que Winston Churchill disse mesmo"
+	},
+	"quadro": {
+		"segundos": 8,
+		"nome": "Winston Churchill",
+		"anos": "1874 – 1965",
+		"descricao": {
+			"en": "British Prime Minister during the Second World War",
+			"pt-PT": "Primeiro-ministro britânico na Segunda Guerra Mundial"
+		},
+		"cor": "#a81f1c",
+		"cor_realce": "#ffc94a",
+		"cor_anos": "#ef8a80",
+		"fotos": {
+			"gabinete": {
+				"ficheiro": "fotos/gabinete.jpg",
+				"cara": [
+					0.638,
+					0.275,
+					0.28
+				]
+			},
+			"retrato": {
+				"ficheiro": "fotos/retrato.jpg",
+				"cara": [
+					0.414,
+					0.214,
+					0.32
+				]
+			},
+			"chapeu": {
+				"ficheiro": "fotos/chapeu.jpg",
+				"cara": [
+					0.486,
+					0.34,
+					0.31
+				]
+			},
+			"vitoria": {
+				"ficheiro": "fotos/vitoria.jpg",
+				"cara": [
+					0.527,
+					0.333,
+					0.15
+				]
+			},
+			"harvard": {
+				"ficheiro": "fotos/harvard.jpg",
+				"cara": [
+					0.582,
+					0.22,
+					0.125
+				]
+			},
+			"farda": {
+				"ficheiro": "fotos/farda.jpg",
+				"cara": [
+					0.32,
+					0.333,
+					0.27
+				]
+			},
+			"comicio": {
+				"ficheiro": "fotos/comicio.jpg",
+				"cara": [
+					0.536,
+					0.21,
+					0.34
+				]
+			}
+		}
+	},
+	"miniatura": {
+		"fala": "frases:1",
+		"em": 4.0
+	},
+	"shorts": [
+		{
+			"nome": "blood",
+			"de": "frases:2",
+			"ate": "frases:2"
+		},
+		{
+			"nome": "beaches",
+			"de": "frases:4",
+			"ate": "frases:4"
+		},
+		{
+			"nome": "few",
+			"de": "frases:7",
+			"ate": "frases:7"
+		},
+		{
+			"nome": "chicken",
+			"de": "frases:12",
+			"ate": "frases:12"
+		},
+		{
+			"nome": "democracy",
+			"de": "frases:20",
+			"ate": "frases:20"
+		}
+	],
+	"cenario": "fundo",
+	"partes": [
+		{
+			"nome": "frases",
+			"titulo": "Frases",
+			"falas": [
+				{
+					"momento": "abertura",
+					"dura": 5.0,
+					"quadro": {
+						"foto": "chapeu",
+						"texto": {
+							"en": "Twenty things Winston Churchill really said.",
+							"pt-PT": "Vinte coisas que Winston Churchill disse mesmo."
+						},
+						"realce": {
+							"en": "really said.",
+							"pt-PT": "disse mesmo."
+						},
+						"quando": "History Word by Word",
+						"ocasiao": {
+							"en": "Each one checked against a record of the speech",
+							"pt-PT": "Cada uma confirmada no registo do discurso"
+						}
+					}
+				},
+				{
+					"personagem": "narrador",
+					"tipo": "facto",
+					"fonte": "Hansard, HC Deb 13 May 1940, col. 1502: https://api.parliament.uk/historic-hansard/commons/1940/may/13/his-majestys-government-1",
+					"quadro": {
+						"foto": "gabinete",
+						"realce": {
+							"en": "blood, toil, tears and sweat."
+						},
+						"quando": {
+							"en": "13 May 1940, House of Commons"
+						},
+						"ocasiao": {
+							"en": "His first speech as Prime Minister"
+						}
+					},
+					"vozes": {
+						"en": {
+							"fala": "I have nothing to offer but blood, toil, tears and sweat.",
+							"audio": "vozes/en/01_narrador.mp3"
+						}
+					}
+				},
+				{
+					"personagem": "narrador",
+					"tipo": "facto",
+					"fonte": "Hansard, HC Deb 13 May 1940, col. 1502: https://api.parliament.uk/historic-hansard/commons/1940/may/13/his-majestys-government-1",
+					"quadro": {
+						"realce": {
+							"en": "without victory, there is no survival."
+						},
+						"quando": {
+							"en": "13 May 1940, House of Commons"
+						},
+						"ocasiao": {
+							"en": "His answer to the question “What is our aim?”"
+						}
+					},
+					"vozes": {
+						"en": {
+							"fala": "It is victory, victory at all costs, victory in spite of all terror, victory, however long and hard the road may be; for without victory, there is no survival.",
+							"audio": "vozes/en/02_narrador.mp3"
+						}
+					}
+				},
+				{
+					"personagem": "narrador",
+					"tipo": "facto",
+					"fonte": "Hansard, HC Deb 4 June 1940, col. 796: https://api.parliament.uk/historic-hansard/commons/1940/jun/04/war-situation",
+					"quadro": {
+						"foto": "retrato",
+						"realce": {
+							"en": "we shall never surrender."
+						},
+						"quando": {
+							"en": "4 June 1940, House of Commons"
+						},
+						"ocasiao": {
+							"en": "As the evacuation of Dunkirk ended"
+						}
+					},
+					"vozes": {
+						"en": {
+							"fala": "We shall fight on the beaches, we shall fight on the landing grounds, we shall fight in the fields and in the streets, we shall fight in the hills; we shall never surrender.",
+							"audio": "vozes/en/03_narrador.mp3"
+						}
+					}
+				},
+				{
+					"personagem": "narrador",
+					"tipo": "facto",
+					"fonte": "Hansard, HC Deb 18 June 1940, col. 52: https://api.parliament.uk/historic-hansard/commons/1940/jun/18/war-situation",
+					"quadro": {
+						"realce": {
+							"en": "we have lost the future."
+						},
+						"quando": {
+							"en": "18 June 1940, House of Commons"
+						},
+						"ocasiao": {
+							"en": "Refusing to hunt for the guilty as France fell"
+						}
+					},
+					"vozes": {
+						"en": {
+							"fala": "If we open a quarrel between the past and the present, we shall find that we have lost the future.",
+							"audio": "vozes/en/04_narrador.mp3"
+						}
+					}
+				},
+				{
+					"personagem": "narrador",
+					"tipo": "facto",
+					"fonte": "Hansard, HC Deb 18 June 1940, cols. 60-61: https://api.parliament.uk/historic-hansard/commons/1940/jun/18/war-situation",
+					"quadro": {
+						"foto": "chapeu",
+						"realce": {
+							"en": "“This was their finest hour.”"
+						},
+						"quando": {
+							"en": "18 June 1940, House of Commons"
+						},
+						"ocasiao": {
+							"en": "The day after France asked for an armistice"
+						}
+					},
+					"vozes": {
+						"en": {
+							"fala": "If the British Commonwealth and Empire lasts for a thousand years men will still say, “This was their finest hour.”",
+							"audio": "vozes/en/05_narrador.mp3"
+						}
+					}
+				},
+				{
+					"personagem": "narrador",
+					"tipo": "facto",
+					"fonte": "Hansard, HC Deb 20 August 1940, col. 1167: https://api.parliament.uk/historic-hansard/commons/1940/aug/20/war-situation",
+					"quadro": {
+						"realce": {
+							"en": "to so few."
+						},
+						"quando": {
+							"en": "20 August 1940, House of Commons"
+						},
+						"ocasiao": {
+							"en": "On the airmen fighting the Battle of Britain"
+						}
+					},
+					"vozes": {
+						"en": {
+							"fala": "Never in the field of human conflict was so much owed by so many to so few.",
+							"audio": "vozes/en/06_narrador.mp3"
+						}
+					}
+				},
+				{
+					"personagem": "narrador",
+					"tipo": "facto",
+					"fonte": "Hansard, HC Deb 12 November 1940, col. 1617: https://api.parliament.uk/historic-hansard/commons/1940/nov/12/mr-neville-chamberlain",
+					"quadro": {
+						"foto": "gabinete",
+						"realce": {
+							"en": "his conscience;"
+						},
+						"quando": {
+							"en": "12 November 1940, House of Commons"
+						},
+						"ocasiao": {
+							"en": "In tribute to his old rival, Neville Chamberlain"
+						}
+					},
+					"vozes": {
+						"en": {
+							"fala": "The only guide to a man is his conscience; the only shield to his memory is the rectitude and sincerity of his actions.",
+							"audio": "vozes/en/07_narrador.mp3"
+						}
+					}
+				},
+				{
+					"personagem": "narrador",
+					"tipo": "facto",
+					"fonte": "Transcrição da emissão: https://ibiblio.org/pha/timeline/410209awp.html",
+					"quadro": {
+						"foto": "retrato",
+						"realce": {
+							"en": "we will finish the job."
+						},
+						"quando": {
+							"en": "9 February 1941, radio broadcast"
+						},
+						"ocasiao": {
+							"en": "Asking America for help, not for troops"
+						}
+					},
+					"vozes": {
+						"en": {
+							"fala": "Give us the tools and we will finish the job.",
+							"audio": "vozes/en/08_narrador.mp3"
+						}
+					}
+				},
+				{
+					"personagem": "narrador",
+					"tipo": "facto",
+					"fonte": "International Churchill Society, 14 July 1941: https://winstonchurchill.org/?p=280",
+					"quadro": {
+						"realce": {
+							"en": "we will do our best."
+						},
+						"quando": {
+							"en": "14 July 1941, London"
+						},
+						"ocasiao": {
+							"en": "Words for Hitler, after the Blitz"
+						}
+					},
+					"vozes": {
+						"en": {
+							"fala": "You do your worst – and we will do our best.",
+							"audio": "vozes/en/09_narrador.mp3"
+						}
+					}
+				},
+				{
+					"personagem": "narrador",
+					"tipo": "facto",
+					"fonte": "Transcrição: https://www.ibiblio.org/pha/policy/1941/411226a.html",
+					"quadro": {
+						"foto": "chapeu",
+						"realce": {
+							"en": "I might have got here on my own."
+						},
+						"quando": {
+							"en": "26 December 1941, US Congress"
+						},
+						"ocasiao": {
+							"en": "His mother was born in Brooklyn"
+						}
+					},
+					"vozes": {
+						"en": {
+							"fala": "I cannot help reflecting that if my father had been American and my mother British, instead of the other way around, I might have got here on my own.",
+							"audio": "vozes/en/10_narrador.mp3"
+						}
+					}
+				},
+				{
+					"personagem": "narrador",
+					"tipo": "facto",
+					"fonte": "Transcrição: https://teachingamericanhistory.org/document/some-chicken-some-neck/",
+					"quadro": {
+						"realce": {
+							"en": "Some chicken; some neck."
+						},
+						"quando": {
+							"en": "30 December 1941, Canadian Parliament"
+						},
+						"ocasiao": {
+							"en": "Quoting, and answering, the French generals of 1940"
+						}
+					},
+					"vozes": {
+						"en": {
+							"fala": "“In three weeks England will have her neck wrung like a chicken.” Some chicken; some neck.",
+							"audio": "vozes/en/11_narrador.mp3"
+						}
+					}
+				},
+				{
+					"personagem": "narrador",
+					"tipo": "facto",
+					"fonte": "International Churchill Society, \"The Bright Gleam of Victory\", 10 November 1942: https://winstonchurchill.org/?p=1397",
+					"quadro": {
+						"foto": "vitoria",
+						"realce": {
+							"en": "the end of the beginning."
+						},
+						"quando": {
+							"en": "10 November 1942, Mansion House, London"
+						},
+						"ocasiao": {
+							"en": "After the victory at El Alamein"
+						}
+					},
+					"vozes": {
+						"en": {
+							"fala": "Now this is not the end. It is not even the beginning of the end. But it is, perhaps, the end of the beginning.",
+							"audio": "vozes/en/12_narrador.mp3"
+						}
+					}
+				},
+				{
+					"personagem": "narrador",
+					"tipo": "facto",
+					"fonte": "Transcrição da emissão: https://www.ibiblio.org/pha/policy/1943/1943-03-21a.html",
+					"quadro": {
+						"realce": {
+							"en": "putting milk into babies."
+						},
+						"quando": {
+							"en": "21 March 1943, BBC broadcast"
+						},
+						"ocasiao": {
+							"en": "On the Britain he wanted after the war"
+						}
+					},
+					"vozes": {
+						"en": {
+							"fala": "There is no finer investment for any community than putting milk into babies.",
+							"audio": "vozes/en/13_narrador.mp3"
+						}
+					}
+				},
+				{
+					"personagem": "narrador",
+					"tipo": "facto",
+					"fonte": "Transcrição: https://www.ibiblio.org/pha/policy/1943/1943-09-06a.html",
+					"quadro": {
+						"foto": "harvard",
+						"realce": {
+							"en": "responsibility."
+						},
+						"quando": {
+							"en": "6 September 1943, Harvard University"
+						},
+						"ocasiao": {
+							"en": "Speaking to an American audience"
+						}
+					},
+					"vozes": {
+						"en": {
+							"fala": "The price of greatness is responsibility.",
+							"audio": "vozes/en/14_narrador.mp3"
+						}
+					}
+				},
+				{
+					"personagem": "narrador",
+					"tipo": "facto",
+					"fonte": "Transcrição: https://www.ibiblio.org/pha/policy/1943/1943-09-06a.html",
+					"quadro": {
+						"realce": {
+							"en": "the empires of the mind."
+						},
+						"quando": {
+							"en": "6 September 1943, Harvard University"
+						},
+						"ocasiao": {
+							"en": "From the same speech, on a shared language"
+						}
+					},
+					"vozes": {
+						"en": {
+							"fala": "The empires of the future are the empires of the mind.",
+							"audio": "vozes/en/15_narrador.mp3"
+						}
+					}
+				},
+				{
+					"personagem": "narrador",
+					"tipo": "facto",
+					"fonte": "Hansard, HC Deb 28 October 1943, col. 403: https://api.parliament.uk/historic-hansard/commons/1943/oct/28/house-of-commons-rebuilding",
+					"quadro": {
+						"foto": "farda",
+						"realce": {
+							"en": "our buildings shape us."
+						},
+						"quando": {
+							"en": "28 October 1943, House of Commons"
+						},
+						"ocasiao": {
+							"en": "On rebuilding the bombed Commons chamber"
+						}
+					},
+					"vozes": {
+						"en": {
+							"fala": "We shape our buildings and afterwards our buildings shape us.",
+							"audio": "vozes/en/16_narrador.mp3"
+						}
+					}
+				},
+				{
+					"personagem": "narrador",
+					"tipo": "facto",
+					"fonte": "International Churchill Society, 8 May 1945: https://winstonchurchill.org/1945/05/08/this-is-your-victory/",
+					"quadro": {
+						"foto": "vitoria",
+						"realce": {
+							"en": "This is your victory!"
+						},
+						"quando": {
+							"en": "8 May 1945, Whitehall, London"
+						},
+						"ocasiao": {
+							"en": "To the crowds on the day the war in Europe ended"
+						}
+					},
+					"vozes": {
+						"en": {
+							"fala": "This is your victory! It is the victory of the cause of freedom in every land.",
+							"audio": "vozes/en/17_narrador.mp3"
+						}
+					}
+				},
+				{
+					"personagem": "narrador",
+					"tipo": "facto",
+					"fonte": "Transcrição: https://sourcebooks.web.fordham.edu/mod/churchill-iron.asp",
+					"quadro": {
+						"foto": "comicio",
+						"realce": {
+							"en": "an iron curtain"
+						},
+						"quando": {
+							"en": "5 March 1946, Fulton, Missouri"
+						},
+						"ocasiao": {
+							"en": "Out of office, warning of a divided Europe"
+						}
+					},
+					"vozes": {
+						"en": {
+							"fala": "From Stettin in the Baltic to Trieste in the Adriatic an iron curtain has descended across the Continent.",
+							"audio": "vozes/en/18_narrador.mp3"
+						}
+					}
+				},
+				{
+					"personagem": "narrador",
+					"tipo": "facto",
+					"fonte": "Hansard, HC Deb 11 November 1947, cols. 206-207: https://api.parliament.uk/historic-hansard/commons/1947/nov/11/parliament-bill",
+					"quadro": {
+						"realce": {
+							"en": "the worst form of Government"
+						},
+						"quando": {
+							"en": "11 November 1947, House of Commons"
+						},
+						"ocasiao": {
+							"en": "In a debate on the powers of the House of Lords"
+						}
+					},
+					"vozes": {
+						"en": {
+							"fala": "It has been said that democracy is the worst form of Government except all those other forms that have been tried from time to time.",
+							"audio": "vozes/en/19_narrador.mp3"
+						}
+					}
+				},
+				{
+					"personagem": "narrador",
+					"tipo": "facto",
+					"fonte": "International Churchill Society: https://winstonchurchill.org/churchill-central/quote/give-the-roar/",
+					"quadro": {
+						"foto": "retrato",
+						"realce": {
+							"en": "to give the roar."
+						},
+						"quando": {
+							"en": "30 November 1954, Westminster Hall"
+						},
+						"ocasiao": {
+							"en": "On his 80th birthday: the lion heart, he said, was the nation’s"
+						}
+					},
+					"vozes": {
+						"en": {
+							"fala": "I had the luck to be called upon to give the roar.",
+							"audio": "vozes/en/20_narrador.mp3"
+						}
+					}
+				}
+			]
+		}
+	]
+}

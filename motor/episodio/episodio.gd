@@ -21,6 +21,8 @@ const ZANGADAS := ["zangado", "berros"]
 const GRITO := 0.5
 ## Quanto dura a voz de quem é interrompido depois de o outro começar.
 const ATROPELO := 0.22
+## O silêncio que fica sempre a seguir a uma fala que não diga outra coisa em "depois".
+const RESPIRO := 0.27
 
 ## Pasta com o guiao.json. Vazio: a que estiver em "episodio" no serie.json.
 @export_dir var pasta := ""
@@ -74,6 +76,7 @@ static var _do_menu := {}
 var _acabamento := Acabamento.new()
 var _reaccoes := Reaccoes.new()
 var _realizador := Realizador.new()
+var _quadro := Quadro.new()
 
 @onready var _som: SomDeSala = $Som
 @onready var _ecra: EcraDoEpisodio = $Ecra
@@ -122,6 +125,7 @@ func _ready() -> void:
 		pasta = Serie.episodio()
 	Serie.usar(pasta)
 	add_child(_acabamento)
+	add_child(_quadro)
 	if lingua == "":
 		lingua = Serie.lingua()
 	_ecra.legendas = legendas
@@ -129,6 +133,7 @@ func _ready() -> void:
 	_preparar_som()
 	var guiao := guiao_dado.duplicate(true) if not guiao_dado.is_empty() else Recorte.ler_json(pasta.path_join("guiao.json"))
 	Serie.embutir(guiao)
+	_quadro.usar(guiao.get("quadro", {}), pasta, lingua)
 	_acabamento.usar(estilo if estilo != null else guiao.get("acabamento", Serie.dado("acabamento", "")))
 	var verificador := Verificador.new()
 	if not OS.has_feature("movie") and foto == "" and sozinho:
@@ -227,6 +232,7 @@ func _passar_fila(fila: Array) -> void:
 	_ecra.tirar_cartao()
 	_ecra.tirar_oraculo()
 	_ecra.marca("")
+	_quadro.tirar()
 	# Os últimos fotogramas do vídeo já não têm cenário: ficam pretos, e não cinzentos.
 	RenderingServer.set_default_clear_color(Color.BLACK)
 	for c: Cenario in _cenarios.values():
@@ -345,6 +351,7 @@ func _saltar(f: Dictionary) -> void:
 
 func _por_ja(d: Dictionary, onde := "") -> void:
 	var fica := d.duplicate()
+	fica["_ja"] = true
 	for campo: String in ["transicao", "som", "oraculo", "cartao", "leva"]:
 		fica.erase(campo)
 	if fica.has("mover"):
@@ -396,6 +403,10 @@ func _passar(f: Dictionary, avanco: float) -> void:
 	var dura := float(f.get("dura", 0.0))
 	if f.has("personagem"):
 		dura = _dizer(f)
+		if f.has("quadro"):
+			# A frase fica o tempo que o guião manda. Só uma voz gravada mais comprida a prolonga.
+			var com_voz: bool = _vozes[f.personagem].stream != null
+			dura = maxf(dura if com_voz else 0.0, _quadro.segundos() - RESPIRO)
 	if f.has("zoom"):
 		cenario.camara.aproximar(f.zoom, dura)
 
@@ -518,6 +529,12 @@ func _encenar(d: Dictionary, onde := "") -> void:
 		_abrir_cenario(d.get("cenario", onde))
 	if d.has("personagem"):
 		cenario.principal = d.personagem
+	# O quadro fica num corte a meio, e sai com uma fala ou um momento que não o traga.
+	if d.has("quadro"):
+		_quadro.mostrar(d.quadro, str(d.get("vozes", {}).get(lingua, {}).get("fala", "")), parado or d.has("_ja"))
+	elif onde != "":
+		_quadro.tirar()
+	_ecra.calada = _quadro.visible
 	# Uma fala nova sem "filtro" volta ao aspecto normal; um corte a meio mantém o que está.
 	if d.has("filtro") or onde != "":
 		_transicoes.filtrar(d.get("filtro", ""))

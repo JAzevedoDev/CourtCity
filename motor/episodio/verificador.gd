@@ -6,7 +6,7 @@ extends RefCounted
 const CAMPOS := ["personagem", "momento", "vozes", "expressao", "tipo", "fonte", "plano", "leva", "lado", "cenario", "zoom",
 	"reaccoes", "gesto", "olha", "antes", "depois", "entra", "interrompe", "voz_off", "volume", "dura", "em", "actores",
 	"cortes", "levantar", "agitacao", "mover", "ambiente", "som", "oraculo", "marca", "cartao", "transicao",
-	"filtro", "efeitos"]
+	"filtro", "efeitos", "quadro"]
 const DO_ACTOR := ["expressao", "gesto", "accao", "acena", "olha", "cochicha", "anda", "dura", "ao_chegar",
 	"em", "vira", "de_pe", "tomba", "usa", "vista", "de_lado", "segura", "da", "atira", "larga", "agarra"]
 const VISTAS := ["frente", "costas", "esquerda", "direita"]
@@ -17,6 +17,8 @@ var _lingua := ""
 var _cenarios := {}
 var _bonecos := {}
 var _gestos: Dictionary
+## A pessoa e as fotografias do ecrã das frases.
+var _pessoa := {}
 
 
 func aprovar(guiao: Dictionary, lingua: String, pasta: String) -> bool:
@@ -24,6 +26,10 @@ func aprovar(guiao: Dictionary, lingua: String, pasta: String) -> bool:
 	_gestos = Recorte.ler_json((Personagem as Script).resource_path.get_base_dir().path_join("gestos.json"))
 	if not guiao.has("partes"):
 		_erros.append("Falta \"partes\" no guião.")
+	_pessoa = guiao.get("quadro", {})
+	_aqui = "quadro"
+	for e in Quadro.erros_da_pessoa(_pessoa, pasta):
+		_erro(e)
 	var nomes := {}
 	for parte: Dictionary in guiao.get("partes", []):
 		var cenario := str(parte.get("cenario", guiao.get("cenario", "")))
@@ -77,6 +83,9 @@ func _ver(d: Dictionary, cenario: String, pasta := "") -> void:
 			_erro("tamanho de plano desconhecido \"%s\"; há: %s" % [d.plano.como, ", ".join(PackedStringArray(Realizador.TAMANHOS.keys()))])
 	elif d.has("plano") and not c.planos.has(d.plano):
 		_erro("o cenário %s não tem o plano \"%s\"" % [cenario, d.plano])
+	if d.has("quadro"):
+		for e in Quadro.erros(d.quadro, _pessoa, str(d.get("vozes", {}).get(_lingua, {}).get("fala", "")), _lingua):
+			_erro(e)
 	if d.has("personagem"):
 		_ver_fala(d, c, cenario, pasta)
 	for id: String in d.get("actores", {}):
@@ -124,7 +133,7 @@ func _ver_fala(d: Dictionary, c: Dictionary, cenario: String, pasta: String) -> 
 	# Quem não está no cenário fala de fora, e isso é permitido.
 	if id in c.ids:
 		_ver_actor(id, {"expressao": d.get("expressao"), "gesto": d.get("gesto"), "olha": d.get("olha")}, c, cenario)
-	elif not Serie.existe("elenco", id):
+	elif not d.has("quadro") and not Serie.existe("elenco", id):
 		_erro("não há nenhum boneco chamado \"%s\"" % id)
 
 

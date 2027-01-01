@@ -64,6 +64,7 @@ Sem janela, para deixar a gravar:
 | `acabamento` | Só para este episódio, em vez do que está no `serie.json` |
 | `shorts` | Os bocados que dão Shorts: `{"nome", "de": "audiencia:35", "ate": "audiencia:42"}` |
 | `miniatura` | `{"fala": "audiencia:37", "em": 1.0, "plano", "texto": {"pt-PT": …}}`. `em` são os segundos depois de a fala começar. Com um molde no canal, também `etiqueta`, `figura` e `imagem` ([como](../miniatura/LEIAME.md)) |
+| `quadro` | A pessoa e as fotografias do ecrã das frases ([como](../quadro/LEIAME.md)) |
 | `elenco`, `aderecos`, `cenarios` | Conteúdo escrito dentro do guião ([como](../LEIAME.md)) |
 
 `falas` mistura falas, que têm `personagem`, e momentos sem voz, que têm `momento` (uma nota
@@ -113,6 +114,7 @@ para quem lê) e `dura`, em segundos.
 | `agitacao` | De 0 a 1: quanto cochicham os figurantes |
 | `levantar` | `true` ou `false`: todos os figurantes de pé, ou sentados |
 | `mover` | Desloca um grupo do cenário, ou uma lista deles: `{"grupo", "de", "para", "dura", "cai", "rodar", "espera"}` |
+| `quadro` | Mostra a frase em grande ao lado da fotografia ([como](../quadro/LEIAME.md)). Sai na primeira fala que não o traga |
 | `oraculo`, `cartao`, `marca` | Nome em rodapé, cartão de ecrã inteiro e etiqueta no canto, por língua |
 
 ### `actores`

@@ -1,0 +1,128 @@
+{
+	"frases:1": {
+		"tempo": 5.0,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"frases:2": {
+		"tempo": 13.0,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"frases:3": {
+		"tempo": 21.1,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"frases:4": {
+		"tempo": 29.1,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"frases:5": {
+		"tempo": 37.2,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"frases:6": {
+		"tempo": 45.2,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"frases:7": {
+		"tempo": 53.3,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"frases:8": {
+		"tempo": 61.3,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"frases:9": {
+		"tempo": 69.3,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"frases:10": {
+		"tempo": 77.4,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"frases:11": {
+		"tempo": 85.4,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"frases:12": {
+		"tempo": 93.5,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"frases:13": {
+		"tempo": 101.5,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"frases:14": {
+		"tempo": 109.5,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"frases:15": {
+		"tempo": 117.6,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"frases:16": {
+		"tempo": 125.6,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"frases:17": {
+		"tempo": 133.7,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"frases:18": {
+		"tempo": 141.7,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"frases:19": {
+		"tempo": 149.8,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"frases:20": {
+		"tempo": 157.8,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"frases:21": {
+		"tempo": 165.8,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	}
+}
