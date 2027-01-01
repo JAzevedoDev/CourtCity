@@ -20,3 +20,7 @@ A lenda é do sino da Torre do Sino, e não do que está no Templo do Grande Sin
 Vozes: ElevenLabs (`eleven_v4`) em inglês; em português ainda são de ensaio, do Piper "tugão". Música: `eleven_melodia`, do ElevenLabs. Para experimentar
 outra, troca-se esse nome no `guiao.json` por `eleven_lenta` ou `eleven_acordes`. O sino, o bronze a correr e o sino a
 rachar são sintetizados de raiz, sem gravações de terceiros.
+
+A fala `08_08_hua` em inglês ("Xié... Xié...") não saiu do texto do guião, que a voz lia como "Xian": pediu-se em chinês,
+`[whispers] 鞋... [pause] [whispers] 鞋...` com `language_code` "zh", e ficaram só as duas últimas repetições. Se se voltar a gerar
+este episódio com o `elevenlabs.py`, guarda-se primeiro este ficheiro.

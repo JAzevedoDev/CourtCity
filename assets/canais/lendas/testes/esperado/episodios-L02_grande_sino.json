@@ -521,7 +521,7 @@
 		}
 	},
 	"torre:9": {
-		"tempo": 313.8,
+		"tempo": 314.0,
 		"cenario": "Cenario",
 		"plano": "pai, rosto",
 		"actores": {
@@ -532,7 +532,7 @@
 		}
 	},
 	"torre:10": {
-		"tempo": 318.2,
+		"tempo": 318.3,
 		"cenario": "Cenario",
 		"plano": "sapato",
 		"actores": {
@@ -543,7 +543,7 @@
 		}
 	},
 	"torre:11": {
-		"tempo": 322.7,
+		"tempo": 322.9,
 		"cenario": "Cenario",
 		"plano": "pai, rosto",
 		"actores": {
@@ -554,7 +554,7 @@
 		}
 	},
 	"torre:12": {
-		"tempo": 326.3,
+		"tempo": 326.4,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {
@@ -565,13 +565,13 @@
 		}
 	},
 	"fim:1": {
-		"tempo": 335.9,
+		"tempo": 336.0,
 		"cenario": "Cenario",
 		"plano": "altar",
 		"actores": {}
 	},
 	"fim:2": {
-		"tempo": 351.6,
+		"tempo": 351.8,
 		"cenario": "Cenario",
 		"plano": "filho, perto",
 		"actores": {
@@ -580,7 +580,7 @@
 		}
 	},
 	"fim:3": {
-		"tempo": 358.7,
+		"tempo": 358.9,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {}
