@@ -32,8 +32,8 @@
 					"zoom": 0.95,
 					"antes": 1.8,
 					"depois": 1.0,
-					"ambiente": {"muralha_guzheng": 0, "muralha_guzheng_erhu": 0.6},
-					"cortes": [{"em": 0, "ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0}}],
+					"ambiente": {"muralha_eleven_guzheng": 0, "muralha_eleven_erhu": 0.6},
+					"cortes": [{"em": 0, "ambiente": {"muralha_eleven_guzheng": 0.3, "muralha_eleven_erhu": 0}}],
 					"vozes": {"en": {"fala": "[slowly] The Woman Who Wept Down the Great Wall.", "audio": "vozes/en/01_01_narrador.mp3"}, "pt-PT": {"fala": "[slowly] A mulher que chorou até a Muralha cair.", "audio": "vozes/pt-PT/01_01_narrador.mp3"}}
 				},
 				{
@@ -53,7 +53,7 @@
 				{
 					"personagem": "narrador",
 					"plano": "geral",
-					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.3, "muralha_eleven_erhu": 0},
 					"transicao": {"nome": "mistura", "dura": 1.2},
 					"antes": 0.6,
 					"depois": 0.4,
@@ -86,7 +86,7 @@
 				{
 					"personagem": "narrador",
 					"plano": {"quem": ["meng"], "como": "perto", "limpo": true},
-					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.3, "muralha_eleven_erhu": 0},
 					"transicao": {"nome": "mistura", "dura": 1.0},
 					"antes": 0.8,
 					"depois": 0.4,
@@ -110,7 +110,7 @@
 					"gesto": "ordem",
 					"olha": "marido",
 					"depois": 0.2,
-					"ambiente": {"muralha_guzheng": 0.2, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.2, "muralha_eleven_erhu": 0},
 					"mover": [{"grupo": "PortaEsq", "de": [0, 0], "para": [-80, 0], "dura": 0.3}, {"grupo": "PortaDir", "de": [0, 0], "para": [80, 0], "dura": 0.3}],
 					"actores": {"meng": {"em": {"geral": [330, 0, -0.6]}, "expressao": "espantado", "gesto": "pose"}, "marido": {"em": {"geral": [130, 0, -0.3]}, "expressao": "espantado"}, "soldado": {"em": {"geral": [-90, 0, 0.1]}}, "oficial": {"em": {"geral": [-330]}}},
 					"vozes": {"en": {"fala": "[shouts] By order of the Emperor! This man goes to the Wall!", "audio": "vozes/en/03_03_soldado.mp3"}, "pt-PT": {"fala": "[shouts] Ordem do imperador! Este homem vai para a Muralha!", "audio": "vozes/pt-PT/03_03_soldado.mp3"}}
@@ -136,7 +136,7 @@
 				{
 					"personagem": "narrador",
 					"plano": "geral",
-					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.3, "muralha_eleven_erhu": 0},
 					"depois": 0.2,
 					"actores": {"meng": {"em": {"geral": [370, 0, -0.6]}, "expressao": "triste", "gesto": "chamar", "olha": "marido"}, "marido": {"em": {"geral": [-20]}, "expressao": "triste", "gesto": "adeus", "olha": "meng", "anda": [-760], "dura": 5.4}, "oficial": {"em": {"geral": [-230]}, "anda": [-1100], "dura": 6}, "soldado": {"em": {"geral": [180, 0, 0.3]}, "gesto": "levar", "anda": [-520], "dura": 5.4}},
 					"vozes": {"en": {"fala": "But they dragged him away. [pause] [quietly] And she stood at the door until the road was empty.", "audio": "vozes/en/03_06_narrador.mp3"}, "pt-PT": {"fala": "Mas levaram-no à força. [pause] [quietly] E ela ficou à porta até a estrada ficar vazia.", "audio": "vozes/pt-PT/03_06_narrador.mp3"}}
@@ -146,13 +146,13 @@
 					"dura": 3,
 					"plano": {"quem": ["meng"], "como": "perto", "limpo": true},
 					"zoom": 0.92,
-					"ambiente": {"muralha_guzheng": 0, "muralha_guzheng_erhu": 0.6},
+					"ambiente": {"muralha_eleven_guzheng": 0, "muralha_eleven_erhu": 0.6},
 					"actores": {"meng": {"em": {"geral": [250, 0, -0.3]}, "expressao": "triste", "gesto": "pose", "olha": "camara"}, "marido": {"em": {"geral": [-2500]}}, "oficial": {"em": {"geral": [-2700]}}, "soldado": {"em": {"geral": [-2900]}}}
 				},
 				{
 					"personagem": "narrador",
 					"plano": "arvore",
-					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.3, "muralha_eleven_erhu": 0},
 					"transicao": {"nome": "mistura", "dura": 1.0},
 					"antes": 0.7,
 					"depois": 1.0,
@@ -171,7 +171,7 @@
 				{
 					"personagem": "narrador",
 					"plano": "geral",
-					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.3, "muralha_eleven_erhu": 0},
 					"transicao": {"nome": "mistura", "dura": 1.0},
 					"antes": 0.8,
 					"depois": 0.4,
@@ -186,7 +186,7 @@
 					"expressao": "neutro",
 					"olha": "camara",
 					"depois": 0.4,
-					"ambiente": {"muralha_guzheng": 0.2, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.2, "muralha_eleven_erhu": 0},
 					"actores": {"meng": {"gesto": "pose"}},
 					"vozes": {"en": {"fala": "[thoughtful] If you cannot come home to me, then I will come to you.", "audio": "vozes/en/04_02_meng.mp3"}, "pt-PT": {"fala": "[thoughtful] Se tu não podes voltar para mim, vou eu ter contigo.", "audio": "vozes/pt-PT/04_02_meng.mp3"}}
 				},
@@ -194,7 +194,7 @@
 					"personagem": "narrador",
 					"plano": "longe",
 					"cenario": "montanhas",
-					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.3, "muralha_eleven_erhu": 0},
 					"transicao": {"nome": "mistura", "dura": 1.0},
 					"antes": 0.6,
 					"depois": 0.3,
@@ -210,7 +210,7 @@
 					"cenario": "montanhas_noite",
 					"transicao": {"nome": "mistura", "dura": 1.0},
 					"efeitos": {"neve": 0.65},
-					"ambiente": {"muralha_guzheng": 0, "muralha_guzheng_erhu": 0.6},
+					"ambiente": {"muralha_eleven_guzheng": 0, "muralha_eleven_erhu": 0.6},
 					"actores": {"meng": {"em": {"geral": [-300]}, "anda": [420], "dura": 5.6, "expressao": "farto"}}
 				}
 			]
@@ -223,7 +223,7 @@
 				{
 					"personagem": "narrador",
 					"plano": "alto",
-					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.3, "muralha_eleven_erhu": 0},
 					"transicao": {"nome": "mistura", "dura": 1.0},
 					"antes": 0.8,
 					"depois": 0.3,
@@ -238,14 +238,14 @@
 					"gesto": "oferecer",
 					"olha": "velho",
 					"depois": 0.4,
-					"ambiente": {"muralha_guzheng": 0.2, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.2, "muralha_eleven_erhu": 0},
 					"vozes": {"en": {"fala": "[hopeful] I am looking for Wan Xiliang. I have brought him a coat.", "audio": "vozes/en/05_02_meng.mp3"}, "pt-PT": {"fala": "[hopeful] Procuro Wan Xiliang. Trago-lhe um casaco.", "audio": "vozes/pt-PT/05_02_meng.mp3"}}
 				},
 				{
 					"personagem": "narrador",
 					"plano": {"quem": ["velho", "novo"], "como": "meio", "limpo": true},
 					"depois": 0.3,
-					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.3, "muralha_eleven_erhu": 0},
 					"actores": {"velho": {"expressao": "farto", "olha": "camara"}, "novo": {"expressao": "farto", "olha": "camara"}, "meng": {"gesto": "pose"}},
 					"cortes": [{"em": 0.62, "plano": {"quem": ["velho"], "como": "perto", "limpo": true}, "actores": {"velho": {"olha": "meng", "expressao": "triste"}}}],
 					"vozes": {"en": {"fala": "The men lowered their eyes. [quietly] For a while, no one spoke. [pause] Then the oldest of them answered her.", "audio": "vozes/en/05_03_narrador.mp3"}, "pt-PT": {"fala": "Os homens baixaram os olhos. [quietly] Durante algum tempo, ninguém falou. [pause] Depois, respondeu-lhe o mais velho.", "audio": "vozes/pt-PT/05_03_narrador.mp3"}}
@@ -256,7 +256,7 @@
 					"expressao": "triste",
 					"olha": "meng",
 					"depois": 0.4,
-					"ambiente": {"muralha_guzheng": 0.12, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.12, "muralha_eleven_erhu": 0},
 					"cortes": [{"em": 0.36, "plano": {"quem": ["meng"], "como": "perto", "limpo": true}, "actores": {"meng": {"expressao": "espantado"}}}],
 					"vozes": {"en": {"fala": "[sighs] Child, you have come too late. [sad] The cold took him, and the hunger. He worked until he fell.", "audio": "vozes/en/05_04_velho.mp3"}, "pt-PT": {"fala": "[sighs] Filha, chegaste tarde. [sad] Levou-o o frio, e a fome. Trabalhou até cair.", "audio": "vozes/pt-PT/05_04_velho.mp3"}}
 				},
@@ -281,7 +281,7 @@
 					"dura": 3.2,
 					"plano": {"quem": ["meng"], "como": "rosto", "limpo": true},
 					"zoom": 0.88,
-					"ambiente": {"muralha_guzheng": 0, "muralha_guzheng_erhu": 0.6},
+					"ambiente": {"muralha_eleven_guzheng": 0, "muralha_eleven_erhu": 0.6},
 					"actores": {"meng": {"expressao": "espantado", "gesto": "pose"}},
 					"cortes": [{"em": 0.42, "actores": {"meng": {"expressao": "triste"}}}]
 				}
@@ -295,7 +295,7 @@
 				{
 					"personagem": "narrador",
 					"plano": "perto",
-					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.3, "muralha_eleven_erhu": 0},
 					"transicao": {"nome": "mistura", "dura": 1.0},
 					"antes": 0.6,
 					"depois": 0.4,
@@ -308,7 +308,7 @@
 					"dura": 1.6,
 					"plano": {"quem": ["meng"], "como": "meio", "limpo": true},
 					"transicao": {"nome": "mistura", "dura": 0.7},
-					"ambiente": {"muralha_guzheng": 0, "muralha_guzheng_erhu": 0.6}
+					"ambiente": {"muralha_eleven_guzheng": 0, "muralha_eleven_erhu": 0.6}
 				},
 				{
 					"momento": "segunda noite",
@@ -323,7 +323,7 @@
 					"transicao": {"nome": "mistura", "dura": 0.7},
 					"antes": 0.5,
 					"depois": 1.6,
-					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.3, "muralha_eleven_erhu": 0},
 					"actores": {"meng": {"em": {"geral": [-330, 0, 0.3]}, "gesto": "chorar", "expressao": "triste"}},
 					"cortes": [{"em": 0.34, "mover": [{"grupo": "Fenda1", "de": [0, 0], "para": [0, 0], "dura": 0}], "actores": {"meng": {"accao": "tremor"}}}, {"em": 0.46, "mover": [{"grupo": "Fenda2", "de": [0, 0], "para": [0, 0], "dura": 0}], "actores": {"meng": {"accao": "tremor"}}}, {"em": 0.56, "plano": "alto", "mover": [{"grupo": "Fenda3", "de": [0, 0], "para": [0, 0], "dura": 0}], "actores": {"meng": {"expressao": "espantado", "gesto": "pose"}}}, {"em": 0.72, "som": [{"nome": "derrocada", "volume": -7}], "mover": [{"grupo": "Fenda1", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Fenda2", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Fenda3", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Bloco1", "de": [0, 0], "para": [-105, -87], "dura": 0.5, "espera": 1.06, "cai": true, "rodar": 43}, {"grupo": "Bloco2", "de": [0, 0], "para": [-35, -86], "dura": 0.5, "espera": 1.04, "cai": true, "rodar": 32}, {"grupo": "Bloco3", "de": [0, 0], "para": [35, -98], "dura": 0.5, "espera": 1.04, "cai": true, "rodar": -33}, {"grupo": "Bloco4", "de": [0, 0], "para": [105, -73], "dura": 0.5, "espera": 0.92, "cai": true, "rodar": -22}, {"grupo": "Bloco5", "de": [0, 0], "para": [-45, -191], "dura": 0.62, "espera": 0.85, "cai": true, "rodar": 36}, {"grupo": "Bloco6", "de": [0, 0], "para": [-15, -193], "dura": 0.62, "espera": 0.9, "cai": true, "rodar": 45}, {"grupo": "Bloco7", "de": [0, 0], "para": [15, -169], "dura": 0.62, "espera": 0.79, "cai": true, "rodar": -17}, {"grupo": "Bloco8", "de": [0, 0], "para": [45, -194], "dura": 0.62, "espera": 0.77, "cai": true, "rodar": -14}, {"grupo": "Bloco9", "de": [0, 0], "para": [-142, -357], "dura": 0.74, "espera": 0.4, "cai": true, "rodar": 13}, {"grupo": "Bloco10", "de": [0, 0], "para": [-48, -346], "dura": 0.74, "espera": 0.46, "cai": true, "rodar": 41}, {"grupo": "Bloco11", "de": [0, 0], "para": [48, -344], "dura": 0.74, "espera": 0.52, "cai": true, "rodar": -29}, {"grupo": "Bloco12", "de": [0, 0], "para": [142, -339], "dura": 0.74, "espera": 0.47, "cai": true, "rodar": -21}, {"grupo": "Bloco13", "de": [0, 0], "para": [-15, -410], "dura": 0.86, "espera": 0.35, "cai": true, "rodar": 41}, {"grupo": "Bloco14", "de": [0, 0], "para": [-5, -422], "dura": 0.86, "espera": 0.14, "cai": true, "rodar": 20}, {"grupo": "Bloco15", "de": [0, 0], "para": [5, -438], "dura": 0.86, "espera": 0.07, "cai": true, "rodar": -38}, {"grupo": "Bloco16", "de": [0, 0], "para": [15, -434], "dura": 0.86, "espera": 0.3, "cai": true, "rodar": -25}, {"grupo": "Po1", "de": [0, -420], "para": [0, 0], "dura": 0.5, "espera": 0.45}, {"grupo": "Po2", "de": [0, -420], "para": [0, 0], "dura": 0.6, "espera": 0.6}, {"grupo": "Po3", "de": [0, -420], "para": [0, 0], "dura": 0.7, "espera": 0.75}], "actores": {"meng": {"accao": "abalo"}}}, {"em": 0.97, "mover": [{"grupo": "Pedras", "de": [0, 0], "para": [0, 0], "dura": 0}]}],
 					"vozes": {"en": {"fala": "And on the third day, the Wall itself could bear her sorrow no longer. [pause] The stones began to tremble. [powerful] And mile after mile, the Great Wall came crashing down.", "audio": "vozes/en/06_02_narrador.mp3"}, "pt-PT": {"fala": "E, ao terceiro dia, nem a Muralha aguentou tanta dor. [pause] As pedras começaram a tremer. [powerful] E, légua após légua, a Grande Muralha veio abaixo.", "audio": "vozes/pt-PT/06_02_narrador.mp3"}}
@@ -332,14 +332,14 @@
 					"momento": "o pó assenta",
 					"dura": 4.2,
 					"plano": "alto",
-					"ambiente": {"muralha_guzheng": 0, "muralha_guzheng_erhu": 0.25},
+					"ambiente": {"muralha_eleven_guzheng": 0, "muralha_eleven_erhu": 0.25},
 					"mover": [{"grupo": "Ossos", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Fita", "de": [0, 0], "para": [0, 0], "dura": 0}],
 					"cortes": [{"em": 0.2, "mover": [{"grupo": "Po1", "de": [0, 0], "para": [-160, -440], "dura": 2.0}, {"grupo": "Po2", "de": [0, 0], "para": [30, -440], "dura": 2.3}, {"grupo": "Po3", "de": [0, 0], "para": [190, -440], "dura": 2.6}]}]
 				},
 				{
 					"personagem": "narrador",
 					"plano": "perto",
-					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.3, "muralha_eleven_erhu": 0},
 					"depois": 0.5,
 					"actores": {"meng": {"anda": [-270, 0, -0.2], "dura": 3, "expressao": "triste", "gesto": "pose", "segura": {"dir": "casaco"}}},
 					"cortes": [{"em": 0.36, "plano": "ossos"}],
@@ -351,14 +351,14 @@
 					"expressao": "triste",
 					"olha": "camara",
 					"depois": 0.7,
-					"ambiente": {"muralha_guzheng": 0.2, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.2, "muralha_eleven_erhu": 0},
 					"vozes": {"en": {"fala": "[whispers] I have found you, my love.", "audio": "vozes/en/06_04_meng.mp3"}, "pt-PT": {"fala": "[whispers] Encontrei-te, meu amor.", "audio": "vozes/pt-PT/06_04_meng.mp3"}}
 				},
 				{
 					"personagem": "narrador",
 					"plano": "perto",
 					"zoom": 0.88,
-					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.3, "muralha_eleven_erhu": 0},
 					"depois": 0.6,
 					"actores": {"meng": {"gesto": "oferecer"}},
 					"cortes": [{"em": 0.14, "transicao": {"nome": "mistura", "dura": 0.5}, "mover": [{"grupo": "Casaco", "de": [0, 0], "para": [0, 0], "dura": 0}], "actores": {"meng": {"gesto": "pose", "segura": {"dir": null}}}}, {"em": 0.45, "actores": {"meng": {"gesto": "chorar"}}}],
@@ -374,7 +374,7 @@
 				{
 					"personagem": "narrador",
 					"plano": "alto",
-					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.3, "muralha_eleven_erhu": 0},
 					"transicao": {"nome": "mistura", "dura": 1.0},
 					"antes": 0.6,
 					"depois": 0.4,
@@ -389,7 +389,7 @@
 					"gesto": "ordenar",
 					"olha": "meng",
 					"depois": 0.3,
-					"ambiente": {"muralha_guzheng": 0.2, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.2, "muralha_eleven_erhu": 0},
 					"vozes": {"en": {"fala": "[low, threatening] Was it you who broke my Wall?", "audio": "vozes/en/07_02_imperador.mp3"}, "pt-PT": {"fala": "[low, threatening] Foste tu que derrubaste a minha Muralha?", "audio": "vozes/pt-PT/07_02_imperador.mp3"}}
 				},
 				{
@@ -404,7 +404,7 @@
 				{
 					"personagem": "narrador",
 					"plano": {"quem": ["imperador"], "como": "perto", "limpo": true},
-					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.3, "muralha_eleven_erhu": 0},
 					"depois": 0.4,
 					"cortes": [{"em": 0.24, "plano": {"quem": ["meng"], "como": "rosto", "limpo": true}, "actores": {"meng": {"expressao": "neutro"}}}, {"em": 0.5, "plano": {"quem": ["imperador"], "como": "perto", "limpo": true}, "actores": {"imperador": {"expressao": "espantado"}}}, {"em": 0.74, "actores": {"imperador": {"expressao": "contente"}}}],
 					"vozes": {"en": {"fala": "He had come to sentence her to death. [slowly] But when she raised her face, he forgot his anger. Never had he seen such beauty. [pause] And what the Emperor wanted, the Emperor took.", "audio": "vozes/en/07_04_narrador.mp3"}, "pt-PT": {"fala": "Vinha para a condenar à morte. [slowly] Mas, quando ela ergueu o rosto, esqueceu a ira. Nunca vira tamanha beleza. [pause] E o que o imperador queria, o imperador tomava.", "audio": "vozes/pt-PT/07_04_narrador.mp3"}}
@@ -416,14 +416,14 @@
 					"gesto": "pedir",
 					"olha": "meng",
 					"depois": 0.5,
-					"ambiente": {"muralha_guzheng": 0.2, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.2, "muralha_eleven_erhu": 0},
 					"actores": {"meng": {"expressao": "espantado"}},
 					"vozes": {"en": {"fala": "[proud] Forget the dead. Marry me, and you shall be Empress of all China.", "audio": "vozes/en/07_05_imperador.mp3"}, "pt-PT": {"fala": "[proud] Esquece os mortos. Casa comigo, e serás imperatriz de toda a China.", "audio": "vozes/pt-PT/07_05_imperador.mp3"}}
 				},
 				{
 					"personagem": "narrador",
 					"plano": {"quem": ["meng"], "como": "perto", "limpo": true},
-					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.3, "muralha_eleven_erhu": 0},
 					"depois": 0.4,
 					"actores": {"meng": {"expressao": "zangado", "olha": "imperador"}, "imperador": {"gesto": "pose"}},
 					"cortes": [{"em": 0.62, "plano": {"quem": ["meng"], "como": "rosto", "limpo": true}, "actores": {"meng": {"expressao": "neutro"}}}],
@@ -435,7 +435,7 @@
 					"expressao": "neutro",
 					"olha": "imperador",
 					"depois": 0.3,
-					"ambiente": {"muralha_guzheng": 0.2, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.2, "muralha_eleven_erhu": 0},
 					"cortes": [{"em": 0.6, "plano": {"quem": ["imperador"], "como": "perto", "limpo": true}, "actores": {"imperador": {"expressao": "espantado"}}}],
 					"vozes": {"en": {"fala": "[distant] First, give my husband a funeral fit for a prince, there, beside the sea. And you will walk behind his coffin, dressed in mourning.", "audio": "vozes/en/07_07_meng.mp3"}, "pt-PT": {"fala": "[distant] Primeiro, dá ao meu marido um funeral de príncipe, à beira do mar. E tu irás atrás do caixão, vestido de luto.", "audio": "vozes/pt-PT/07_07_meng.mp3"}}
 				},
@@ -458,7 +458,7 @@
 				{
 					"personagem": "narrador",
 					"plano": {"quem": ["meng", "imperador"], "como": "meio", "limpo": true},
-					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.3, "muralha_eleven_erhu": 0},
 					"depois": 0.6,
 					"actores": {"imperador": {"expressao": "neutro"}},
 					"cortes": [{"em": 0.6, "plano": {"quem": ["imperador"], "como": "perto", "limpo": true}, "actores": {"imperador": {"acena": "sim"}}}],
@@ -474,7 +474,7 @@
 				{
 					"personagem": "narrador",
 					"plano": "cortejo",
-					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.3, "muralha_eleven_erhu": 0},
 					"transicao": {"nome": "mistura", "dura": 1.0},
 					"antes": 0.8,
 					"depois": 0.2,
@@ -487,13 +487,13 @@
 					"momento": "o cortejo chega à beira do mar",
 					"dura": 2.6,
 					"plano": "geral",
-					"ambiente": {"muralha_guzheng": 0, "muralha_guzheng_erhu": 0.6},
+					"ambiente": {"muralha_eleven_guzheng": 0, "muralha_eleven_erhu": 0.6},
 					"mover": [{"grupo": "OndaPerto", "de": [46, 0], "para": [-46, 0], "dura": 4}]
 				},
 				{
 					"personagem": "narrador",
 					"plano": "beira",
-					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.3, "muralha_eleven_erhu": 0},
 					"transicao": {"nome": "mistura", "dura": 1.0},
 					"antes": 0.7,
 					"depois": 0.5,
@@ -509,7 +509,7 @@
 					"gesto": "chamar",
 					"olha": "meng_luto",
 					"depois": 0.4,
-					"ambiente": {"muralha_guzheng": 0.2, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.2, "muralha_eleven_erhu": 0},
 					"vozes": {"en": {"fala": "[triumphant] It is done. Now you are mine.", "audio": "vozes/en/08_03_imperador_luto.mp3"}, "pt-PT": {"fala": "[triumphant] Está feito. Agora és minha.", "audio": "vozes/pt-PT/08_03_imperador_luto.mp3"}}
 				},
 				{
@@ -524,7 +524,7 @@
 				{
 					"personagem": "narrador",
 					"plano": "beira",
-					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.3, "muralha_eleven_erhu": 0},
 					"depois": 0.3,
 					"mover": [{"grupo": "Onda1", "de": [14, 0], "para": [-14, -3], "dura": 8}, {"grupo": "Onda2", "de": [24, 0], "para": [-24, -5], "dura": 8}, {"grupo": "Onda3", "de": [36, 0], "para": [-36, -7], "dura": 8}, {"grupo": "OndaPerto", "de": [46, 0], "para": [-46, 0], "dura": 8}],
 					"cortes": [{"em": 0.42, "plano": {"quem": ["imperador_luto"], "como": "perto", "limpo": true}, "actores": {"meng_luto": {"em": {"geral": [2500]}}, "imperador_luto": {"expressao": "espantado", "gesto": "chamar"}}}, {"em": 0.66, "som": [{"nome": "mergulho", "volume": -9}]}],
@@ -535,7 +535,7 @@
 					"plano": "agua",
 					"antes": 1.4,
 					"depois": 1.6,
-					"ambiente": {"muralha_guzheng": 0, "muralha_guzheng_erhu": 0.25},
+					"ambiente": {"muralha_eleven_guzheng": 0, "muralha_eleven_erhu": 0.25},
 					"mover": [{"grupo": "Onda1", "de": [14, 0], "para": [-14, -3], "dura": 8}, {"grupo": "Onda2", "de": [24, 0], "para": [-24, -5], "dura": 8}, {"grupo": "Onda3", "de": [36, 0], "para": [-36, -7], "dura": 8}, {"grupo": "OndaPerto", "de": [46, 0], "para": [-46, 0], "dura": 8}, {"grupo": "Fita", "de": [-20, 0], "para": [70, 8], "dura": 8}],
 					"leva": 0,
 					"actores": {"imperador_luto": {"expressao": "triste", "olha": "camara", "gesto": "pose"}},
@@ -555,7 +555,7 @@
 					"antes": 1.2,
 					"depois": 0.8,
 					"zoom": 0.94,
-					"ambiente": {"muralha_guzheng": 0.3, "muralha_guzheng_erhu": 0},
+					"ambiente": {"muralha_eleven_guzheng": 0.3, "muralha_eleven_erhu": 0},
 					"mover": [{"grupo": "Titulo", "de": [-5000, 0], "para": [-5000, 0], "dura": 0}, {"grupo": "Onda1", "de": [-20, 0], "para": [20, 4], "dura": 13}, {"grupo": "Onda2", "de": [30, 0], "para": [-30, 6], "dura": 13}, {"grupo": "Onda3", "de": [-40, 0], "para": [40, 6], "dura": 13}, {"grupo": "Onda4", "de": [50, 0], "para": [-50, 0], "dura": 13}],
 					"vozes": {"en": {"fala": "[quiet, reflective narration] The Emperor is dust now, and so is his empire. [pause] But by the sea, where the Wall comes to its end, they still tell the story of the woman who wept.", "audio": "vozes/en/09_01_narrador.mp3"}, "pt-PT": {"fala": "[quiet, reflective narration] O imperador é hoje pó, e o império dele também. [pause] Mas junto ao mar, onde a Muralha acaba, ainda se conta a história da mulher que chorou.", "audio": "vozes/pt-PT/09_01_narrador.mp3"}}
 				},
@@ -565,9 +565,9 @@
 					"plano": "geral",
 					"transicao": {"nome": "mistura", "dura": 1.2},
 					"zoom": 0.94,
-					"ambiente": {"muralha_guzheng": 0, "muralha_guzheng_erhu": 0.6},
+					"ambiente": {"muralha_eleven_guzheng": 0, "muralha_eleven_erhu": 0.6},
 					"mover": [{"grupo": "Titulo", "de": [0, 0], "para": [0, 0], "dura": 0}, {"grupo": "Onda1", "de": [20, 0], "para": [-20, 4], "dura": 8}, {"grupo": "Onda2", "de": [-30, 0], "para": [30, 6], "dura": 8}, {"grupo": "Onda3", "de": [40, 0], "para": [-40, 6], "dura": 8}, {"grupo": "Onda4", "de": [-50, 0], "para": [50, 0], "dura": 8}],
-					"cortes": [{"em": 0.55, "ambiente": {"muralha_guzheng_erhu": 0.35}}, {"em": 0.7, "ambiente": {"muralha_guzheng_erhu": 0.15}}, {"em": 0.84, "ambiente": {"muralha_guzheng_erhu": 0}}]
+					"cortes": [{"em": 0.55, "ambiente": {"muralha_eleven_erhu": 0.35}}, {"em": 0.7, "ambiente": {"muralha_eleven_erhu": 0.15}}, {"em": 0.84, "ambiente": {"muralha_eleven_erhu": 0}}]
 				}
 			]
 		}

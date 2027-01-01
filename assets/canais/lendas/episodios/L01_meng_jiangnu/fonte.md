@@ -16,5 +16,6 @@ pedidos); e a fita azul. Na maior parte das versões, ela reconhece os ossos do 
 A história nasceu de uma viúva sem nome, de textos mais antigos do que a muralha do primeiro imperador. A coroa
 de contas é a imagem habitual do imperador, mas a dinastia dele tinha-a abolido.
 
-Música e efeitos sintetizados de raiz, sem gravações de terceiros. Vozes de ensaio: em inglês,
-Kokoro-82M (Apache 2.0); em português, Piper "tugão" (CC0).
+Vozes e música feitas no ElevenLabs (modelos `eleven_v4` e `music_v2_5`). Efeitos sintetizados de raiz, sem gravações
+de terceiros. A música antiga, também sintetizada, continua em `sons/`: para voltar a ela, troca-se no `guiao.json`
+`muralha_eleven_guzheng` por `muralha_guzheng` e `muralha_eleven_erhu` por `muralha_guzheng_erhu`.
