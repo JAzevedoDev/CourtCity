@@ -17,6 +17,6 @@ antigas, quem fica com o sapato é uma criada. O adivinho falava em sangue de do
 
 A lenda é do sino da Torre do Sino, e não do que está no Templo do Grande Sino.
 
-Vozes de ensaio: Kokoro em inglês, Piper "tugão" em português. Música: `eleven_melodia`, do ElevenLabs. Para experimentar
+Vozes: ElevenLabs (`eleven_v4`) em inglês; em português ainda são de ensaio, do Piper "tugão". Música: `eleven_melodia`, do ElevenLabs. Para experimentar
 outra, troca-se esse nome no `guiao.json` por `eleven_lenta` ou `eleven_acordes`. O sino, o bronze a correr e o sino a
 rachar são sintetizados de raiz, sem gravações de terceiros.

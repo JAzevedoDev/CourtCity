@@ -1,24 +1,24 @@
 {
 	"titulo:1": {
-		"tempo": 5.5,
+		"tempo": 5.0,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {}
 	},
 	"titulo:2": {
-		"tempo": 12.9,
+		"tempo": 13.7,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {}
 	},
 	"palacio:1": {
-		"tempo": 25.9,
+		"tempo": 26.6,
 		"cenario": "Cenario",
 		"plano": "torre",
 		"actores": {}
 	},
 	"palacio:2": {
-		"tempo": 32.2,
+		"tempo": 34.9,
 		"cenario": "Cenario",
 		"plano": "imperador, perto",
 		"actores": {
@@ -28,7 +28,7 @@
 		}
 	},
 	"palacio:3": {
-		"tempo": 41.9,
+		"tempo": 44.5,
 		"cenario": "Cenario",
 		"plano": "pai, perto",
 		"actores": {
@@ -38,7 +38,7 @@
 		}
 	},
 	"palacio:4": {
-		"tempo": 45.5,
+		"tempo": 49.8,
 		"cenario": "Cenario",
 		"plano": "imperador, rosto",
 		"actores": {
@@ -48,7 +48,7 @@
 		}
 	},
 	"palacio:5": {
-		"tempo": 47.7,
+		"tempo": 52.0,
 		"cenario": "Cenario",
 		"plano": "pai e imperador, meio",
 		"actores": {
@@ -58,7 +58,7 @@
 		}
 	},
 	"sapatos:1": {
-		"tempo": 55.9,
+		"tempo": 59.3,
 		"cenario": "Cenario",
 		"plano": "hua, perto",
 		"actores": {
@@ -67,7 +67,7 @@
 		}
 	},
 	"sapatos:2": {
-		"tempo": 63.3,
+		"tempo": 67.5,
 		"cenario": "Cenario",
 		"plano": "hua, perto",
 		"actores": {
@@ -76,7 +76,7 @@
 		}
 	},
 	"sapatos:3": {
-		"tempo": 70.2,
+		"tempo": 74.3,
 		"cenario": "Cenario",
 		"plano": "pai e hua, meio",
 		"actores": {
@@ -85,7 +85,7 @@
 		}
 	},
 	"sapatos:4": {
-		"tempo": 72.6,
+		"tempo": 76.8,
 		"cenario": "Cenario",
 		"plano": "hua, perto",
 		"actores": {
@@ -94,7 +94,7 @@
 		}
 	},
 	"sapatos:5": {
-		"tempo": 75.0,
+		"tempo": 79.2,
 		"cenario": "Cenario",
 		"plano": "mesa",
 		"actores": {
@@ -103,7 +103,7 @@
 		}
 	},
 	"fundicao:1": {
-		"tempo": 85.3,
+		"tempo": 89.6,
 		"cenario": "Cenario",
 		"plano": "pai, perto",
 		"actores": {
@@ -117,7 +117,7 @@
 		}
 	},
 	"fundicao:2": {
-		"tempo": 88.9,
+		"tempo": 92.3,
 		"cenario": "Cenario",
 		"plano": "pai, perto",
 		"actores": {
@@ -131,7 +131,7 @@
 		}
 	},
 	"fundicao:3": {
-		"tempo": 98.0,
+		"tempo": 101.7,
 		"cenario": "Cenario",
 		"plano": "pai, perto",
 		"actores": {
@@ -145,7 +145,7 @@
 		}
 	},
 	"fundicao:4": {
-		"tempo": 107.5,
+		"tempo": 111.9,
 		"cenario": "Cenario",
 		"plano": "sino",
 		"actores": {
@@ -159,7 +159,7 @@
 		}
 	},
 	"fundicao:5": {
-		"tempo": 109.7,
+		"tempo": 114.1,
 		"cenario": "Cenario",
 		"plano": "pai, perto",
 		"actores": {
@@ -173,7 +173,7 @@
 		}
 	},
 	"fundicao:6": {
-		"tempo": 115.5,
+		"tempo": 119.7,
 		"cenario": "Cenario",
 		"plano": "oficial, perto",
 		"actores": {
@@ -187,7 +187,7 @@
 		}
 	},
 	"fundicao:7": {
-		"tempo": 124.2,
+		"tempo": 128.9,
 		"cenario": "Cenario",
 		"plano": "operario, perto",
 		"actores": {
@@ -201,7 +201,7 @@
 		}
 	},
 	"fundicao:8": {
-		"tempo": 131.4,
+		"tempo": 135.2,
 		"cenario": "Cenario",
 		"plano": "pai e hua, meio",
 		"actores": {
@@ -210,16 +210,16 @@
 		}
 	},
 	"adivinho:1": {
-		"tempo": 145.0,
+		"tempo": 149.0,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {
-			"hua": "triste, na mão dir bolsa a andar",
+			"hua": "triste, na mão dir bolsa em -90, 0, 0.1",
 			"adivinho": "farto em 190, 0, 0.0"
 		}
 	},
 	"adivinho:2": {
-		"tempo": 149.3,
+		"tempo": 153.5,
 		"cenario": "Cenario",
 		"plano": "hua e adivinho, meio",
 		"actores": {
@@ -228,7 +228,7 @@
 		}
 	},
 	"adivinho:3": {
-		"tempo": 156.1,
+		"tempo": 160.1,
 		"cenario": "Cenario",
 		"plano": "adivinho, perto",
 		"actores": {
@@ -237,7 +237,7 @@
 		}
 	},
 	"adivinho:4": {
-		"tempo": 162.0,
+		"tempo": 165.1,
 		"cenario": "Cenario",
 		"plano": "adivinho, perto",
 		"actores": {
@@ -246,7 +246,7 @@
 		}
 	},
 	"adivinho:5": {
-		"tempo": 163.8,
+		"tempo": 167.4,
 		"cenario": "Cenario",
 		"plano": "hua, perto",
 		"actores": {
@@ -255,7 +255,7 @@
 		}
 	},
 	"adivinho:6": {
-		"tempo": 171.5,
+		"tempo": 175.6,
 		"cenario": "Cenario",
 		"plano": "adivinho, perto",
 		"actores": {
@@ -264,7 +264,7 @@
 		}
 	},
 	"adivinho:7": {
-		"tempo": 177.7,
+		"tempo": 181.5,
 		"cenario": "Cenario",
 		"plano": "hua, perto",
 		"actores": {
@@ -273,7 +273,7 @@
 		}
 	},
 	"vespera:1": {
-		"tempo": 185.5,
+		"tempo": 189.5,
 		"cenario": "Cenario",
 		"plano": "pai, perto",
 		"actores": {
@@ -282,7 +282,7 @@
 		}
 	},
 	"vespera:2": {
-		"tempo": 191.8,
+		"tempo": 196.5,
 		"cenario": "Cenario",
 		"plano": "hua, perto",
 		"actores": {
@@ -291,7 +291,7 @@
 		}
 	},
 	"vespera:3": {
-		"tempo": 193.8,
+		"tempo": 198.8,
 		"cenario": "Cenario",
 		"plano": "hua, perto",
 		"actores": {
@@ -300,7 +300,7 @@
 		}
 	},
 	"vespera:4": {
-		"tempo": 195.9,
+		"tempo": 200.5,
 		"cenario": "Cenario",
 		"plano": "pai, perto",
 		"actores": {
@@ -309,7 +309,7 @@
 		}
 	},
 	"vespera:5": {
-		"tempo": 198.4,
+		"tempo": 203.0,
 		"cenario": "Cenario",
 		"plano": "hua, rosto",
 		"actores": {
@@ -318,7 +318,7 @@
 		}
 	},
 	"vespera:6": {
-		"tempo": 206.5,
+		"tempo": 211.8,
 		"cenario": "Cenario",
 		"plano": "pai, perto",
 		"actores": {
@@ -332,7 +332,7 @@
 		}
 	},
 	"terceira:1": {
-		"tempo": 213.1,
+		"tempo": 218.4,
 		"cenario": "Cenario",
 		"plano": "pai, perto",
 		"actores": {
@@ -346,7 +346,7 @@
 		}
 	},
 	"terceira:2": {
-		"tempo": 215.0,
+		"tempo": 220.4,
 		"cenario": "Cenario",
 		"plano": "pai, perto",
 		"actores": {
@@ -360,7 +360,7 @@
 		}
 	},
 	"terceira:3": {
-		"tempo": 225.8,
+		"tempo": 231.3,
 		"cenario": "Cenario",
 		"plano": "pai, perto",
 		"actores": {
@@ -374,7 +374,7 @@
 		}
 	},
 	"terceira:4": {
-		"tempo": 227.6,
+		"tempo": 233.1,
 		"cenario": "Cenario",
 		"plano": "hua_festa, rosto",
 		"actores": {
@@ -388,7 +388,7 @@
 		}
 	},
 	"terceira:5": {
-		"tempo": 236.2,
+		"tempo": 242.2,
 		"cenario": "Cenario",
 		"plano": "sapato",
 		"actores": {
@@ -402,7 +402,7 @@
 		}
 	},
 	"terceira:6": {
-		"tempo": 242.4,
+		"tempo": 248.4,
 		"cenario": "Cenario",
 		"plano": "soldado e oficial, meio",
 		"actores": {
@@ -416,7 +416,7 @@
 		}
 	},
 	"terceira:7": {
-		"tempo": 246.4,
+		"tempo": 252.4,
 		"cenario": "Cenario",
 		"plano": "sapato",
 		"actores": {
@@ -430,7 +430,7 @@
 		}
 	},
 	"torre:1": {
-		"tempo": 256.8,
+		"tempo": 262.8,
 		"cenario": "Cenario",
 		"plano": "sino",
 		"actores": {
@@ -444,7 +444,7 @@
 		}
 	},
 	"torre:2": {
-		"tempo": 262.9,
+		"tempo": 268.5,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {
@@ -455,7 +455,7 @@
 		}
 	},
 	"torre:3": {
-		"tempo": 268.2,
+		"tempo": 273.6,
 		"cenario": "Cenario",
 		"plano": "imperador, perto",
 		"actores": {
@@ -466,7 +466,7 @@
 		}
 	},
 	"torre:4": {
-		"tempo": 274.0,
+		"tempo": 278.9,
 		"cenario": "Cenario",
 		"plano": "sapato",
 		"actores": {
@@ -477,7 +477,7 @@
 		}
 	},
 	"torre:5": {
-		"tempo": 279.1,
+		"tempo": 284.5,
 		"cenario": "Cenario",
 		"plano": "pai, rosto",
 		"actores": {
@@ -488,7 +488,7 @@
 		}
 	},
 	"torre:6": {
-		"tempo": 286.8,
+		"tempo": 292.9,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {
@@ -499,7 +499,7 @@
 		}
 	},
 	"torre:7": {
-		"tempo": 290.1,
+		"tempo": 296.2,
 		"cenario": "Cenario",
 		"plano": "sino",
 		"actores": {
@@ -510,7 +510,7 @@
 		}
 	},
 	"torre:8": {
-		"tempo": 302.3,
+		"tempo": 310.2,
 		"cenario": "Cenario",
 		"plano": "boca",
 		"actores": {
@@ -521,7 +521,7 @@
 		}
 	},
 	"torre:9": {
-		"tempo": 304.6,
+		"tempo": 313.8,
 		"cenario": "Cenario",
 		"plano": "pai, rosto",
 		"actores": {
@@ -532,7 +532,7 @@
 		}
 	},
 	"torre:10": {
-		"tempo": 308.4,
+		"tempo": 318.2,
 		"cenario": "Cenario",
 		"plano": "sapato",
 		"actores": {
@@ -543,7 +543,7 @@
 		}
 	},
 	"torre:11": {
-		"tempo": 312.4,
+		"tempo": 322.7,
 		"cenario": "Cenario",
 		"plano": "pai, rosto",
 		"actores": {
@@ -554,7 +554,7 @@
 		}
 	},
 	"torre:12": {
-		"tempo": 315.9,
+		"tempo": 326.3,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {
@@ -565,13 +565,13 @@
 		}
 	},
 	"fim:1": {
-		"tempo": 325.0,
+		"tempo": 335.9,
 		"cenario": "Cenario",
 		"plano": "altar",
 		"actores": {}
 	},
 	"fim:2": {
-		"tempo": 339.2,
+		"tempo": 351.6,
 		"cenario": "Cenario",
 		"plano": "filho, perto",
 		"actores": {
@@ -580,7 +580,7 @@
 		}
 	},
 	"fim:3": {
-		"tempo": 346.3,
+		"tempo": 358.7,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {}

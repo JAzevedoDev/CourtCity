@@ -3,6 +3,7 @@
     python ferramentas/vozes/elevenlabs.py assets/canais/lendas/episodios/L01_meng_jiangnu en
     python ferramentas/vozes/elevenlabs.py <episódio> pt-PT so=meng        (um personagem)
     python ferramentas/vozes/elevenlabs.py <episódio> en so=02_01,04_02    (algumas falas)
+    python ferramentas/vozes/elevenlabs.py <episódio> en max=1700          (pára antes de passar destes créditos)
 
 Gasta créditos: cada corrida gera tudo o que se pede, mesmo que o ficheiro já exista, e diz quanto custou.
 A voz de cada personagem está em elevenlabs.json, na pasta do canal. Um "x_luto" usa a voz de "x".
@@ -66,6 +67,7 @@ def texto_de(guiao, lingua, numero):
 def main():
     pasta, lingua = sys.argv[1:3]
     so = [s for a in sys.argv[3:] if a.startswith("so=") for s in a[3:].split(",")]
+    maximo = min([int(a[4:]) for a in sys.argv[3:] if a.startswith("max=")] or [10 ** 9])
     with open(os.path.join(pasta, "guiao.json"), encoding="utf-8") as f:
         guiao = json.load(f)
     vozes = ler_vozes(pasta)
@@ -80,6 +82,11 @@ def main():
             if so and quem not in so and not any(nome.startswith(s + "_") for s in so):
                 continue
             voz = vozes[lingua][quem]
+            # Uma letra custa 0,4 créditos, contando as etiquetas.
+            if total + len(dito["fala"]) * 0.41 > maximo:
+                print("Parei antes de %s, para não passar de %d créditos." % (nome, maximo))
+                print("Total: %d créditos" % total)
+                return
             corpo = {"model_id": vozes["modelo"], "language_code": LINGUAS[lingua], "text": dito["fala"]}
             if "estabilidade" in voz:
                 corpo["voice_settings"] = {"stability": voz["estabilidade"], "similarity_boost": 0.75}
