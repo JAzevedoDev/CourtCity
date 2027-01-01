@@ -77,6 +77,9 @@ var _acabamento := Acabamento.new()
 var _reaccoes := Reaccoes.new()
 var _realizador := Realizador.new()
 var _quadro := Quadro.new()
+## A última fala está a passar, e a música desce com ela.
+var _acaba := false
+var _despedida: Tween
 
 @onready var _som: SomDeSala = $Som
 @onready var _ecra: EcraDoEpisodio = $Ecra
@@ -222,6 +225,7 @@ func _passar_fila(fila: Array) -> void:
 		# Uma fala com "entra" negativo começa antes de a anterior acabar.
 		var seguinte: Dictionary = fila[i + 1] if i + 1 < fila.size() else {}
 		var ultima: bool = fila[i]._onde == ate
+		_acaba = (ultima or i == fila.size() - 1) and not ficar
 		await _passar(fila[i], 0.0 if ultima else minf(float(seguinte.get("entra", 0.0)), 0.0))
 		passou.emit(fila[i]._onde)
 		if ultima:
@@ -409,6 +413,7 @@ func _passar(f: Dictionary, avanco: float) -> void:
 			dura = maxf(dura if com_voz else 0.0, _quadro.segundos() - RESPIRO)
 	if f.has("zoom"):
 		cenario.camara.aproximar(f.zoom, dura)
+	_despedir(dura + float(f.get("depois", 0.15 if f.has("personagem") else 0.0)))
 
 	var passou := 0.0
 	var no_fim: Array = []
@@ -430,6 +435,18 @@ func _passar(f: Dictionary, avanco: float) -> void:
 		_encenar(c)
 		await _esperar(c.get("dura", 0.8))
 	await _esperar(f.get("depois", 0.15 if f.has("personagem") else 0.0))
+
+
+## Na última fala, a música desce devagar e acaba com ela: "musica_sai" do serie.json, em segundos.
+func _despedir(falta: float) -> void:
+	if _despedida:
+		_despedida.kill()
+	var sai := minf(float(Serie.dado("musica_sai", 0.0)), falta)
+	if not _acaba or sai <= 0.0:
+		return
+	_despedida = create_tween()
+	_despedida.tween_interval(maxf(falta - sai, 0.01))
+	_despedida.tween_callback(_som.calar_tudo.bind(sai, true))
 
 
 ## O ecrã como fica quando a fala começa, ou num corte dela.
@@ -560,7 +577,7 @@ func _encenar(d: Dictionary, onde := "") -> void:
 		for nome: String in d.efeitos:
 			cenario.efeito(nome, float(d.efeitos[nome]))
 	if d.has("ambiente") and not parado:
-		_som.ambiente(d.ambiente)
+		_som.ambiente(d.ambiente, float(d.get("ambiente_em", 0.8)), d.has("ambiente_em"))
 	if d.has("som") and not parado:
 		for s: Variant in (d.som if d.som is Array else [d.som]):
 			if s is Dictionary:

@@ -111,6 +111,7 @@ para quem lê) e `dura`, em segundos.
 | `actores` | O que fazem os outros (abaixo) |
 | `som` | Um nome, `{"nome": "risos", "volume": -4}` ou uma lista |
 | `ambiente` | Fundos em contínuo, de 0 a 1: `{"burburinho": 0.4}`. Ficam até mudarem |
+| `ambiente_em` | Em quantos segundos, sem saltos, os fundos passam para o volume novo (0.8 sem isto) |
 | `agitacao` | De 0 a 1: quanto cochicham os figurantes |
 | `levantar` | `true` ou `false`: todos os figurantes de pé, ou sentados |
 | `mover` | Desloca um grupo do cenário, ou uma lista deles: `{"grupo", "de", "para", "dura", "cai", "rodar", "espera"}` |

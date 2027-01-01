@@ -77,7 +77,8 @@ Bonecos, objectos, cenários e sons procuram-se pela mesma ordem. Os caminhos s�
 | `elenco`, `aderecos`, `sons` | Pastas com um ficheiro por boneco, objecto ou som (`.ogg`), ou uma lista de pastas |
 | `cenarios` | Pasta com `<nome>/<nome>.json` e, se for preciso luz própria, `<nome>/<nome>.tscn` |
 | `volumes` | Em decibéis, para toda a série: `{"vozes": 0, "sons": -7}`. `sons` são os efeitos e a música das passagens; `fundos`, a música e os fundos em contínuo (sem valor, seguem os `sons`). Cada episódio acerta-se depois no ecrã de gravar, que escreve um `volumes.json` na pasta dele |
-| `musicas` | Quais dos fundos em contínuo são música: `["muralha_guzheng"]`. A barra do menu inicial só mexe nestes |
+| `musicas` | Quais dos fundos em contínuo são música: `["muralha_guzheng"]`. A barra do menu inicial só mexe nestes. Se faltar o ficheiro de um, o episódio passa sem ele e avisa |
+| `musica_sai` | Em quantos segundos a música desce até ao silêncio, no fim do vídeo e de cada Short: `3`. Sem isto, pára no fim |
 | `acabamento` | O estilo de toda a imagem: um nome de `motor/efeitos/estilos/`, ou `{"nome": "cinema", "forca": 0.8}` |
 | `camara` | `{"mao": 0.35}`: quanto treme a câmara, como se alguém a segurasse. 0 é parada |
 | `planos` | `"auto"` para o motor escolher os planos das falas que não os tragam |

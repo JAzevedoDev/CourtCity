@@ -24,8 +24,9 @@ func tocar(nome: String, volume_db := 0.0) -> void:
 	p.play()
 
 
-## {"burburinho": 0.6}: volume de 0 a 1 de cada fundo. Muda em "segundos".
-func ambiente(niveis: Dictionary, segundos := 0.8) -> void:
+## {"burburinho": 0.6}: volume de 0 a 1 de cada fundo. Muda em "segundos". Uma passagem comprida é
+## "suave": sobe ou desce por igual, em vez de quase tudo acontecer no princípio ou no fim.
+func ambiente(niveis: Dictionary, segundos := 0.8, suave := false) -> void:
 	for nome: String in niveis:
 		var p: AudioStreamPlayer = _fundos.get(nome)
 		if p == null:
@@ -43,17 +44,22 @@ func ambiente(niveis: Dictionary, segundos := 0.8) -> void:
 			_fundos[nome] = p
 		var nivel := float(niveis[nome])
 		var t := create_tween()
-		t.tween_property(p, "volume_db", linear_to_db(nivel) if nivel > 0.0 else MUDO, segundos)
+		var alvo := linear_to_db(nivel) if nivel > 0.0 else MUDO
+		if suave:
+			t.tween_property(p, "volume_linear", db_to_linear(alvo), segundos)
+		else:
+			t.tween_property(p, "volume_db", alvo, segundos)
 
 
-func calar_tudo(segundos := 0.4) -> void:
+func calar_tudo(segundos := 0.4, suave := false) -> void:
 	for nome: String in _fundos:
-		ambiente({nome: 0.0}, segundos)
+		ambiente({nome: 0.0}, segundos, suave)
 
 
 func _ler(nome: String) -> AudioStream:
 	var caminho := Serie.ficheiro("sons", nome)
 	if not ResourceLoader.exists(caminho):
-		push_error("Som desconhecido: %s" % caminho)
+		if not nome in Serie.dado("musicas", []):
+			push_error("Som desconhecido: %s" % caminho)
 		return null
 	return load(caminho)

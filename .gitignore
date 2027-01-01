@@ -11,3 +11,6 @@ Thumbs.db
 # Posto por motor/gravar enquanto grava
 /override.cfg
 /override.cfg.guardado
+
+# Música com licença que não deixa partilhar o ficheiro sozinho: este repositório é público
+/assets/canais/word_by_word/sons/moonlight_sonata.ogg*

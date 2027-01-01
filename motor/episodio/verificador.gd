@@ -6,7 +6,7 @@ extends RefCounted
 const CAMPOS := ["personagem", "momento", "vozes", "expressao", "tipo", "fonte", "plano", "leva", "lado", "cenario", "zoom",
 	"reaccoes", "gesto", "olha", "antes", "depois", "entra", "interrompe", "voz_off", "volume", "dura", "em", "actores",
 	"cortes", "levantar", "agitacao", "mover", "ambiente", "som", "oraculo", "marca", "cartao", "transicao",
-	"filtro", "efeitos", "quadro"]
+	"filtro", "efeitos", "quadro", "ambiente_em"]
 const DO_ACTOR := ["expressao", "gesto", "accao", "acena", "olha", "cochicha", "anda", "dura", "ao_chegar",
 	"em", "vira", "de_pe", "tomba", "usa", "vista", "de_lado", "segura", "da", "atira", "larga", "agarra"]
 const VISTAS := ["frente", "costas", "esquerda", "direita"]
@@ -180,7 +180,11 @@ func _ver_actor(id: String, d: Dictionary, c: Dictionary, cenario: String) -> vo
 
 func _ver_som(nome: String) -> void:
 	if not ResourceLoader.exists(Serie.ficheiro("sons", nome)):
-		_erro("não há o som \"%s\"" % nome)
+		# Há músicas que não podem ir para um repositório público: sem o ficheiro, o episódio passa sem ela.
+		if nome in Serie.dado("musicas", []):
+			push_warning("%s: falta a música %s; passa sem ela" % [_aqui, Serie.ficheiro("sons", nome)])
+		else:
+			_erro("não há o som \"%s\"" % nome)
 
 
 func _cenario(nome: String) -> Dictionary:

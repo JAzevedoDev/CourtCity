@@ -1,7 +1,8 @@
 {
 	"nome": "History Word by Word",
 	"linguas": ["en", "pt-PT"],
-	"musicas": ["eleven_acordes"],
+	"musicas": ["moonlight_sonata"],
+	"musica_sai": 3,
 	"reaccoes": false,
 	"camara": {"mao": 0},
 	"quadro": {

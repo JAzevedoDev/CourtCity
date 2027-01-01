@@ -79,3 +79,10 @@ League Gothic e Libre Franklin, licença OFL, em `tipos/`.
 
 ElevenLabs (`eleven_v4`), com a voz David, a mesma do narrador das lendas. Lê as frases como narrador, sem imitar Churchill.
 A escolha está em `elevenlabs.json`, na pasta do canal.
+
+## Música
+
+"Moonlight Sonata (by Beethoven)", Sonata ao Luar, da Biblioteca de áudio do YouTube, escolhida e descarregada pelo José em 2027-01-01.
+A licença deixa usá-la em qualquer vídeo dele, incluindo os que rendem dinheiro, e não obriga a atribuição.
+Não deixa distribuir o ficheiro sozinho. Como este repositório é público, o ficheiro **não está aqui**: põe-se à mão em
+`assets/canais/word_by_word/sons/moonlight_sonata.ogg`. Sem ele, o episódio passa sem música e avisa.
