@@ -112,6 +112,7 @@
 			"falas": [
 				{
 					"momento": "abertura",
+					"ambiente": {"eleven_acordes": 0.6},
 					"dura": 5.0,
 					"quadro": {
 						"foto": "chapeu",
@@ -132,6 +133,7 @@
 				},
 				{
 					"personagem": "narrador",
+					"ambiente": {"eleven_acordes": 0.3},
 					"tipo": "facto",
 					"fonte": "Hansard, HC Deb 13 May 1940, col. 1502: https://api.parliament.uk/historic-hansard/commons/1940/may/13/his-majestys-government-1",
 					"quadro": {

@@ -1,6 +1,7 @@
 {
 	"nome": "History Word by Word",
 	"linguas": ["en", "pt-PT"],
+	"musicas": ["eleven_acordes"],
 	"reaccoes": false,
 	"camara": {"mao": 0},
 	"quadro": {
