@@ -74,3 +74,8 @@ mas um vídeo feito só delas é um caso a ver antes de ganhar dinheiro com ele.
 ## Letras
 
 League Gothic e Libre Franklin, licença OFL, em `tipos/`.
+
+## Vozes
+
+ElevenLabs (`eleven_v4`), com a voz David, a mesma do narrador das lendas. Lê as frases como narrador, sem imitar Churchill.
+A escolha está em `elevenlabs.json`, na pasta do canal.
