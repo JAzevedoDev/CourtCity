@@ -63,8 +63,6 @@ func _ready() -> void:
 	_tirar_medidas()
 	_desenhar()
 	_ffmpeg = "ffmpeg" if OS.execute("ffmpeg", ["-version"]) == 0 else ""
-	for p in guioes("res://"):
-		_pasta.add_item(p)
 	var escolhida := Serie.episodio()
 	for arg in OS.get_cmdline_user_args():
 		if arg.begins_with("pasta="):
@@ -72,9 +70,7 @@ func _ready() -> void:
 		elif arg.begins_with("altura="):
 			_altura.add_item(arg.trim_prefix("altura=") + "p")
 			_altura.select(_altura.item_count - 1)
-	for i in _pasta.item_count:
-		if _pasta.get_item_text(i) == escolhida:
-			_pasta.select(i)
+	Serie.encher(_pasta, escolhida)
 	_mudou()
 	if "ja" in OS.get_cmdline_user_args():
 		_sozinho = true
@@ -91,21 +87,19 @@ func _mudou() -> void:
 		_linguas.remove_child(f)
 		f.queue_free()
 	var guiao := _guiao()
-	var falas: Array = []
-	for parte: Dictionary in guiao.get("partes", []):
-		falas.append_array(parte.falas.filter(func(f: Dictionary) -> bool: return f.has("vozes")))
-	var linguas := {}
-	for f: Dictionary in falas:
-		for l: String in f.vozes:
-			linguas[l] = int(linguas.get(l, 0)) + 1
-	for l: String in guiao.get("titulo", {}):
-		linguas.get_or_add(l, 0)
-	for l: String in linguas:
+	Serie.usar(_pasta.get_item_text(_pasta.selected))
+	for l in Serie.linguas(guiao):
 		var c := CheckBox.new()
-		var faltam: int = falas.size() - linguas[l]
-		c.text = l if faltam == 0 else "%s (faltam %d falas)" % [l, faltam]
-		c.disabled = faltam > 0
-		c.button_pressed = faltam == 0
+		var falas := Serie.faltam_falas(guiao, l)
+		var letreiros := Serie.faltam_letreiros(guiao, l)
+		c.text = l
+		if falas > 0:
+			c.text += " (faltam %d falas)" % falas
+		elif letreiros > 0:
+			c.text += " (faltam %d letreiros)" % letreiros
+			c.tooltip_text = "Pode gravar-se, mas esses textos aparecem noutra língua."
+		c.disabled = falas > 0
+		c.button_pressed = falas == 0 and letreiros == 0
 		c.set_meta("lingua", l)
 		_linguas.add_child(c)
 	_calar()
@@ -130,7 +124,7 @@ func _gravar() -> void:
 	var guiao := _guiao()
 	var altura := int(_altura.get_item_text(_altura.selected))
 	var deitado := Vector2i(roundi(altura * 16.0 / 18.0) * 2, altura)
-	_saida = ProjectSettings.globalize_path("res://").path_join(DESTINO).path_join(pasta.get_file())
+	_saida = ProjectSettings.globalize_path("res://").path_join(DESTINO)
 	DirAccess.make_dir_recursive_absolute(_saida)
 	# Para o Godot não importar os vídeos e o Git não os enviar.
 	_escrever(ProjectSettings.globalize_path("res://").path_join(DESTINO).path_join(".gdignore"), "")
@@ -143,16 +137,17 @@ func _gravar() -> void:
 		if not c.button_pressed:
 			continue
 		var l: String = c.get_meta("lingua")
+		var sitio := Serie.sitio(pasta, l)
 		if _miniatura.button_pressed:
-			_fila.append({"nome": "miniatura-" + l, "tamanho": Vector2i(1280, 720), "args": ["lingua=" + l], "foto": true})
+			_fila.append({"nome": "miniatura-" + l, "sitio": sitio, "tamanho": Vector2i(1280, 720), "args": ["lingua=" + l], "foto": true})
 		if _deitado.button_pressed:
-			_fila.append({"nome": "video-" + l, "tamanho": deitado, "args": ["lingua=" + l]})
+			_fila.append({"nome": "video-" + l, "sitio": sitio, "tamanho": deitado, "args": ["lingua=" + l]})
 		if _shorts.button_pressed:
 			var bocados: Array = guiao.get("shorts", [])
 			if bocados.is_empty():
-				_fila.append({"nome": "short-" + l, "tamanho": Vector2i(deitado.y, deitado.x), "args": ["lingua=" + l, "sem_generico"]})
+				_fila.append({"nome": "short-" + l, "sitio": sitio, "tamanho": Vector2i(deitado.y, deitado.x), "args": ["lingua=" + l, "sem_generico"]})
 			for b: Dictionary in bocados:
-				_fila.append({"nome": "short-%s-%s" % [b.nome, l], "tamanho": Vector2i(deitado.y, deitado.x),
+				_fila.append({"nome": "short-%s-%s" % [b.nome, l], "sitio": sitio, "tamanho": Vector2i(deitado.y, deitado.x),
 					"args": ["lingua=" + l, "sem_generico", "fala=" + b.de, "ate=" + b.ate]})
 	for arg in OS.get_cmdline_user_args():
 		if arg.begins_with("so="):
@@ -177,7 +172,8 @@ func _seguinte() -> void:
 		return
 	var t: Dictionary = _fila[0]
 	_diz.text = "%d de %d: %s" % [_feitas + 1, _feitas + _fila.size(), t.nome]
-	var base := _saida.path_join(t.nome)
+	var base := _saida.path_join(t.sitio).path_join(t.nome)
+	DirAccess.make_dir_recursive_absolute(base.get_base_dir())
 	_por_medidas(t.tamanho)
 	var args: Array = ["--path", ProjectSettings.globalize_path("res://"), "--fixed-fps", "24"]
 	if t.get("foto", false):
@@ -467,15 +463,3 @@ func _caixa(texto: String) -> CheckBox:
 
 static func _escrever(caminho: String, texto: String) -> void:
 	FileAccess.open(caminho, FileAccess.WRITE).store_string(texto)
-
-
-static func guioes(pasta: String) -> PackedStringArray:
-	var saida := PackedStringArray()
-	if not DirAccess.dir_exists_absolute(pasta):
-		return saida
-	if FileAccess.file_exists(pasta.path_join("guiao.json")):
-		saida.append(pasta)
-	for d in DirAccess.get_directories_at(pasta):
-		if not d.begins_with("."):
-			saida.append_array(guioes(pasta.path_join(d)))
-	return saida

@@ -52,7 +52,7 @@ func calar_tudo(segundos := 0.4) -> void:
 
 
 func _ler(nome: String) -> AudioStream:
-	var caminho := Serie.pasta("sons").path_join(nome + ".ogg")
+	var caminho := Serie.ficheiro("sons", nome)
 	if not ResourceLoader.exists(caminho):
 		push_error("Som desconhecido: %s" % caminho)
 		return null

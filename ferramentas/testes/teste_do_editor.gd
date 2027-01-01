@@ -18,6 +18,7 @@ func correr(pai: Node, pasta: String, tempos: Dictionary) -> Array[String]:
 		e._medir_uma()
 	_tempos(e, tempos)
 	_operacoes(e)
+	_lingua_nova(e)
 	await _bonecos(e)
 	_guardar(e, pasta)
 	await pai.get_tree().process_frame
@@ -123,6 +124,29 @@ func _operacoes(e: EditorDoGuiao) -> void:
 	_igual("desfazer os arrastos", e.texto == original, true)
 
 
+## Uma língua que o guião ainda não tem: vê-se na mesma, e escrever uma fala dá-lhe texto e nome do áudio.
+func _lingua_nova(e: EditorDoGuiao) -> void:
+	var original := e.texto
+	var era := e.lingua
+	for p: int in e.guiao.partes.size():
+		for i: int in e.guiao.partes[p].falas.size():
+			if not e.guiao.partes[p].falas[i].has("vozes"):
+				continue
+			e.lingua = "xx"
+			e.escolher(p, i)
+			e.escrever(e.caminho() + ["vozes", "xx", "fala"], "Olá.")
+			if e._aviso.visible:
+				problemas.append("língua nova: " + e._aviso.text)
+			var vozes: Dictionary = e.a_fala().vozes
+			_igual("língua nova: o texto", vozes.xx.fala, "Olá.")
+			_igual("língua nova: o áudio", vozes.xx.get("audio", "").get_file(), vozes.values()[0].get("audio", "").get_file())
+			_igual("língua nova: o que falta", Serie.faltam_falas(e.guiao, "xx"), Serie._falas(e.guiao).size() - 1)
+			e.desfazer()
+			e.lingua = era
+			_igual("desfazer a língua nova", e.texto == original, true)
+			return
+
+
 ## Mexer num boneco só pode mudar o sítio dele, e tem de o deixar onde se largou. Cada mudança volta
 ## a montar a cena, por isso experimenta-se só o princípio e duas falas em que alguém ande.
 func _bonecos(e: EditorDoGuiao) -> void:
@@ -190,8 +214,8 @@ func _guardar(e: EditorDoGuiao, pasta: String) -> void:
 	DirAccess.copy_absolute(pasta.path_join("guiao.json"), RASCUNHO.path_join("guiao.json"))
 	# O rascunho está fora do projecto: precisa de um serie.json que aponte para o conteúdo do guião.
 	var serie := {}
-	for tipo: String in ["elenco", "aderecos", "cenarios", "sons"]:
-		serie[tipo] = Serie.pasta(tipo)
+	for tipo: String in Serie.TIPOS:
+		serie[tipo] = Serie.pastas(tipo)
 	FileAccess.open(RASCUNHO.path_join(Serie.FICHEIRO), FileAccess.WRITE).store_string(JSON.stringify(serie))
 	e.abrir(RASCUNHO)
 	e.por("leva", 0.4)

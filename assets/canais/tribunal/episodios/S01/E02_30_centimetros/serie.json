@@ -1,0 +1,21 @@
+{
+	"generico": {},
+	"fecho": {},
+	"camara": {
+		"mao": 0.2
+	},
+	"enquadramentos": {
+		"rosto": [
+			390,
+			2
+		],
+		"perto": [
+			500,
+			-32
+		],
+		"meio": [
+			640,
+			-70
+		]
+	}
+}

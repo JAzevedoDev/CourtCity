@@ -1,0 +1,30 @@
+{
+	"nome": "Lendas",
+	"linguas": ["en", "pt-PT"],
+	"volumes": {
+		"sons": 0
+	},
+	"musicas": [
+		"muralha_guzheng",
+		"muralha_guzheng_erhu"
+	],
+	"acabamento": "cinema",
+	"camara": {
+		"mao": 0.12
+	},
+	"reaccoes": false,
+	"enquadramentos": {
+		"rosto": [
+			330,
+			0
+		],
+		"perto": [
+			430,
+			-30
+		],
+		"meio": [
+			600,
+			-70
+		]
+	}
+}

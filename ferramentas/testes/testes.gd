@@ -7,9 +7,9 @@ extends Node
 ##   … testes.tscn -- aceitar
 ## Só um guião:  -- so=E01
 
-## O que se espera de cada guião fica ao pé dele: o do conteúdo sai com a pasta do conteúdo.
+## O que se espera de cada guião fica ao pé dele: o de um canal sai com a pasta do canal.
 const ESPERADO := "res://ferramentas/testes/esperado"
-const ESPERADO_DO_CONTEUDO := Serie.CONTEUDO + "/testes/esperado"
+const TESTES := "testes/esperado"
 const EPISODIO := "res://motor/episodio/episodio.tscn"
 ## Quantas diferenças se escrevem de cada guião. As outras costumam vir atrás da primeira.
 const MOSTRAR := 8
@@ -35,7 +35,7 @@ func _ready() -> void:
 		if arg.begins_with("so="):
 			so = arg.trim_prefix("so=")
 	await _bonecos()
-	for pasta in _guioes("res://"):
+	for pasta in Serie.guioes("res://"):
 		if so == "" or pasta.contains(so):
 			await _testar(pasta, aceitar)
 	print("\n", "Tudo igual." if _falhas == 0 else "%d testes falharam." % _falhas)
@@ -50,31 +50,32 @@ func _process(_delta: float) -> void:
 ## Todos os bonecos se montam e sabem todos os gestos, expressões e acções.
 func _bonecos() -> void:
 	var gestos := Recorte.ler_json("res://motor/personagens/gestos.json").keys()
-	var elenco := Serie.pasta("elenco")
-	for f in DirAccess.get_files_at(elenco) if DirAccess.dir_exists_absolute(elenco) else PackedStringArray():
-		if not f.ends_with(".json"):
-			continue
-		var p := Personagem.new()
-		p.id = f.get_basename()
-		add_child(p)
-		for g: String in gestos + p.dados.get("gestos", {}).keys():
-			if not g.begins_with("_"):
-				p.gesto(g)
-				await get_tree().process_frame
-		for x: String in Cara.expressoes():
-			p.mostrar(x)
-		p.free()
+	for canal in Serie.canais():
+		Serie.usar(canal)
+		for id: String in Serie.nomes("elenco"):
+			var p := Personagem.new()
+			p.id = id
+			add_child(p)
+			for g: String in gestos + p.dados.get("gestos", {}).keys():
+				if not g.begins_with("_"):
+					p.gesto(g)
+					await get_tree().process_frame
+			for x: String in Cara.expressoes():
+				p.mostrar(x)
+			p.free()
 	_dizer("bonecos: montam-se e mexem-se", _ouvinte.erros)
 
 
 func _testar(pasta: String, aceitar: bool) -> void:
-	var do_conteudo := pasta.begins_with(Serie.CONTEUDO + "/")
-	var nome := pasta.trim_prefix(Serie.CONTEUDO + "/" if do_conteudo else "res://").replace("/", "-")
-	var esperado := ESPERADO_DO_CONTEUDO if do_conteudo else ESPERADO
+	var dono := Serie.canal_de(pasta)
+	if dono == "" and pasta.begins_with(Serie.CONTEUDO + "/"):
+		dono = Serie.CONTEUDO
+	var esperado := ESPERADO if dono == "" else dono.path_join(TESTES)
+	var ficheiro := esperado.path_join(pasta.trim_prefix(dono + "/" if dono != "" else "res://").replace("/", "-") + ".json")
+	var nome := pasta.trim_prefix("res://").trim_prefix("assets/").trim_prefix("canais/").replace("/", "-")
 	var visto := await _correr(pasta)
 	_dizer(nome + ": sem erros", _ouvinte.erros)
 
-	var ficheiro := esperado.path_join(nome + ".json")
 	if aceitar or not FileAccess.file_exists(ficheiro):
 		DirAccess.make_dir_recursive_absolute(esperado)
 		FileAccess.open(ficheiro, FileAccess.WRITE).store_string(JSON.stringify(visto, "\t", false) + "\n")
@@ -184,13 +185,3 @@ func _dizer(teste: String, problemas: Array) -> void:
 		print("      e mais %d" % (problemas.size() - MOSTRAR))
 	if not problemas.is_empty():
 		_falhas += 1
-
-
-func _guioes(pasta: String) -> PackedStringArray:
-	var saida := PackedStringArray()
-	if FileAccess.file_exists(pasta.path_join("guiao.json")):
-		saida.append(pasta)
-	for d in DirAccess.get_directories_at(pasta):
-		if not d.begins_with("."):
-			saida.append_array(_guioes(pasta.path_join(d)))
-	return saida

@@ -1,0 +1,29 @@
+{
+	"_": "Vozes de ensaio de cada personagem, para ferramentas/vozes/guia.py. pt-PT: [tom, velocidade]. en: [numero da voz no Kokoro, tom, velocidade].",
+	"pt-PT": {
+		"apresentadora": [1.24, 1.2],
+		"juiz": [0.93, 1.18],
+		"graca": [1.36, 1.24],
+		"artur": [0.98, 1.14],
+		"lurdes": [1.44, 1.16],
+		"hugo": [1.12, 1.0],
+		"piedade": [1.5, 0.92],
+		"rui": [1.05, 1.22],
+		"joaquim": [0.9, 1.0],
+		"ivo": [1.08, 0.9],
+		"nelson": [0.8, 0.98],
+		"carla": [1.3, 1.02],
+		"americo": [0.93, 0.92],
+		"sonia": [1.4, 1.2],
+		"reporter": [1.1, 1.2],
+		"alzira": [1.42, 0.98],
+		"fernando": [0.88, 0.94],
+		"ciclista": [1.18, 1.12],
+		"regua": [1.3, 1.16],
+		"xico": [1.16, 1.2],
+		"kika": [1.52, 1.26],
+		"palpite": [0.98, 1.12],
+		"multa": [0.8, 1.08],
+		"maozinhas": [1.08, 1.02]
+	}
+}

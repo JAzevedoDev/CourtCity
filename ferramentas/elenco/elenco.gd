@@ -21,7 +21,8 @@ func _ready() -> void:
 	fundo.position = Vector3(0, 0, -0.6)
 	add_child(fundo)
 	if Engine.is_editor_hint():
-		_mostrar(Serie.pasta("elenco"))
+		if not _pastas(Serie.CONTEUDO).is_empty():
+			_mostrar(_pastas(Serie.CONTEUDO)[0])
 		return
 	_por_botoes()
 	if _quais.item_count > 0:

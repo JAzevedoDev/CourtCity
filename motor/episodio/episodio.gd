@@ -4,7 +4,7 @@ extends Node
 ##
 ## Gravar em vídeo:
 ##   godot --path . --write-movie saida.avi --fixed-fps 24 motor/episodio/episodio.tscn
-## Outra língua ou episódio: acrescentar  -- lingua=en pasta=res://assets/series/...
+## Outra língua ou episódio: acrescentar  -- lingua=en pasta=res://assets/canais/...
 ## Só uma parte: -- partes=entrevistas,juri
 ## A partir de uma fala, e até outra: -- fala=audiencia:12 ate=audiencia:20
 ## Ver motor/episodio/LEIAME.md para os campos do guião.
@@ -123,7 +123,7 @@ func _ready() -> void:
 	Serie.usar(pasta)
 	add_child(_acabamento)
 	if lingua == "":
-		lingua = str(Serie.dado("lingua", "pt-PT"))
+		lingua = Serie.lingua()
 	_ecra.legendas = legendas
 	_reaccoes.ligadas = Serie.dado("reaccoes", true)
 	_preparar_som()
@@ -172,7 +172,7 @@ func _generico(qual: String) -> void:
 	var d: Dictionary = Serie.dado(qual, {})
 	if d.is_empty():
 		return
-	var cena: Node = load(Serie.caminho(d.cena)).instantiate()
+	var cena: Node = load(Serie.caminho(qual, d.cena)).instantiate()
 	for campo: String in ["lingua", "comecar_em"]:
 		if campo in cena:
 			cena.set(campo, lingua if campo == "lingua" else d.get(campo, 0.0))
@@ -315,7 +315,7 @@ func _ensaiar() -> void:
 	_ensaio = Ensaio.new()
 	add_child(_ensaio)
 	_ensaio.barra.connect(_ecra.subir)
-	_ensaio.vigiar([pasta, Serie.pasta("elenco"), Serie.pasta("aderecos"), Serie.pasta("cenarios")])
+	_ensaio.vigiar([pasta] + Array(Serie.pastas("elenco") + Serie.pastas("aderecos") + Serie.pastas("cenarios")))
 	_ensaio.recomecar.connect(func(onde: String) -> void:
 		_recomecou = true
 		_recomecar_em = onde

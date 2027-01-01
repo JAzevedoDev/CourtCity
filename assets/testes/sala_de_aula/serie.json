@@ -3,7 +3,6 @@
 	"lingua": "pt-PT",
 	"elenco": "res://assets/testes/escola/elenco",
 	"aderecos": "res://assets/testes/escola/aderecos",
-	"sons": "res://assets/sons",
 	"volumes": {
 		"sons": -7
 	},

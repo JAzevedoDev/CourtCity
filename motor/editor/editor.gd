@@ -65,10 +65,7 @@ func _ready() -> void:
 	for arg in OS.get_cmdline_user_args():
 		if arg.begins_with("pasta="):
 			escolhida = arg.trim_prefix("pasta=")
-	for p in Gravar.guioes("res://"):
-		_pasta.add_item(p)
-		if p == escolhida:
-			_pasta.select(_pasta.item_count - 1)
+	Serie.encher(_pasta, escolhida)
 	if _pasta.item_count > 0:
 		abrir(_pasta.get_item_text(_pasta.selected))
 
@@ -130,14 +127,10 @@ func abrir(qual: String) -> void:
 	parte = 0
 	fala = 0
 	corte = -1
-	lingua = str(Serie.dado("lingua", "pt-PT"))
+	lingua = Serie.lingua()
 	_ler()
 	_lingua.clear()
-	var linguas := {}
-	for p: Dictionary in guiao.get("partes", []):
-		for f: Dictionary in p.falas:
-			linguas.merge(f.get("vozes", {}))
-	for l: String in linguas:
+	for l in Serie.linguas(guiao):
 		_lingua.add_item(l)
 		if l == lingua:
 			_lingua.select(_lingua.item_count - 1)
@@ -453,14 +446,16 @@ func _preparar() -> bool:
 	if falas().is_empty():
 		return false
 	var v := Verificador.new()
-	if not v.aprovar(guiao, lingua, pasta):
+	# Numa língua por acabar, vê-se o que falta com o texto de outra.
+	var para_ver := Serie.completar(guiao, lingua)
+	if not v.aprovar(para_ver, lingua, pasta):
 		_avisar("\n".join(v.erros()))
 		return false
 	_avisar("")
 	_episodio = EPISODIO.instantiate()
 	_episodio.pasta = pasta
 	_episodio.lingua = lingua
-	_episodio.guiao_dado = guiao
+	_episodio.guiao_dado = para_ver
 	_episodio.com_generico = false
 	_episodio.ficar = true
 	_episodio.fala = _nome(parte, fala)
@@ -727,9 +722,9 @@ func _planos(c: Dictionary, d: Dictionary) -> Array:
 
 func _elenco() -> Array:
 	var saida: Array = guiao.get("elenco", {}).keys()
-	for f in DirAccess.get_files_at(Serie.pasta("elenco")) if DirAccess.dir_exists_absolute(Serie.pasta("elenco")) else PackedStringArray():
-		if f.ends_with(".json") and not f.get_basename() in saida:
-			saida.append(f.get_basename())
+	for nome: String in Serie.nomes("elenco"):
+		if not nome in saida:
+			saida.append(nome)
 	return saida
 
 
@@ -743,12 +738,7 @@ func _gestos(id: String) -> Array:
 
 
 func _sons() -> Array:
-	var saida := {}
-	if DirAccess.dir_exists_absolute(Serie.pasta("sons")):
-		for f in DirAccess.get_files_at(Serie.pasta("sons")):
-			if f.ends_with(".ogg"):
-				saida[f.get_basename()] = true
-	return saida.keys()
+	return Serie.nomes("sons")
 
 
 func _linha_de_campo(nome: String, no: Control) -> void:
@@ -813,8 +803,19 @@ func _escrita(nome: String, valor: String, onde: Array) -> void:
 	t.custom_minimum_size.y = 84
 	t.text_changed.connect(func() -> void:
 		var c := caminho() + onde
-		_mais_logo(func() -> void: mudar(TextoJson.por(texto, c, t.text.replace("\n", " ")), false)))
+		_mais_logo(func() -> void: escrever(c, t.text.replace("\n", " "))))
 	_linha_de_campo(nome, t)
+
+
+## A primeira vez que se escreve uma fala numa língua, fica já o nome do áudio, igual ao das outras.
+func escrever(onde: Array, valor: String) -> void:
+	var novo := TextoJson.por(texto, onde, valor)
+	var outras: Dictionary = a_fala().get("vozes", {})
+	if onde.size() > 3 and onde[-3] == "vozes" and not outras.has(onde[-2]) and not outras.is_empty():
+		var audio := str(outras.values()[0].get("audio", ""))
+		if audio != "":
+			novo = TextoJson.por(novo, onde.slice(0, -1) + ["audio"], audio.replace("/%s/" % outras.keys()[0], "/%s/" % onde[-2]))
+	mudar(novo, false)
 
 
 func _nota(nome: String, valor: String) -> void:

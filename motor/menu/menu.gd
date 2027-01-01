@@ -2,8 +2,8 @@ class_name Menu
 extends Control
 ## O menu inicial: escolhe-se o episódio e o que fazer com ele. Esc volta aqui de qualquer lado.
 ##
-## No serie.json: "episodios" é a pasta onde os procura, e "menu" junta botões com cenas da
-## série: [{"nome": "Personagens", "cena": "ferramentas/elenco/elenco.tscn"}].
+## Com mais de um canal, escolhe-se primeiro o canal. No assets/serie.json, "menu" junta botões com
+## outras cenas: [{"nome": "Personagens", "cena": "ferramentas/elenco/elenco.tscn"}].
 
 const EPISODIO := "../episodio/episodio.tscn"
 const EDITOR := "../editor/editor.tscn"
@@ -20,11 +20,14 @@ static var _lingua := ""
 
 var _guiao := {}
 var _fundo := SubViewport.new()
+var _canal := OptionButton.new()
+var _linha_do_canal := HBoxContainer.new()
 var _episodio := OptionButton.new()
 var _cena := OptionButton.new()
 var _linguas := OptionButton.new()
 var _titulo := Label.new()
 var _coluna := VBoxContainer.new()
+var _aviso := Label.new()
 
 
 static func voltar(arvore: SceneTree) -> void:
@@ -49,17 +52,36 @@ func _ready() -> void:
 	Serie.usar(Serie.CONTEUDO)
 	_desenhar()
 	var escolhida := Serie.episodio()
-	var lista := Gravar.guioes(Serie.caminho(str(Serie.dado("episodios", ""))))
+	for c in Serie.canais():
+		_canal.add_item(Serie.nome_do_canal(c))
+		_canal.set_item_metadata(_canal.item_count - 1, c)
+		if c == Serie.canal_de(escolhida):
+			_canal.select(_canal.item_count - 1)
+	# Com vários canais, o nome já está na lista, e o título só tirava espaço aos botões.
+	_linha_do_canal.visible = _canal.item_count > 1
+	_titulo.visible = not _linha_do_canal.visible
+	_listar(escolhida)
+
+
+func _mudar_de_canal(i: int) -> void:
+	_listar(Serie.primeiro(_canal.get_item_metadata(i)))
+
+
+## Os episódios do canal escolhido. Sem nenhum, mostra-se o exemplo que vem com o motor.
+func _listar(escolhida: String) -> void:
+	var canal: String = _canal.get_selected_metadata() if _canal.item_count > 0 else Serie.CONTEUDO
+	var lista := Serie.episodios(canal)
+	_aviso.visible = lista.is_empty()
 	if lista.is_empty():
 		lista.append(Serie.exemplo())
-		_avisar("Ainda não há episódios em %s. Este é o exemplo que vem com o motor. Em motor/LEIAME.md está como se junta conteúdo." % Serie.CONTEUDO)
+		_aviso.text = "Ainda não há episódios em %s. Este é o exemplo que vem com o motor. Em motor/LEIAME.md está como se junta conteúdo." % canal
+	_episodio.clear()
 	for p in lista:
 		_episodio.add_item(_nome(p))
 		_episodio.set_item_metadata(_episodio.item_count - 1, p)
 		if p == escolhida:
 			_episodio.select(_episodio.item_count - 1)
-	if _episodio.item_count > 0:
-		_escolher(_episodio.selected)
+	_escolher(_episodio.selected)
 
 
 ## O editor e o gravador mudam a janela. Aqui volta ao que o projecto manda.
@@ -82,19 +104,18 @@ func _escolher(i: int) -> void:
 	Serie.escolhido = pasta
 	Serie.usar(pasta)
 	_guiao = Recorte.ler_json(pasta.path_join("guiao.json"))
-	_titulo.text = str(Serie.dado("nome", ""))
+	_titulo.text = Serie.nome_do_canal(Serie.exemplo()) if _canal.item_count == 0 else _canal.get_item_text(_canal.selected)
 	_cena.clear()
 	_cena.add_item(DO_PRINCIPIO)
-	var linguas := {}
+	# Uma língua a meio da tradução só se vê no editor.
+	var linguas := Serie.linguas(_guiao).filter(func(l: String) -> bool: return Serie.faltam_falas(_guiao, l) == 0)
 	for p: Dictionary in _guiao.get("partes", []):
 		_cena.add_item(str(p.get("titulo", p.nome)))
 		_cena.set_item_metadata(_cena.item_count - 1, p.nome + ":1")
-		for f: Dictionary in p.falas:
-			linguas.merge(f.get("vozes", {}))
 	_linguas.clear()
 	for l: String in linguas:
 		_linguas.add_item(l)
-		if l == (_lingua if linguas.has(_lingua) else str(Serie.dado("lingua", "pt-PT"))):
+		if l == (_lingua if _lingua in linguas else Serie.lingua()):
 			_linguas.select(_linguas.item_count - 1)
 	_linguas.visible = linguas.size() > 1
 	_por_fundo(pasta)
@@ -170,7 +191,18 @@ func _desenhar() -> void:
 	_titulo.add_theme_font_size_override("font_size", 36)
 	_titulo.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_coluna.add_child(_titulo)
+	_linha_do_canal.add_theme_constant_override("separation", 12)
+	var diz := Label.new()
+	diz.text = "Canal"
+	_linha_do_canal.add_child(diz)
+	_canal.size_flags_horizontal = SIZE_EXPAND_FILL
+	_linha_do_canal.add_child(_canal)
+	_canal.item_selected.connect(_mudar_de_canal)
+	_coluna.add_child(_linha_do_canal)
 	_por_escolha("Episódio", _episodio)
+	_aviso.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	_aviso.add_theme_font_size_override("font_size", 14)
+	_coluna.add_child(_aviso)
 	_por_escolha("Começar em", _cena)
 	_episodio.item_selected.connect(_escolher)
 	var legendas := CheckBox.new()
@@ -227,15 +259,6 @@ func _por_som() -> void:
 	nota.text = "Só para ouvir aqui. Não muda o vídeo gravado."
 	nota.add_theme_font_size_override("font_size", 13)
 	_coluna.add_child(nota)
-
-
-func _avisar(texto: String) -> void:
-	var l := Label.new()
-	l.text = texto
-	l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	l.add_theme_font_size_override("font_size", 14)
-	_coluna.add_child(l)
-	_coluna.move_child(l, 1)
 
 
 func _por_escolha(nome: String, lista: OptionButton) -> void:

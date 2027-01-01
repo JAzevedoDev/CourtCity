@@ -12,7 +12,7 @@ No fim do comando, depois de `--`, pode vir:
 | Opção | O que faz |
 |---|---|
 | `lingua=en` | Muda falas, áudios, legendas e letreiros |
-| `pasta=res://assets/series/…` | Outro episódio |
+| `pasta=res://assets/canais/…` | Outro episódio |
 | `partes=juri,rua` | Só estas partes, para ensaiar depressa |
 | `acabamento=noir` | Outro estilo de imagem. `acabamento=` tira-o |
 | `sem_generico` | Salta o genérico e o fecho |
@@ -32,7 +32,7 @@ passa sem som.
 
 Abre `motor/gravar/gravar.tscn` e carrega em F6. Escolhe-se o episódio, as línguas e o
 tamanho, e um botão grava cada língua deitada e ao alto, com as legendas em `.srt` e a
-miniatura. Fica tudo em `gravacoes/<episódio>/`, que não vai para o Git.
+miniatura. Fica tudo em `gravacoes/<canal>/<língua>/<episódio>/`, que não vai para o Git.
 
 - Os volumes (total, vozes, música e fundos, efeitos) acertam-se antes de gravar, a ouvir um excerto.
   100 % é o volume com que o episódio foi feito. Sem se mexer, a música e os fundos ficam a 20 % e o

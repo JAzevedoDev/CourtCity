@@ -1,6 +1,6 @@
 """Vozes guia: lê um guião em voz alta para ensaiar tempos, interrupções e bocas.
 
-    python ferramentas/vozes/guia.py assets/series/S01/E01_guerra_das_pinhas [--tudo]
+    python ferramentas/vozes/guia.py assets/canais/tribunal/episodios/S01/E01_guerra_das_pinhas [--tudo]
 
 Faz todas as línguas do guião para as quais há voz. Só cria os áudios que faltam; com --tudo refaz
 todos. São vozes de ensaio: as definitivas têm os mesmos nomes de ficheiro e o episódio acerta-se
@@ -21,7 +21,7 @@ import sys
 import numpy as np
 import sherpa_onnx
 
-# A voz de cada personagem está em vozes_guia.json, na pasta do conteúdo.
+# A voz de cada personagem está em vozes_guia.json, na pasta do canal.
 VOZES = "vozes_guia.json"
 ETIQUETA = re.compile(r"(?:\s*\[[^\]]*\])+\s*")
 

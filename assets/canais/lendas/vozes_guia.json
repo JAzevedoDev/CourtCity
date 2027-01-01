@@ -1,0 +1,28 @@
+{
+	"_": "Vozes de ensaio de cada personagem, para ferramentas/vozes/guia.py. pt-PT: [tom, velocidade]. en: [numero da voz no Kokoro, tom, velocidade].",
+	"pt-PT": {
+		"narrador": [0.96, 0.78],
+		"velho": [0.84, 0.74],
+		"meng": [1.34, 0.82],
+		"marido": [1.08, 0.84],
+		"soldado": [0.92, 1.0],
+		"imperador": [0.8, 0.84],
+		"meng_luto": [1.34, 0.8],
+		"imperador_luto": [0.8, 0.84]
+	},
+	"en": {
+		"narrador": [26, 0.95, 0.84],
+		"meng": [21, 1.0, 0.84],
+		"meng_luto": [21, 1.0, 0.8],
+		"marido": [25, 1.04, 0.92],
+		"velho": [24, 0.86, 0.78],
+		"soldado": [24, 1.0, 1.0],
+		"imperador": [27, 0.96, 0.88],
+		"imperador_luto": [27, 0.96, 0.84]
+	},
+	"soa": {
+		"en": {
+			"Xiliang": "Sheeleeahng"
+		}
+	}
+}

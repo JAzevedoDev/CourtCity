@@ -167,7 +167,7 @@ func _ver_actor(id: String, d: Dictionary, c: Dictionary, cenario: String) -> vo
 
 
 func _ver_som(nome: String) -> void:
-	if not ResourceLoader.exists(Serie.pasta("sons").path_join(nome + ".ogg")):
+	if not ResourceLoader.exists(Serie.ficheiro("sons", nome)):
 		_erro("não há o som \"%s\"" % nome)
 
 

@@ -4,7 +4,7 @@ extends RefCounted
 ## Transforma descrições de peças (dicionários vindos de JSON) em cartolina 3D.
 ##
 ## Medidas em "pontos": 100 pontos = 1 metro no Godot. O y cresce para cima.
-## Ver assets/elenco/LEIAME.md para a lista de formas.
+## Ver assets/canais/tribunal/elenco/LEIAME.md para a lista de formas.
 
 const ESCALA := 0.01
 const ESPESSURA := 2.4

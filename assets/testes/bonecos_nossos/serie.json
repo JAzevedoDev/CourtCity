@@ -2,8 +2,6 @@
 	"nome": "Bonecos nossos",
 	"lingua": "pt-PT",
 	"elenco": "elenco",
-	"aderecos": "res://assets/aderecos",
-	"sons": "res://assets/sons",
 	"volumes": {
 		"sons": -7
 	},

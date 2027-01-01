@@ -8,16 +8,16 @@ Godot 4.8, Forward+, GDScript.
 ## Ver a funcionar
 
 Carrega em **F5**: abre o menu inicial (`motor/menu/menu.tscn`), com botões para ver o episódio
-do princípio ou a partir de uma cena, editá-lo, gravá-lo e ver os personagens. A barra da música é
+do princípio ou a partir de uma cena, editá-lo, gravá-lo e ver os personagens. Escolhe-se primeiro o canal. A barra da música é
 só para ver o episódio neste computador: não mexe nas vozes nem no vídeo gravado. **Esc** volta sempre
 ao menu.
 
 A ver o episódio: **→** e **←** passam à fala seguinte ou à anterior, **espaço** pára e continua,
 e mexer o rato mostra uma barra em baixo para ir para qualquer ponto.
 
-O episódio que aparece escolhido é o `episodio` do `assets/serie.json`.
+O canal que aparece escolhido é o `canal` do `assets/serie.json`.
 
-Para ver só a sala do tribunal, abre `assets/cenarios/tribunal/tribunal.tscn` e carrega em **F6**.
+Para ver só a sala do tribunal, abre `assets/canais/tribunal/cenarios/tribunal/tribunal.tscn` e carrega em **F6**.
 
 | Tecla | O que faz |
 |---|---|
@@ -42,7 +42,7 @@ pull request.
 pasta `elenco`.
 
 Para ver o episódio sem passar pelo menu, abre `motor/episodio/episodio.tscn` e carrega em F6. O genérico está em
-`assets/cenarios/abertura/abertura.tscn`.
+`assets/canais/tribunal/cenarios/abertura/abertura.tscn`.
 
 **Editar.** `motor/editor/editor.tscn` (F6) mostra o episódio com uma linha do tempo, onde se
 mudam falas, caras, planos e tempos com o rato ([como](motor/editor/LEIAME.md)).
@@ -52,8 +52,8 @@ alto, com legendas e miniatura ([como](motor/episodio/LEIAME.md#gravar-tudo)).
 
 ## Pastas
 
-O `motor/` é independente da série e pode ir para outro projecto ([como](motor/LEIAME.md)).
-O `serie.json` diz-lhe onde está o conteúdo do CourtCity.
+O `motor/` é comum a todos os canais, não sabe nada de nenhum e pode ir para outro projecto ([como](motor/LEIAME.md)).
+Cada canal é uma pasta em `assets/canais/`.
 
 | Pasta | Conteúdo |
 |---|---|
@@ -68,16 +68,30 @@ O `serie.json` diz-lhe onde está o conteúdo do CourtCity.
 | `motor/gravar/` | Grava tudo o que é preciso para publicar, com um botão |
 | `motor/exemplo/` | Um episódio mínimo num só ficheiro |
 | `ferramentas/` | Cenas e scripts de apoio ao motor: testes, vozes de ensaio, ver bonecos |
-| **`assets/`** | **Tudo o que é da série. O resto do projecto é só motor** |
-| `assets/serie.json` | Onde está cada coisa, e as definições da série |
-| `assets/series/` | Os episódios, uma pasta por cada: guião, fonte, vozes |
-| `assets/elenco/` | Um JSON por personagem ([como criar um novo](assets/elenco/LEIAME.md)) |
-| `assets/aderecos/` | Um JSON por objecto |
-| `assets/cenarios/` | Um cenário por pasta |
-| `assets/sons/` | Música, efeitos e ambientes, feitos por `assets/ferramentas/sons/` |
-| `assets/testes/` | Experiências de bonecos, e o que se espera de cada guião |
+| **`assets/`** | **Todo o conteúdo. O resto do projecto é só motor** |
+| `assets/serie.json` | O que é comum a todos os canais, e com qual o menu abre |
+| `assets/comum/` | Sons e objectos que servem a qualquer canal. Os sons fazem-se em `assets/comum/ferramentas/sons/` |
+| `assets/canais/lendas/` | O canal das lendas |
+| `assets/canais/tribunal/` | O canal do CourtCity |
+| … `serie.json` | O nome, a língua e o estilo desse canal |
+| … `episodios/` | Uma pasta por episódio: guião, fonte, vozes |
+| … `elenco/` | Um JSON por personagem ([como criar um novo](assets/canais/tribunal/elenco/LEIAME.md)) |
+| … `aderecos/`, `cenarios/`, `sons/` | Objectos, cenários e sons só desse canal |
+| … `testes/` | Experiências com os bonecos do canal, e o que se espera de cada guião |
+| `assets/testes/` | Experiências que não são de nenhum canal |
 
 **Regra:** um episódio só tem conteúdo, nunca código.
+
+## Criar um canal
+
+1. Cria `assets/canais/<nome>/episodios/<episódio>/guiao.json`. Podes começar por uma cópia de
+   `motor/exemplo/guiao.json`. O canal aparece logo no menu.
+2. Se quiseres nome, língua ou estilo próprios, junta um `assets/canais/<nome>/serie.json`
+   ([campos](motor/LEIAME.md#seriejson)). Podes começar por uma cópia do das lendas.
+
+O que o canal não tiver procura-se em `assets/comum/`. Os vídeos ficam em `gravacoes/<canal>/<língua>/`.
+Para juntar uma língua a um canal: [Várias línguas](motor/LEIAME.md#várias-línguas).
+Para levar um canal para outro projecto, leva a pasta dele, a `assets/comum/` e o `assets/serie.json`.
 
 ## Usar o motor noutro projecto
 
@@ -94,4 +108,4 @@ sons (`.ogg`) são pequenos e vão no Git normal.
 
 As vozes que lá estão são só guias, de um sintetizador livre (Piper, voz "tugão", CC0), para
 acertar o ritmo. As definitivas entram com os mesmos nomes: ver
-`assets/series/S01/E01_guerra_das_pinhas/vozes/pt-PT/LEIAME.md`.
+`assets/canais/tribunal/episodios/S01/E01_guerra_das_pinhas/vozes/pt-PT/LEIAME.md`.

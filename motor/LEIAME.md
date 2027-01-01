@@ -6,7 +6,7 @@ nomes, cenários, sons e guiões estão todos fora desta pasta.
 ## Usar noutro projecto
 
 1. Copia o projecto todo e apaga a pasta `assets/`, que é a do conteúdo. O menu passa a mostrar o exemplo.
-2. Cria `assets/serie.json`, por exemplo:
+2. Para um canal só, cria `assets/serie.json`, por exemplo:
 
 ```json
 {"nome": "A minha série", "lingua": "pt-PT", "episodio": "series/E01", "episodios": "series"}
@@ -15,6 +15,12 @@ nomes, cenários, sons e guiões estão todos fora desta pasta.
 3. Cria `assets/series/E01/guiao.json`. Podes começar por uma cópia de `motor/exemplo/guiao.json`.
 4. F5. Os bonecos, objectos, cenários e sons que se repetem vão para `assets/elenco`, `assets/aderecos`,
    `assets/cenarios` e `assets/sons`.
+
+## Vários canais
+
+Se existir `assets/canais/`, cada pasta lá dentro é um canal, com os seus `episodios/`, `elenco/`,
+`aderecos/`, `cenarios/` e `sons/`. Basta a pasta com um episódio: o `serie.json` é opcional. O menu
+pergunta o canal, e os vídeos ficam em `gravacoes/<canal>/<língua>/`.
 
 O exemplo é um episódio completo num único ficheiro. Para o ver:
 
@@ -39,17 +45,35 @@ O que não estiver no guião procura-se nas pastas da série. Assim, bonecos e s
 repetem ficam num ficheiro próprio e servem para todos os episódios. Se existir nos dois
 sítios, ganha o do guião. Só os áudios têm de ser sempre ficheiros à parte.
 
+## Várias línguas
+
+Um episódio é um só, com o texto em quantas línguas se quiser. Para juntar uma a um canal:
+
+1. Acrescenta-a a `linguas`, no `serie.json` do canal.
+2. No editor, escolhe-a em cima e escreve as falas. O que ainda não tiver texto vê-se na principal. Os títulos,
+   letreiros e cartões traduzem-se no `guiao.json`, ao lado dos outros.
+3. Põe os áudios em `vozes/<língua>/`, com os nomes que as outras línguas usam.
+
+O ecrã de gravar diz quantas falas ou letreiros faltam em cada língua, e só grava as que têm as falas todas.
+Cada uma fica numa pasta, `gravacoes/<canal>/<língua>/<episódio>/`, para poder ir para um canal do YouTube só dela.
+
 ## `serie.json`
 
-Diz onde está o conteúdo. O motor usa o mais próximo da pasta do guião, a subir, ou o de `assets/`.
-Os caminhos são relativos à pasta do `serie.json`. É opcional.
+Diz onde está o conteúdo e como é a série. É opcional. Pode haver um no episódio, um no canal e um em
+`assets/`, e **cada um só traz o que muda**: um campo que falte vem do seguinte, e o episódio ganha ao
+canal. Um campo substitui-se por inteiro: para tirar um genérico herdado escreve-se `"generico": {}`.
+Bonecos, objectos, cenários e sons procuram-se pela mesma ordem. Os caminhos são relativos à pasta do
+`serie.json` em que estão.
 
 | Campo | O que é |
 |---|---|
-| `lingua`, `episodio` | O que passa quando não se escolhe nada |
-| `episodios` | Pasta onde o menu (`motor/menu/menu.tscn`) procura episódios |
-| `menu` | Mais botões para o menu: `[{"nome": "Ver os personagens", "cena": "ferramentas/elenco/elenco.tscn"}]` |
-| `elenco`, `aderecos`, `sons` | Pastas com um ficheiro por boneco, objecto ou som (`.ogg`) |
+| `nome` | O nome do canal, ou um por língua: `{"en": "Legends", "pt-PT": "Lendas"}`. Sem ele, é o da pasta |
+| `linguas` | As línguas do canal, com a principal à frente: `["en", "pt-PT"]` ([como juntar outra](#várias-línguas)) |
+| `lingua`, `episodio` | A língua, se não for a primeira de `linguas`, e o episódio que passam quando não se escolhe nada |
+| `canal` | Só em `assets/`: o canal com que o menu abre |
+| `episodios` | Pasta dos episódios do canal. Se faltar, é `episodios` |
+| `menu` | Só em `assets/`: mais botões para o menu: `[{"nome": "Ver os personagens", "cena": "ferramentas/elenco/elenco.tscn"}]` |
+| `elenco`, `aderecos`, `sons` | Pastas com um ficheiro por boneco, objecto ou som (`.ogg`), ou uma lista de pastas |
 | `cenarios` | Pasta com `<nome>/<nome>.json` e, se for preciso luz própria, `<nome>/<nome>.tscn` |
 | `volumes` | Em decibéis, para toda a série: `{"vozes": 0, "sons": -7}`. `sons` são os efeitos e a música das passagens; `fundos`, a música e os fundos em contínuo (sem valor, seguem os `sons`). Cada episódio acerta-se depois no ecrã de gravar, que escreve um `volumes.json` na pasta dele |
 | `musicas` | Quais dos fundos em contínuo são música: `["muralha_guzheng"]`. A barra do menu inicial só mexe nestes |
@@ -128,7 +152,7 @@ sequência: cada um tem `dura` e pode ter `mola` (estica ou encolhe o corpo), `s
 `pensar`, `bater_palmas`, `esfregar_maos`, `dizer_adeus`, `negar_com_dedo`, `dar_de_ombros`,
 `murro_no_ar`, `tapar_ouvidos`, `mao_no_peito`, `maos_na_anca`, `mao_na_anca`, `apontar`,
 `apontar_esq`, `encolher`, `bracos_no_ar`, `erguer_objecto`, `esconder`, `repouso`.
-Vêem-se todos a mexer com `-- pasta=res://assets/testes/gestos`, e os andares com `assets/testes/andar`.
+Vêem-se todos a mexer com `-- pasta=res://assets/canais/tribunal/testes/gestos`, e os andares com `testes/andar`, ao lado.
 
 ### De lado e de costas
 
@@ -137,7 +161,7 @@ frente do outro; de costas vê-se o que está atrás. Se uma peça de `cabeca.fr
 `"na_cara": true` fá-la andar com a cara (óculos, bigodes) e `false` deixa-a na cabeça (chapéus).
 `perfil_x`, em `cara`, é onde fica o nariz de lado (94 se faltar).
 
-Um adereço pode ter `"na_mao": 0.36`, o tamanho com que se segura. `assets/testes/objectos` mostra tudo.
+Um adereço pode ter `"na_mao": 0.36`, o tamanho com que se segura. `assets/canais/tribunal/testes/objectos` mostra tudo.
 
 ### O que fazem sozinhos
 
