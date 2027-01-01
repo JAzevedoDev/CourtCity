@@ -1,0 +1,588 @@
+{
+	"titulo:1": {
+		"tempo": 5.5,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"titulo:2": {
+		"tempo": 12.9,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	},
+	"palacio:1": {
+		"tempo": 25.9,
+		"cenario": "Cenario",
+		"plano": "torre",
+		"actores": {}
+	},
+	"palacio:2": {
+		"tempo": 32.2,
+		"cenario": "Cenario",
+		"plano": "imperador, perto",
+		"actores": {
+			"imperador": "contente em 330, 70, 0.0",
+			"oficial": "- em 640, 0, 0.1",
+			"pai": "- em -1100, 0, 0.1"
+		}
+	},
+	"palacio:3": {
+		"tempo": 41.9,
+		"cenario": "Cenario",
+		"plano": "pai, perto",
+		"actores": {
+			"imperador": "desconfiado em 330, 70, 0.0",
+			"oficial": "neutro em 640, 0, 0.1",
+			"pai": "neutro em -90, 0, 0.1"
+		}
+	},
+	"palacio:4": {
+		"tempo": 45.5,
+		"cenario": "Cenario",
+		"plano": "imperador, rosto",
+		"actores": {
+			"imperador": "zangado em 330, 70, 0.0",
+			"oficial": "neutro em 640, 0, 0.1",
+			"pai": "neutro em -90, 0, 0.1"
+		}
+	},
+	"palacio:5": {
+		"tempo": 47.7,
+		"cenario": "Cenario",
+		"plano": "pai e imperador, meio",
+		"actores": {
+			"imperador": "zangado em 330, 70, 0.0",
+			"oficial": "neutro em 640, 0, 0.1",
+			"pai": "espantado em -90, 0, 0.1"
+		}
+	},
+	"sapatos:1": {
+		"tempo": 55.9,
+		"cenario": "Cenario",
+		"plano": "hua, perto",
+		"actores": {
+			"hua": "contente em 60, 0, 0.0",
+			"pai": "contente em -250, 0, 0.0"
+		}
+	},
+	"sapatos:2": {
+		"tempo": 63.3,
+		"cenario": "Cenario",
+		"plano": "hua, perto",
+		"actores": {
+			"hua": "espantado em 60, 0, 0.0",
+			"pai": "contente, na mão dir sapatos em -250, 0, 0.0"
+		}
+	},
+	"sapatos:3": {
+		"tempo": 70.2,
+		"cenario": "Cenario",
+		"plano": "pai e hua, meio",
+		"actores": {
+			"hua": "contente, na mão esq sapatos em 60, 0, 0.0",
+			"pai": "contente em -250, 0, 0.0"
+		}
+	},
+	"sapatos:4": {
+		"tempo": 72.6,
+		"cenario": "Cenario",
+		"plano": "hua, perto",
+		"actores": {
+			"hua": "contente, na mão esq sapatos em 60, 0, 0.0",
+			"pai": "contente em -250, 0, 0.0"
+		}
+	},
+	"sapatos:5": {
+		"tempo": 75.0,
+		"cenario": "Cenario",
+		"plano": "mesa",
+		"actores": {
+			"hua": "contente, na mão esq sapatos em 60, 0, 0.0",
+			"pai": "contente em -250, 0, 0.0"
+		}
+	},
+	"fundicao:1": {
+		"tempo": 85.3,
+		"cenario": "Cenario",
+		"plano": "pai, perto",
+		"actores": {
+			"pai": "farto em -60, 0, 0.1",
+			"operario": "farto em 620, 0, -0.3",
+			"operario_velho": "neutro em -460, 0, 0.0",
+			"oficial": "- em -1500, 0, 0.1",
+			"soldado": "- em -1700, 0, 0.0",
+			"hua": "- em -1900, 0, 0.0",
+			"hua_festa": "- em -2000, 0, 0.0"
+		}
+	},
+	"fundicao:2": {
+		"tempo": 88.9,
+		"cenario": "Cenario",
+		"plano": "pai, perto",
+		"actores": {
+			"pai": "berros em -60, 0, 0.1",
+			"operario": "farto em 620, 0, -0.3",
+			"operario_velho": "neutro em -460, 0, 0.0",
+			"oficial": "- em -1500, 0, 0.1",
+			"soldado": "- em -1700, 0, 0.0",
+			"hua": "- em -1900, 0, 0.0",
+			"hua_festa": "- em -2000, 0, 0.0"
+		}
+	},
+	"fundicao:3": {
+		"tempo": 98.0,
+		"cenario": "Cenario",
+		"plano": "pai, perto",
+		"actores": {
+			"pai": "triste em -60, 0, 0.1",
+			"operario": "espantado em 620, 0, -0.3",
+			"operario_velho": "neutro em -460, 0, 0.0",
+			"oficial": "- em -1500, 0, 0.1",
+			"soldado": "- em -1700, 0, 0.0",
+			"hua": "- em -1900, 0, 0.0",
+			"hua_festa": "- em -2000, 0, 0.0"
+		}
+	},
+	"fundicao:4": {
+		"tempo": 107.5,
+		"cenario": "Cenario",
+		"plano": "sino",
+		"actores": {
+			"pai": "zangado em -60, 0, 0.1",
+			"operario": "espantado em 620, 0, -0.3",
+			"operario_velho": "neutro em -460, 0, 0.0",
+			"oficial": "- em -1500, 0, 0.1",
+			"soldado": "- em -1700, 0, 0.0",
+			"hua": "- em -1900, 0, 0.0",
+			"hua_festa": "- em -2000, 0, 0.0"
+		}
+	},
+	"fundicao:5": {
+		"tempo": 109.7,
+		"cenario": "Cenario",
+		"plano": "pai, perto",
+		"actores": {
+			"pai": "triste em -60, 0, 0.1",
+			"operario": "espantado em 620, 0, -0.3",
+			"operario_velho": "neutro em -460, 0, 0.0",
+			"oficial": "- em -1500, 0, 0.1",
+			"soldado": "- em -1700, 0, 0.0",
+			"hua": "- em -1900, 0, 0.0",
+			"hua_festa": "- em -2000, 0, 0.0"
+		}
+	},
+	"fundicao:6": {
+		"tempo": 115.5,
+		"cenario": "Cenario",
+		"plano": "oficial, perto",
+		"actores": {
+			"pai": "espantado em -60, 0, 0.1",
+			"operario": "espantado em 620, 0, -0.3",
+			"operario_velho": "neutro em -2600, 0, 0.0",
+			"oficial": "desconfiado em -330, 0, 0.1",
+			"soldado": "zangado em -570, 0, 0.0",
+			"hua": "- em -1900, 0, 0.0",
+			"hua_festa": "- em -2000, 0, 0.0"
+		}
+	},
+	"fundicao:7": {
+		"tempo": 124.2,
+		"cenario": "Cenario",
+		"plano": "operario, perto",
+		"actores": {
+			"pai": "espantado em -60, 0, 0.1",
+			"operario": "espantado em 620, 0, -0.3",
+			"operario_velho": "neutro em -2600, 0, 0.0",
+			"oficial": "zangado em -330, 0, 0.1",
+			"soldado": "zangado em -570, 0, 0.0",
+			"hua": "- em -1900, 0, 0.0",
+			"hua_festa": "- em -2000, 0, 0.0"
+		}
+	},
+	"fundicao:8": {
+		"tempo": 131.4,
+		"cenario": "Cenario",
+		"plano": "pai e hua, meio",
+		"actores": {
+			"hua": "neutro, na mão esq sapatos em 60, 0, 0.0",
+			"pai": "triste em -240, 0, 0.0"
+		}
+	},
+	"adivinho:1": {
+		"tempo": 145.0,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"hua": "triste, na mão dir bolsa a andar",
+			"adivinho": "farto em 190, 0, 0.0"
+		}
+	},
+	"adivinho:2": {
+		"tempo": 149.3,
+		"cenario": "Cenario",
+		"plano": "hua e adivinho, meio",
+		"actores": {
+			"hua": "triste, na mão dir bolsa em -90, 0, 0.1",
+			"adivinho": "farto em 190, 0, 0.0"
+		}
+	},
+	"adivinho:3": {
+		"tempo": 156.1,
+		"cenario": "Cenario",
+		"plano": "adivinho, perto",
+		"actores": {
+			"hua": "triste, na mão dir bolsa em -90, 0, 0.1",
+			"adivinho": "triste em 190, 0, 0.0"
+		}
+	},
+	"adivinho:4": {
+		"tempo": 162.0,
+		"cenario": "Cenario",
+		"plano": "adivinho, perto",
+		"actores": {
+			"hua": "triste, na mão dir bolsa em -90, 0, 0.1",
+			"adivinho": "farto em 190, 0, 0.0"
+		}
+	},
+	"adivinho:5": {
+		"tempo": 163.8,
+		"cenario": "Cenario",
+		"plano": "hua, perto",
+		"actores": {
+			"hua": "espantado, na mão dir bolsa em -90, 0, 0.1",
+			"adivinho": "farto em 190, 0, 0.0"
+		}
+	},
+	"adivinho:6": {
+		"tempo": 171.5,
+		"cenario": "Cenario",
+		"plano": "adivinho, perto",
+		"actores": {
+			"hua": "espantado, na mão dir bolsa em -90, 0, 0.1",
+			"adivinho": "triste em 190, 0, 0.0"
+		}
+	},
+	"adivinho:7": {
+		"tempo": 177.7,
+		"cenario": "Cenario",
+		"plano": "hua, perto",
+		"actores": {
+			"hua": "neutro a andar",
+			"adivinho": "triste em 190, 0, 0.0"
+		}
+	},
+	"vespera:1": {
+		"tempo": 185.5,
+		"cenario": "Cenario",
+		"plano": "pai, perto",
+		"actores": {
+			"hua": "neutro, na mão esq sapatos em 110, 0, 0.0",
+			"pai": "triste em -210, 0, 0.0"
+		}
+	},
+	"vespera:2": {
+		"tempo": 191.8,
+		"cenario": "Cenario",
+		"plano": "hua, perto",
+		"actores": {
+			"hua": "triste, na mão esq sapatos em 110, 0, 0.0",
+			"pai": "triste em -210, 0, 0.0"
+		}
+	},
+	"vespera:3": {
+		"tempo": 193.8,
+		"cenario": "Cenario",
+		"plano": "hua, perto",
+		"actores": {
+			"hua": "neutro, na mão esq sapatos em 110, 0, 0.0",
+			"pai": "triste em -210, 0, 0.0"
+		}
+	},
+	"vespera:4": {
+		"tempo": 195.9,
+		"cenario": "Cenario",
+		"plano": "pai, perto",
+		"actores": {
+			"hua": "neutro, na mão esq sapatos em 110, 0, 0.0",
+			"pai": "espantado em -210, 0, 0.0"
+		}
+	},
+	"vespera:5": {
+		"tempo": 198.4,
+		"cenario": "Cenario",
+		"plano": "hua, rosto",
+		"actores": {
+			"hua": "neutro, na mão esq sapatos em 110, 0, 0.0",
+			"pai": "espantado em -210, 0, 0.0"
+		}
+	},
+	"vespera:6": {
+		"tempo": 206.5,
+		"cenario": "Cenario",
+		"plano": "pai, perto",
+		"actores": {
+			"pai": "contente em -160, 0, 0.1",
+			"operario": "- em 2600, 0, -0.3",
+			"operario_velho": "- em 2800, 0, 0.0",
+			"oficial": "- em -1500, 0, 0.1",
+			"soldado": "- em -1700, 0, 0.0",
+			"hua": "- em -1900, 0, 0.0",
+			"hua_festa": "neutro em 110, 0, 0.2"
+		}
+	},
+	"terceira:1": {
+		"tempo": 213.1,
+		"cenario": "Cenario",
+		"plano": "pai, perto",
+		"actores": {
+			"pai": "triste em -60, 0, 0.1",
+			"operario": "espantado em 2600, 0, -0.3",
+			"operario_velho": "- em -2600, 0, 0.0",
+			"oficial": "desconfiado em -720, 0, 0.1",
+			"soldado": "zangado em -470, 0, 0.0",
+			"hua": "- em -1900, 0, 0.0",
+			"hua_festa": "triste em 150, 0, 0.2"
+		}
+	},
+	"terceira:2": {
+		"tempo": 215.0,
+		"cenario": "Cenario",
+		"plano": "pai, perto",
+		"actores": {
+			"pai": "triste em -60, 0, 0.1",
+			"operario": "espantado em 2600, 0, -0.3",
+			"operario_velho": "- em -2600, 0, 0.0",
+			"oficial": "desconfiado em -720, 0, 0.1",
+			"soldado": "zangado em -470, 0, 0.0",
+			"hua": "- em -1900, 0, 0.0",
+			"hua_festa": "triste em 150, 0, 0.2"
+		}
+	},
+	"terceira:3": {
+		"tempo": 225.8,
+		"cenario": "Cenario",
+		"plano": "pai, perto",
+		"actores": {
+			"pai": "olhos_fechados em -60, 0, 0.1",
+			"operario": "espantado em 2600, 0, -0.3",
+			"operario_velho": "- em -2600, 0, 0.0",
+			"oficial": "desconfiado em -720, 0, 0.1",
+			"soldado": "zangado em -470, 0, 0.0",
+			"hua": "- em -1900, 0, 0.0",
+			"hua_festa": "neutro em 150, 0, 0.2"
+		}
+	},
+	"terceira:4": {
+		"tempo": 227.6,
+		"cenario": "Cenario",
+		"plano": "hua_festa, rosto",
+		"actores": {
+			"pai": "olhos_fechados em -60, 0, 0.1",
+			"operario": "espantado em 2600, 0, -0.3",
+			"operario_velho": "- em -2600, 0, 0.0",
+			"oficial": "desconfiado em -720, 0, 0.1",
+			"soldado": "zangado em -470, 0, 0.0",
+			"hua": "- em -1900, 0, 0.0",
+			"hua_festa": "triste em 150, 0, 0.2"
+		}
+	},
+	"terceira:5": {
+		"tempo": 236.2,
+		"cenario": "Cenario",
+		"plano": "sapato",
+		"actores": {
+			"pai": "triste, na mão dir sapato em 150, 0, 0.1",
+			"operario": "espantado em 2600, 0, -0.3",
+			"operario_velho": "- em -2600, 0, 0.0",
+			"oficial": "desconfiado em -720, 0, 0.1",
+			"soldado": "zangado em -470, 0, 0.0",
+			"hua": "- em -1900, 0, 0.0",
+			"hua_festa": "triste em -2800, 0, 0.0"
+		}
+	},
+	"terceira:6": {
+		"tempo": 242.4,
+		"cenario": "Cenario",
+		"plano": "soldado e oficial, meio",
+		"actores": {
+			"pai": "triste, na mão dir sapato em -2900, 0, 0.1",
+			"operario": "farto em 2600, 0, -0.3",
+			"operario_velho": "- em -2600, 0, 0.0",
+			"oficial": "farto em -720, 0, 0.1",
+			"soldado": "farto em -470, 0, 0.0",
+			"hua": "- em -1900, 0, 0.0",
+			"hua_festa": "triste em -2800, 0, 0.0"
+		}
+	},
+	"terceira:7": {
+		"tempo": 246.4,
+		"cenario": "Cenario",
+		"plano": "sapato",
+		"actores": {
+			"pai": "triste, na mão dir sapato em 150, 0, 0.1",
+			"operario": "farto em -3000, 0, -0.3",
+			"operario_velho": "- em -2600, 0, 0.0",
+			"oficial": "farto em -2800, 0, 0.1",
+			"soldado": "farto em -2600, 0, 0.0",
+			"hua": "- em -1900, 0, 0.0",
+			"hua_festa": "triste em -2800, 0, 0.0"
+		}
+	},
+	"torre:1": {
+		"tempo": 256.8,
+		"cenario": "Cenario",
+		"plano": "sino",
+		"actores": {
+			"pai": "triste em -2600, 0, 0.1",
+			"operario": "espantado em -150, 0, -0.3",
+			"operario_velho": "triste em -2800, 0, 0.0",
+			"oficial": "zangado em -3000, 0, 0.1",
+			"soldado": "zangado em -2800, 0, 0.0",
+			"hua": "espantado em 300, 0, 0.2",
+			"hua_festa": "- em -2000, 0, 0.0"
+		}
+	},
+	"torre:2": {
+		"tempo": 262.9,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"pai": "triste, na mão dir sapato em -560, 0, 0.1",
+			"imperador": "neutro em 300, 0, 0.1",
+			"oficial": "neutro em 560, 0, 0.0",
+			"soldado": "- em -1500, 0, 0.0"
+		}
+	},
+	"torre:3": {
+		"tempo": 268.2,
+		"cenario": "Cenario",
+		"plano": "imperador, perto",
+		"actores": {
+			"pai": "triste, na mão dir sapato em -560, 0, 0.1",
+			"imperador": "contente em 300, 0, 0.1",
+			"oficial": "neutro em 560, 0, 0.0",
+			"soldado": "- em -1500, 0, 0.0"
+		}
+	},
+	"torre:4": {
+		"tempo": 274.0,
+		"cenario": "Cenario",
+		"plano": "sapato",
+		"actores": {
+			"pai": "triste, na mão dir sapato em -560, 0, 0.1",
+			"imperador": "contente em 300, 0, 0.1",
+			"oficial": "neutro em 560, 0, 0.0",
+			"soldado": "- em -1500, 0, 0.0"
+		}
+	},
+	"torre:5": {
+		"tempo": 279.1,
+		"cenario": "Cenario",
+		"plano": "pai, rosto",
+		"actores": {
+			"pai": "triste, na mão dir sapato em -560, 0, 0.1",
+			"imperador": "espantado em 300, 0, 0.1",
+			"oficial": "neutro em 560, 0, 0.0",
+			"soldado": "- em -1500, 0, 0.0"
+		}
+	},
+	"torre:6": {
+		"tempo": 286.8,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"pai": "triste, na mão dir sapato em -560, 0, 0.1",
+			"imperador": "farto em 300, 0, 0.1",
+			"oficial": "neutro em 560, 0, 0.0",
+			"soldado": "- em -1500, 0, 0.0"
+		}
+	},
+	"torre:7": {
+		"tempo": 290.1,
+		"cenario": "Cenario",
+		"plano": "sino",
+		"actores": {
+			"pai": "espantado, na mão dir sapato em -560, 0, 0.1",
+			"imperador": "farto em 300, 0, 0.1",
+			"oficial": "neutro em 560, 0, 0.0",
+			"soldado": "- em -1500, 0, 0.0"
+		}
+	},
+	"torre:8": {
+		"tempo": 302.3,
+		"cenario": "Cenario",
+		"plano": "boca",
+		"actores": {
+			"pai": "espantado, na mão dir sapato em -560, 0, 0.1",
+			"imperador": "farto em 300, 0, 0.1",
+			"oficial": "neutro em 560, 0, 0.0",
+			"soldado": "- em -1500, 0, 0.0"
+		}
+	},
+	"torre:9": {
+		"tempo": 304.6,
+		"cenario": "Cenario",
+		"plano": "pai, rosto",
+		"actores": {
+			"pai": "espantado, na mão dir sapato em -560, 0, 0.1",
+			"imperador": "farto em 300, 0, 0.1",
+			"oficial": "neutro em 560, 0, 0.0",
+			"soldado": "- em -1500, 0, 0.0"
+		}
+	},
+	"torre:10": {
+		"tempo": 308.4,
+		"cenario": "Cenario",
+		"plano": "sapato",
+		"actores": {
+			"pai": "triste, na mão dir sapato em -560, 0, 0.1",
+			"imperador": "farto em 300, 0, 0.1",
+			"oficial": "neutro em 560, 0, 0.0",
+			"soldado": "- em -1500, 0, 0.0"
+		}
+	},
+	"torre:11": {
+		"tempo": 312.4,
+		"cenario": "Cenario",
+		"plano": "pai, rosto",
+		"actores": {
+			"pai": "triste, na mão dir sapato em -560, 0, 0.1",
+			"imperador": "farto em 300, 0, 0.1",
+			"oficial": "neutro em 560, 0, 0.0",
+			"soldado": "- em -1500, 0, 0.0"
+		}
+	},
+	"torre:12": {
+		"tempo": 315.9,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {
+			"pai": "triste, na mão dir sapato em -560, 0, 0.1",
+			"imperador": "farto em 300, 0, 0.1",
+			"oficial": "neutro em 560, 0, 0.0",
+			"soldado": "- em -1500, 0, 0.0"
+		}
+	},
+	"fim:1": {
+		"tempo": 325.0,
+		"cenario": "Cenario",
+		"plano": "altar",
+		"actores": {}
+	},
+	"fim:2": {
+		"tempo": 339.2,
+		"cenario": "Cenario",
+		"plano": "filho, perto",
+		"actores": {
+			"mae": "neutro em 20, 0, 0.0",
+			"filho": "olhos_fechados em 170, 0, 0.2"
+		}
+	},
+	"fim:3": {
+		"tempo": 346.3,
+		"cenario": "Cenario",
+		"plano": "geral",
+		"actores": {}
+	}
+}

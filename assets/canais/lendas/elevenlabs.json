@@ -6,7 +6,12 @@
 		"marido": {"voz": "Christopher - Gentle and Trustworthy", "id": "G17SuINrv2H9FC6nvetn"},
 		"velho": {"voz": "David - Raspy and Soft", "id": "WdZjiN0nNcik2LBjOHiv"},
 		"soldado": {"voz": "Sebastian - Bold and Gravitas", "id": "1SaGpH4wLZDmppsPYVpx"},
-		"imperador": {"voz": "Severin - Powerful & Commanding", "id": "ib8aaABAPZQpTo6hx8Jr"}
+		"imperador": {"voz": "Severin - Powerful & Commanding", "id": "ib8aaABAPZQpTo6hx8Jr"},
+		"pai": {"voz": "Christopher - Gentle and Trustworthy", "id": "G17SuINrv2H9FC6nvetn"},
+		"hua": {"voz": "Ana - Emotional, Warm and Expressive", "id": "rCmVtv8cYU60uhlsOo1M"},
+		"hua_festa": {"voz": "Ana - Emotional, Warm and Expressive", "id": "rCmVtv8cYU60uhlsOo1M"},
+		"adivinho": {"voz": "David - Raspy and Soft", "id": "WdZjiN0nNcik2LBjOHiv"},
+		"oficial": {"voz": "Sebastian - Bold and Gravitas", "id": "1SaGpH4wLZDmppsPYVpx"}
 	},
 	"pt-PT": {
 		"narrador": {"voz": "Patricio - European Portuguese Narrator", "id": "DMcOknq8n1B6XshFIJKJ", "estabilidade": 1.0, "como": "02_01"},
@@ -14,6 +19,11 @@
 		"marido": {"voz": "Lourenço", "id": "Fij0Q07RV232HQv4oaiV"},
 		"velho": {"voz": "Adilson - Portuguese Neutral Male", "id": "A26KfvFuSKaMzhhYkSlQ"},
 		"soldado": {"voz": "Carlos - Radio Narrator", "id": "yLNlwWeETM7NDHPI4qEL"},
-		"imperador": {"voz": "Simão - Deep & Confident", "id": "SgbHvexvdPuvqzNjvbPM"}
+		"imperador": {"voz": "Simão - Deep & Confident", "id": "SgbHvexvdPuvqzNjvbPM"},
+		"pai": {"voz": "Lourenço", "id": "Fij0Q07RV232HQv4oaiV"},
+		"hua": {"voz": "Bárbara - Calm European Portuguese", "id": "kUd9pEWar2e71yJYRR69"},
+		"hua_festa": {"voz": "Bárbara - Calm European Portuguese", "id": "kUd9pEWar2e71yJYRR69"},
+		"adivinho": {"voz": "Adilson - Portuguese Neutral Male", "id": "A26KfvFuSKaMzhhYkSlQ"},
+		"oficial": {"voz": "Carlos - Radio Narrator", "id": "yLNlwWeETM7NDHPI4qEL"}
 	}
 }

@@ -8,7 +8,12 @@
 		"soldado": [0.92, 1.0],
 		"imperador": [0.8, 0.84],
 		"meng_luto": [1.34, 0.8],
-		"imperador_luto": [0.8, 0.84]
+		"imperador_luto": [0.8, 0.84],
+		"pai": [0.9, 0.82],
+		"hua": [1.42, 0.86],
+		"hua_festa": [1.42, 0.86],
+		"adivinho": [0.84, 0.72],
+		"oficial": [0.96, 0.98]
 	},
 	"en": {
 		"narrador": [26, 0.95, 0.84],
@@ -18,11 +23,20 @@
 		"velho": [24, 0.86, 0.78],
 		"soldado": [24, 1.0, 1.0],
 		"imperador": [27, 0.96, 0.88],
-		"imperador_luto": [27, 0.96, 0.84]
+		"imperador_luto": [27, 0.96, 0.84],
+		"pai": [25, 0.92, 0.84],
+		"hua": [22, 1.06, 0.88],
+		"hua_festa": [22, 1.06, 0.88],
+		"adivinho": [24, 0.84, 0.76],
+		"oficial": [24, 1.02, 0.98]
 	},
 	"soa": {
 		"en": {
-			"Xiliang": "Sheeleeahng"
+			"Xiliang": "Sheeleeahng",
+			"Hua Xian": "Hwah Shee-en",
+			"Master Hua": "Master Hwah",
+			"Yongle": "Yong-luh",
+			"Xié": "Shee-eh"
 		}
 	}
 }

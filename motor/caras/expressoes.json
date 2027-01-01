@@ -10,5 +10,6 @@
 	"gozao":       {"palpebras": 0.48, "baixo": 0.2, "olhar": [0.2, 0.05], "sobrancelhas": [0, 4], "sobe": [-6, 14], "boca": "gozo"},
 	"mentir":      {"palpebras": 0.1, "olhar": [-0.9, 0.15], "sobrancelhas": -24, "sobe": 8, "boca": "ondulada", "extras": [{"gota": [-82, 22, 12], "cor": "#9cc9dc"}, {"gota": [-80, -20, 8], "cor": "#9cc9dc"}]},
 	"nojo":        {"palpebras": [0.46, 0.36], "baixo": 0.24, "olhar": [-0.2, 0], "sobrancelhas": [20, -4], "sobe": [-4, 8], "boca": "lingua"},
+	"olhos_fechados": {"palpebras": 1, "sobrancelhas": -16, "sobe": 4, "boca": "fechada"},
 	"dormir":      {"palpebras": 1, "sobrancelhas": -7, "sobe": 0, "boca": "u", "extras": [{"linha": [[98, 104], [126, 104], [100, 74], [130, 74]], "largura": 8, "cor": "#6b6474"}, {"linha": [[126, 156], [168, 156], [128, 110], [172, 110]], "largura": 10, "cor": "#6b6474"}]}
 }

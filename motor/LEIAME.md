@@ -172,7 +172,7 @@ fala comprida e desconfiam de quem mente. Quem tiver ordens do guião nessa fala
 Desliga-se numa fala com `"reaccoes": false`, ou em toda a série no `serie.json`.
 
 Expressões: `neutro`, `zangado`, `berros`, `desconfiado`, `farto`, `espantado`, `triste`,
-`contente`, `gozao`, `mentir`, `nojo`, `dormir`.
+`contente`, `gozao`, `mentir`, `nojo`, `olhos_fechados`, `dormir` (com zês).
 
 ## Guião
 
