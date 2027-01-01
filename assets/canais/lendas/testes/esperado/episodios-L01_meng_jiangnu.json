@@ -1,18 +1,18 @@
 {
 	"titulo:1": {
-		"tempo": 5.6,
+		"tempo": 6.1,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {}
 	},
 	"titulo:2": {
-		"tempo": 12.2,
+		"tempo": 12.9,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {}
 	},
 	"obra:1": {
-		"tempo": 25.0,
+		"tempo": 26.9,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {
@@ -25,7 +25,7 @@
 		}
 	},
 	"obra:2": {
-		"tempo": 29.7,
+		"tempo": 32.6,
 		"cenario": "Cenario",
 		"plano": "imperador",
 		"actores": {
@@ -38,7 +38,7 @@
 		}
 	},
 	"obra:3": {
-		"tempo": 40.0,
+		"tempo": 42.7,
 		"cenario": "Cenario",
 		"plano": "trabalho",
 		"actores": {
@@ -51,7 +51,7 @@
 		}
 	},
 	"aldeia:1": {
-		"tempo": 51.6,
+		"tempo": 54.5,
 		"cenario": "Cenario",
 		"plano": "porta",
 		"actores": {
@@ -62,7 +62,7 @@
 		}
 	},
 	"aldeia:2": {
-		"tempo": 60.1,
+		"tempo": 62.5,
 		"cenario": "Cenario",
 		"plano": "porta",
 		"actores": {
@@ -73,7 +73,7 @@
 		}
 	},
 	"aldeia:3": {
-		"tempo": 64.0,
+		"tempo": 66.1,
 		"cenario": "Cenario",
 		"plano": "porta",
 		"actores": {
@@ -84,7 +84,7 @@
 		}
 	},
 	"aldeia:4": {
-		"tempo": 67.5,
+		"tempo": 71.5,
 		"cenario": "Cenario",
 		"plano": "meng, perto",
 		"actores": {
@@ -95,7 +95,7 @@
 		}
 	},
 	"aldeia:5": {
-		"tempo": 71.8,
+		"tempo": 75.2,
 		"cenario": "Cenario",
 		"plano": "marido e meng, meio",
 		"actores": {
@@ -106,7 +106,7 @@
 		}
 	},
 	"aldeia:6": {
-		"tempo": 77.4,
+		"tempo": 80.9,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {
@@ -117,7 +117,7 @@
 		}
 	},
 	"aldeia:7": {
-		"tempo": 80.5,
+		"tempo": 84.0,
 		"cenario": "Cenario",
 		"plano": "meng, perto",
 		"actores": {
@@ -128,7 +128,7 @@
 		}
 	},
 	"aldeia:8": {
-		"tempo": 87.0,
+		"tempo": 91.2,
 		"cenario": "Cenario",
 		"plano": "arvore",
 		"actores": {
@@ -139,7 +139,7 @@
 		}
 	},
 	"caminho:1": {
-		"tempo": 96.8,
+		"tempo": 100.6,
 		"cenario": "Cenario",
 		"plano": "costura",
 		"actores": {
@@ -147,7 +147,7 @@
 		}
 	},
 	"caminho:2": {
-		"tempo": 100.0,
+		"tempo": 104.9,
 		"cenario": "Cenario",
 		"plano": "meng, perto",
 		"actores": {
@@ -155,7 +155,7 @@
 		}
 	},
 	"caminho:3": {
-		"tempo": 109.4,
+		"tempo": 115.1,
 		"cenario": "Cenario",
 		"plano": "caminho",
 		"actores": {
@@ -163,7 +163,7 @@
 		}
 	},
 	"caminho:4": {
-		"tempo": 114.0,
+		"tempo": 119.6,
 		"cenario": "Cenario",
 		"plano": "caminho",
 		"actores": {
@@ -171,7 +171,7 @@
 		}
 	},
 	"noticia:1": {
-		"tempo": 122.3,
+		"tempo": 127.7,
 		"cenario": "Cenario",
 		"plano": "alto",
 		"actores": {
@@ -184,7 +184,7 @@
 		}
 	},
 	"noticia:2": {
-		"tempo": 126.6,
+		"tempo": 131.5,
 		"cenario": "Cenario",
 		"plano": "perto",
 		"actores": {
@@ -197,7 +197,7 @@
 		}
 	},
 	"noticia:3": {
-		"tempo": 134.4,
+		"tempo": 138.9,
 		"cenario": "Cenario",
 		"plano": "velho, perto",
 		"actores": {
@@ -210,7 +210,7 @@
 		}
 	},
 	"noticia:4": {
-		"tempo": 141.6,
+		"tempo": 148.0,
 		"cenario": "Cenario",
 		"plano": "meng, perto",
 		"actores": {
@@ -223,7 +223,7 @@
 		}
 	},
 	"noticia:5": {
-		"tempo": 143.6,
+		"tempo": 150.0,
 		"cenario": "Cenario",
 		"plano": "meng, perto",
 		"actores": {
@@ -236,7 +236,7 @@
 		}
 	},
 	"noticia:6": {
-		"tempo": 149.9,
+		"tempo": 156.4,
 		"cenario": "Cenario",
 		"plano": "velho, perto",
 		"actores": {
@@ -249,7 +249,7 @@
 		}
 	},
 	"noticia:7": {
-		"tempo": 153.1,
+		"tempo": 159.6,
 		"cenario": "Cenario",
 		"plano": "meng, rosto",
 		"actores": {
@@ -262,7 +262,7 @@
 		}
 	},
 	"choro:1": {
-		"tempo": 162.4,
+		"tempo": 170.0,
 		"cenario": "Cenario",
 		"plano": "meng, meio",
 		"actores": {
@@ -270,7 +270,7 @@
 		}
 	},
 	"choro:2": {
-		"tempo": 164.0,
+		"tempo": 171.7,
 		"cenario": "Cenario",
 		"plano": "meng, meio",
 		"actores": {
@@ -283,7 +283,7 @@
 		}
 	},
 	"choro:3": {
-		"tempo": 165.6,
+		"tempo": 173.3,
 		"cenario": "Cenario",
 		"plano": "meng, meio",
 		"actores": {
@@ -291,7 +291,7 @@
 		}
 	},
 	"choro:4": {
-		"tempo": 178.9,
+		"tempo": 187.9,
 		"cenario": "Cenario",
 		"plano": "alto",
 		"actores": {
@@ -304,7 +304,7 @@
 		}
 	},
 	"choro:5": {
-		"tempo": 183.1,
+		"tempo": 192.1,
 		"cenario": "Cenario",
 		"plano": "alto",
 		"actores": {
@@ -317,7 +317,7 @@
 		}
 	},
 	"choro:6": {
-		"tempo": 193.4,
+		"tempo": 201.5,
 		"cenario": "Cenario",
 		"plano": "ossos",
 		"actores": {
@@ -330,7 +330,7 @@
 		}
 	},
 	"choro:7": {
-		"tempo": 195.8,
+		"tempo": 204.4,
 		"cenario": "Cenario",
 		"plano": "meng, perto",
 		"actores": {
@@ -343,7 +343,7 @@
 		}
 	},
 	"choro:8": {
-		"tempo": 205.1,
+		"tempo": 213.4,
 		"cenario": "Cenario",
 		"plano": "perto",
 		"actores": {
@@ -356,7 +356,7 @@
 		}
 	},
 	"imperador:1": {
-		"tempo": 214.8,
+		"tempo": 223.6,
 		"cenario": "Cenario",
 		"plano": "alto",
 		"actores": {
@@ -369,7 +369,7 @@
 		}
 	},
 	"imperador:2": {
-		"tempo": 217.2,
+		"tempo": 226.7,
 		"cenario": "Cenario",
 		"plano": "imperador, perto",
 		"actores": {
@@ -382,7 +382,7 @@
 		}
 	},
 	"imperador:3": {
-		"tempo": 221.7,
+		"tempo": 231.9,
 		"cenario": "Cenario",
 		"plano": "meng, perto",
 		"actores": {
@@ -395,7 +395,7 @@
 		}
 	},
 	"imperador:4": {
-		"tempo": 233.8,
+		"tempo": 245.6,
 		"cenario": "Cenario",
 		"plano": "imperador, perto",
 		"actores": {
@@ -408,7 +408,7 @@
 		}
 	},
 	"imperador:5": {
-		"tempo": 238.4,
+		"tempo": 251.8,
 		"cenario": "Cenario",
 		"plano": "meng e imperador, meio",
 		"actores": {
@@ -421,7 +421,7 @@
 		}
 	},
 	"imperador:6": {
-		"tempo": 244.1,
+		"tempo": 257.3,
 		"cenario": "Cenario",
 		"plano": "meng, rosto",
 		"actores": {
@@ -434,7 +434,7 @@
 		}
 	},
 	"imperador:7": {
-		"tempo": 251.8,
+		"tempo": 266.1,
 		"cenario": "Cenario",
 		"plano": "imperador, perto",
 		"actores": {
@@ -447,7 +447,7 @@
 		}
 	},
 	"imperador:8": {
-		"tempo": 254.9,
+		"tempo": 270.1,
 		"cenario": "Cenario",
 		"plano": "imperador, perto",
 		"actores": {
@@ -460,7 +460,7 @@
 		}
 	},
 	"imperador:9": {
-		"tempo": 257.0,
+		"tempo": 272.2,
 		"cenario": "Cenario",
 		"plano": "meng, rosto",
 		"actores": {
@@ -473,7 +473,7 @@
 		}
 	},
 	"imperador:10": {
-		"tempo": 261.9,
+		"tempo": 277.3,
 		"cenario": "Cenario",
 		"plano": "imperador, perto",
 		"actores": {
@@ -486,7 +486,7 @@
 		}
 	},
 	"mar:1": {
-		"tempo": 271.9,
+		"tempo": 287.8,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {
@@ -497,7 +497,7 @@
 		}
 	},
 	"mar:2": {
-		"tempo": 274.5,
+		"tempo": 290.4,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {
@@ -508,7 +508,7 @@
 		}
 	},
 	"mar:3": {
-		"tempo": 285.7,
+		"tempo": 302.1,
 		"cenario": "Cenario",
 		"plano": "meng_luto, perto",
 		"actores": {
@@ -519,7 +519,7 @@
 		}
 	},
 	"mar:4": {
-		"tempo": 288.7,
+		"tempo": 305.8,
 		"cenario": "Cenario",
 		"plano": "imperador_luto, perto",
 		"actores": {
@@ -530,7 +530,7 @@
 		}
 	},
 	"mar:5": {
-		"tempo": 294.1,
+		"tempo": 312.0,
 		"cenario": "Cenario",
 		"plano": "meng_luto, perto",
 		"actores": {
@@ -541,7 +541,7 @@
 		}
 	},
 	"mar:6": {
-		"tempo": 299.8,
+		"tempo": 318.5,
 		"cenario": "Cenario",
 		"plano": "imperador_luto, perto",
 		"actores": {
@@ -552,7 +552,7 @@
 		}
 	},
 	"mar:7": {
-		"tempo": 306.4,
+		"tempo": 324.7,
 		"cenario": "Cenario",
 		"plano": "agua",
 		"actores": {
@@ -563,13 +563,13 @@
 		}
 	},
 	"fim:1": {
-		"tempo": 318.2,
+		"tempo": 337.0,
 		"cenario": "Cenario",
 		"plano": "mar",
 		"actores": {}
 	},
 	"fim:2": {
-		"tempo": 325.3,
+		"tempo": 344.1,
 		"cenario": "Cenario",
 		"plano": "geral",
 		"actores": {}

@@ -107,6 +107,8 @@ O nome e o ícone do projecto mudam-se em Project Settings > Application > Confi
 Vídeos e `.wav` vão por Git LFS. Uma vez por computador: `git lfs install`. As falas (`.mp3`) e os
 sons (`.ogg`) são pequenos e vão no Git normal.
 
-As vozes que lá estão são só guias, de um sintetizador livre (Piper, voz "tugão", CC0), para
+A lenda da Muralha já tem as vozes do ElevenLabs, feitas com `ferramentas/vozes/elevenlabs.py`.
+
+As do tribunal são só guias, de um sintetizador livre (Piper, voz "tugão", CC0), para
 acertar o ritmo. As definitivas entram com os mesmos nomes: ver
 `assets/canais/tribunal/episodios/S01/E01_guerra_das_pinhas/vozes/pt-PT/LEIAME.md`.

@@ -1,0 +1,19 @@
+{
+	"modelo": "eleven_v4",
+	"en": {
+		"narrador": {"voz": "David - North London British Narrator", "id": "J6fZJ9oZVkfNAzrfGJiQ"},
+		"meng": {"voz": "Ana - Emotional, Warm and Expressive", "id": "rCmVtv8cYU60uhlsOo1M"},
+		"marido": {"voz": "Christopher - Gentle and Trustworthy", "id": "G17SuINrv2H9FC6nvetn"},
+		"velho": {"voz": "David - Raspy and Soft", "id": "WdZjiN0nNcik2LBjOHiv"},
+		"soldado": {"voz": "Sebastian - Bold and Gravitas", "id": "1SaGpH4wLZDmppsPYVpx"},
+		"imperador": {"voz": "Severin - Powerful & Commanding", "id": "ib8aaABAPZQpTo6hx8Jr"}
+	},
+	"pt-PT": {
+		"narrador": {"voz": "Patricio - European Portuguese Narrator", "id": "DMcOknq8n1B6XshFIJKJ"},
+		"meng": {"voz": "Bárbara - Calm European Portuguese", "id": "kUd9pEWar2e71yJYRR69"},
+		"marido": {"voz": "Lourenço", "id": "Fij0Q07RV232HQv4oaiV"},
+		"velho": {"voz": "Adilson - Portuguese Neutral Male", "id": "A26KfvFuSKaMzhhYkSlQ"},
+		"soldado": {"voz": "Carlos - Radio Narrator", "id": "yLNlwWeETM7NDHPI4qEL"},
+		"imperador": {"voz": "Simão - Deep & Confident", "id": "SgbHvexvdPuvqzNjvbPM"}
+	}
+}
