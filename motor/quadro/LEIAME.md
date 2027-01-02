@@ -14,6 +14,7 @@ Num vídeo ao alto, a fotografia fica em cima.
 | Campo | O que é |
 |---|---|
 | `segundos` | Quanto tempo fica cada frase no ecrã. Sem ele vale o do canal e, sem esse, 8 |
+| `pensar` | Quanto tempo a frase fica, no mínimo, depois de a voz acabar. Também pode estar no canal |
 | `nome`, `anos`, `descricao` | O que se lê por baixo da fotografia. Cada um é um texto, ou um por língua |
 | `cor`, `cor_realce`, `cor_anos` | O fundo da frase, as palavras em destaque e as datas |
 | `fotos` | `{"gabinete": {"ficheiro": "fotos/gabinete.jpg", "cara": [0.64, 0.28, 0.28]}}` |
@@ -46,5 +47,5 @@ As legendas não se escrevem por cima deste ecrã, mas saem no ficheiro `.srt`.
 
 ## O canal: `quadro`, no `serie.json`
 
-`letra` é a das frases e do nome, `letra_texto` a do resto (caminhos a partir da pasta do canal), e `segundos` o
-tempo de cada frase em todos os episódios que não digam outro.
+`letra` é a das frases e do nome, `letra_texto` a do resto (caminhos a partir da pasta do canal), `pensar` o tempo depois da voz, `segundos` o
+tempo de cada frase em todos os episódios que não digam outro, e `pensar` o que ela fica depois de a voz acabar.

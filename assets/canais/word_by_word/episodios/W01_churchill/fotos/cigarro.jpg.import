@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://7fomqye1evv7"
-path="res://.godot/imported/retrato.jpg-f6d2d71b187a506eac298a9bfc963d87.ctex"
+uid="uid://c2vkt0vgg28nd"
+path="res://.godot/imported/cigarro.jpg-35e2b0dfa964809c045d3ff3d0def3d2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/canais/word_by_word/episodios/W01_churchill/fotos/retrato.jpg"
-dest_files=["res://.godot/imported/retrato.jpg-f6d2d71b187a506eac298a9bfc963d87.ctex"]
+source_file="res://assets/canais/word_by_word/episodios/W01_churchill/fotos/cigarro.jpg"
+dest_files=["res://.godot/imported/cigarro.jpg-35e2b0dfa964809c045d3ff3d0def3d2.ctex"]
 
 [params]
 

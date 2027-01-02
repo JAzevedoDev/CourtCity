@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c1igkn0ugnx1b"
-path="res://.godot/imported/chapeu.jpg-9d150af6fdd7476d8930691640da73b2.ctex"
+uid="uid://dxk37ookgb6fo"
+path="res://.godot/imported/roosevelt.jpg-f59b9393dd9d19adc736dc1075eb93e8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/canais/word_by_word/episodios/W01_churchill/fotos/chapeu.jpg"
-dest_files=["res://.godot/imported/chapeu.jpg-9d150af6fdd7476d8930691640da73b2.ctex"]
+source_file="res://assets/canais/word_by_word/episodios/W01_churchill/fotos/roosevelt.jpg"
+dest_files=["res://.godot/imported/roosevelt.jpg-f59b9393dd9d19adc736dc1075eb93e8.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cc54mpuyq5hyt"
-path="res://.godot/imported/vitoria.jpg-b12d145d92f5acfd617c8220db97f4c2.ctex"
+uid="uid://ve85inyyhhja"
+path="res://.godot/imported/marinha.jpg-49410a8904da05f9c57b84610b42003b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/canais/word_by_word/episodios/W01_churchill/fotos/vitoria.jpg"
-dest_files=["res://.godot/imported/vitoria.jpg-b12d145d92f5acfd617c8220db97f4c2.ctex"]
+source_file="res://assets/canais/word_by_word/episodios/W01_churchill/fotos/marinha.jpg"
+dest_files=["res://.godot/imported/marinha.jpg-49410a8904da05f9c57b84610b42003b.ctex"]
 
 [params]
 

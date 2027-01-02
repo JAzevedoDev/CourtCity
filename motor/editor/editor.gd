@@ -621,7 +621,8 @@ func _dura(f: Dictionary) -> float:
 		return _dura_a_voz(f)
 	var audio := str(f.get("vozes", {}).get(lingua, {}).get("audio", ""))
 	var com_voz := audio != "" and ResourceLoader.exists(pasta.path_join(audio))
-	return maxf(_dura_a_voz(f) if com_voz else 0.0, Quadro.segundos_de(guiao.get("quadro", {})) - Episodio.RESPIRO)
+	var voz := _dura_a_voz(f) if com_voz else 0.0
+	return maxf(Quadro.dura_de(guiao.get("quadro", {}), voz) - Episodio.RESPIRO, voz)
 
 
 ## Medir o áudio demora, por isso começa-se por calcular pelo texto.

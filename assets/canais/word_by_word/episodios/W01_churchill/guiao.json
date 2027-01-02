@@ -4,7 +4,6 @@
 		"pt-PT": "Vinte coisas que Winston Churchill disse mesmo"
 	},
 	"quadro": {
-		"segundos": 8,
 		"nome": "Winston Churchill",
 		"anos": "1874 – 1965",
 		"descricao": {
@@ -23,30 +22,6 @@
 					0.28
 				]
 			},
-			"retrato": {
-				"ficheiro": "fotos/retrato.jpg",
-				"cara": [
-					0.414,
-					0.214,
-					0.32
-				]
-			},
-			"chapeu": {
-				"ficheiro": "fotos/chapeu.jpg",
-				"cara": [
-					0.486,
-					0.34,
-					0.31
-				]
-			},
-			"vitoria": {
-				"ficheiro": "fotos/vitoria.jpg",
-				"cara": [
-					0.527,
-					0.333,
-					0.15
-				]
-			},
 			"harvard": {
 				"ficheiro": "fotos/harvard.jpg",
 				"cara": [
@@ -55,20 +30,44 @@
 					0.125
 				]
 			},
-			"farda": {
-				"ficheiro": "fotos/farda.jpg",
+			"marinha": {
+				"ficheiro": "fotos/marinha.jpg",
 				"cara": [
-					0.32,
-					0.333,
-					0.27
+					0.644,
+					0.322,
+					0.17
 				]
 			},
-			"comicio": {
-				"ficheiro": "fotos/comicio.jpg",
+			"cigarro": {
+				"ficheiro": "fotos/cigarro.jpg",
 				"cara": [
-					0.536,
-					0.21,
-					0.34
+					0.434,
+					0.26,
+					0.15
+				]
+			},
+			"roosevelt": {
+				"ficheiro": "fotos/roosevelt.jpg",
+				"cara": [
+					0.652,
+					0.331,
+					0.135
+				]
+			},
+			"cao": {
+				"ficheiro": "fotos/cao.jpg",
+				"cara": [
+					0.585,
+					0.261,
+					0.13
+				]
+			},
+			"anos": {
+				"ficheiro": "fotos/anos.jpg",
+				"cara": [
+					0.8,
+					0.35,
+					0.1
 				]
 			}
 		}
@@ -112,11 +111,13 @@
 			"falas": [
 				{
 					"momento": "abertura",
-					"ambiente": {"moonlight_sonata": 1.0},
+					"ambiente": {
+						"moonlight_sonata": 1.0
+					},
 					"ambiente_em": 2.5,
 					"dura": 5.0,
 					"quadro": {
-						"foto": "chapeu",
+						"foto": "marinha",
 						"texto": {
 							"en": "Twenty things Winston Churchill really said.",
 							"pt-PT": "Vinte coisas que Winston Churchill disse mesmo."
@@ -175,15 +176,14 @@
 							"fala": "It is victory, victory at all costs, victory in spite of all terror, victory, however long and hard the road may be; for without victory, there is no survival.",
 							"audio": "vozes/en/02_narrador.mp3"
 						}
-					},
-					"depois": 0.7
+					}
 				},
 				{
 					"personagem": "narrador",
 					"tipo": "facto",
 					"fonte": "Hansard, HC Deb 4 June 1940, col. 796: https://api.parliament.uk/historic-hansard/commons/1940/jun/04/war-situation",
 					"quadro": {
-						"foto": "retrato",
+						"foto": "marinha",
 						"realce": {
 							"en": "we shall never surrender."
 						},
@@ -199,8 +199,7 @@
 							"fala": "We shall fight on the beaches, we shall fight on the landing grounds, we shall fight in the fields and in the streets, we shall fight in the hills; we shall never surrender.",
 							"audio": "vozes/en/03_narrador.mp3"
 						}
-					},
-					"depois": 0.7
+					}
 				},
 				{
 					"personagem": "narrador",
@@ -229,7 +228,7 @@
 					"tipo": "facto",
 					"fonte": "Hansard, HC Deb 18 June 1940, cols. 60-61: https://api.parliament.uk/historic-hansard/commons/1940/jun/18/war-situation",
 					"quadro": {
-						"foto": "chapeu",
+						"foto": "gabinete",
 						"realce": {
 							"en": "“This was their finest hour.”"
 						},
@@ -245,8 +244,7 @@
 							"fala": "If the British Commonwealth and Empire lasts for a thousand years men will still say, “This was their finest hour.”",
 							"audio": "vozes/en/05_narrador.mp3"
 						}
-					},
-					"depois": 0.7
+					}
 				},
 				{
 					"personagem": "narrador",
@@ -275,7 +273,7 @@
 					"tipo": "facto",
 					"fonte": "Hansard, HC Deb 12 November 1940, col. 1617: https://api.parliament.uk/historic-hansard/commons/1940/nov/12/mr-neville-chamberlain",
 					"quadro": {
-						"foto": "gabinete",
+						"foto": "marinha",
 						"realce": {
 							"en": "his conscience;"
 						},
@@ -291,15 +289,14 @@
 							"fala": "The only guide to a man is his conscience; the only shield to his memory is the rectitude and sincerity of his actions.",
 							"audio": "vozes/en/07_narrador.mp3"
 						}
-					},
-					"depois": 0.7
+					}
 				},
 				{
 					"personagem": "narrador",
 					"tipo": "facto",
 					"fonte": "Transcrição da emissão: https://ibiblio.org/pha/timeline/410209awp.html",
 					"quadro": {
-						"foto": "retrato",
+						"foto": "roosevelt",
 						"realce": {
 							"en": "we will finish the job."
 						},
@@ -322,6 +319,7 @@
 					"tipo": "facto",
 					"fonte": "International Churchill Society, 14 July 1941: https://winstonchurchill.org/?p=280",
 					"quadro": {
+						"foto": "cigarro",
 						"realce": {
 							"en": "we will do our best."
 						},
@@ -344,7 +342,7 @@
 					"tipo": "facto",
 					"fonte": "Transcrição: https://www.ibiblio.org/pha/policy/1941/411226a.html",
 					"quadro": {
-						"foto": "chapeu",
+						"foto": "roosevelt",
 						"realce": {
 							"en": "I might have got here on my own."
 						},
@@ -360,14 +358,14 @@
 							"fala": "I cannot help reflecting that if my father had been American and my mother British, instead of the other way around, I might have got here on my own.",
 							"audio": "vozes/en/10_narrador.mp3"
 						}
-					},
-					"depois": 0.7
+					}
 				},
 				{
 					"personagem": "narrador",
 					"tipo": "facto",
 					"fonte": "Transcrição: https://teachingamericanhistory.org/document/some-chicken-some-neck/",
 					"quadro": {
+						"foto": "cigarro",
 						"realce": {
 							"en": "Some chicken; some neck."
 						},
@@ -390,7 +388,7 @@
 					"tipo": "facto",
 					"fonte": "International Churchill Society, \"The Bright Gleam of Victory\", 10 November 1942: https://winstonchurchill.org/?p=1397",
 					"quadro": {
-						"foto": "vitoria",
+						"foto": "marinha",
 						"realce": {
 							"en": "the end of the beginning."
 						},
@@ -406,14 +404,14 @@
 							"fala": "Now this is not the end. It is not even the beginning of the end. But it is, perhaps, the end of the beginning.",
 							"audio": "vozes/en/12_narrador.mp3"
 						}
-					},
-					"depois": 0.7
+					}
 				},
 				{
 					"personagem": "narrador",
 					"tipo": "facto",
 					"fonte": "Transcrição da emissão: https://www.ibiblio.org/pha/policy/1943/1943-03-21a.html",
 					"quadro": {
+						"foto": "cao",
 						"realce": {
 							"en": "putting milk into babies."
 						},
@@ -481,7 +479,7 @@
 					"tipo": "facto",
 					"fonte": "Hansard, HC Deb 28 October 1943, col. 403: https://api.parliament.uk/historic-hansard/commons/1943/oct/28/house-of-commons-rebuilding",
 					"quadro": {
-						"foto": "farda",
+						"foto": "cigarro",
 						"realce": {
 							"en": "our buildings shape us."
 						},
@@ -504,7 +502,7 @@
 					"tipo": "facto",
 					"fonte": "International Churchill Society, 8 May 1945: https://winstonchurchill.org/1945/05/08/this-is-your-victory/",
 					"quadro": {
-						"foto": "vitoria",
+						"foto": "anos",
 						"realce": {
 							"en": "This is your victory!"
 						},
@@ -527,7 +525,7 @@
 					"tipo": "facto",
 					"fonte": "Transcrição: https://sourcebooks.web.fordham.edu/mod/churchill-iron.asp",
 					"quadro": {
-						"foto": "comicio",
+						"foto": "gabinete",
 						"realce": {
 							"en": "an iron curtain"
 						},
@@ -572,7 +570,7 @@
 					"tipo": "facto",
 					"fonte": "International Churchill Society: https://winstonchurchill.org/churchill-central/quote/give-the-roar/",
 					"quadro": {
-						"foto": "retrato",
+						"foto": "marinha",
 						"realce": {
 							"en": "to give the roar."
 						},

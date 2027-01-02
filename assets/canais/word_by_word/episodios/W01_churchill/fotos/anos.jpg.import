@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bnl2lw552i2e0"
-path="res://.godot/imported/farda.jpg-0a07d7e6c6498032e7b0c9f565803335.ctex"
+uid="uid://cukt07pfmg703"
+path="res://.godot/imported/anos.jpg-02108fa0740b295227517135d6d81938.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/canais/word_by_word/episodios/W01_churchill/fotos/farda.jpg"
-dest_files=["res://.godot/imported/farda.jpg-0a07d7e6c6498032e7b0c9f565803335.ctex"]
+source_file="res://assets/canais/word_by_word/episodios/W01_churchill/fotos/anos.jpg"
+dest_files=["res://.godot/imported/anos.jpg-02108fa0740b295227517135d6d81938.ctex"]
 
 [params]
 

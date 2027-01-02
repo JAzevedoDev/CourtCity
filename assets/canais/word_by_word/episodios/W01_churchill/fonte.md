@@ -54,22 +54,34 @@ Cortes e escolhas:
 
 ## Fotografias
 
-Só foram reduzidas e passadas a cinzento. O enquadramento faz-se no ecrã. Confirmar os direitos antes de publicar.
+Vistas uma a uma em 2027-01-02. Só ficaram fotografias com autor identificado, que era fotógrafo oficial britânico, tiradas até 1945.
+São "Crown copyright", que caduca 50 anos depois: estão no domínio público. Só foram reduzidas e passadas a cinzento.
+O Imperial War Museums, que guarda os originais, pede licença para uso comercial das cópias que ele próprio fornece.
+Estas vieram da Wikimedia Commons, que as dá como domínio público. Sobre cópias digitais de imagens antigas, ver a nota do governo britânico:
+https://www.gov.uk/government/publications/copyright-notice-digital-images-photographs-and-the-internet/copyright-notice-digital-images-photographs-and-the-internet
 
-| Ficheiro | O que é | Página | Direitos |
-|---|---|---|---|
-| `chapeu.jpg` | Churchill, 1942. United Nations Information Office, Nova Iorque; Biblioteca do Congresso, LC-USW33-019093-C (https://www.loc.gov/item/2017871963/) | https://commons.wikimedia.org/wiki/File:Sir_Winston_S_Churchill.jpg | Domínio público nos EUA, segundo a Wikimedia. A Biblioteca avisa que, nesta colecção, as imagens copiadas de outras origens podem ter restrições. **É a menos segura: confirmar ou trocar.** |
-| `gabinete.jpg` | Cecil Beaton, 1940, sala do Conselho de Ministros. Imperial War Museums, MH 26392 | https://commons.wikimedia.org/wiki/File:Winston_Churchill_As_Prime_Minister_1940-1945_MH26392.jpg | Fotografia oficial britânica anterior a 1957: direitos da Coroa caducados |
-| `retrato.jpg` | Governo britânico, durante a guerra. Imperial War Museums, NYP 45063 | https://commons.wikimedia.org/wiki/File:Churchill_portrait_NYP_45063.jpg | Direitos da Coroa caducados. A cópia da Wikimedia foi restaurada |
-| `vitoria.jpg` | Downing Street, 5 de Junho de 1943, autor desconhecido. Imperial War Museums, HU 55521 | https://commons.wikimedia.org/wiki/File:Churchill_V_sign_HU_55521.jpg | Obra britânica de autor desconhecido, com mais de 70 anos |
-| `harvard.jpg` | Capitão Horton, fotógrafo oficial, Harvard, 1943. Imperial War Museums, H 32723 | https://commons.wikimedia.org/wiki/File:Winston_Churchill_receives_an_honorary_degree_from_Harvard_University_in_Massachusetts%2C_USA%2C_6_October_1943._H32723.jpg | Direitos da Coroa caducados |
-| `farda.jpg` | Governo britânico, Marraquexe, 13 de Janeiro de 1944, com De Gaulle. Imperial War Museums, HU 60057 | https://commons.wikimedia.org/wiki/File:Churchill_De_Gaulle_HU_60057.jpg | Direitos da Coroa caducados |
-| `comicio.jpg` | Walthamstow, campanha de 1945, autor desconhecido. Imperial War Museums, HU 59722 | https://commons.wikimedia.org/wiki/File:British_Political_Personalities_1936-1945_HU59722.jpg | Indicada como domínio público britânico |
+| Ficheiro | O que é | Página |
+|---|---|---|
+| `marinha.jpg` | Tenente H. W. Tomlin, Marinha, Maio de 1943, a caminho dos EUA. IWM A 16717 | https://commons.wikimedia.org/wiki/File:Prime_Minister_Winston_Churchill_Visits_the_USA,_May_1943_A16717.jpg |
+| `gabinete.jpg` | Cecil Beaton, para o Ministério da Informação, 1940, sala do Conselho de Ministros. IWM MH 26392 | https://commons.wikimedia.org/wiki/File:Winston_Churchill_As_Prime_Minister_1940-1945_MH26392.jpg |
+| `roosevelt.jpg` | Tenente L. C. Priest, Marinha, 10 de Agosto de 1941, com Roosevelt no HMS Prince of Wales. IWM A 4815 | https://commons.wikimedia.org/wiki/File:President_Roosevelt_and_Winston_Churchill_seated_on_the_quarterdeck_of_HMS_PRINCE_OF_WALES_for_a_Sunday_service_during_the_Atlantic_Conference,_10_August_1941._A4815.jpg |
+| `cigarro.jpg` | Capitão Horton, War Office, Setembro de 1943, no HMS Renown, com protectores de ouvidos. IWM H 32941 | https://commons.wikimedia.org/wiki/File:Winston_Churchill_wearing_leather_ear_defenders_watches_gunnery_practice_on_board_HMS_RENOWN_whilst_he_was_returning_from_Canada,_September_1943._H32941.jpg |
+| `harvard.jpg` | Capitão Horton, War Office, Harvard, 1943. IWM H 32723 | https://commons.wikimedia.org/wiki/File:Winston_Churchill_receives_an_honorary_degree_from_Harvard_University_in_Massachusetts%2C_USA%2C_6_October_1943._H32723.jpg |
+| `cao.jpg` | Sargento Morris, Exército, Normandia, 7 de Agosto de 1944, com Montgomery. IWM B 8766 | https://commons.wikimedia.org/wiki/File:Winston_Churchill_Visits_Normandy,_August_1944_B8766.jpg |
+| `anos.jpg` | Tenente D. C. Oulds, Marinha, festa dos 69 anos de Churchill, 1943. IWM A 20747 | https://commons.wikimedia.org/wiki/File:Celebrations_To_Mark_Prime_Minister_Churchill%27s_69th_Birthday_A20747.jpg |
+
+Saíram cinco por dúvidas: a do chapéu (a Biblioteca do Congresso copiou-a de outra origem e avisa que essas podem ter restrições), o retrato
+(NYP 45063, sem autor no museu), e três de agências de imprensa sem autor conhecido (HU 55521, HU 60057 e HU 59722).
 
 ## O texto das frases
 
-Churchill morreu em 1965, e os seus discursos ainda têm direitos de autor no Reino Unido. Citações curtas com a fonte são habituais,
-mas um vídeo feito só delas é um caso a ver antes de ganhar dinheiro com ele.
+Churchill morreu em 1965. Pela regra geral britânica (70 anos depois da morte), os textos dele ficam protegidos até ao fim de 2035. Os direitos são dos herdeiros, e a
+agência Curtis Brown, que os representa, pede licença para qualquer uso comercial: https://winstonchurchill.org/resources/reference/the-churchill-copyright/
+As frases ditas no Parlamento estão no Hansard, que se pode usar comercialmente com a licença aberta do Parlamento
+(https://spdx.org/licenses/OPL-UK-3.0.html), mas essa licença não cobre direitos de terceiros.
+Citar pouco, com a fonte, é normalmente aceite; um vídeo feito só de citações é menos seguro. Isto não é um parecer jurídico.
+
+Na descrição do vídeo: "Contains Parliamentary information licensed under the Open Parliament Licence v3.0."
 
 ## Letras
 

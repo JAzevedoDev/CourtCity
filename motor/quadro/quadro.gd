@@ -21,7 +21,7 @@ const ENTRE := 0.96
 ## Quanto a fotografia se aproxima, devagar, e em quantos segundos.
 const APROXIMA := 1.07
 const DEMORA := 30.0
-const DA_PESSOA := ["segundos", "nome", "anos", "descricao", "cor", "cor_realce", "cor_anos", "fotos"]
+const DA_PESSOA := ["segundos", "pensar", "nome", "anos", "descricao", "cor", "cor_realce", "cor_anos", "fotos"]
 const DA_FALA := ["foto", "texto", "realce", "quando", "ocasiao"]
 
 var _pasta := ""
@@ -121,12 +121,19 @@ func mostrar(d: Dictionary, dito: String, ja := false) -> void:
 
 
 ## Quantos segundos fica cada frase no ecrã. Uma voz mais comprida do que isto vai até ao fim.
-func segundos() -> float:
-	return segundos_de(_pessoa)
+func dura(voz: float) -> float:
+	return dura_de(_pessoa, voz)
 
 
 static func segundos_de(pessoa: Dictionary) -> float:
 	return float(pessoa.get("segundos", Serie.dado("quadro", {}).get("segundos", 8.0)))
+
+
+## Quanto dura uma frase cuja voz dura "voz" (0 sem voz): "segundos" ao todo, e nunca menos de
+## "pensar" depois de a voz acabar, para dar tempo de pensar nela.
+static func dura_de(pessoa: Dictionary, voz: float) -> float:
+	var pensar := float(pessoa.get("pensar", Serie.dado("quadro", {}).get("pensar", 0.0)))
+	return maxf(voz + pensar if voz > 0.0 else 0.0, segundos_de(pessoa))
 
 
 # --- Erros ------------------------------------------------------------------

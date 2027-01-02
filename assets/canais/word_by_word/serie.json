@@ -6,6 +6,8 @@
 	"reaccoes": false,
 	"camara": {"mao": 0},
 	"quadro": {
+		"segundos": 16,
+		"pensar": 5,
 		"letra": "tipos/LeagueGothic.ttf",
 		"letra_texto": "tipos/LibreFranklin.ttf"
 	},

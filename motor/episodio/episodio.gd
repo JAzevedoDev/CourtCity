@@ -408,9 +408,9 @@ func _passar(f: Dictionary, avanco: float) -> void:
 	if f.has("personagem"):
 		dura = _dizer(f)
 		if f.has("quadro"):
-			# A frase fica o tempo que o guião manda. Só uma voz gravada mais comprida a prolonga.
-			var com_voz: bool = _vozes[f.personagem].stream != null
-			dura = maxf(dura if com_voz else 0.0, _quadro.segundos() - RESPIRO)
+			# A frase fica o tempo que o canal ou o guião mandam, e mais um bocado depois de a voz acabar.
+			var voz: float = dura if _vozes[f.personagem].stream != null else 0.0
+			dura = maxf(_quadro.dura(voz) - RESPIRO, voz)
 	if f.has("zoom"):
 		cenario.camara.aproximar(f.zoom, dura)
 	_despedir(dura + float(f.get("depois", 0.15 if f.has("personagem") else 0.0)))

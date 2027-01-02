@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d3xigy1q5gs5d"
-path="res://.godot/imported/comicio.jpg-3d7b31584f54b0ca85b0470d86fd07f3.ctex"
+uid="uid://bn7tl1uweax0w"
+path="res://.godot/imported/cao.jpg-11bf3b7bdc20edac0f09e3e46ceb827d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/canais/word_by_word/episodios/W01_churchill/fotos/comicio.jpg"
-dest_files=["res://.godot/imported/comicio.jpg-3d7b31584f54b0ca85b0470d86fd07f3.ctex"]
+source_file="res://assets/canais/word_by_word/episodios/W01_churchill/fotos/cao.jpg"
+dest_files=["res://.godot/imported/cao.jpg-11bf3b7bdc20edac0f09e3e46ceb827d.ctex"]
 
 [params]
 
